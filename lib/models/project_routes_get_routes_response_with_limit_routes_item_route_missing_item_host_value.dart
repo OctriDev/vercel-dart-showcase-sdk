@@ -3,7 +3,6 @@
 
 part of 'project_routes_get_routes_response.dart';
 
-// project_routes_get_routes_response domain models
 class GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostValueObject implements SdkJsonModel {
   final GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostValueObjectEq? eq;
   final double? gt;

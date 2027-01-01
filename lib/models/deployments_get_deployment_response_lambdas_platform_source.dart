@@ -3,7 +3,6 @@
 
 part of 'deployments_get_deployment_response.dart';
 
-// deployments_get_deployment_response domain models
 /// The external platform that created the deployment (e.g. its display name).
 class GetDeploymentResponseLambdasPlatformSource implements SdkJsonModel {
   /// Display name of the platform.

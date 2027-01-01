@@ -3,7 +3,6 @@
 
 part of 'security_get_conditional.dart';
 
-// security_get_conditional domain models
 class GetConditionalBypassResponseWithOnlyResultResultItemConditionsItem implements SdkJsonModel {
   final String? key;
   final GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemNeg? neg;
@@ -392,25 +391,16 @@ sealed class GetConditionalBypassResponse extends SdkUnion {
   const GetConditionalBypassResponse();
   factory GetConditionalBypassResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetConditionalBypassResponseWithOnlyResult.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetConditionalBypassResponseWithOnlyResultModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetConditionalBypassResponseWithPagination.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetConditionalBypassResponseWithPaginationModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetConditionalBypassResponse>(json, [
+        () => GetConditionalBypassResponseWithOnlyResultModel(
+          GetConditionalBypassResponseWithOnlyResult.fromJson(json)
+        ),
+        () => GetConditionalBypassResponseWithPaginationModel(
+          GetConditionalBypassResponseWithPagination.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetConditionalBypassResponseWithOnlyResultModel(
-        GetConditionalBypassResponseWithOnlyResult.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetConditionalBypassResponseWithPaginationModel(
-        GetConditionalBypassResponseWithPagination.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetConditionalBypassResponse");
   }
 }

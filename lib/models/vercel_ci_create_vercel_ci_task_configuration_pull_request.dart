@@ -3,12 +3,8 @@
 
 part of 'vercel_ci_create.dart';
 
-// vercel_ci_create domain models
-/// Required object value serialized in the `error` wire field.
 class CreateVercelCiTaskConfigurationPullRequestInternalServerErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const CreateVercelCiTaskConfigurationPullRequestInternalServerErrorError({required this.code, required this.message});
@@ -39,9 +35,7 @@ class CreateVercelCiTaskConfigurationPullRequestInternalServerErrorError impleme
   };
 }
 
-/// Typed representation of the `CreateVercelCiTaskConfigurationPullRequestInternalServerError` API schema.
 class CreateVercelCiTaskConfigurationPullRequestInternalServerError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final CreateVercelCiTaskConfigurationPullRequestInternalServerErrorError error;
 
   const CreateVercelCiTaskConfigurationPullRequestInternalServerError({required this.error});
@@ -75,11 +69,8 @@ class CreateVercelCiTaskConfigurationPullRequestInternalServerError implements S
   };
 }
 
-/// Required object value serialized in the `error` wire field.
 class CreateVercelCiTaskConfigurationPullRequestPermissionDeniedErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const CreateVercelCiTaskConfigurationPullRequestPermissionDeniedErrorError({
@@ -113,9 +104,7 @@ class CreateVercelCiTaskConfigurationPullRequestPermissionDeniedErrorError imple
   };
 }
 
-/// Typed representation of the `CreateVercelCiTaskConfigurationPullRequestPermissionDeniedError` API schema.
 class CreateVercelCiTaskConfigurationPullRequestPermissionDeniedError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final CreateVercelCiTaskConfigurationPullRequestPermissionDeniedErrorError error;
 
   const CreateVercelCiTaskConfigurationPullRequestPermissionDeniedError({required this.error});
@@ -149,15 +138,10 @@ class CreateVercelCiTaskConfigurationPullRequestPermissionDeniedError implements
   };
 }
 
-/// Required object value serialized in the `error` wire field.
 class CreateVercelCiTaskConfigurationPullRequestRateLimitErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
-  /// Required `number` value serialized in the `limit` wire field.
   final double limit;
 
   const CreateVercelCiTaskConfigurationPullRequestRateLimitErrorError({
@@ -203,9 +187,7 @@ class CreateVercelCiTaskConfigurationPullRequestRateLimitErrorError implements S
   };
 }
 
-/// Typed representation of the `CreateVercelCiTaskConfigurationPullRequestRateLimitError` API schema.
 class CreateVercelCiTaskConfigurationPullRequestRateLimitError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final CreateVercelCiTaskConfigurationPullRequestRateLimitErrorError error;
 
   const CreateVercelCiTaskConfigurationPullRequestRateLimitError({required this.error});
@@ -239,11 +221,8 @@ class CreateVercelCiTaskConfigurationPullRequestRateLimitError implements SdkJso
   };
 }
 
-/// Required object value serialized in the `error` wire field.
 class CreateVercelCiTaskConfigurationPullRequestUnauthorizedErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const CreateVercelCiTaskConfigurationPullRequestUnauthorizedErrorError({required this.code, required this.message});
@@ -274,9 +253,7 @@ class CreateVercelCiTaskConfigurationPullRequestUnauthorizedErrorError implement
   };
 }
 
-/// Typed representation of the `CreateVercelCiTaskConfigurationPullRequestUnauthorizedError` API schema.
 class CreateVercelCiTaskConfigurationPullRequestUnauthorizedError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final CreateVercelCiTaskConfigurationPullRequestUnauthorizedErrorError error;
 
   const CreateVercelCiTaskConfigurationPullRequestUnauthorizedError({required this.error});

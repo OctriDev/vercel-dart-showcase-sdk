@@ -3,7 +3,6 @@
 
 part of 'security_get_security.dart';
 
-// security_get_security domain models
 final class GetSecurityFirewallEventsAction {
 
   final String value;

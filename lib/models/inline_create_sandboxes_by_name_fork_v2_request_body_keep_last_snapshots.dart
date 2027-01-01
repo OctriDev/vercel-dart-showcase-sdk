@@ -61,7 +61,6 @@ class CreateSandboxesByNameForkV2RequestBodyKeepLastSnapshots implements SdkJson
 }
 
 class CreateSandboxesByNameForkV2RequestBody implements SdkJsonModel {
-  /// Typed representation of the `CreateSandboxesByNameForkV2RequestNetworkPolicy` API schema.
   final CreateSandboxesByNameForkV2RequestNetworkPolicy? networkPolicy;
   /// Resources to define the VM
   final CreateSandboxesByNameForkV2RequestBodyResources? resources;

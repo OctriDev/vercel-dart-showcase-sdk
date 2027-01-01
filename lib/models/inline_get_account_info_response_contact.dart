@@ -296,7 +296,6 @@ class RevokeInstallationCredentialResponse implements SdkJsonModel {
 }
 
 class CreateEventRequestBody implements SdkJsonModel {
-  /// Typed representation of the `CreateEventRequestEvent` API schema.
   final CreateEventRequestEvent event;
 
   const CreateEventRequestBody({required this.event});

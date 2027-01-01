@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithStatus
   implements SdkJsonModel {
   final double? expiry;
@@ -155,29 +154,18 @@ sealed class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProject
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItem();
   factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithStatus.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemStatus(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHas.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemHas(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItem>(
+        json,
+        [
+          () => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemStatus(
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithStatus.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemHas(
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHas.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemStatus(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithStatus.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemHas(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItemWithHas.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemInternalRoutesItem"
     );

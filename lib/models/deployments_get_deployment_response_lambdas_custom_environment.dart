@@ -3,7 +3,6 @@
 
 part of 'deployments_get_deployment_response.dart';
 
-// deployments_get_deployment_response domain models
 /// Configuration for matching git branches to this environment
 class GetDeploymentResponseLambdasCustomEnvironmentWithCreatedAtBranchMatcher implements SdkJsonModel {
   /// The pattern to match against branch names
@@ -381,29 +380,16 @@ sealed class GetDeploymentResponseLambdasCustomEnvironment extends SdkUnion {
   const GetDeploymentResponseLambdasCustomEnvironment();
   factory GetDeploymentResponseLambdasCustomEnvironment.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetDeploymentResponseLambdasCustomEnvironmentWithCreatedAt.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasCustomEnvironmentWithCreatedAtModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentResponseLambdasCustomEnvironmentWithOnlyId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasCustomEnvironmentWithOnlyIdModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetDeploymentResponseLambdasCustomEnvironment>(json, [
+        () => GetDeploymentResponseLambdasCustomEnvironmentWithCreatedAtModel(
+          GetDeploymentResponseLambdasCustomEnvironmentWithCreatedAt.fromJson(json)
+        ),
+        () => GetDeploymentResponseLambdasCustomEnvironmentWithOnlyIdModel(
+          GetDeploymentResponseLambdasCustomEnvironmentWithOnlyId.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetDeploymentResponseLambdasCustomEnvironmentWithCreatedAtModel(
-        GetDeploymentResponseLambdasCustomEnvironmentWithCreatedAt.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentResponseLambdasCustomEnvironmentWithOnlyIdModel(
-        GetDeploymentResponseLambdasCustomEnvironmentWithOnlyId.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetDeploymentResponseLambdasCustomEnvironment");
   }
 }

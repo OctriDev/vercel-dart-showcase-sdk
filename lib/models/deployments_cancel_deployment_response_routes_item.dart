@@ -3,7 +3,6 @@
 
 part of 'deployments_cancel_deployment_response.dart';
 
-// deployments_cancel_deployment_response domain models
 class CancelDeploymentResponseRoutesItemWithCaseSensitiveLocale implements SdkJsonModel {
   final String? cookie;
   final Map<String, String>? redirect;
@@ -439,38 +438,19 @@ sealed class CancelDeploymentResponseRoutesItem extends SdkUnion {
   const CancelDeploymentResponseRoutesItem();
   factory CancelDeploymentResponseRoutesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CancelDeploymentResponseRoutesItemWithCaseSensitive.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseRoutesItemWithCaseSensitiveModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseRoutesItemWithHandle.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CancelDeploymentResponseRoutesItemWithHandleModel(value); }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseRoutesItemWithContinue.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseRoutesItemWithContinueModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CancelDeploymentResponseRoutesItem>(json, [
+        () => CancelDeploymentResponseRoutesItemWithCaseSensitiveModel(
+          CancelDeploymentResponseRoutesItemWithCaseSensitive.fromJson(json)
+        ),
+        () => CancelDeploymentResponseRoutesItemWithHandleModel(
+          CancelDeploymentResponseRoutesItemWithHandle.fromJson(json)
+        ),
+        () => CancelDeploymentResponseRoutesItemWithContinueModel(
+          CancelDeploymentResponseRoutesItemWithContinue.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CancelDeploymentResponseRoutesItemWithCaseSensitiveModel(
-        CancelDeploymentResponseRoutesItemWithCaseSensitive.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseRoutesItemWithHandleModel(
-        CancelDeploymentResponseRoutesItemWithHandle.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseRoutesItemWithContinueModel(
-        CancelDeploymentResponseRoutesItemWithContinue.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CancelDeploymentResponseRoutesItem");
   }
 }

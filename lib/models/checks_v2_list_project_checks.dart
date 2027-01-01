@@ -3,7 +3,6 @@
 
 part of 'checks_v2.dart';
 
-// checks_v2 domain models
 final class ListProjectChecksBlocks {
 
   final String value;
@@ -203,40 +202,19 @@ sealed class ListProjectChecksResponseChecksItemSource extends SdkUnion {
   const ListProjectChecksResponseChecksItemSource();
   factory ListProjectChecksResponseChecksItemSource.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListProjectChecksResponseChecksItemSourceIntegration.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectChecksResponseChecksItemSourceIntegrationModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectChecksResponseChecksItemSourceWebhook.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectChecksResponseChecksItemSourceWebhookModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectChecksResponseChecksItemSourceGitProvider.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectChecksResponseChecksItemSourceGitProviderModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListProjectChecksResponseChecksItemSource>(json, [
+        () => ListProjectChecksResponseChecksItemSourceIntegrationModel(
+          ListProjectChecksResponseChecksItemSourceIntegration.fromJson(json)
+        ),
+        () => ListProjectChecksResponseChecksItemSourceWebhookModel(
+          ListProjectChecksResponseChecksItemSourceWebhook.fromJson(json)
+        ),
+        () => ListProjectChecksResponseChecksItemSourceGitProviderModel(
+          ListProjectChecksResponseChecksItemSourceGitProvider.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListProjectChecksResponseChecksItemSourceIntegrationModel(
-        ListProjectChecksResponseChecksItemSourceIntegration.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectChecksResponseChecksItemSourceWebhookModel(
-        ListProjectChecksResponseChecksItemSourceWebhook.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectChecksResponseChecksItemSourceGitProviderModel(
-        ListProjectChecksResponseChecksItemSourceGitProvider.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for ListProjectChecksResponseChecksItemSource");
   }
 }

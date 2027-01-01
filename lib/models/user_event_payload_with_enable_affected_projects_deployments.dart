@@ -3,14 +3,10 @@
 
 part of 'user.dart';
 
-// user domain models
 /// The payload of the event, if requested.
 class UserEventPayloadWithEnableAffectedProjectsDeployments implements SdkJsonModel {
-  /// Required enumerated value serialized in the `enableAffectedProjectsDeployments` wire field.
   final UserEventPayloadWithEnableAffectedProjectsDeploymentsEnableAffectedProjectsDeployments enableAffectedProjectsDeployments;
-  /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
-  /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
 
   const UserEventPayloadWithEnableAffectedProjectsDeployments({
@@ -63,11 +59,8 @@ class UserEventPayloadWithEnableAffectedProjectsDeployments implements SdkJsonMo
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithEnableExternalRewriteCaching implements SdkJsonModel {
-  /// Required enumerated value serialized in the `enableExternalRewriteCaching` wire field.
   final UserEventPayloadWithEnableExternalRewriteCachingEnableExternalRewriteCaching enableExternalRewriteCaching;
-  /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
-  /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
 
   const UserEventPayloadWithEnableExternalRewriteCaching({
@@ -120,13 +113,9 @@ class UserEventPayloadWithEnableExternalRewriteCaching implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithMapNext implements SdkJsonModel {
-  /// Required object value serialized in the `next` wire field.
   final Map<String, dynamic> next;
-  /// Required object value serialized in the `previous` wire field.
   final Map<String, dynamic> previous;
-  /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
-  /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
 
   const UserEventPayloadWithMapNext({
@@ -176,11 +165,8 @@ class UserEventPayloadWithMapNext implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithProductionDeploymentsFastLane implements SdkJsonModel {
-  /// Required enumerated value serialized in the `productionDeploymentsFastLane` wire field.
   final UserEventPayloadWithProductionDeploymentsFastLaneProductionDeploymentsFastLane productionDeploymentsFastLane;
-  /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
-  /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
 
   const UserEventPayloadWithProductionDeploymentsFastLane({
@@ -233,11 +219,8 @@ class UserEventPayloadWithProductionDeploymentsFastLane implements SdkJsonModel 
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithSourceFilesOutsideRootDirectory implements SdkJsonModel {
-  /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
-  /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
-  /// Required enumerated value serialized in the `sourceFilesOutsideRootDirectory` wire field.
   final UserEventPayloadWithSourceFilesOutsideRootDirectorySourceFilesOutsideRootDirectory sourceFilesOutsideRootDirectory;
 
   const UserEventPayloadWithSourceFilesOutsideRootDirectory({
@@ -292,19 +275,12 @@ class UserEventPayloadWithSourceFilesOutsideRootDirectory implements SdkJsonMode
 class UserEventPayloadWithNextBuildMachineSelection implements SdkJsonModel {
   /// Deployment whose outcome caused a system-initiated elastic resize.
   final String? deploymentId;
-  /// Optional enumerated value serialized in the `isSystemInitiated` wire field.
   final UserEventPayloadWithNextBuildMachineSelectionIsSystemInitiated? isSystemInitiated;
-  /// Required `string` value serialized in the `nextBuildMachineSelection` wire field.
   final String nextBuildMachineSelection;
-  /// Required `string` value serialized in the `nextBuildMachineType` wire field.
   final String nextBuildMachineType;
-  /// Required `string` value serialized in the `previousBuildMachineSelection` wire field.
   final String previousBuildMachineSelection;
-  /// Optional `string` value serialized in the `previousBuildMachineType` wire field.
   final String? previousBuildMachineType;
-  /// Optional `string` value serialized in the `projectId` wire field.
   final String? projectId;
-  /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
   /// For system-initiated (elastic) changes, why the build machine was upgraded/downgraded. Stored as the raw reason
   /// code (see `ElasticChangeReason` in `@api/build-machines-types`) and rendered as a human-readable clause in the
@@ -409,11 +385,8 @@ class UserEventPayloadWithNextBuildMachineSelection implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithWidget implements SdkJsonModel {
-  /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
-  /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
-  /// Required enumerated value serialized in the `widget` wire field.
   final UserEventPayloadWithWidgetWidget? widget;
 
   const UserEventPayloadWithWidget({required this.projectId, required this.projectName, required this.widget});
@@ -445,5 +418,49 @@ class UserEventPayloadWithWidget implements SdkJsonModel {
     'projectId': projectId,
     'projectName': projectName,
     'widget': widget?.toJson(),
+  };
+}
+
+/// The payload of the event, if requested.
+class UserEventPayloadWithCertId implements SdkJsonModel {
+  final String? certId;
+  final String? origin;
+  final String? projectId;
+  final String? projectName;
+
+  const UserEventPayloadWithCertId({this.certId, this.origin, this.projectId, this.projectName});
+
+  UserEventPayloadWithCertId Function({
+    String? certId,
+    String? origin,
+    String? projectId,
+    String? projectName,
+  }) get copyWith => _copyWith;
+
+  UserEventPayloadWithCertId _copyWith({
+    Object? certId = sdkOmittedValue,
+    Object? origin = sdkOmittedValue,
+    Object? projectId = sdkOmittedValue,
+    Object? projectName = sdkOmittedValue,
+  }) => UserEventPayloadWithCertId(
+    certId: identical(certId, sdkOmittedValue) ? this.certId : certId as String?,
+    origin: identical(origin, sdkOmittedValue) ? this.origin : origin as String?,
+    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
+    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String?,
+  );
+
+  factory UserEventPayloadWithCertId.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadWithCertId(
+    certId: json['certId'] as String?,
+    origin: json['origin'] as String?,
+    projectId: json['projectId'] as String?,
+    projectName: json['projectName'] as String?,
+  ), json);
+
+  @override
+  Map<String, dynamic> toJson() => {
+    if (certId case final value?) 'certId': value,
+    if (origin case final value?) 'origin': value,
+    if (projectId case final value?) 'projectId': value,
+    if (projectName case final value?) 'projectName': value,
   };
 }

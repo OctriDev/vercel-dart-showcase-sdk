@@ -3,7 +3,6 @@
 
 part of 'deployments_create_deployment_response.dart';
 
-// deployments_create_deployment_response domain models
 /// Set when this build produces a function for schedule entrypoints.
 class CreateDeploymentResponseLambdasServicesItemExperimentalServicesBuilderConfigScheduleFunction
   implements SdkJsonModel {

@@ -3,7 +3,6 @@
 
 part of 'sandboxes_update.dart';
 
-// sandboxes_update domain models
 class UpdateSandboxRequestKeepLastSnapshotsObject implements SdkJsonModel {
   /// Number of most recent snapshots to keep.
   final int count;

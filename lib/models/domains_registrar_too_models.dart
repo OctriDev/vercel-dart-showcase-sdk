@@ -3,14 +3,10 @@
 
 part of 'domains_registrar_too.dart';
 
-// domains_registrar_too domain models
 /// The number of domains in the order is too high.
 class TooManyDomains implements SdkJsonModel {
-  /// Required enumerated value serialized in the `status` wire field.
   final TooManyDomainsStatus status;
-  /// Required enumerated value serialized in the `code` wire field.
   final TooManyDomainsCode code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const TooManyDomains({required this.status, required this.code, required this.message});
@@ -51,11 +47,8 @@ class TooManyDomains implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `retryAfter` wire field.
 class TooManyRequestsRetryAfter implements SdkJsonModel {
-  /// Required `number` value serialized in the `value` wire field.
   final double value;
-  /// Required `string` value serialized in the `str` wire field.
   final String str;
 
   const TooManyRequestsRetryAfter({required this.value, required this.str});
@@ -82,13 +75,9 @@ class TooManyRequestsRetryAfter implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `limit` wire field.
 class TooManyRequestsLimit implements SdkJsonModel {
-  /// Required `number` value serialized in the `total` wire field.
   final double total;
-  /// Required `number` value serialized in the `remaining` wire field.
   final double remaining;
-  /// Required `number` value serialized in the `reset` wire field.
   final double reset;
 
   const TooManyRequestsLimit({required this.total, required this.remaining, required this.reset});
@@ -119,17 +108,11 @@ class TooManyRequestsLimit implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `TooManyRequests` API schema.
 class TooManyRequests implements SdkJsonModel {
-  /// Required enumerated value serialized in the `status` wire field.
   final TooManyRequestsStatus status;
-  /// Required enumerated value serialized in the `code` wire field.
   final TooManyRequestsCode code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
-  /// Required object value serialized in the `retryAfter` wire field.
   final TooManyRequestsRetryAfter retryAfter;
-  /// Required object value serialized in the `limit` wire field.
   final TooManyRequestsLimit limit;
 
   const TooManyRequests({

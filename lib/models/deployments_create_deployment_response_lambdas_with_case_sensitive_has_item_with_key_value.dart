@@ -3,7 +3,6 @@
 
 part of 'deployments_create_deployment_response.dart';
 
-// deployments_create_deployment_response domain models
 class CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveHasItemWithKeyValueObject implements SdkJsonModel {
   final CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveHasItemWithKeyValueObjectEq? eq;
   final double? gt;

@@ -3,7 +3,6 @@
 
 part of 'deployments_get_deployment_response.dart';
 
-// deployments_get_deployment_response domain models
 class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2HeadersItemMissingItemHost implements SdkJsonModel {
   final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2HeadersItemMissingItemHostType type;
   final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2HeadersItemMissingItemHostValue value;
@@ -123,29 +122,18 @@ sealed class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2Heade
   const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2HeadersItemMissingItem();
   factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2HeadersItemMissingItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetDeploymentResponseLambdasServicesItemExperimentalServicesV2HeadersItemMissingItemHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasServicesItemExperimentalServicesV2HeadersItemMissingItemHostModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentResponseLambdasServicesItemExperimentalServicesV2HeadersItemMissingItemWithKey.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetDeploymentResponseLambdasServicesItemExperimentalServicesV2HeadersItemMissingItem>(
+        json,
+        [
+          () => GetDeploymentResponseLambdasServicesItemExperimentalServicesV2HeadersItemMissingItemHostModel(
+            GetDeploymentResponseLambdasServicesItemExperimentalServicesV2HeadersItemMissingItemHost.fromJson(json)
+          ),
+          () => GetDeploymentResponseLambdasServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyModel(
+            GetDeploymentResponseLambdasServicesItemExperimentalServicesV2HeadersItemMissingItemWithKey.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetDeploymentResponseLambdasServicesItemExperimentalServicesV2HeadersItemMissingItemHostModel(
-        GetDeploymentResponseLambdasServicesItemExperimentalServicesV2HeadersItemMissingItemHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentResponseLambdasServicesItemExperimentalServicesV2HeadersItemMissingItemWithKeyModel(
-        GetDeploymentResponseLambdasServicesItemExperimentalServicesV2HeadersItemMissingItemWithKey.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for GetDeploymentResponseLambdasServicesItemExperimentalServicesV2HeadersItemMissingItem"
     );

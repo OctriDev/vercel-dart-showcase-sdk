@@ -3,7 +3,6 @@
 
 part of 'user.dart';
 
-// user domain models
 final class UserEventPayloadWithCnsModel extends UserEventPayload {
   final UserEventPayloadWithCns value;
   const UserEventPayloadWithCnsModel(this.value);

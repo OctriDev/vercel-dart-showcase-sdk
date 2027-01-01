@@ -3,7 +3,6 @@
 
 part of 'project_routes_edit.dart';
 
-// project_routes_edit domain models
 class EditRouteResponseRouteRouteMissingItemHost implements SdkJsonModel {
   final EditRouteResponseRouteRouteMissingItemHostType type;
   final EditRouteResponseRouteRouteMissingItemHostValue value;
@@ -90,27 +89,16 @@ sealed class EditRouteResponseRouteRouteMissingItem extends SdkUnion {
   const EditRouteResponseRouteRouteMissingItem();
   factory EditRouteResponseRouteRouteMissingItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = EditRouteResponseRouteRouteMissingItemHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return EditRouteResponseRouteRouteMissingItemHostModel(value); }
-      } catch (_) {}
-      try {
-        final value = EditRouteResponseRouteRouteMissingItemWithKey.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return EditRouteResponseRouteRouteMissingItemWithKeyModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<EditRouteResponseRouteRouteMissingItem>(json, [
+        () => EditRouteResponseRouteRouteMissingItemHostModel(
+          EditRouteResponseRouteRouteMissingItemHost.fromJson(json)
+        ),
+        () => EditRouteResponseRouteRouteMissingItemWithKeyModel(
+          EditRouteResponseRouteRouteMissingItemWithKey.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return EditRouteResponseRouteRouteMissingItemHostModel(
-        EditRouteResponseRouteRouteMissingItemHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return EditRouteResponseRouteRouteMissingItemWithKeyModel(
-        EditRouteResponseRouteRouteMissingItemWithKey.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for EditRouteResponseRouteRouteMissingItem");
   }
 }

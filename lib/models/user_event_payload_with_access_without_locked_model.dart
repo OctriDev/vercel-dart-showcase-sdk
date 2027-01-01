@@ -3,7 +3,6 @@
 
 part of 'user.dart';
 
-// user domain models
 final class UserEventPayloadWithAccessWithoutLockedModel extends UserEventPayload {
   final UserEventPayloadWithAccessWithoutLocked value;
   const UserEventPayloadWithAccessWithoutLockedModel(this.value);

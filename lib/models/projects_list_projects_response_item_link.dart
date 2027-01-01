@@ -3,82 +3,24 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 sealed class ListProjectsResponseItemLink extends SdkUnion {
   const ListProjectsResponseItemLink();
   factory ListProjectsResponseItemLink.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListProjectsResponseItemLinkGithub.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListProjectsResponseItemLinkGithubModel(value); }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseItemLinkGithubLimited.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListProjectsResponseItemLinkGithubLimitedModel(value); }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseItemLinkGithubCustomHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListProjectsResponseItemLinkGithubCustomHostModel(value); }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseItemLinkGitlab.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListProjectsResponseItemLinkGitlabModel(value); }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseItemLinkBitbucket.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListProjectsResponseItemLinkBitbucketModel(value); }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseItemLinkVercel.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListProjectsResponseItemLinkVercelModel(value); }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseItemLinkV0.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListProjectsResponseItemLinkV0Model(value); }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseItemLinkCursorOrigin.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListProjectsResponseItemLinkCursorOriginModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListProjectsResponseItemLink>(json, [
+        () => ListProjectsResponseItemLinkGithubModel(ListProjectsResponseItemLinkGithub.fromJson(json)),
+        () => ListProjectsResponseItemLinkGithubLimitedModel(ListProjectsResponseItemLinkGithubLimited.fromJson(json)),
+        () => ListProjectsResponseItemLinkGithubCustomHostModel(
+          ListProjectsResponseItemLinkGithubCustomHost.fromJson(json)
+        ),
+        () => ListProjectsResponseItemLinkGitlabModel(ListProjectsResponseItemLinkGitlab.fromJson(json)),
+        () => ListProjectsResponseItemLinkBitbucketModel(ListProjectsResponseItemLinkBitbucket.fromJson(json)),
+        () => ListProjectsResponseItemLinkVercelModel(ListProjectsResponseItemLinkVercel.fromJson(json)),
+        () => ListProjectsResponseItemLinkV0Model(ListProjectsResponseItemLinkV0.fromJson(json)),
+        () => ListProjectsResponseItemLinkCursorOriginModel(ListProjectsResponseItemLinkCursorOrigin.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListProjectsResponseItemLinkGithubModel(
-        ListProjectsResponseItemLinkGithub.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseItemLinkGithubLimitedModel(
-        ListProjectsResponseItemLinkGithubLimited.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseItemLinkGithubCustomHostModel(
-        ListProjectsResponseItemLinkGithubCustomHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseItemLinkGitlabModel(
-        ListProjectsResponseItemLinkGitlab.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseItemLinkBitbucketModel(
-        ListProjectsResponseItemLinkBitbucket.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseItemLinkVercelModel(
-        ListProjectsResponseItemLinkVercel.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseItemLinkV0Model(ListProjectsResponseItemLinkV0.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return ListProjectsResponseItemLinkCursorOriginModel(
-        ListProjectsResponseItemLinkCursorOrigin.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for ListProjectsResponseItemLink");
   }
 }

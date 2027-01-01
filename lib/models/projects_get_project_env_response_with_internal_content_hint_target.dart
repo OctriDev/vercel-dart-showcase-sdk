@@ -3,7 +3,6 @@
 
 part of 'projects_get.dart';
 
-// projects_get domain models
 sealed class GetProjectEnvResponseWithInternalContentHintTarget extends SdkUnion {
   const GetProjectEnvResponseWithInternalContentHintTarget();
   factory GetProjectEnvResponseWithInternalContentHintTarget.fromJson(Object? json) {

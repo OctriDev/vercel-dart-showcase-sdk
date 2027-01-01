@@ -3,12 +3,8 @@
 
 part of 'vercel_ci_get_vercel_ci.dart';
 
-// vercel_ci_get_vercel_ci domain models
-/// Required object value serialized in the `error` wire field.
 class GetVercelCiTaskAnalysisInternalServerErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const GetVercelCiTaskAnalysisInternalServerErrorError({required this.code, required this.message});
@@ -36,9 +32,7 @@ class GetVercelCiTaskAnalysisInternalServerErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `GetVercelCiTaskAnalysisInternalServerError` API schema.
 class GetVercelCiTaskAnalysisInternalServerError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final GetVercelCiTaskAnalysisInternalServerErrorError error;
 
   const GetVercelCiTaskAnalysisInternalServerError({required this.error});
@@ -69,11 +63,8 @@ class GetVercelCiTaskAnalysisInternalServerError implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `error` wire field.
 class GetVercelCiTaskAnalysisPermissionDeniedErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const GetVercelCiTaskAnalysisPermissionDeniedErrorError({required this.code, required this.message});
@@ -101,9 +92,7 @@ class GetVercelCiTaskAnalysisPermissionDeniedErrorError implements SdkJsonModel 
   };
 }
 
-/// Typed representation of the `GetVercelCiTaskAnalysisPermissionDeniedError` API schema.
 class GetVercelCiTaskAnalysisPermissionDeniedError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final GetVercelCiTaskAnalysisPermissionDeniedErrorError error;
 
   const GetVercelCiTaskAnalysisPermissionDeniedError({required this.error});
@@ -134,15 +123,10 @@ class GetVercelCiTaskAnalysisPermissionDeniedError implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `error` wire field.
 class GetVercelCiTaskAnalysisRateLimitErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
-  /// Required `number` value serialized in the `limit` wire field.
   final double limit;
 
   const GetVercelCiTaskAnalysisRateLimitErrorError({
@@ -188,9 +172,7 @@ class GetVercelCiTaskAnalysisRateLimitErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `GetVercelCiTaskAnalysisRateLimitError` API schema.
 class GetVercelCiTaskAnalysisRateLimitError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final GetVercelCiTaskAnalysisRateLimitErrorError error;
 
   const GetVercelCiTaskAnalysisRateLimitError({required this.error});
@@ -221,11 +203,8 @@ class GetVercelCiTaskAnalysisRateLimitError implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `error` wire field.
 class GetVercelCiTaskAnalysisUnauthorizedErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const GetVercelCiTaskAnalysisUnauthorizedErrorError({required this.code, required this.message});
@@ -253,9 +232,7 @@ class GetVercelCiTaskAnalysisUnauthorizedErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `GetVercelCiTaskAnalysisUnauthorizedError` API schema.
 class GetVercelCiTaskAnalysisUnauthorizedError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final GetVercelCiTaskAnalysisUnauthorizedErrorError error;
 
   const GetVercelCiTaskAnalysisUnauthorizedError({required this.error});

@@ -3,7 +3,6 @@
 
 part of 'bulk_redirects.dart';
 
-// bulk_redirects domain models
 final class GetRedirectsSortBy {
 
   final String value;

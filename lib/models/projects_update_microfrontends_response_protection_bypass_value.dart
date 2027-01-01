@@ -3,7 +3,6 @@
 
 part of 'projects_update_microfrontends.dart';
 
-// projects_update_microfrontends domain models
 class UpdateMicrofrontendsResponseProtectionBypassValueIntegrationAutomationBypass implements SdkJsonModel {
   final String configurationId;
   final double createdAt;
@@ -146,29 +145,16 @@ sealed class UpdateMicrofrontendsResponseProtectionBypassValue extends SdkUnion 
   const UpdateMicrofrontendsResponseProtectionBypassValue();
   factory UpdateMicrofrontendsResponseProtectionBypassValue.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateMicrofrontendsResponseProtectionBypassValueIntegrationAutomationBypass.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseProtectionBypassValueIntegrationAutomation(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseProtectionBypassValueAutomationBypass.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseProtectionBypassValueAutomation(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateMicrofrontendsResponseProtectionBypassValue>(json, [
+        () => UpdateMicrofrontendsResponseProtectionBypassValueIntegrationAutomation(
+          UpdateMicrofrontendsResponseProtectionBypassValueIntegrationAutomationBypass.fromJson(json)
+        ),
+        () => UpdateMicrofrontendsResponseProtectionBypassValueAutomation(
+          UpdateMicrofrontendsResponseProtectionBypassValueAutomationBypass.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateMicrofrontendsResponseProtectionBypassValueIntegrationAutomation(
-        UpdateMicrofrontendsResponseProtectionBypassValueIntegrationAutomationBypass.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseProtectionBypassValueAutomation(
-        UpdateMicrofrontendsResponseProtectionBypassValueAutomationBypass.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateMicrofrontendsResponseProtectionBypassValue");
   }
 }

@@ -3,7 +3,6 @@
 
 part of 'deployments_get_deployment_events.dart';
 
-// deployments_get_deployment_events domain models
 sealed class GetDeploymentEventsStatusCode extends SdkUnion {
   const GetDeploymentEventsStatusCode();
   factory GetDeploymentEventsStatusCode.fromJson(Object? json) {

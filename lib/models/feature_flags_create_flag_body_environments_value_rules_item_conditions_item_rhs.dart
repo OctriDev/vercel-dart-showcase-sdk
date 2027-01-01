@@ -3,7 +3,6 @@
 
 part of 'feature_flags_create.dart';
 
-// feature_flags_create domain models
 class CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItems implements SdkJsonModel {
   final CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsType type;
   final List<CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItem> items;
@@ -101,29 +100,16 @@ sealed class CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhs extends S
     if (json is num) { return CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsDouble(json.toDouble()); }
     if (json is bool) { return CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsBool(json); }
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItems.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithPattern.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithPatternModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhs>(json, [
+        () => CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsModel(
+          CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItems.fromJson(json)
+        ),
+        () => CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithPatternModel(
+          CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithPattern.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItemsModel(
-        CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithItems.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithPatternModel(
-        CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhsWithPattern.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateFlagBodyEnvironmentsValueRulesItemConditionsItemRhs");
   }
 }

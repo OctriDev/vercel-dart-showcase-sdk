@@ -3,11 +3,9 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 class ListProjectsResponseItemEnvItem implements SdkJsonModel {
   final String? comment;
   final String? configurationId;
-  /// Typed representation of the `ListProjectsResponseItemEnvItemContentHint` API schema.
   final ListProjectsResponseItemEnvItemContentHint? contentHint;
   final double? createdAt;
   final String? createdBy;
@@ -385,5 +383,120 @@ class ListProjectsResponseItemLatestDeploymentsItemCreator implements SdkJsonMod
     if (gitlabLogin case final value?) 'gitlabLogin': value,
     'uid': uid,
     'username': username,
+  };
+}
+
+class ListProjectsResponseItemLatestDeploymentsItemOidcTokenClaims implements SdkJsonModel {
+  final String aud;
+  final String? customEnvironmentId;
+  final String? deploymentId;
+  final String environment;
+  final String iss;
+  final List<String>? mfeGroupIds;
+  final String owner;
+  final String ownerId;
+  final String? plan;
+  final String project;
+  final String projectId;
+  final String scope;
+  final String sub;
+
+  const ListProjectsResponseItemLatestDeploymentsItemOidcTokenClaims({
+    required this.aud,
+    this.customEnvironmentId,
+    this.deploymentId,
+    required this.environment,
+    required this.iss,
+    this.mfeGroupIds,
+    required this.owner,
+    required this.ownerId,
+    this.plan,
+    required this.project,
+    required this.projectId,
+    required this.scope,
+    required this.sub,
+  });
+
+  ListProjectsResponseItemLatestDeploymentsItemOidcTokenClaims Function({
+    String aud,
+    String? customEnvironmentId,
+    String? deploymentId,
+    String environment,
+    String iss,
+    List<String>? mfeGroupIds,
+    String owner,
+    String ownerId,
+    String? plan,
+    String project,
+    String projectId,
+    String scope,
+    String sub,
+  }) get copyWith => _copyWith;
+
+  ListProjectsResponseItemLatestDeploymentsItemOidcTokenClaims _copyWith({
+    Object? aud = sdkOmittedValue,
+    Object? customEnvironmentId = sdkOmittedValue,
+    Object? deploymentId = sdkOmittedValue,
+    Object? environment = sdkOmittedValue,
+    Object? iss = sdkOmittedValue,
+    Object? mfeGroupIds = sdkOmittedValue,
+    Object? owner = sdkOmittedValue,
+    Object? ownerId = sdkOmittedValue,
+    Object? plan = sdkOmittedValue,
+    Object? project = sdkOmittedValue,
+    Object? projectId = sdkOmittedValue,
+    Object? scope = sdkOmittedValue,
+    Object? sub = sdkOmittedValue,
+  }) => ListProjectsResponseItemLatestDeploymentsItemOidcTokenClaims(
+    aud: identical(aud, sdkOmittedValue) ? this.aud : aud as String,
+    customEnvironmentId: identical(
+      customEnvironmentId,
+      sdkOmittedValue,
+    ) ? this.customEnvironmentId : customEnvironmentId as String?,
+    deploymentId: identical(deploymentId, sdkOmittedValue) ? this.deploymentId : deploymentId as String?,
+    environment: identical(environment, sdkOmittedValue) ? this.environment : environment as String,
+    iss: identical(iss, sdkOmittedValue) ? this.iss : iss as String,
+    mfeGroupIds: identical(mfeGroupIds, sdkOmittedValue) ? this.mfeGroupIds : mfeGroupIds as List<String>?,
+    owner: identical(owner, sdkOmittedValue) ? this.owner : owner as String,
+    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String,
+    plan: identical(plan, sdkOmittedValue) ? this.plan : plan as String?,
+    project: identical(project, sdkOmittedValue) ? this.project : project as String,
+    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
+    scope: identical(scope, sdkOmittedValue) ? this.scope : scope as String,
+    sub: identical(sub, sdkOmittedValue) ? this.sub : sub as String,
+  );
+
+  factory ListProjectsResponseItemLatestDeploymentsItemOidcTokenClaims.fromJson(Map<String, dynamic> json) =>
+    sdkKeepRawJson(ListProjectsResponseItemLatestDeploymentsItemOidcTokenClaims(
+    aud: sdkRequired<String>(json['aud'] as String?, 'aud'),
+    customEnvironmentId: json['custom_environment_id'] as String?,
+    deploymentId: json['deployment_id'] as String?,
+    environment: sdkRequired<String>(json['environment'] as String?, 'environment'),
+    iss: sdkRequired<String>(json['iss'] as String?, 'iss'),
+    mfeGroupIds: (json['mfe_group_ids'] as List?)?.map((e) => e as String).toList(),
+    owner: sdkRequired<String>(json['owner'] as String?, 'owner'),
+    ownerId: sdkRequired<String>(json['owner_id'] as String?, 'owner_id'),
+    plan: json['plan'] as String?,
+    project: sdkRequired<String>(json['project'] as String?, 'project'),
+    projectId: sdkRequired<String>(json['project_id'] as String?, 'project_id'),
+    scope: sdkRequired<String>(json['scope'] as String?, 'scope'),
+    sub: sdkRequired<String>(json['sub'] as String?, 'sub'),
+  ), json);
+
+  @override
+  Map<String, dynamic> toJson() => {
+    'aud': aud,
+    if (customEnvironmentId case final value?) 'custom_environment_id': value,
+    if (deploymentId case final value?) 'deployment_id': value,
+    'environment': environment,
+    'iss': iss,
+    if (mfeGroupIds case final value?) 'mfe_group_ids': value,
+    'owner': owner,
+    'owner_id': ownerId,
+    if (plan case final value?) 'plan': value,
+    'project': project,
+    'project_id': projectId,
+    'scope': scope,
+    'sub': sub,
   };
 }

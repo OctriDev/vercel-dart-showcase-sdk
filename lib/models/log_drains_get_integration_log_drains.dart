@@ -3,7 +3,6 @@
 
 part of 'log_drains.dart';
 
-// log_drains domain models
 class GetIntegrationLogDrainsResponseItemSourceSelfServed implements SdkJsonModel {
   /// Informational marker for a system-owned default drain.
   final GetIntegrationLogDrainsResponseItemSourceSelfServedDefaultFor? defaultFor;
@@ -127,29 +126,16 @@ sealed class GetIntegrationLogDrainsResponseItemSource extends SdkUnion {
   const GetIntegrationLogDrainsResponseItemSource();
   factory GetIntegrationLogDrainsResponseItemSource.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetIntegrationLogDrainsResponseItemSourceSelfServed.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetIntegrationLogDrainsResponseItemSourceSelfServedModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetIntegrationLogDrainsResponseItemSourceIntegration.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetIntegrationLogDrainsResponseItemSourceGetIntegrationLogDrainsResponseItemSourceIntegration(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetIntegrationLogDrainsResponseItemSource>(json, [
+        () => GetIntegrationLogDrainsResponseItemSourceSelfServedModel(
+          GetIntegrationLogDrainsResponseItemSourceSelfServed.fromJson(json)
+        ),
+        () => GetIntegrationLogDrainsResponseItemSourceGetIntegrationLogDrainsResponseItemSourceIntegration(
+          GetIntegrationLogDrainsResponseItemSourceIntegration.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetIntegrationLogDrainsResponseItemSourceSelfServedModel(
-        GetIntegrationLogDrainsResponseItemSourceSelfServed.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetIntegrationLogDrainsResponseItemSourceGetIntegrationLogDrainsResponseItemSourceIntegration(
-        GetIntegrationLogDrainsResponseItemSourceIntegration.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetIntegrationLogDrainsResponseItemSource");
   }
 }

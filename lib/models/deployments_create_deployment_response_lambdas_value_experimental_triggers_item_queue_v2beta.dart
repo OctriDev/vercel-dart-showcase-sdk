@@ -3,7 +3,6 @@
 
 part of 'deployments_create_deployment_response.dart';
 
-// deployments_create_deployment_response domain models
 /// Queue trigger input event for v1beta (from vercel.json config). Requires explicit consumer name.
 class CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV1beta
   implements SdkJsonModel {
@@ -242,40 +241,21 @@ sealed class CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2Bu
   const CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItem();
   factory CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV1beta.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV1betaModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV2beta.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1beta.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItem>(
+        json,
+        [
+          () => CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV1betaModel(
+            CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV1beta.fromJson(json)
+          ),
+          () => CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaModel(
+            CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV2beta.fromJson(json)
+          ),
+          () => CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaModel(
+            CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1beta.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV1betaModel(
-        CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV1beta.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaModel(
-        CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV2beta.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaModel(
-        CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1beta.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItem"
     );

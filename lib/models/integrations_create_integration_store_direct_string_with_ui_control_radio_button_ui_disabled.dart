@@ -3,7 +3,6 @@
 
 part of 'integrations_create_integration_store.dart';
 
-// integrations_create_integration_store domain models
 class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiDisabledObject
   implements SdkJsonModel {
   final String expr;

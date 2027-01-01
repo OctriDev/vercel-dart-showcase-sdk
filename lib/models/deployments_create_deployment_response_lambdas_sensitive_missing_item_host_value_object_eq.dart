@@ -3,7 +3,6 @@
 
 part of 'deployments_create_deployment_response.dart';
 
-// deployments_create_deployment_response domain models
 sealed class CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemHostValueObjectEq extends SdkUnion {
   const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemHostValueObjectEq();
   factory CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemHostValueObjectEq.fromJson(Object? json) {

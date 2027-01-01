@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 /// The target envs on the current project that may be accessed.
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugs
   implements SdkJsonModel {
@@ -104,29 +103,18 @@ sealed class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsIt
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemTo();
   factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemTo.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugs.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemToSlugs(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPreset.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemToPreset(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemTo>(
+        json,
+        [
+          () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemToSlugs(
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugs.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemToPreset(
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPreset.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemToSlugs(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugs.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemToPreset(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemToWithPreset.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedSourcesProjectsValueCustomAllowItemTo"
     );

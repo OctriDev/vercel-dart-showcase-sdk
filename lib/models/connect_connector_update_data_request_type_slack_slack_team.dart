@@ -3,7 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
 /// Slack workspace metadata.
 class ConnectConnectorUpdateDataRequestTypeSlackSlackTeam implements SdkJsonModel {
   /// Slack workspace ID.

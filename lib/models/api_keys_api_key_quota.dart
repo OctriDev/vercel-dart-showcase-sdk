@@ -3,7 +3,6 @@
 
 part of 'api_keys.dart';
 
-// api_keys domain models
 sealed class APIKeyQuotaRefreshPeriod extends SdkUnion {
   const APIKeyQuotaRefreshPeriod();
   factory APIKeyQuotaRefreshPeriod.fromJson(Object? json) {

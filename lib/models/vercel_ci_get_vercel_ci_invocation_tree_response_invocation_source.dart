@@ -3,7 +3,6 @@
 
 part of 'vercel_ci_get_vercel_ci.dart';
 
-// vercel_ci_get_vercel_ci domain models
 class GetVercelCiInvocationTreeResponseInvocationSourceVercelCi implements SdkJsonModel {
   final GetVercelCiInvocationTreeResponseInvocationSourceVercelCiType type;
 
@@ -102,29 +101,16 @@ sealed class GetVercelCiInvocationTreeResponseInvocationSource extends SdkUnion 
   const GetVercelCiInvocationTreeResponseInvocationSource();
   factory GetVercelCiInvocationTreeResponseInvocationSource.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetVercelCiInvocationTreeResponseInvocationSourceVercelCi.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetVercelCiInvocationTreeResponseInvocationSourceGetVercelCiInvocationTreeResponseInvocationSourceVercelCi(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecks.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetVercelCiInvocationTreeResponseInvocationSourceNativeChecks(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetVercelCiInvocationTreeResponseInvocationSource>(json, [
+        () => GetVercelCiInvocationTreeResponseInvocationSourceGetVercelCiInvocationTreeResponseInvocationSourceVercelCi(
+          GetVercelCiInvocationTreeResponseInvocationSourceVercelCi.fromJson(json)
+        ),
+        () => GetVercelCiInvocationTreeResponseInvocationSourceNativeChecks(
+          GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecks.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetVercelCiInvocationTreeResponseInvocationSourceGetVercelCiInvocationTreeResponseInvocationSourceVercelCi(
-        GetVercelCiInvocationTreeResponseInvocationSourceVercelCi.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetVercelCiInvocationTreeResponseInvocationSourceNativeChecks(
-        GetVercelCiInvocationTreeResponseInvocationSourceVercelNativeChecks.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetVercelCiInvocationTreeResponseInvocationSource");
   }
 }

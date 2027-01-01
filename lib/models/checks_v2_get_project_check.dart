@@ -3,7 +3,6 @@
 
 part of 'checks_v2.dart';
 
-// checks_v2 domain models
 class GetProjectCheckResponseSourceIntegration implements SdkJsonModel {
   final String? externalResourceId;
   final String integrationConfigurationId;
@@ -167,34 +166,13 @@ sealed class GetProjectCheckResponseSource extends SdkUnion {
   const GetProjectCheckResponseSource();
   factory GetProjectCheckResponseSource.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetProjectCheckResponseSourceIntegration.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetProjectCheckResponseSourceIntegrationModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetProjectCheckResponseSourceWebhook.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetProjectCheckResponseSourceWebhookModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetProjectCheckResponseSourceGitProvider.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetProjectCheckResponseSourceGitProviderModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetProjectCheckResponseSource>(json, [
+        () => GetProjectCheckResponseSourceIntegrationModel(GetProjectCheckResponseSourceIntegration.fromJson(json)),
+        () => GetProjectCheckResponseSourceWebhookModel(GetProjectCheckResponseSourceWebhook.fromJson(json)),
+        () => GetProjectCheckResponseSourceGitProviderModel(GetProjectCheckResponseSourceGitProvider.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetProjectCheckResponseSourceIntegrationModel(
-        GetProjectCheckResponseSourceIntegration.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetProjectCheckResponseSourceWebhookModel(
-        GetProjectCheckResponseSourceWebhook.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetProjectCheckResponseSourceGitProviderModel(
-        GetProjectCheckResponseSourceGitProvider.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetProjectCheckResponseSource");
   }
 }

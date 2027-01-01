@@ -3,30 +3,16 @@
 
 part of 'domains_registrar_get.dart';
 
-// domains_registrar_get domain models
 sealed class GetOrderPermissionDeniedError extends SdkUnion {
   const GetOrderPermissionDeniedError();
   factory GetOrderPermissionDeniedError.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = NotAuthorizedForScope.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetOrderPermissionDeniedErrorNotAuthorizedForScope(value);
-        }
-      } catch (_) {}
-      try {
-        final value = Forbidden.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetOrderPermissionDeniedErrorForbidden(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetOrderPermissionDeniedError>(json, [
+        () => GetOrderPermissionDeniedErrorNotAuthorizedForScope(NotAuthorizedForScope.fromJson(json)),
+        () => GetOrderPermissionDeniedErrorForbidden(Forbidden.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetOrderPermissionDeniedErrorNotAuthorizedForScope(
-        NotAuthorizedForScope.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetOrderPermissionDeniedErrorForbidden(Forbidden.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
     if (
       json is Map<String, dynamic> && json["code"] is String && !const {
         "not_authorized_for_scope",

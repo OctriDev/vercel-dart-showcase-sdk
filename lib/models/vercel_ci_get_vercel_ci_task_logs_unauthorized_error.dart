@@ -3,12 +3,8 @@
 
 part of 'vercel_ci_get_vercel_ci.dart';
 
-// vercel_ci_get_vercel_ci domain models
-/// Required object value serialized in the `error` wire field.
 class GetVercelCiTaskLogsUnauthorizedErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const GetVercelCiTaskLogsUnauthorizedErrorError({required this.code, required this.message});
@@ -36,9 +32,7 @@ class GetVercelCiTaskLogsUnauthorizedErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `GetVercelCiTaskLogsUnauthorizedError` API schema.
 class GetVercelCiTaskLogsUnauthorizedError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final GetVercelCiTaskLogsUnauthorizedErrorError error;
 
   const GetVercelCiTaskLogsUnauthorizedError({required this.error});

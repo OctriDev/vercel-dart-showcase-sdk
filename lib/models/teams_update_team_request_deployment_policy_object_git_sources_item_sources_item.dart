@@ -3,7 +3,6 @@
 
 part of 'teams.dart';
 
-// teams domain models
 class UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrg implements SdkJsonModel {
   final UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgProvider provider;
   final String org;
@@ -108,29 +107,16 @@ sealed class UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItem ex
   const UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItem();
   factory UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrg.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlab.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlabModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItem>(json, [
+        () => UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgModel(
+          UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrg.fromJson(json)
+        ),
+        () => UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlabModel(
+          UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlab.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgModel(
-        UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrg.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlabModel(
-        UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlab.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemSourcesItem");
   }
 }

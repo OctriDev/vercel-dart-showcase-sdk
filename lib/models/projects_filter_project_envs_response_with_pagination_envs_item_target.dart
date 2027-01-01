@@ -3,7 +3,6 @@
 
 part of 'projects_filter.dart';
 
-// projects_filter domain models
 sealed class FilterProjectEnvsResponseWithPaginationEnvsItemTarget extends SdkUnion {
   const FilterProjectEnvsResponseWithPaginationEnvsItemTarget();
   factory FilterProjectEnvsResponseWithPaginationEnvsItemTarget.fromJson(Object? json) {

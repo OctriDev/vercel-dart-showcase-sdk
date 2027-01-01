@@ -3,7 +3,6 @@
 
 part of 'log_drains.dart';
 
-// log_drains domain models
 class ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItem implements SdkJsonModel {
   final double createdAt;
   final ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemDelivery delivery;

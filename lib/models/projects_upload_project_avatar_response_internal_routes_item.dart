@@ -3,7 +3,6 @@
 
 part of 'projects_upload.dart';
 
-// projects_upload domain models
 class UploadProjectAvatarResponseInternalRoutesItemWithStatus implements SdkJsonModel {
   final double? expiry;
   final String src;
@@ -134,29 +133,16 @@ sealed class UploadProjectAvatarResponseInternalRoutesItem extends SdkUnion {
   const UploadProjectAvatarResponseInternalRoutesItem();
   factory UploadProjectAvatarResponseInternalRoutesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UploadProjectAvatarResponseInternalRoutesItemWithStatus.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UploadProjectAvatarResponseInternalRoutesItemWithStatusModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UploadProjectAvatarResponseInternalRoutesItemWithHas.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UploadProjectAvatarResponseInternalRoutesItemWithHasModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UploadProjectAvatarResponseInternalRoutesItem>(json, [
+        () => UploadProjectAvatarResponseInternalRoutesItemWithStatusModel(
+          UploadProjectAvatarResponseInternalRoutesItemWithStatus.fromJson(json)
+        ),
+        () => UploadProjectAvatarResponseInternalRoutesItemWithHasModel(
+          UploadProjectAvatarResponseInternalRoutesItemWithHas.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UploadProjectAvatarResponseInternalRoutesItemWithStatusModel(
-        UploadProjectAvatarResponseInternalRoutesItemWithStatus.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UploadProjectAvatarResponseInternalRoutesItemWithHasModel(
-        UploadProjectAvatarResponseInternalRoutesItemWithHas.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UploadProjectAvatarResponseInternalRoutesItem");
   }
 }

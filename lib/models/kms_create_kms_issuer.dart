@@ -3,7 +3,6 @@
 
 part of 'kms.dart';
 
-// kms domain models
 class CreateKmsIssuerRequestPolicyProjectGrant implements SdkJsonModel {
   final CreateKmsIssuerRequestPolicyProjectGrantKind kind;
   /// The team ID for the project grant policy.
@@ -122,25 +121,12 @@ sealed class CreateKmsIssuerRequestPolicy extends SdkUnion {
   const CreateKmsIssuerRequestPolicy();
   factory CreateKmsIssuerRequestPolicy.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateKmsIssuerRequestPolicyProjectGrant.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateKmsIssuerRequestPolicyProjectGrantModel(value); }
-      } catch (_) {}
-      try {
-        final value = CreateKmsIssuerRequestPolicyConnexGrant.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateKmsIssuerRequestPolicyConnexGrantModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateKmsIssuerRequestPolicy>(json, [
+        () => CreateKmsIssuerRequestPolicyProjectGrantModel(CreateKmsIssuerRequestPolicyProjectGrant.fromJson(json)),
+        () => CreateKmsIssuerRequestPolicyConnexGrantModel(CreateKmsIssuerRequestPolicyConnexGrant.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateKmsIssuerRequestPolicyProjectGrantModel(
-        CreateKmsIssuerRequestPolicyProjectGrant.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateKmsIssuerRequestPolicyConnexGrantModel(
-        CreateKmsIssuerRequestPolicyConnexGrant.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateKmsIssuerRequestPolicy");
   }
 }
@@ -306,29 +292,16 @@ sealed class CreateKmsIssuerResponsePoliciesItem extends SdkUnion {
   const CreateKmsIssuerResponsePoliciesItem();
   factory CreateKmsIssuerResponsePoliciesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateKmsIssuerResponsePoliciesItemProjectGrant.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateKmsIssuerResponsePoliciesItemProjectGrantModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateKmsIssuerResponsePoliciesItemConnexGrant.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateKmsIssuerResponsePoliciesItemConnexGrantModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateKmsIssuerResponsePoliciesItem>(json, [
+        () => CreateKmsIssuerResponsePoliciesItemProjectGrantModel(
+          CreateKmsIssuerResponsePoliciesItemProjectGrant.fromJson(json)
+        ),
+        () => CreateKmsIssuerResponsePoliciesItemConnexGrantModel(
+          CreateKmsIssuerResponsePoliciesItemConnexGrant.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateKmsIssuerResponsePoliciesItemProjectGrantModel(
-        CreateKmsIssuerResponsePoliciesItemProjectGrant.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateKmsIssuerResponsePoliciesItemConnexGrantModel(
-        CreateKmsIssuerResponsePoliciesItemConnexGrant.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateKmsIssuerResponsePoliciesItem");
   }
 }

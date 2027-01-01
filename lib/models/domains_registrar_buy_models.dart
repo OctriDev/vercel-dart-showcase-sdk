@@ -3,104 +3,26 @@
 
 part of 'domains_registrar_buy.dart';
 
-// domains_registrar_buy domain models
 sealed class BuyDomainsBadRequestError extends SdkUnion {
   const BuyDomainsBadRequestError();
   factory BuyDomainsBadRequestError.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = DomainTooShort.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return BuyDomainsBadRequestErrorDomainTooShort(value); }
-      } catch (_) {}
-      try {
-        final value = OrderTooExpensive.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return BuyDomainsBadRequestErrorOrderTooExpensive(value); }
-      } catch (_) {}
-      try {
-        final value = TooManyDomains.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return BuyDomainsBadRequestErrorTooMany(value); }
-      } catch (_) {}
-      try {
-        final value = InvalidAdditionalContactInfo.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return BuyDomainsBadRequestErrorInvalidAdditionalContactInfo(value);
-        }
-      } catch (_) {}
-      try {
-        final value = AdditionalContactInfoRequired.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return BuyDomainsBadRequestErrorAdditionalContactInfoRequired(value);
-        }
-      } catch (_) {}
-      try {
-        final value = DuplicateDomains.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return BuyDomainsBadRequestErrorDuplicate(value); }
-      } catch (_) {}
-      try {
-        final value = ExpectedPriceMismatch.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return BuyDomainsBadRequestErrorExpectedPriceMismatch(value); }
-      } catch (_) {}
-      try {
-        final value = DomainNotAvailable.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return BuyDomainsBadRequestErrorDomainNotAvailable(value); }
-      } catch (_) {}
-      try {
-        final value = EmojiTldNotSupported.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return BuyDomainsBadRequestErrorEmojiTldNotSupported(value); }
-      } catch (_) {}
-      try {
-        final value = LanguageCodeRequired.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return BuyDomainsBadRequestErrorLanguageCodeRequired(value); }
-      } catch (_) {}
-      try {
-        final value = TldNotSupported.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return BuyDomainsBadRequestErrorTldNotSupported(value); }
-      } catch (_) {}
-      try {
-        final value = HttpApiDecodeError.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return BuyDomainsBadRequestErrorHttpApiDecode(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<BuyDomainsBadRequestError>(json, [
+        () => BuyDomainsBadRequestErrorDomainTooShort(DomainTooShort.fromJson(json)),
+        () => BuyDomainsBadRequestErrorOrderTooExpensive(OrderTooExpensive.fromJson(json)),
+        () => BuyDomainsBadRequestErrorTooMany(TooManyDomains.fromJson(json)),
+        () => BuyDomainsBadRequestErrorInvalidAdditionalContactInfo(InvalidAdditionalContactInfo.fromJson(json)),
+        () => BuyDomainsBadRequestErrorAdditionalContactInfoRequired(AdditionalContactInfoRequired.fromJson(json)),
+        () => BuyDomainsBadRequestErrorDuplicate(DuplicateDomains.fromJson(json)),
+        () => BuyDomainsBadRequestErrorExpectedPriceMismatch(ExpectedPriceMismatch.fromJson(json)),
+        () => BuyDomainsBadRequestErrorDomainNotAvailable(DomainNotAvailable.fromJson(json)),
+        () => BuyDomainsBadRequestErrorEmojiTldNotSupported(EmojiTldNotSupported.fromJson(json)),
+        () => BuyDomainsBadRequestErrorLanguageCodeRequired(LanguageCodeRequired.fromJson(json)),
+        () => BuyDomainsBadRequestErrorTldNotSupported(TldNotSupported.fromJson(json)),
+        () => BuyDomainsBadRequestErrorHttpApiDecode(HttpApiDecodeError.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return BuyDomainsBadRequestErrorDomainTooShort(DomainTooShort.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return BuyDomainsBadRequestErrorOrderTooExpensive(OrderTooExpensive.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try { return BuyDomainsBadRequestErrorTooMany(TooManyDomains.fromJson(json as Map<String, dynamic>)); } catch (_) {}
-    try {
-      return BuyDomainsBadRequestErrorInvalidAdditionalContactInfo(
-        InvalidAdditionalContactInfo.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return BuyDomainsBadRequestErrorAdditionalContactInfoRequired(
-        AdditionalContactInfoRequired.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return BuyDomainsBadRequestErrorDuplicate(DuplicateDomains.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return BuyDomainsBadRequestErrorExpectedPriceMismatch(
-        ExpectedPriceMismatch.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return BuyDomainsBadRequestErrorDomainNotAvailable(DomainNotAvailable.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return BuyDomainsBadRequestErrorEmojiTldNotSupported(EmojiTldNotSupported.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return BuyDomainsBadRequestErrorLanguageCodeRequired(LanguageCodeRequired.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return BuyDomainsBadRequestErrorTldNotSupported(TldNotSupported.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return BuyDomainsBadRequestErrorHttpApiDecode(HttpApiDecodeError.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
     throw FormatException("No variant matched for BuyDomainsBadRequestError");
   }
 }
@@ -181,25 +103,12 @@ sealed class BuyDomainsPermissionDeniedError extends SdkUnion {
   const BuyDomainsPermissionDeniedError();
   factory BuyDomainsPermissionDeniedError.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = Forbidden.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return BuyDomainsPermissionDeniedErrorForbidden(value); }
-      } catch (_) {}
-      try {
-        final value = NotAuthorizedForScope.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return BuyDomainsPermissionDeniedErrorNotAuthorizedForScope(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<BuyDomainsPermissionDeniedError>(json, [
+        () => BuyDomainsPermissionDeniedErrorForbidden(Forbidden.fromJson(json)),
+        () => BuyDomainsPermissionDeniedErrorNotAuthorizedForScope(NotAuthorizedForScope.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return BuyDomainsPermissionDeniedErrorForbidden(Forbidden.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return BuyDomainsPermissionDeniedErrorNotAuthorizedForScope(
-        NotAuthorizedForScope.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     if (
       json is Map<String, dynamic> && json["code"] is String && !const {
         "forbidden",
@@ -236,97 +145,20 @@ sealed class BuySingleDomainBadRequestError extends SdkUnion {
   const BuySingleDomainBadRequestError();
   factory BuySingleDomainBadRequestError.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = DomainTooShort.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return BuySingleDomainBadRequestErrorTooShort(value); }
-      } catch (_) {}
-      try {
-        final value = OrderTooExpensive.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return BuySingleDomainBadRequestErrorOrderTooExpensive(value); }
-      } catch (_) {}
-      try {
-        final value = InvalidAdditionalContactInfo.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return BuySingleDomainBadRequestErrorInvalidAdditionalContactInfo(value);
-        }
-      } catch (_) {}
-      try {
-        final value = AdditionalContactInfoRequired.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return BuySingleDomainBadRequestErrorAdditionalContactInfoRequired(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ExpectedPriceMismatch.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return BuySingleDomainBadRequestErrorExpectedPriceMismatch(value);
-        }
-      } catch (_) {}
-      try {
-        final value = DomainNotAvailable.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return BuySingleDomainBadRequestErrorNotAvailable(value); }
-      } catch (_) {}
-      try {
-        final value = EmojiTldNotSupported.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return BuySingleDomainBadRequestErrorEmojiTldNotSupported(value);
-        }
-      } catch (_) {}
-      try {
-        final value = LanguageCodeRequired.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return BuySingleDomainBadRequestErrorLanguageCodeRequired(value);
-        }
-      } catch (_) {}
-      try {
-        final value = TldNotSupported.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return BuySingleDomainBadRequestErrorTldNotSupported(value); }
-      } catch (_) {}
-      try {
-        final value = HttpApiDecodeError.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return BuySingleDomainBadRequestErrorHttpApiDecode(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<BuySingleDomainBadRequestError>(json, [
+        () => BuySingleDomainBadRequestErrorTooShort(DomainTooShort.fromJson(json)),
+        () => BuySingleDomainBadRequestErrorOrderTooExpensive(OrderTooExpensive.fromJson(json)),
+        () => BuySingleDomainBadRequestErrorInvalidAdditionalContactInfo(InvalidAdditionalContactInfo.fromJson(json)),
+        () => BuySingleDomainBadRequestErrorAdditionalContactInfoRequired(AdditionalContactInfoRequired.fromJson(json)),
+        () => BuySingleDomainBadRequestErrorExpectedPriceMismatch(ExpectedPriceMismatch.fromJson(json)),
+        () => BuySingleDomainBadRequestErrorNotAvailable(DomainNotAvailable.fromJson(json)),
+        () => BuySingleDomainBadRequestErrorEmojiTldNotSupported(EmojiTldNotSupported.fromJson(json)),
+        () => BuySingleDomainBadRequestErrorLanguageCodeRequired(LanguageCodeRequired.fromJson(json)),
+        () => BuySingleDomainBadRequestErrorTldNotSupported(TldNotSupported.fromJson(json)),
+        () => BuySingleDomainBadRequestErrorHttpApiDecode(HttpApiDecodeError.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return BuySingleDomainBadRequestErrorTooShort(DomainTooShort.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return BuySingleDomainBadRequestErrorOrderTooExpensive(OrderTooExpensive.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return BuySingleDomainBadRequestErrorInvalidAdditionalContactInfo(
-        InvalidAdditionalContactInfo.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return BuySingleDomainBadRequestErrorAdditionalContactInfoRequired(
-        AdditionalContactInfoRequired.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return BuySingleDomainBadRequestErrorExpectedPriceMismatch(
-        ExpectedPriceMismatch.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return BuySingleDomainBadRequestErrorNotAvailable(DomainNotAvailable.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return BuySingleDomainBadRequestErrorEmojiTldNotSupported(
-        EmojiTldNotSupported.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return BuySingleDomainBadRequestErrorLanguageCodeRequired(
-        LanguageCodeRequired.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return BuySingleDomainBadRequestErrorTldNotSupported(TldNotSupported.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return BuySingleDomainBadRequestErrorHttpApiDecode(HttpApiDecodeError.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
     throw FormatException("No variant matched for BuySingleDomainBadRequestError");
   }
 }
@@ -395,25 +227,12 @@ sealed class BuySingleDomainPermissionDeniedError extends SdkUnion {
   const BuySingleDomainPermissionDeniedError();
   factory BuySingleDomainPermissionDeniedError.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = Forbidden.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return BuySingleDomainPermissionDeniedErrorForbidden(value); }
-      } catch (_) {}
-      try {
-        final value = NotAuthorizedForScope.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return BuySingleDomainPermissionDeniedErrorNotAuthorizedForScope(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<BuySingleDomainPermissionDeniedError>(json, [
+        () => BuySingleDomainPermissionDeniedErrorForbidden(Forbidden.fromJson(json)),
+        () => BuySingleDomainPermissionDeniedErrorNotAuthorizedForScope(NotAuthorizedForScope.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return BuySingleDomainPermissionDeniedErrorForbidden(Forbidden.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return BuySingleDomainPermissionDeniedErrorNotAuthorizedForScope(
-        NotAuthorizedForScope.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     if (
       json is Map<String, dynamic> && json["code"] is String && !const {
         "forbidden",

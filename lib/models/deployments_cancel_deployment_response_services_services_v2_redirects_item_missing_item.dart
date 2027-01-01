@@ -3,7 +3,6 @@
 
 part of 'deployments_cancel_deployment_response.dart';
 
-// deployments_cancel_deployment_response domain models
 class CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemMissingItemHost implements SdkJsonModel {
   final CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemMissingItemHostType type;
   final CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemMissingItemHostValue value;
@@ -121,29 +120,18 @@ sealed class CancelDeploymentResponseServicesItemExperimentalServicesV2Redirects
   const CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemMissingItem();
   factory CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemMissingItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemMissingItemHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemMissingItemHostModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemMissingItemWithKey.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemMissingItemWithKeyModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemMissingItem>(
+        json,
+        [
+          () => CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemMissingItemHostModel(
+            CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemMissingItemHost.fromJson(json)
+          ),
+          () => CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemMissingItemWithKeyModel(
+            CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemMissingItemWithKey.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemMissingItemHostModel(
-        CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemMissingItemHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemMissingItemWithKeyModel(
-        CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemMissingItemWithKey.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for CancelDeploymentResponseServicesItemExperimentalServicesV2RedirectsItemMissingItem"
     );

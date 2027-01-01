@@ -3,7 +3,6 @@
 
 part of 'drains_get.dart';
 
-// drains_get domain models
 class GetDrainsResponseDrainsItemProjectAccessAll implements SdkJsonModel {
   final GetDrainsResponseDrainsItemProjectAccessAllAccess access;
   final GetDrainsResponseDrainsItemProjectAccessAllManagedBy managedBy;
@@ -117,25 +116,16 @@ sealed class GetDrainsResponseDrainsItemProjectAccess extends SdkUnion {
   const GetDrainsResponseDrainsItemProjectAccess();
   factory GetDrainsResponseDrainsItemProjectAccess.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetDrainsResponseDrainsItemProjectAccessAll.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDrainsResponseDrainsItemProjectAccessAllModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetDrainsResponseDrainsItemProjectAccessSome.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDrainsResponseDrainsItemProjectAccessSomeModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetDrainsResponseDrainsItemProjectAccess>(json, [
+        () => GetDrainsResponseDrainsItemProjectAccessAllModel(
+          GetDrainsResponseDrainsItemProjectAccessAll.fromJson(json)
+        ),
+        () => GetDrainsResponseDrainsItemProjectAccessSomeModel(
+          GetDrainsResponseDrainsItemProjectAccessSome.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetDrainsResponseDrainsItemProjectAccessAllModel(
-        GetDrainsResponseDrainsItemProjectAccessAll.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDrainsResponseDrainsItemProjectAccessSomeModel(
-        GetDrainsResponseDrainsItemProjectAccessSome.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetDrainsResponseDrainsItemProjectAccess");
   }
 }

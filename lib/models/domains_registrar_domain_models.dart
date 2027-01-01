@@ -3,14 +3,10 @@
 
 part of 'domains_registrar_domain.dart';
 
-// domains_registrar_domain domain models
 /// The domain is already owned by another team or user.
 class DomainAlreadyOwned implements SdkJsonModel {
-  /// Required enumerated value serialized in the `status` wire field.
   final DomainAlreadyOwnedStatus status;
-  /// Required enumerated value serialized in the `code` wire field.
   final DomainAlreadyOwnedCode code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const DomainAlreadyOwned({required this.status, required this.code, required this.message});
@@ -53,11 +49,8 @@ class DomainAlreadyOwned implements SdkJsonModel {
 
 /// The domain is already renewing.
 class DomainAlreadyRenewing implements SdkJsonModel {
-  /// Required enumerated value serialized in the `status` wire field.
   final DomainAlreadyRenewingStatus status;
-  /// Required enumerated value serialized in the `code` wire field.
   final DomainAlreadyRenewingCode code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const DomainAlreadyRenewing({required this.status, required this.code, required this.message});
@@ -100,11 +93,8 @@ class DomainAlreadyRenewing implements SdkJsonModel {
 
 /// The domain cannot be transfered out until the specified date.
 class DomainCannotBeTransferedOutUntil implements SdkJsonModel {
-  /// Required enumerated value serialized in the `status` wire field.
   final DomainCannotBeTransferedOutUntilStatus status;
-  /// Required enumerated value serialized in the `code` wire field.
   final DomainCannotBeTransferedOutUntilCode code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const DomainCannotBeTransferedOutUntil({required this.status, required this.code, required this.message});
@@ -150,11 +140,8 @@ class DomainCannotBeTransferedOutUntil implements SdkJsonModel {
 
 /// The domain is not available.
 class DomainNotAvailable implements SdkJsonModel {
-  /// Required enumerated value serialized in the `status` wire field.
   final DomainNotAvailableStatus status;
-  /// Required enumerated value serialized in the `code` wire field.
   final DomainNotAvailableCode code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const DomainNotAvailable({required this.status, required this.code, required this.message});
@@ -197,11 +184,8 @@ class DomainNotAvailable implements SdkJsonModel {
 
 /// The domain was not found in our system.
 class DomainNotFound implements SdkJsonModel {
-  /// Required enumerated value serialized in the `status` wire field.
   final DomainNotFoundStatus status;
-  /// Required enumerated value serialized in the `code` wire field.
   final DomainNotFoundCode code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const DomainNotFound({required this.status, required this.code, required this.message});
@@ -244,11 +228,8 @@ class DomainNotFound implements SdkJsonModel {
 
 /// The domain is not registered with Vercel.
 class DomainNotRegistered implements SdkJsonModel {
-  /// Required enumerated value serialized in the `status` wire field.
   final DomainNotRegisteredStatus status;
-  /// Required enumerated value serialized in the `code` wire field.
   final DomainNotRegisteredCode code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const DomainNotRegistered({required this.status, required this.code, required this.message});
@@ -291,11 +272,8 @@ class DomainNotRegistered implements SdkJsonModel {
 
 /// The domain is not renewable.
 class DomainNotRenewable implements SdkJsonModel {
-  /// Required enumerated value serialized in the `status` wire field.
   final DomainNotRenewableStatus status;
-  /// Required enumerated value serialized in the `code` wire field.
   final DomainNotRenewableCode code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const DomainNotRenewable({required this.status, required this.code, required this.message});
@@ -338,11 +316,8 @@ class DomainNotRenewable implements SdkJsonModel {
 
 /// The domain name (excluding the TLD) is too short.
 class DomainTooShort implements SdkJsonModel {
-  /// Required enumerated value serialized in the `status` wire field.
   final DomainTooShortStatus status;
-  /// Required enumerated value serialized in the `code` wire field.
   final DomainTooShortCode code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const DomainTooShort({required this.status, required this.code, required this.message});

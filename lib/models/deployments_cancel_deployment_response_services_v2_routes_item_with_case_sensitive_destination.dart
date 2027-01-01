@@ -3,7 +3,6 @@
 
 part of 'deployments_cancel_deployment_response.dart';
 
-// deployments_cancel_deployment_response domain models
 class CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveDestinationService
   implements SdkJsonModel {
   /// Routing-only path used to select a route inside the target service.

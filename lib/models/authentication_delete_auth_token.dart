@@ -3,7 +3,6 @@
 
 part of 'authentication.dart';
 
-// authentication domain models
 /// The product the caller is logging out of. Only applies when reason is logout and tokenId is current.
 final class DeleteAuthTokenLogoutSource {
 

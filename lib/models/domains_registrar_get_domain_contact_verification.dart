@@ -3,14 +3,10 @@
 
 part of 'domains_registrar.dart';
 
-// domains_registrar domain models
 /// The domain was bought too recently to determine verification status.
 class BoughtTooRecently implements SdkJsonModel {
-  /// Required enumerated value serialized in the `status` wire field.
   final BoughtTooRecentlyStatus status;
-  /// Required enumerated value serialized in the `code` wire field.
   final BoughtTooRecentlyCode code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const BoughtTooRecently({required this.status, required this.code, required this.message});

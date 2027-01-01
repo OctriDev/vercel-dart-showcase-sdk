@@ -3,10 +3,7 @@
 
 part of 'feature_flags_segment.dart';
 
-// feature_flags_segment domain models
-/// Required object value serialized in the `outcome` wire field.
 class SegmentDataRulesItemOutcomeAll implements SdkJsonModel {
-  /// Required enumerated value serialized in the `type` wire field.
   final SegmentDataRulesItemOutcomeAllType type;
 
   const SegmentDataRulesItemOutcomeAll({required this.type});
@@ -31,13 +28,9 @@ class SegmentDataRulesItemOutcomeAll implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `base` wire field.
 class SegmentDataRulesItemOutcomeSplitBase implements SdkJsonModel {
-  /// Required `string` value serialized in the `attribute` wire field.
   final String attribute;
-  /// Required `string` value serialized in the `kind` wire field.
   final String kind;
-  /// Required enumerated value serialized in the `type` wire field.
   final SegmentDataRulesItemOutcomeSplitBaseType type;
 
   const SegmentDataRulesItemOutcomeSplitBase({required this.attribute, required this.kind, required this.type});
@@ -76,13 +69,9 @@ class SegmentDataRulesItemOutcomeSplitBase implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `outcome` wire field.
 class SegmentDataRulesItemOutcomeSplit implements SdkJsonModel {
-  /// Required object value serialized in the `base` wire field.
   final SegmentDataRulesItemOutcomeSplitBase base;
-  /// Required `number` value serialized in the `passPromille` wire field.
   final double passPromille;
-  /// Required enumerated value serialized in the `type` wire field.
   final SegmentDataRulesItemOutcomeSplitType type;
 
   const SegmentDataRulesItemOutcomeSplit({required this.base, required this.passPromille, required this.type});
@@ -128,23 +117,12 @@ sealed class SegmentDataRulesItemOutcome extends SdkUnion {
   const SegmentDataRulesItemOutcome();
   factory SegmentDataRulesItemOutcome.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = SegmentDataRulesItemOutcomeAll.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return SegmentDataRulesItemOutcomeAllModel(value); }
-      } catch (_) {}
-      try {
-        final value = SegmentDataRulesItemOutcomeSplit.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return SegmentDataRulesItemOutcomeSplitModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<SegmentDataRulesItemOutcome>(json, [
+        () => SegmentDataRulesItemOutcomeAllModel(SegmentDataRulesItemOutcomeAll.fromJson(json)),
+        () => SegmentDataRulesItemOutcomeSplitModel(SegmentDataRulesItemOutcomeSplit.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return SegmentDataRulesItemOutcomeAllModel(SegmentDataRulesItemOutcomeAll.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return SegmentDataRulesItemOutcomeSplitModel(
-        SegmentDataRulesItemOutcomeSplit.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for SegmentDataRulesItemOutcome");
   }
 }

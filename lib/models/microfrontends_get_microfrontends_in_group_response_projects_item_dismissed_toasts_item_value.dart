@@ -3,7 +3,6 @@
 
 part of 'microfrontends.dart';
 
-// microfrontends domain models
 class GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObject implements SdkJsonModel {
   final GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectCurrentValue currentValue;
   final GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectPreviousValue previousValue;

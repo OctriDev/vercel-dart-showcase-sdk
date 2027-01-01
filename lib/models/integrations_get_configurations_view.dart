@@ -3,7 +3,6 @@
 
 part of 'integrations_get_configurations.dart';
 
-// integrations_get_configurations domain models
 final class GetConfigurationsView {
 
   final String value;

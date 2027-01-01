@@ -11,7 +11,6 @@ class CreateIntegrationStoreDirectResponseStoreCapabilities implements SdkJsonMo
   final CreateIntegrationStoreDirectResponseStoreCapabilitiesMcp? mcp;
   final CreateIntegrationStoreDirectResponseStoreCapabilitiesMcpReadonly? mcpReadonly;
   final CreateIntegrationStoreDirectResponseStoreCapabilitiesProjects? projects;
-  /// Typed representation of the `CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotation` API schema.
   final CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretRotation? secretRotation;
   final CreateIntegrationStoreDirectResponseStoreCapabilitiesSecretsSync? secretsSync;
   final CreateIntegrationStoreDirectResponseStoreCapabilitiesSso? sso;
@@ -219,8 +218,6 @@ class CreateIntegrationStoreDirectResponseStoreProductCapabilities implements Sd
   final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesNativeImportResource? nativeImportResource;
   final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesProjects? projects;
   final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSandbox? sandbox;
-  /// Typed representation of the `CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretRotation` API
-  /// schema.
   final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretRotation? secretRotation;
   final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretsSync? secretsSync;
   final CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSso? sso;

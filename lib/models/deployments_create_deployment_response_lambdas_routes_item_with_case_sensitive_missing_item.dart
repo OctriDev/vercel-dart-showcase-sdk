@@ -3,7 +3,6 @@
 
 part of 'deployments_create_deployment_response.dart';
 
-// deployments_create_deployment_response domain models
 class CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemHost implements SdkJsonModel {
   final CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemHostType type;
   final CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemHostValue value;
@@ -114,29 +113,16 @@ sealed class CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingIt
   const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItem();
   factory CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemHostModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKey.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemKey(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItem>(json, [
+        () => CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemHostModel(
+          CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemHost.fromJson(json)
+        ),
+        () => CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemKey(
+          CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKey.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemHostModel(
-        CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemKey(
-        CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItemWithKey.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveMissingItem"
     );

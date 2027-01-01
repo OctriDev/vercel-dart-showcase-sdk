@@ -3,7 +3,6 @@
 
 part of 'billing.dart';
 
-// billing domain models
 /// Configuration input options for setting plan item quantity.
 class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityOptions
   implements SdkJsonModel {

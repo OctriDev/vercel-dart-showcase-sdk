@@ -3,8 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
-/// Optional object value serialized in the `data` wire field.
 class ConnectConnectorUpdateDataTypeGithub implements SdkJsonModel {
   /// GitHub App numeric ID.
   final int? appId;
@@ -267,7 +265,6 @@ class ConnectConnectorUpdateDataTypeLinearApplication implements SdkJsonModel {
   };
 }
 
-/// Optional object value serialized in the `data` wire field.
 class ConnectConnectorUpdateDataTypeLinear implements SdkJsonModel {
   /// Linear application ID.
   final String? appId;
@@ -364,7 +361,6 @@ class ConnectConnectorUpdateDataTypeLinear implements SdkJsonModel {
   };
 }
 
-/// Optional object value serialized in the `data` wire field.
 class ConnectConnectorUpdateDataTypeSalesforce implements SdkJsonModel {
   /// Salesforce connected app consumer key.
   final String? consumerKey;

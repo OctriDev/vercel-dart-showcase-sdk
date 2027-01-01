@@ -3,7 +3,6 @@
 
 part of 'deployments.dart';
 
-// deployments domain models
 /// A deployment file tree entry
 class FileTree implements SdkJsonModel {
   /// The list of children files of the directory (only valid for the `directory` type)

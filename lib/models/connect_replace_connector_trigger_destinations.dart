@@ -3,7 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
 /// Complete replacement set of trigger destinations.
 class ConnectReplaceTriggerDestinationsRequest implements SdkJsonModel {
   /// Complete replacement set of trigger destinations. An empty array removes all destinations. Connector get and list
@@ -39,7 +38,6 @@ class ConnectReplaceTriggerDestinationsRequest implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `destinations[]` wire field.
 class ConnectTriggerDestinationInputDefaultDeployment implements SdkJsonModel {
   /// Project that receives matching trigger requests.
   final String projectId;
@@ -71,7 +69,6 @@ class ConnectTriggerDestinationInputDefaultDeployment implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `destinations[]` wire field.
 class ConnectTriggerDestinationInputBranch implements SdkJsonModel {
   /// Project that receives matching trigger requests.
   final String projectId;
@@ -113,7 +110,6 @@ class ConnectTriggerDestinationInputBranch implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `destinations[]` wire field.
 class ConnectTriggerDestinationInputCustomEnvironment implements SdkJsonModel {
   /// Project that receives matching trigger requests.
   final String projectId;
@@ -166,38 +162,17 @@ sealed class ConnectTriggerDestinationInput extends SdkUnion {
   const ConnectTriggerDestinationInput();
   factory ConnectTriggerDestinationInput.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ConnectTriggerDestinationInputDefaultDeployment.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ConnectTriggerDestinationInputDefaultDeploymentModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ConnectTriggerDestinationInputBranch.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectTriggerDestinationInputBranchModel(value); }
-      } catch (_) {}
-      try {
-        final value = ConnectTriggerDestinationInputCustomEnvironment.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ConnectTriggerDestinationInputCustomEnvironmentModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ConnectTriggerDestinationInput>(json, [
+        () => ConnectTriggerDestinationInputDefaultDeploymentModel(
+          ConnectTriggerDestinationInputDefaultDeployment.fromJson(json)
+        ),
+        () => ConnectTriggerDestinationInputBranchModel(ConnectTriggerDestinationInputBranch.fromJson(json)),
+        () => ConnectTriggerDestinationInputCustomEnvironmentModel(
+          ConnectTriggerDestinationInputCustomEnvironment.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ConnectTriggerDestinationInputDefaultDeploymentModel(
-        ConnectTriggerDestinationInputDefaultDeployment.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ConnectTriggerDestinationInputBranchModel(
-        ConnectTriggerDestinationInputBranch.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ConnectTriggerDestinationInputCustomEnvironmentModel(
-        ConnectTriggerDestinationInputCustomEnvironment.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for ConnectTriggerDestinationInput");
   }
 }

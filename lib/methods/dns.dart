@@ -42,7 +42,6 @@ Future<GetRecordsResponse> getRecords(ClientConfig config,
       .data;
 }
 
-
 /// Creates a DNS record for a domain. Provide the record `type`, `name`, and `value`; the accepted fields and value
 /// format depend on the record type. The response includes the identifier of the newly created record.
 ///
@@ -68,7 +67,6 @@ Future<CreateRecordResponse> createRecord(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Updates an existing DNS record for a domain. Supply only the record properties you want to change, such as its
 /// `name`, `value`, or `ttl`; record-specific data can be provided through `srv` or `https`. The response contains the
@@ -128,7 +126,6 @@ Future<UpdateRecordResponse> updateRecord(ClientConfig config,
       .data;
 }
 
-
 /// Deletes an existing DNS record from a domain. Supply the domain and record identifiers to select the record to
 /// remove. The response confirms removal of the specified record.
 ///
@@ -144,7 +141,7 @@ Future<Map<String, dynamic>> removeRecord(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<Map<String, dynamic>>('DELETE',
           '/v2/domains/${SdkUtils.pathSegment('domain', domain)}/records'
-'/${SdkUtils.pathSegment('recordId', recordId)}',
+              '/${SdkUtils.pathSegment('recordId', recordId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'removeRecord',

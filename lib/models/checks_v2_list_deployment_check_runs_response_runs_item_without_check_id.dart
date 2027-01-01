@@ -3,7 +3,6 @@
 
 part of 'checks_v2.dart';
 
-// checks_v2 domain models
 /// Vercel CI check run without a parent `check` (no `checkId` field).
 class ListDeploymentCheckRunsResponseRunsItemWithoutCheckId implements SdkJsonModel {
   final ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdBlocks? blocks;
@@ -240,25 +239,16 @@ sealed class ListDeploymentCheckRunsResponseRunsItem extends SdkUnion {
   const ListDeploymentCheckRunsResponseRunsItem();
   factory ListDeploymentCheckRunsResponseRunsItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListDeploymentCheckRunsResponseRunsItemWithCheckId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListDeploymentCheckRunsResponseRunsItemWithId(value); }
-      } catch (_) {}
-      try {
-        final value = ListDeploymentCheckRunsResponseRunsItemWithoutCheckId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListDeploymentCheckRunsResponseRunsItemWithoutId(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListDeploymentCheckRunsResponseRunsItem>(json, [
+        () => ListDeploymentCheckRunsResponseRunsItemWithId(
+          ListDeploymentCheckRunsResponseRunsItemWithCheckId.fromJson(json)
+        ),
+        () => ListDeploymentCheckRunsResponseRunsItemWithoutId(
+          ListDeploymentCheckRunsResponseRunsItemWithoutCheckId.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListDeploymentCheckRunsResponseRunsItemWithId(
-        ListDeploymentCheckRunsResponseRunsItemWithCheckId.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListDeploymentCheckRunsResponseRunsItemWithoutId(
-        ListDeploymentCheckRunsResponseRunsItemWithoutCheckId.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for ListDeploymentCheckRunsResponseRunsItem");
   }
 }

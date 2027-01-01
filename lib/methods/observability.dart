@@ -25,7 +25,6 @@ Future<GetObservabilityConfigurationProjectsResponse> getObservabilityConfigurat
       .data;
 }
 
-
 /// Updates whether Observability Plus is disabled for a project. Identify the project with `projectIdOrName` and set
 /// `disabled` to the desired boolean value.
 ///
@@ -44,7 +43,7 @@ Future<UpdateObservabilityConfigurationProjectResponse>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<UpdateObservabilityConfigurationProjectResponse>('PUT',
           '/v1/observability/manage/configuration/projects'
-'/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}',
+              '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'disabled': disabled},
@@ -53,7 +52,6 @@ Future<UpdateObservabilityConfigurationProjectResponse>
           options: requestOptions))
       .data;
 }
-
 
 /// Runs an Observability query for a metric and an owner or project scope. Provide `metric` and `scope`, then use
 /// optional aggregation, grouping, filtering, and time settings to shape the results.
@@ -123,7 +121,6 @@ Future<Map<String, dynamic>> createObservabilityQuery(ClientConfig config,
       .data;
 }
 
-
 /// Retrieves the available Observability metrics schema. Use the metric IDs and descriptions in the returned list to
 /// identify metrics for querying.
 Future<GetObservabilitySchemaResponse> getObservabilitySchema(ClientConfig config,
@@ -137,14 +134,13 @@ Future<GetObservabilitySchemaResponse> getObservabilitySchema(ClientConfig confi
       .data;
 }
 
-
 /// Retrieves the Observability schema for a specific metric. Supply `metricId` to get the metric's supported
 /// aggregations, dimensions, unit, and default aggregation.
 Future<List<GetObservabilitySchemaByMetricIdResponseItem>> getObservabilitySchemaByMetricId(ClientConfig config,
     {required String metricId, RequestOptions? requestOptions}) async {
   return (await sdkRequest<List<GetObservabilitySchemaByMetricIdResponseItem>>('GET',
           '/v2/observability/schema'
-'/${SdkUtils.pathSegment('metricId', metricId)}',
+              '/${SdkUtils.pathSegment('metricId', metricId)}',
           config: config,
           operationId: 'getObservabilitySchemaByMetricId',
           fromJsonRaw: (value) => (value as List).map(

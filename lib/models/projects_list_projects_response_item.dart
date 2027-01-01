@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 class ListProjectsResponseItem implements SdkJsonModel {
   final String accountId;
   final List<ListProjectsResponseItemAliasItem> alias;
@@ -15,7 +14,6 @@ class ListProjectsResponseItem implements SdkJsonModel {
   final String? buildCommand;
   final String? commandForIgnoringBuildStep;
   final double? createdAt;
-  /// Typed representation of the `ListProjectsResponseItemCreator` API schema.
   final ListProjectsResponseItemCreator? creator;
   final ListProjectsResponseItemCustomerSupportCodeVisibility? customerSupportCodeVisibility;
   /// Retention policies for deployments. These are enforced at the project level, but we also maintain an instance of
@@ -34,7 +32,6 @@ class ListProjectsResponseItem implements SdkJsonModel {
   final List<ListProjectsResponseItemInternalRoutesItem>? internalRoutes;
   final List<ListProjectsResponseItemIpBucketsItem>? ipBuckets;
   final List<ListProjectsResponseItemLatestDeploymentsItem>? latestDeployments;
-  /// Typed representation of the `ListProjectsResponseItemLink` API schema.
   final ListProjectsResponseItemLink? link;
   final ListProjectsResponseItemLive? live;
   final String name;

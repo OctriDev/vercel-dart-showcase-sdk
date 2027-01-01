@@ -3,7 +3,6 @@
 
 part of 'projects_get.dart';
 
-// projects_get domain models
 /// Allowlist entry for GitHub and Bitbucket, whose repos are identified by a flat `org`/`repo` (Bitbucket's
 /// workspace/owner maps to `org`, its repo slug to `repo`). Omit `repo` to match any repo in the org. Org is matched
 /// case-insensitively.
@@ -114,29 +113,16 @@ sealed class GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItem extend
   const GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItem();
   factory GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItem>(json, [
+        () => GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgModel(
+          GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg.fromJson(json)
+        ),
+        () => GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabModel(
+          GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgModel(
-        GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabModel(
-        GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetProjectsResponseDeploymentPolicyGitSourcesItemSourcesItem");
   }
 }

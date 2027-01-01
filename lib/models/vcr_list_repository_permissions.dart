@@ -3,12 +3,10 @@
 
 part of 'vcr.dart';
 
-// vcr domain models
 /// A paginated list of Vercel Container Registry repository permissions.
 class VcrRepositoryPermissionList implements SdkJsonModel {
   /// Cursor to fetch the next page of results, when more are available.
   final String? nextCursor;
-  /// Required array value serialized in the `permissions` wire field.
   final List<VcrRepositoryPermission> permissions;
 
   const VcrRepositoryPermissionList({this.nextCursor, required this.permissions});

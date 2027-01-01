@@ -3,12 +3,8 @@
 
 part of 'vercel_ci_list_vercel_ci.dart';
 
-// vercel_ci_list_vercel_ci domain models
-/// Required object value serialized in the `error` wire field.
 class ListVercelCiInvocationsInternalServerErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const ListVercelCiInvocationsInternalServerErrorError({required this.code, required this.message});
@@ -36,9 +32,7 @@ class ListVercelCiInvocationsInternalServerErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `ListVercelCiInvocationsInternalServerError` API schema.
 class ListVercelCiInvocationsInternalServerError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final ListVercelCiInvocationsInternalServerErrorError error;
 
   const ListVercelCiInvocationsInternalServerError({required this.error});

@@ -3,7 +3,6 @@
 
 part of 'billing.dart';
 
-// billing domain models
 /// How the subscription change is applied to Orb.
 class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSync implements SdkJsonModel {
   final BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSyncMode mode;
@@ -157,40 +156,21 @@ sealed class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrb
   const BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdate();
   factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdate.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSync.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSyncModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsync.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceeded.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceededModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdate>(
+        json,
+        [
+          () => BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSyncModel(
+            BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSync.fromJson(json)
+          ),
+          () => BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncModel(
+            BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsync.fromJson(json)
+          ),
+          () => BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceededModel(
+            BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceeded.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSyncModel(
-        BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSync.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsyncModel(
-        BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateAsync.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceededModel(
-        BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdateSucceeded.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentOrbUpdate"
     );

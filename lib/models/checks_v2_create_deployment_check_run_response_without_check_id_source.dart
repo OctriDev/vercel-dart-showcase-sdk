@@ -3,7 +3,6 @@
 
 part of 'checks_v2.dart';
 
-// checks_v2 domain models
 /// Config-driven CI task — check run `source` only (no parent check).
 class CreateDeploymentCheckRunResponseWithoutCheckIdSourceConfig implements SdkJsonModel {
   final double? invocationAttempt;
@@ -133,29 +132,16 @@ sealed class CreateDeploymentCheckRunResponseWithoutCheckIdSource extends SdkUni
   const CreateDeploymentCheckRunResponseWithoutCheckIdSource();
   factory CreateDeploymentCheckRunResponseWithoutCheckIdSource.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateDeploymentCheckRunResponseWithoutCheckIdSourceConfig.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDeploymentCheckRunResponseWithoutCheckIdSourceConfigModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateDeploymentCheckRunResponseWithoutCheckIdSourcePlatform.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDeploymentCheckRunResponseWithoutCheckIdSourcePlatformModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateDeploymentCheckRunResponseWithoutCheckIdSource>(json, [
+        () => CreateDeploymentCheckRunResponseWithoutCheckIdSourceConfigModel(
+          CreateDeploymentCheckRunResponseWithoutCheckIdSourceConfig.fromJson(json)
+        ),
+        () => CreateDeploymentCheckRunResponseWithoutCheckIdSourcePlatformModel(
+          CreateDeploymentCheckRunResponseWithoutCheckIdSourcePlatform.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateDeploymentCheckRunResponseWithoutCheckIdSourceConfigModel(
-        CreateDeploymentCheckRunResponseWithoutCheckIdSourceConfig.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDeploymentCheckRunResponseWithoutCheckIdSourcePlatformModel(
-        CreateDeploymentCheckRunResponseWithoutCheckIdSourcePlatform.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateDeploymentCheckRunResponseWithoutCheckIdSource");
   }
 }

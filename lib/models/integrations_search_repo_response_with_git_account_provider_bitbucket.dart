@@ -3,7 +3,6 @@
 
 part of 'integrations_search.dart';
 
-// integrations_search domain models
 class SearchRepoResponseWithGitAccountProviderBitbucket implements SdkJsonModel {
   final SearchRepoResponseWithGitAccountProviderBitbucketGitAccount gitAccount;
   final List<SearchRepoResponseWithGitAccountProviderBitbucketReposItem> repos;

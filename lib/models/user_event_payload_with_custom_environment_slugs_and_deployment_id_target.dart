@@ -3,7 +3,6 @@
 
 part of 'user.dart';
 
-// user domain models
 sealed class UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdTarget extends SdkUnion {
   const UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdTarget();
   factory UserEventPayloadWithCustomEnvironmentSlugsAndDeploymentIdTarget.fromJson(Object? json) {

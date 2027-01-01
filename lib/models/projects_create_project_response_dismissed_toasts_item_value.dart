@@ -3,7 +3,6 @@
 
 part of 'projects_create.dart';
 
-// projects_create domain models
 class CreateProjectResponseDismissedToastsItemValueObject implements SdkJsonModel {
   final CreateProjectResponseDismissedToastsItemValueObjectCurrentValue currentValue;
   final CreateProjectResponseDismissedToastsItemValueObjectPreviousValue previousValue;

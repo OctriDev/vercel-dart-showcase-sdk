@@ -47,7 +47,6 @@ class UpdateProjectResponseEnvItemInternalContentHint implements SdkJsonModel {
 class UpdateProjectResponseEnvItem implements SdkJsonModel {
   final String? comment;
   final String? configurationId;
-  /// Typed representation of the `UpdateProjectResponseEnvItemContentHint` API schema.
   final UpdateProjectResponseEnvItemContentHint? contentHint;
   final double? createdAt;
   final String? createdBy;

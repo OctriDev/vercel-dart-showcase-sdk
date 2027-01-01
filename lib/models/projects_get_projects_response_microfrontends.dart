@@ -3,7 +3,6 @@
 
 part of 'projects_get.dart';
 
-// projects_get domain models
 class GetProjectsResponseMicrofrontendsWithIsDefaultApp implements SdkJsonModel {
   /// A path that is used to take screenshots and as the default path in preview links when a domain for this
   /// microfrontend is shown in the UI. Includes the leading slash, e.g. `/docs`
@@ -299,40 +298,19 @@ sealed class GetProjectsResponseMicrofrontends extends SdkUnion {
   const GetProjectsResponseMicrofrontends();
   factory GetProjectsResponseMicrofrontends.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetProjectsResponseMicrofrontendsWithIsDefaultApp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetProjectsResponseMicrofrontendsWithIsDefaultAppModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetProjectsResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetProjectsResponseMicrofrontendsWithDoNotRouteWithRouting(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetProjectsResponseMicrofrontendsWithEnabledFalse.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetProjectsResponseMicrofrontendsWithEnabledFalseModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetProjectsResponseMicrofrontends>(json, [
+        () => GetProjectsResponseMicrofrontendsWithIsDefaultAppModel(
+          GetProjectsResponseMicrofrontendsWithIsDefaultApp.fromJson(json)
+        ),
+        () => GetProjectsResponseMicrofrontendsWithDoNotRouteWithRouting(
+          GetProjectsResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting.fromJson(json)
+        ),
+        () => GetProjectsResponseMicrofrontendsWithEnabledFalseModel(
+          GetProjectsResponseMicrofrontendsWithEnabledFalse.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetProjectsResponseMicrofrontendsWithIsDefaultAppModel(
-        GetProjectsResponseMicrofrontendsWithIsDefaultApp.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetProjectsResponseMicrofrontendsWithDoNotRouteWithRouting(
-        GetProjectsResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetProjectsResponseMicrofrontendsWithEnabledFalseModel(
-        GetProjectsResponseMicrofrontendsWithEnabledFalse.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetProjectsResponseMicrofrontends");
   }
 }

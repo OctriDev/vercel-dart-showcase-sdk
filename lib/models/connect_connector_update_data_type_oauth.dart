@@ -3,8 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
-/// Optional object value serialized in the `data` wire field.
 class ConnectConnectorUpdateDataTypeOauth implements SdkJsonModel {
   /// Authorization server base URL used for discovery.
   final String? serverUrl;
@@ -230,7 +228,6 @@ class ConnectConnectorUpdateDataTypeOauth implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `toAdd[]` wire field.
 class ConnectConnectorUpdateDataTypeApiKeyToAddItem implements SdkJsonModel {
   /// Optional scope associated with the API key value.
   final String? scope;
@@ -277,7 +274,6 @@ final class ConnectConnectorUpdateDataTypeApiKeyToUpdateItemScopeString
   @override Object? toJson() => value;
 }
 
-/// Required object value serialized in the `toUpdate[]` wire field.
 class ConnectConnectorUpdateDataTypeApiKeyToUpdateItem implements SdkJsonModel {
   /// Stored API key value ID.
   final String id;
@@ -324,7 +320,6 @@ class ConnectConnectorUpdateDataTypeApiKeyToUpdateItem implements SdkJsonModel {
   };
 }
 
-/// Optional object value serialized in the `data` wire field.
 class ConnectConnectorUpdateDataTypeApiKey implements SdkJsonModel {
   /// Stored API key value IDs to delete.
   final List<String>? toDelete;

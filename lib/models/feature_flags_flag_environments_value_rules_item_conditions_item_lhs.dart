@@ -3,7 +3,6 @@
 
 part of 'feature_flags_flag.dart';
 
-// feature_flags_flag domain models
 class FlagEnvironmentsValueRulesItemConditionsItemLhsSegment implements SdkJsonModel {
   final FlagEnvironmentsValueRulesItemConditionsItemLhsSegmentType type;
 
@@ -92,29 +91,16 @@ sealed class FlagEnvironmentsValueRulesItemConditionsItemLhs extends SdkUnion {
   const FlagEnvironmentsValueRulesItemConditionsItemLhs();
   factory FlagEnvironmentsValueRulesItemConditionsItemLhs.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = FlagEnvironmentsValueRulesItemConditionsItemLhsSegment.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return FlagEnvironmentsValueRulesItemConditionsItemLhsSegmentModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = FlagEnvironmentsValueRulesItemConditionsItemLhsEntity.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return FlagEnvironmentsValueRulesItemConditionsItemLhsEntityModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<FlagEnvironmentsValueRulesItemConditionsItemLhs>(json, [
+        () => FlagEnvironmentsValueRulesItemConditionsItemLhsSegmentModel(
+          FlagEnvironmentsValueRulesItemConditionsItemLhsSegment.fromJson(json)
+        ),
+        () => FlagEnvironmentsValueRulesItemConditionsItemLhsEntityModel(
+          FlagEnvironmentsValueRulesItemConditionsItemLhsEntity.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return FlagEnvironmentsValueRulesItemConditionsItemLhsSegmentModel(
-        FlagEnvironmentsValueRulesItemConditionsItemLhsSegment.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return FlagEnvironmentsValueRulesItemConditionsItemLhsEntityModel(
-        FlagEnvironmentsValueRulesItemConditionsItemLhsEntity.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for FlagEnvironmentsValueRulesItemConditionsItemLhs");
   }
 }

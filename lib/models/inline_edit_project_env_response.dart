@@ -7,7 +7,6 @@ part of 'inline.dart';
 class EditProjectEnvResponse implements SdkJsonModel {
   final String? comment;
   final String? configurationId;
-  /// Typed representation of the `EditProjectEnvResponseContentHint` API schema.
   final EditProjectEnvResponseContentHint? contentHint;
   final double? createdAt;
   final String? createdBy;

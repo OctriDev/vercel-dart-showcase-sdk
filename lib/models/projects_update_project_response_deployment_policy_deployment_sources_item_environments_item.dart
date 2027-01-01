@@ -3,7 +3,6 @@
 
 part of 'projects_update_project.dart';
 
-// projects_update_project domain models
 class UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem implements SdkJsonModel {
   final UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget target;
   final UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType type;
@@ -102,29 +101,18 @@ sealed class UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnvironme
   const UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem();
   factory UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>(
+        json,
+        [
+          () => UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemModel(
+            UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem.fromJson(json)
+          ),
+          () => UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomModel(
+            UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemModel(
-        UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomModel(
-        UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for UpdateProjectResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem"
     );

@@ -3,12 +3,8 @@
 
 part of 'vercel_ci_list_vercel_ci.dart';
 
-// vercel_ci_list_vercel_ci domain models
-/// Required object value serialized in the `error` wire field.
 class ListVercelCiTaskRunsPermissionDeniedErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const ListVercelCiTaskRunsPermissionDeniedErrorError({required this.code, required this.message});
@@ -36,9 +32,7 @@ class ListVercelCiTaskRunsPermissionDeniedErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `ListVercelCiTaskRunsPermissionDeniedError` API schema.
 class ListVercelCiTaskRunsPermissionDeniedError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final ListVercelCiTaskRunsPermissionDeniedErrorError error;
 
   const ListVercelCiTaskRunsPermissionDeniedError({required this.error});

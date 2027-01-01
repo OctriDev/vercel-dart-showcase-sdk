@@ -3,72 +3,22 @@
 
 part of 'domains_registrar_transfer.dart';
 
-// domains_registrar_transfer domain models
 sealed class TransferInDomainBadRequestError extends SdkUnion {
   const TransferInDomainBadRequestError();
   factory TransferInDomainBadRequestError.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = BadRequest.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return TransferInDomainBadRequestErrorBadRequest(value); }
-      } catch (_) {}
-      try {
-        final value = DomainAlreadyOwned.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return TransferInDomainBadRequestErrorAlreadyOwned(value); }
-      } catch (_) {}
-      try {
-        final value = DomainTooShort.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return TransferInDomainBadRequestErrorTooShort(value); }
-      } catch (_) {}
-      try {
-        final value = DNSSECEnabled.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return TransferInDomainBadRequestErrorDNSSECEnabled(value); }
-      } catch (_) {}
-      try {
-        final value = ExpectedPriceMismatch.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return TransferInDomainBadRequestErrorExpectedPriceMismatch(value);
-        }
-      } catch (_) {}
-      try {
-        final value = DomainNotAvailable.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return TransferInDomainBadRequestErrorNotAvailable(value); }
-      } catch (_) {}
-      try {
-        final value = TldNotSupported.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return TransferInDomainBadRequestErrorTldNotSupported(value); }
-      } catch (_) {}
-      try {
-        final value = HttpApiDecodeError.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return TransferInDomainBadRequestErrorHttpApiDecode(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<TransferInDomainBadRequestError>(json, [
+        () => TransferInDomainBadRequestErrorBadRequest(BadRequest.fromJson(json)),
+        () => TransferInDomainBadRequestErrorAlreadyOwned(DomainAlreadyOwned.fromJson(json)),
+        () => TransferInDomainBadRequestErrorTooShort(DomainTooShort.fromJson(json)),
+        () => TransferInDomainBadRequestErrorDNSSECEnabled(DNSSECEnabled.fromJson(json)),
+        () => TransferInDomainBadRequestErrorExpectedPriceMismatch(ExpectedPriceMismatch.fromJson(json)),
+        () => TransferInDomainBadRequestErrorNotAvailable(DomainNotAvailable.fromJson(json)),
+        () => TransferInDomainBadRequestErrorTldNotSupported(TldNotSupported.fromJson(json)),
+        () => TransferInDomainBadRequestErrorHttpApiDecode(HttpApiDecodeError.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return TransferInDomainBadRequestErrorBadRequest(BadRequest.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return TransferInDomainBadRequestErrorAlreadyOwned(DomainAlreadyOwned.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return TransferInDomainBadRequestErrorTooShort(DomainTooShort.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return TransferInDomainBadRequestErrorDNSSECEnabled(DNSSECEnabled.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return TransferInDomainBadRequestErrorExpectedPriceMismatch(
-        ExpectedPriceMismatch.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return TransferInDomainBadRequestErrorNotAvailable(DomainNotAvailable.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return TransferInDomainBadRequestErrorTldNotSupported(TldNotSupported.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return TransferInDomainBadRequestErrorHttpApiDecode(HttpApiDecodeError.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
     throw FormatException("No variant matched for TransferInDomainBadRequestError");
   }
 }
@@ -125,25 +75,12 @@ sealed class TransferInDomainPermissionDeniedError extends SdkUnion {
   const TransferInDomainPermissionDeniedError();
   factory TransferInDomainPermissionDeniedError.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = Forbidden.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return TransferInDomainPermissionDeniedErrorForbidden(value); }
-      } catch (_) {}
-      try {
-        final value = NotAuthorizedForScope.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return TransferInDomainPermissionDeniedErrorNotAuthorizedForScope(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<TransferInDomainPermissionDeniedError>(json, [
+        () => TransferInDomainPermissionDeniedErrorForbidden(Forbidden.fromJson(json)),
+        () => TransferInDomainPermissionDeniedErrorNotAuthorizedForScope(NotAuthorizedForScope.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return TransferInDomainPermissionDeniedErrorForbidden(Forbidden.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return TransferInDomainPermissionDeniedErrorNotAuthorizedForScope(
-        NotAuthorizedForScope.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     if (
       json is Map<String, dynamic> && json["code"] is String && !const {
         "forbidden",

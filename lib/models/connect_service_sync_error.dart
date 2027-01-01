@@ -3,7 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
 /// Provider synchronization errors, when synchronization is required.
 class ConnectServiceSyncError implements SdkJsonModel {
   /// Connector fields that caused the synchronization error.

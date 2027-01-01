@@ -64,7 +64,6 @@ Future<List<GetDeploymentEventsResponseItem?>>
       .data;
 }
 
-
 /// Updates an integration action associated with a deployment resource. Use the path parameters to identify the
 /// deployment, integration installation, resource, and action, then provide any action status or outcome details in the
 /// body. The update is accepted asynchronously with a 202 response.
@@ -87,10 +86,10 @@ Future<void> updateIntegrationDeploymentAction(ClientConfig config,
 
   return (await sdkRequest<void>('PATCH',
           '/v1/deployments'
-'/${SdkUtils.pathSegment('deploymentId', deploymentId)}/integrations'
-'/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
-'/resources/${SdkUtils.pathSegment('resourceId', resourceId)}/actions'
-'/${SdkUtils.pathSegment('action', action)}',
+              '/${SdkUtils.pathSegment('deploymentId', deploymentId)}/integrations'
+              '/${SdkUtils.pathSegment('integrationConfigurationId', integrationConfigurationId)}'
+              '/resources/${SdkUtils.pathSegment('resourceId', resourceId)}/actions'
+              '/${SdkUtils.pathSegment('action', action)}',
           config: config,
           body: {
             'status': SdkUtils.optional(status),
@@ -103,7 +102,6 @@ Future<void> updateIntegrationDeploymentAction(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves deployment information by deployment ID or hostname. Use `withGitRepoInfo` to include Git commit, branch,
 /// and repository metadata; the response includes additional private details when the authenticated user or team owns
@@ -137,7 +135,6 @@ Future<GetDeploymentResponse> getDeployment(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Creates a deployment for the authenticated team or user. For non-Git deployments, upload files first and reference
 /// them by SHA, or include small files inline; use `deploymentId` to redeploy an existing deployment with its settings
@@ -256,7 +253,6 @@ Future<CreateDeploymentResponse> createDeployment(ClientConfig config,
       .data;
 }
 
-
 /// Cancels a deployment that is currently in progress, stopping its build before completion. Use this operation to stop
 /// an accidental deployment or a build with known errors; `id` identifies the deployment, and `teamId` or `slug` scopes
 /// the request to a team. Cancellation is irreversible, and the response returns the deployment with `readyState` set
@@ -284,7 +280,6 @@ Future<CancelDeploymentResponse> cancelDeployment(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Uploads a file for use in a deployment. Send the file content as the request body before creating the deployment
 /// that uses it. A successful response confirms the file is already uploaded or has been uploaded.
@@ -330,7 +325,6 @@ Future<UploadFileResponse> uploadFile(ClientConfig config,
       .data;
 }
 
-
 /// Lists the source file tree for a deployment. Use `id` to identify the deployment; a file tree is available when the
 /// deployment was created with the Vercel CLI or directly through the API using the `files` key. Each entry describes a
 /// file or directory, with child entries included for directories.
@@ -359,7 +353,6 @@ Future<List<FileTree>> listDeploymentFiles(ClientConfig config,
       .data;
 }
 
-
 /// Allows to retrieve the content of a file by supplying the file identifier and the deployment unique identifier. The
 /// response body will contain a JSON response containing the contents of the file encoded as base64.
 ///
@@ -377,7 +370,7 @@ Future<void> getDeploymentFileContents(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<void>('GET',
           '/v8/deployments/${SdkUtils.pathSegment('id', id)}/files'
-'/${SdkUtils.pathSegment('fileId', fileId)}',
+              '/${SdkUtils.pathSegment('fileId', fileId)}',
           config: config,
           query: {'path': path, 'teamId': teamId, 'slug': slug},
           decoder: SdkResponseDecoder.empty,
@@ -385,7 +378,6 @@ Future<void> getDeploymentFileContents(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists deployments for the authenticated user or team. Use filters such as `projectId`, `state`, `branch`, or
 /// `target` to narrow the results, and use `limit` to set the maximum number returned. Incomplete deployments have a
@@ -462,7 +454,6 @@ Future<GetDeploymentsResponse> getDeployments(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a deployment identified by its ID or URL. Pass `url` to identify a deployment or alias URL; when provided,
 /// `url` takes precedence over `id`. You can obtain a deployment ID by listing deployments.

@@ -4,7 +4,6 @@
 part of 'inline.dart';
 
 // Inline operation models
-/// Required enumerated value serialized in the `wildcards` wire field.
 final class UserEventPayloadWithAfterAfterClaimsItemValuesItemWildcards {
 
   final bool value;
@@ -29,7 +28,6 @@ final class UserEventPayloadWithAfterAfterClaimsItemValuesItemWildcards {
 
 }
 
-/// Required enumerated value serialized in the `wildcards` wire field.
 final class UserEventPayloadWithAfterBeforeClaimsItemValuesItemWildcards {
 
   final bool value;
@@ -161,7 +159,6 @@ final class UserEventPayloadV0Scope {
 
 }
 
-/// Optional enumerated value serialized in the `source` wire field.
 final class UserEventPayloadV0Source {
 
   final String value;
@@ -203,7 +200,6 @@ final class UserEventPayloadV0TokenPrefix {
 
 }
 
-/// Optional enumerated value serialized in the `expired` wire field.
 final class UserEventPayloadLogoutExpired {
 
   final bool value;
@@ -225,7 +221,6 @@ final class UserEventPayloadLogoutExpired {
 
 }
 
-/// Optional enumerated value serialized in the `leaked` wire field.
 final class UserEventPayloadLogoutLeaked {
 
   final bool value;
@@ -247,7 +242,6 @@ final class UserEventPayloadLogoutLeaked {
 
 }
 
-/// Optional enumerated value serialized in the `logoutSource` wire field.
 final class UserEventPayloadLogoutLogoutSource {
 
   final String value;
@@ -264,6 +258,42 @@ final class UserEventPayloadLogoutLogoutSource {
   @override String toString() => value.toString();
 
   @override bool operator ==(Object other) => other is UserEventPayloadLogoutLogoutSource && other.value == value;
+
+  @override int get hashCode => value.hashCode;
+
+}
+
+final class UserEventPayloadLogoutOrigin {
+
+  final String value;
+
+  const UserEventPayloadLogoutOrigin._(this.value);
+
+  factory UserEventPayloadLogoutOrigin.fromJson(String value) => UserEventPayloadLogoutOrigin._(value);
+
+  static const app = UserEventPayloadLogoutOrigin._('app');
+  static const apple = UserEventPayloadLogoutOrigin._('apple');
+  static const bitbucket = UserEventPayloadLogoutOrigin._('bitbucket');
+  static const chatgpt = UserEventPayloadLogoutOrigin._('chatgpt');
+  static const email = UserEventPayloadLogoutOrigin._('email');
+  static const emu = UserEventPayloadLogoutOrigin._('emu');
+  static const github = UserEventPayloadLogoutOrigin._('github');
+  static const githubWebhook = UserEventPayloadLogoutOrigin._('github-webhook');
+  static const gitlab = UserEventPayloadLogoutOrigin._('gitlab');
+  static const google = UserEventPayloadLogoutOrigin._('google');
+  static const invite = UserEventPayloadLogoutOrigin._('invite');
+  static const manual = UserEventPayloadLogoutOrigin._('manual');
+  static const otp = UserEventPayloadLogoutOrigin._('otp');
+  static const passkey = UserEventPayloadLogoutOrigin._('passkey');
+  static const saml = UserEventPayloadLogoutOrigin._('saml');
+  static const sms = UserEventPayloadLogoutOrigin._('sms');
+  static const tokenExchangeOidc = UserEventPayloadLogoutOrigin._('token-exchange-oidc');
+
+  String toJson() => value;
+
+  @override String toString() => value.toString();
+
+  @override bool operator ==(Object other) => other is UserEventPayloadLogoutOrigin && other.value == value;
 
   @override int get hashCode => value.hashCode;
 

@@ -3,7 +3,6 @@
 
 part of 'deployments_cancel_deployment_response.dart';
 
-// deployments_cancel_deployment_response domain models
 sealed class CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemWithKeyValueObjectEq extends SdkUnion {
   const CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemWithKeyValueObjectEq();
   factory CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemWithKeyValueObjectEq.fromJson(Object? json) {

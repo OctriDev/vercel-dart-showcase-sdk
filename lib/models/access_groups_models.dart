@@ -3,7 +3,6 @@
 
 part of 'access_groups.dart';
 
-// access_groups domain models
 class ListAccessGroupsResponseObjectPagination implements SdkJsonModel {
   final double count;
   final String? next;

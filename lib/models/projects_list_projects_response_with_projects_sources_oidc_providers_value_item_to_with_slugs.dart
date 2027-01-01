@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 /// The target envs on the current project that may be accessed.
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugs
   implements SdkJsonModel {
@@ -104,29 +103,18 @@ sealed class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProject
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesOidcProvidersValueItemTo();
   factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesOidcProvidersValueItemTo.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugs.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesOidcProvidersValueItemToSlugs(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesOidcProvidersValueItemToWithPreset.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesOidcProvidersValueItemToPreset(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesOidcProvidersValueItemTo>(
+        json,
+        [
+          () => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesOidcProvidersValueItemToSlugs(
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugs.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesOidcProvidersValueItemToPreset(
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesOidcProvidersValueItemToWithPreset.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesOidcProvidersValueItemToSlugs(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugs.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesOidcProvidersValueItemToPreset(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesOidcProvidersValueItemToWithPreset.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesOidcProvidersValueItemTo"
     );

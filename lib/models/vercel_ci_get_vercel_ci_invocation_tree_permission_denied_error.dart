@@ -3,12 +3,8 @@
 
 part of 'vercel_ci_get_vercel_ci.dart';
 
-// vercel_ci_get_vercel_ci domain models
-/// Required object value serialized in the `error` wire field.
 class GetVercelCiInvocationTreePermissionDeniedErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const GetVercelCiInvocationTreePermissionDeniedErrorError({required this.code, required this.message});
@@ -36,9 +32,7 @@ class GetVercelCiInvocationTreePermissionDeniedErrorError implements SdkJsonMode
   };
 }
 
-/// Typed representation of the `GetVercelCiInvocationTreePermissionDeniedError` API schema.
 class GetVercelCiInvocationTreePermissionDeniedError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final GetVercelCiInvocationTreePermissionDeniedErrorError error;
 
   const GetVercelCiInvocationTreePermissionDeniedError({required this.error});

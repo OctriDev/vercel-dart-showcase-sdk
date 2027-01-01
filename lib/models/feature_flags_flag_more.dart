@@ -3,50 +3,27 @@
 
 part of 'feature_flags_flag.dart';
 
-// feature_flags_flag domain models
-/// Typed representation of the `Flag` API schema.
 class Flag implements SdkJsonModel {
-  /// Required `number` value serialized in the `createdAt` wire field.
   final double createdAt;
-  /// Required `string` value serialized in the `createdBy` wire field.
   final String createdBy;
-  /// Optional `string` value serialized in the `description` wire field.
   final String? description;
-  /// Required object value serialized in the `environments` wire field.
   final Map<String, FlagEnvironmentsValue> environments;
-  /// Required `string` value serialized in the `id` wire field.
   final String id;
-  /// Required enumerated value serialized in the `kind` wire field.
   final FlagKind kind;
-  /// Optional array value serialized in the `maintainerIds` wire field.
   final List<String>? maintainerIds;
-  /// Required `string` value serialized in the `ownerId` wire field.
   final String ownerId;
-  /// Optional enumerated value serialized in the `permanent` wire field.
   final FlagPermanent? permanent;
-  /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
-  /// Required `number` value serialized in the `revision` wire field.
   final double revision;
-  /// Required `number` value serialized in the `seed` wire field.
   final double seed;
-  /// Optional enumerated value serialized in the `seenInProduction` wire field.
   final FlagSeenInProduction? seenInProduction;
-  /// Required `string` value serialized in the `slug` wire field.
   final String slug;
-  /// Required enumerated value serialized in the `state` wire field.
   final FlagState state;
-  /// Optional array value serialized in the `tags` wire field.
   final List<String>? tags;
-  /// Required enumerated value serialized in the `typeName` wire field.
   final FlagTypeName typeName;
-  /// Required `number` value serialized in the `updatedAt` wire field.
   final double updatedAt;
-  /// Optional `string` value serialized in the `updatedBy` wire field.
   final String? updatedBy;
-  /// Required array value serialized in the `variants` wire field.
   final List<FlagVariantsItem> variants;
-  /// Optional object value serialized in the `metadata` wire field.
   final FlagMetadata? metadata;
 
   const Flag({

@@ -3,7 +3,6 @@
 
 part of 'microfrontends.dart';
 
-// microfrontends domain models
 sealed class GetMicrofrontendsInGroupResponseProjectsItemEnvItemTarget extends SdkUnion {
   const GetMicrofrontendsInGroupResponseProjectsItemEnvItemTarget();
   factory GetMicrofrontendsInGroupResponseProjectsItemEnvItemTarget.fromJson(Object? json) {

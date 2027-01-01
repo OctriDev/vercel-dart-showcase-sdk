@@ -3,7 +3,6 @@
 
 part of 'deployments_create_deployment_response.dart';
 
-// deployments_create_deployment_response domain models
 /// Since February 2025 the configuration must include snapshot data at the time of deployment creation to capture
 /// properties for the /deployments/:id/config endpoint utilized for displaying Deployment Configuration on the frontend
 /// This is optional because older deployments may not have this data captured

@@ -3,7 +3,6 @@
 
 part of 'feature_flags_list.dart';
 
-// feature_flags_list domain models
 class ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthroughVariant implements SdkJsonModel {
   final ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthroughVariantType type;
   final String variantId;
@@ -396,51 +395,22 @@ sealed class ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthroug
   const ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthrough();
   factory ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthrough.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthroughVariant.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthroughVariantModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthroughSplit.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthroughSplitModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthroughRollout.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthroughRolloutModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthroughExperiment.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthroughExperimentModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthrough>(json, [
+        () => ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthroughVariantModel(
+          ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthroughVariant.fromJson(json)
+        ),
+        () => ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthroughSplitModel(
+          ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthroughSplit.fromJson(json)
+        ),
+        () => ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthroughRolloutModel(
+          ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthroughRollout.fromJson(json)
+        ),
+        () => ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthroughExperimentModel(
+          ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthroughExperiment.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthroughVariantModel(
-        ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthroughVariant.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthroughSplitModel(
-        ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthroughSplit.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthroughRolloutModel(
-        ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthroughRollout.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthroughExperimentModel(
-        ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthroughExperiment.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for ListFlagVersionsResponseVersionsItemDataEnvironmentsValueFallthrough"
     );

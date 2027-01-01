@@ -3,7 +3,6 @@
 
 part of 'user.dart';
 
-// user domain models
 /// A user-facing event type.
 class ListEventType implements SdkJsonModel {
   /// Categories that group this event type with related event types.
@@ -77,11 +76,8 @@ class ListEventType implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `categories[]` wire field.
 class ListEventTypesResponseCategoriesItem implements SdkJsonModel {
-  /// Required `string` value serialized in the `label` wire field.
   final String label;
-  /// Required enumerated value serialized in the `name` wire field.
   final ListEventTypesResponseCategoriesItemName name;
 
   const ListEventTypesResponseCategoriesItem({required this.label, required this.name});
@@ -117,9 +113,7 @@ class ListEventTypesResponseCategoriesItem implements SdkJsonModel {
 
 /// Response returned by the List Event Types endpoint.
 class ListEventTypesResponse implements SdkJsonModel {
-  /// Required array value serialized in the `categories` wire field.
   final List<ListEventTypesResponseCategoriesItem> categories;
-  /// Required array value serialized in the `types` wire field.
   final List<ListEventType> types;
 
   const ListEventTypesResponse({required this.categories, required this.types});

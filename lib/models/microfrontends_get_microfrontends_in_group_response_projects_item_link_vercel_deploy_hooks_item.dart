@@ -3,7 +3,6 @@
 
 part of 'microfrontends.dart';
 
-// microfrontends domain models
 class GetMicrofrontendsInGroupResponseProjectsItemLinkVercelDeployHooksItem implements SdkJsonModel {
   final double? createdAt;
   final String id;

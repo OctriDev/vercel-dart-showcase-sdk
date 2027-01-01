@@ -3,7 +3,6 @@
 
 part of 'storage.dart';
 
-// storage domain models
 sealed class CreateStorageStoresBlobResponseStoreProjectFilterGitProviders extends SdkUnion {
   const CreateStorageStoresBlobResponseStoreProjectFilterGitProviders();
   factory CreateStorageStoresBlobResponseStoreProjectFilterGitProviders.fromJson(Object? json) {

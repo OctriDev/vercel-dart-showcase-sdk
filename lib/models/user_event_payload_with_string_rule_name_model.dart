@@ -3,7 +3,6 @@
 
 part of 'user.dart';
 
-// user domain models
 final class UserEventPayloadWithStringRuleNameModel extends UserEventPayload {
   final UserEventPayloadWithStringRuleName value;
   const UserEventPayloadWithStringRuleNameModel(this.value);

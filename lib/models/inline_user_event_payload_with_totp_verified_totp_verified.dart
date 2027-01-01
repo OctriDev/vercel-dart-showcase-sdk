@@ -4,7 +4,6 @@
 part of 'inline.dart';
 
 // Inline operation models
-/// Required enumerated value serialized in the `totpVerified` wire field.
 final class UserEventPayloadWithTotpVerifiedTotpVerified {
 
   final bool value;
@@ -28,7 +27,6 @@ final class UserEventPayloadWithTotpVerifiedTotpVerified {
 
 }
 
-/// Required enumerated value serialized in the `enabled` wire field.
 final class UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextEnabled {
 
   final bool value;
@@ -53,7 +51,6 @@ final class UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextEnable
 
 }
 
-/// Required enumerated value serialized in the `totpVerified` wire field.
 final class UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextTotpVerified {
 
   final bool value;
@@ -78,7 +75,6 @@ final class UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousNextTotpVe
 
 }
 
-/// Required enumerated value serialized in the `enabled` wire field.
 final class UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousEnabled {
 
   final bool value;
@@ -103,7 +99,6 @@ final class UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousEn
 
 }
 
-/// Required enumerated value serialized in the `totpVerified` wire field.
 final class UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousTotpVerified {
 
   final bool value;
@@ -128,7 +123,6 @@ final class UserEventPayloadWithNextTotpVerifiedAndOnlyNextAndPreviousPreviousTo
 
 }
 
-/// Required enumerated value serialized in the `authoritative` wire field.
 final class UserEventPayloadGoogleDecisionAuthoritative {
 
   final bool value;
@@ -152,7 +146,6 @@ final class UserEventPayloadGoogleDecisionAuthoritative {
 
 }
 
-/// Required enumerated value serialized in the `basis` wire field.
 final class UserEventPayloadGoogleDecisionBasis {
 
   final String value;
@@ -175,7 +168,6 @@ final class UserEventPayloadGoogleDecisionBasis {
 
 }
 
-/// Required enumerated value serialized in the `emailVerified` wire field.
 final class UserEventPayloadGoogleDecisionEmailVerified {
 
   final bool value;
@@ -199,7 +191,6 @@ final class UserEventPayloadGoogleDecisionEmailVerified {
 
 }
 
-/// Required enumerated value serialized in the `hostedDomainMatch` wire field.
 final class UserEventPayloadGoogleDecisionHostedDomainMatch {
 
   final bool value;
@@ -223,7 +214,6 @@ final class UserEventPayloadGoogleDecisionHostedDomainMatch {
 
 }
 
-/// Required enumerated value serialized in the `mxOutcome` wire field.
 final class UserEventPayloadGoogleDecisionMxOutcome {
 
   final String value;
@@ -248,7 +238,6 @@ final class UserEventPayloadGoogleDecisionMxOutcome {
 
 }
 
-/// Required enumerated value serialized in the `outcome` wire field.
 final class UserEventPayloadGoogleOutcome {
 
   final String value;
@@ -270,7 +259,6 @@ final class UserEventPayloadGoogleOutcome {
 
 }
 
-/// Required enumerated value serialized in the `provider` wire field.
 final class UserEventPayloadGoogleProvider {
 
   final String value;
@@ -291,7 +279,6 @@ final class UserEventPayloadGoogleProvider {
 
 }
 
-/// Required enumerated value serialized in the `actorType` wire field.
 final class UserEventPayloadAdminWithPrevEmailActorType {
 
   final String value;

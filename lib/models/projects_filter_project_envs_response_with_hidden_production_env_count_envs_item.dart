@@ -3,7 +3,6 @@
 
 part of 'projects_filter.dart';
 
-// projects_filter domain models
 class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItem implements SdkJsonModel {
   final String? comment;
   final String? configurationId;
@@ -278,36 +277,15 @@ sealed class FilterProjectEnvsResponse extends SdkUnion {
   const FilterProjectEnvsResponse();
   factory FilterProjectEnvsResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = FilterProjectEnvsResponseWithKey.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return FilterProjectEnvsResponseWithKeyModel(value); }
-      } catch (_) {}
-      try {
-        final value = FilterProjectEnvsResponseWithPagination.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return FilterProjectEnvsResponseWithPaginationModel(value); }
-      } catch (_) {}
-      try {
-        final value = FilterProjectEnvsResponseWithHiddenProductionEnvCount.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return FilterProjectEnvsResponseWithHiddenProductionEnvCountModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<FilterProjectEnvsResponse>(json, [
+        () => FilterProjectEnvsResponseWithKeyModel(FilterProjectEnvsResponseWithKey.fromJson(json)),
+        () => FilterProjectEnvsResponseWithPaginationModel(FilterProjectEnvsResponseWithPagination.fromJson(json)),
+        () => FilterProjectEnvsResponseWithHiddenProductionEnvCountModel(
+          FilterProjectEnvsResponseWithHiddenProductionEnvCount.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return FilterProjectEnvsResponseWithKeyModel(
-        FilterProjectEnvsResponseWithKey.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return FilterProjectEnvsResponseWithPaginationModel(
-        FilterProjectEnvsResponseWithPagination.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return FilterProjectEnvsResponseWithHiddenProductionEnvCountModel(
-        FilterProjectEnvsResponseWithHiddenProductionEnvCount.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for FilterProjectEnvsResponse");
   }
 }

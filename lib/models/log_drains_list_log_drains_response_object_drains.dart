@@ -3,7 +3,6 @@
 
 part of 'log_drains.dart';
 
-// log_drains domain models
 class ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemSchemas
   implements SdkJsonModel {
   final Map<String, dynamic>? aiGateway;

@@ -3,12 +3,8 @@
 
 part of 'vercel_ci_retry.dart';
 
-// vercel_ci_retry domain models
-/// Required object value serialized in the `error` wire field.
 class RetryVercelCiInvocationInternalServerErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const RetryVercelCiInvocationInternalServerErrorError({required this.code, required this.message});
@@ -36,9 +32,7 @@ class RetryVercelCiInvocationInternalServerErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `RetryVercelCiInvocationInternalServerError` API schema.
 class RetryVercelCiInvocationInternalServerError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final RetryVercelCiInvocationInternalServerErrorError error;
 
   const RetryVercelCiInvocationInternalServerError({required this.error});
@@ -69,11 +63,8 @@ class RetryVercelCiInvocationInternalServerError implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `error` wire field.
 class RetryVercelCiInvocationPermissionDeniedErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const RetryVercelCiInvocationPermissionDeniedErrorError({required this.code, required this.message});
@@ -101,9 +92,7 @@ class RetryVercelCiInvocationPermissionDeniedErrorError implements SdkJsonModel 
   };
 }
 
-/// Typed representation of the `RetryVercelCiInvocationPermissionDeniedError` API schema.
 class RetryVercelCiInvocationPermissionDeniedError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final RetryVercelCiInvocationPermissionDeniedErrorError error;
 
   const RetryVercelCiInvocationPermissionDeniedError({required this.error});
@@ -134,15 +123,10 @@ class RetryVercelCiInvocationPermissionDeniedError implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `error` wire field.
 class RetryVercelCiInvocationRateLimitErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
-  /// Required `number` value serialized in the `limit` wire field.
   final double limit;
 
   const RetryVercelCiInvocationRateLimitErrorError({
@@ -188,9 +172,7 @@ class RetryVercelCiInvocationRateLimitErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `RetryVercelCiInvocationRateLimitError` API schema.
 class RetryVercelCiInvocationRateLimitError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final RetryVercelCiInvocationRateLimitErrorError error;
 
   const RetryVercelCiInvocationRateLimitError({required this.error});
@@ -221,11 +203,8 @@ class RetryVercelCiInvocationRateLimitError implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `error` wire field.
 class RetryVercelCiInvocationUnauthorizedErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const RetryVercelCiInvocationUnauthorizedErrorError({required this.code, required this.message});
@@ -253,9 +232,7 @@ class RetryVercelCiInvocationUnauthorizedErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `RetryVercelCiInvocationUnauthorizedError` API schema.
 class RetryVercelCiInvocationUnauthorizedError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final RetryVercelCiInvocationUnauthorizedErrorError error;
 
   const RetryVercelCiInvocationUnauthorizedError({required this.error});

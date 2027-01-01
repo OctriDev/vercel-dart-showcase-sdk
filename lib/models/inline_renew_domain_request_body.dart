@@ -173,7 +173,6 @@ class GetOrderResponse implements SdkJsonModel {
   final String orderId;
   final List<GetOrderResponseDomainsItem> domains;
   final GetOrderResponseStatus status;
-  /// Typed representation of the `GetOrderResponseError` API schema.
   final GetOrderResponseError? error;
 
   const GetOrderResponse({required this.orderId, required this.domains, required this.status, this.error});

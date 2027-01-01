@@ -3,7 +3,6 @@
 
 part of 'projects_delete.dart';
 
-// projects_delete domain models
 /// The source envs on the trusted project that are allowed to access `to`.
 class DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs implements SdkJsonModel {
   final DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset? preset;
@@ -101,29 +100,18 @@ sealed class DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowIt
   const DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFrom();
   factory DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFrom.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFrom>(
+        json,
+        [
+          () => DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsModel(
+            DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs.fromJson(json)
+          ),
+          () => DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetModel(
+            DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsModel(
-        DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetModel(
-        DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for DeleteProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFrom"
     );

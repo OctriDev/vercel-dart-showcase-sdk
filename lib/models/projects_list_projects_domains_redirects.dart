@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_domains.dart';
 
-// projects_list_projects_domains domain models
 /// Excludes redirect project domains when "false". Includes redirect project domains when "true" (default).
 final class ListProjectsDomainsRedirects {
 

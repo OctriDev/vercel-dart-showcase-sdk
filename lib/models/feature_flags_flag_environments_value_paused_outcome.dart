@@ -3,7 +3,6 @@
 
 part of 'feature_flags_flag.dart';
 
-// feature_flags_flag domain models
 class FlagEnvironmentsValuePausedOutcome implements SdkJsonModel {
   final FlagEnvironmentsValuePausedOutcomeType type;
   final String variantId;
@@ -358,11 +357,8 @@ class FlagEnvironmentsValue implements SdkJsonModel {
   };
 }
 
-/// Optional object value serialized in the `creator` wire field.
 class FlagMetadataCreator implements SdkJsonModel {
-  /// Required `string` value serialized in the `id` wire field.
   final String id;
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
 
   const FlagMetadataCreator({required this.id, required this.name});
@@ -386,9 +382,7 @@ class FlagMetadataCreator implements SdkJsonModel {
   };
 }
 
-/// Optional object value serialized in the `metadata` wire field.
 class FlagMetadata implements SdkJsonModel {
-  /// Optional object value serialized in the `creator` wire field.
   final FlagMetadataCreator? creator;
 
   const FlagMetadata({this.creator});
@@ -409,15 +403,10 @@ class FlagMetadata implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `variants[]` wire field.
 class FlagVariantsItem implements SdkJsonModel {
-  /// Optional `string` value serialized in the `description` wire field.
   final String? description;
-  /// Required `string` value serialized in the `id` wire field.
   final String id;
-  /// Optional `string` value serialized in the `label` wire field.
   final String? label;
-  /// Required API value serialized in the `value` wire field.
   final FlagVariantsItemValue? value;
 
   const FlagVariantsItem({this.description, required this.id, this.label, required this.value});

@@ -29,7 +29,6 @@ class ListSharedEnvVariableResponseDataItem implements SdkJsonModel {
   final String key;
   /// The last editor full name or username.
   final String? lastEditedByDisplayName;
-  /// Typed representation of the `ListSharedEnvVariableResponseDataItemLastEditedByPrincipal` API schema.
   final ListSharedEnvVariableResponseDataItemLastEditedByPrincipal? lastEditedByPrincipal;
   /// The unique identifier of the owner (team) the Shared Env Var was created for.
   final String? ownerId;

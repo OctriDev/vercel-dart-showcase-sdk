@@ -3,7 +3,6 @@
 
 part of 'bulk_redirects.dart';
 
-// bulk_redirects domain models
 class GetRedirectsResponseWithOptionalVersionPagination implements SdkJsonModel {
   final double numPages;
   final double page;

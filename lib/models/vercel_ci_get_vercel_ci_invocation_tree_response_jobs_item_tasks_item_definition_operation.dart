@@ -3,7 +3,6 @@
 
 part of 'vercel_ci_get_vercel_ci.dart';
 
-// vercel_ci_get_vercel_ci domain models
 class GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperationCommand implements SdkJsonModel {
   final GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperationCommandKind kind;
   final String command;
@@ -109,29 +108,16 @@ sealed class GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperati
   const GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperation();
   factory GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperation.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperationCommand.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperationCommandModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperationDeployment.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperationDeploymentModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperation>(json, [
+        () => GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperationCommandModel(
+          GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperationCommand.fromJson(json)
+        ),
+        () => GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperationDeploymentModel(
+          GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperationDeployment.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperationCommandModel(
-        GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperationCommand.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperationDeploymentModel(
-        GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperationDeployment.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperation"
     );

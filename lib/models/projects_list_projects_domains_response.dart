@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_domains.dart';
 
-// projects_list_projects_domains domain models
 class ListProjectsDomainsResponseWithObjectPaginationPagination implements SdkJsonModel {
   final double count;
   final double? next;
@@ -509,35 +508,16 @@ sealed class ListProjectsDomainsResponse extends SdkUnion {
   const ListProjectsDomainsResponse();
   factory ListProjectsDomainsResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListProjectsDomainsResponseWithObjectPagination.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsDomainsResponseWithObjectPaginationModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsDomainsResponseWithPaginationPagination.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsDomainsResponseWithPaginationPaginationModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListProjectsDomainsResponse>(json, [
+        () => ListProjectsDomainsResponseWithObjectPaginationModel(
+          ListProjectsDomainsResponseWithObjectPagination.fromJson(json)
+        ),
+        () => ListProjectsDomainsResponseWithPaginationPaginationModel(
+          ListProjectsDomainsResponseWithPaginationPagination.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListProjectsDomainsResponseWithObjectPaginationModel(
-        ListProjectsDomainsResponseWithObjectPagination.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsDomainsResponseWithPaginationPaginationModel(
-        ListProjectsDomainsResponseWithPaginationPagination.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for ListProjectsDomainsResponse");
   }
-}
-
-final class ListProjectsDomainsResponseWithObjectPaginationModel extends ListProjectsDomainsResponse {
-  final ListProjectsDomainsResponseWithObjectPagination value;
-  const ListProjectsDomainsResponseWithObjectPaginationModel(this.value);
-  @override Object? toJson() => value.toJson();
 }

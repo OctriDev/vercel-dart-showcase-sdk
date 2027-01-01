@@ -3,7 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
 /// Page of connectors.
 class ConnectConnectorList implements SdkJsonModel {
   /// Connectors in this page.

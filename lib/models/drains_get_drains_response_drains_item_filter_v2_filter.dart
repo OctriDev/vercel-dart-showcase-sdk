@@ -3,7 +3,6 @@
 
 part of 'drains_get.dart';
 
-// drains_get domain models
 class GetDrainsResponseDrainsItemFilterV2FilterBasicDeployment implements SdkJsonModel {
   final List<GetDrainsResponseDrainsItemFilterV2FilterBasicDeploymentEnvironmentsItem>? environments;
 
@@ -204,29 +203,16 @@ sealed class GetDrainsResponseDrainsItemFilterV2Filter extends SdkUnion {
   const GetDrainsResponseDrainsItemFilterV2Filter();
   factory GetDrainsResponseDrainsItemFilterV2Filter.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetDrainsResponseDrainsItemFilterV2FilterBasic.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDrainsResponseDrainsItemFilterV2FilterBasicModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetDrainsResponseDrainsItemFilterV2FilterOdata.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDrainsResponseDrainsItemFilterV2FilterOdataModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetDrainsResponseDrainsItemFilterV2Filter>(json, [
+        () => GetDrainsResponseDrainsItemFilterV2FilterBasicModel(
+          GetDrainsResponseDrainsItemFilterV2FilterBasic.fromJson(json)
+        ),
+        () => GetDrainsResponseDrainsItemFilterV2FilterOdataModel(
+          GetDrainsResponseDrainsItemFilterV2FilterOdata.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetDrainsResponseDrainsItemFilterV2FilterBasicModel(
-        GetDrainsResponseDrainsItemFilterV2FilterBasic.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDrainsResponseDrainsItemFilterV2FilterOdataModel(
-        GetDrainsResponseDrainsItemFilterV2FilterOdata.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetDrainsResponseDrainsItemFilterV2Filter");
   }
 }

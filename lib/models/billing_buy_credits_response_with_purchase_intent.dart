@@ -3,7 +3,6 @@
 
 part of 'billing.dart';
 
-// billing domain models
 class BuyCreditsResponseWithPurchaseIntent implements SdkJsonModel {
   /// The created purchase intent
   final BuyCreditsResponseWithPurchaseIntentPurchaseIntent purchaseIntent;
@@ -202,34 +201,15 @@ sealed class BuyCreditsResponse extends SdkUnion {
   const BuyCreditsResponse();
   factory BuyCreditsResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = BuyCreditsResponseWithCheckoutSessionId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return BuyCreditsResponseWithCheckoutSessionIdModel(value); }
-      } catch (_) {}
-      try {
-        final value = BuyCreditsResponseWithPurchaseIntent.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return BuyCreditsResponseWithPurchaseIntentModel(value); }
-      } catch (_) {}
-      try {
-        final value = BuyCreditsResponseWithOrbSubscriptionIntent.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return BuyCreditsResponseWithOrbSubscriptionIntentModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<BuyCreditsResponse>(json, [
+        () => BuyCreditsResponseWithCheckoutSessionIdModel(BuyCreditsResponseWithCheckoutSessionId.fromJson(json)),
+        () => BuyCreditsResponseWithPurchaseIntentModel(BuyCreditsResponseWithPurchaseIntent.fromJson(json)),
+        () => BuyCreditsResponseWithOrbSubscriptionIntentModel(
+          BuyCreditsResponseWithOrbSubscriptionIntent.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return BuyCreditsResponseWithCheckoutSessionIdModel(
-        BuyCreditsResponseWithCheckoutSessionId.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return BuyCreditsResponseWithPurchaseIntentModel(
-        BuyCreditsResponseWithPurchaseIntent.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return BuyCreditsResponseWithOrbSubscriptionIntentModel(
-        BuyCreditsResponseWithOrbSubscriptionIntent.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for BuyCreditsResponse");
   }
 }

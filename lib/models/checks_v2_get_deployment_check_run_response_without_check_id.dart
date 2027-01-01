@@ -3,7 +3,6 @@
 
 part of 'checks_v2.dart';
 
-// checks_v2 domain models
 /// Vercel CI check run without a parent `check` (no `checkId` field).
 class GetDeploymentCheckRunResponseWithoutCheckId implements SdkJsonModel {
   final GetDeploymentCheckRunResponseWithoutCheckIdBlocks? blocks;
@@ -236,25 +235,12 @@ sealed class GetDeploymentCheckRunResponse extends SdkUnion {
   const GetDeploymentCheckRunResponse();
   factory GetDeploymentCheckRunResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetDeploymentCheckRunResponseWithCheckId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDeploymentCheckRunResponseWithId(value); }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentCheckRunResponseWithoutCheckId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDeploymentCheckRunResponseWithoutId(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetDeploymentCheckRunResponse>(json, [
+        () => GetDeploymentCheckRunResponseWithId(GetDeploymentCheckRunResponseWithCheckId.fromJson(json)),
+        () => GetDeploymentCheckRunResponseWithoutId(GetDeploymentCheckRunResponseWithoutCheckId.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetDeploymentCheckRunResponseWithId(
-        GetDeploymentCheckRunResponseWithCheckId.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentCheckRunResponseWithoutId(
-        GetDeploymentCheckRunResponseWithoutCheckId.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetDeploymentCheckRunResponse");
   }
 }

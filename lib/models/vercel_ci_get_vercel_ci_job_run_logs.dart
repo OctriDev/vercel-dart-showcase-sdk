@@ -3,12 +3,8 @@
 
 part of 'vercel_ci_get_vercel_ci.dart';
 
-// vercel_ci_get_vercel_ci domain models
-/// Required object value serialized in the `error` wire field.
 class GetVercelCiJobRunLogsInternalServerErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const GetVercelCiJobRunLogsInternalServerErrorError({required this.code, required this.message});
@@ -36,9 +32,7 @@ class GetVercelCiJobRunLogsInternalServerErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `GetVercelCiJobRunLogsInternalServerError` API schema.
 class GetVercelCiJobRunLogsInternalServerError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final GetVercelCiJobRunLogsInternalServerErrorError error;
 
   const GetVercelCiJobRunLogsInternalServerError({required this.error});
@@ -96,11 +90,8 @@ final class GetVercelCiJobRunLogsLevel {
 
 }
 
-/// Required object value serialized in the `error` wire field.
 class GetVercelCiJobRunLogsPermissionDeniedErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const GetVercelCiJobRunLogsPermissionDeniedErrorError({required this.code, required this.message});
@@ -128,9 +119,7 @@ class GetVercelCiJobRunLogsPermissionDeniedErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `GetVercelCiJobRunLogsPermissionDeniedError` API schema.
 class GetVercelCiJobRunLogsPermissionDeniedError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final GetVercelCiJobRunLogsPermissionDeniedErrorError error;
 
   const GetVercelCiJobRunLogsPermissionDeniedError({required this.error});
@@ -161,15 +150,10 @@ class GetVercelCiJobRunLogsPermissionDeniedError implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `error` wire field.
 class GetVercelCiJobRunLogsRateLimitErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
-  /// Required `number` value serialized in the `limit` wire field.
   final double limit;
 
   const GetVercelCiJobRunLogsRateLimitErrorError({
@@ -215,9 +199,7 @@ class GetVercelCiJobRunLogsRateLimitErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `GetVercelCiJobRunLogsRateLimitError` API schema.
 class GetVercelCiJobRunLogsRateLimitError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final GetVercelCiJobRunLogsRateLimitErrorError error;
 
   const GetVercelCiJobRunLogsRateLimitError({required this.error});
@@ -248,11 +230,8 @@ class GetVercelCiJobRunLogsRateLimitError implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `error` wire field.
 class GetVercelCiJobRunLogsUnauthorizedErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const GetVercelCiJobRunLogsUnauthorizedErrorError({required this.code, required this.message});
@@ -280,9 +259,7 @@ class GetVercelCiJobRunLogsUnauthorizedErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `GetVercelCiJobRunLogsUnauthorizedError` API schema.
 class GetVercelCiJobRunLogsUnauthorizedError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final GetVercelCiJobRunLogsUnauthorizedErrorError error;
 
   const GetVercelCiJobRunLogsUnauthorizedError({required this.error});

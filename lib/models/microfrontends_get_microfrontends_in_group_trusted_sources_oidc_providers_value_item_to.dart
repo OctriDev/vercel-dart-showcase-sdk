@@ -3,7 +3,6 @@
 
 part of 'microfrontends.dart';
 
-// microfrontends domain models
 /// The target envs on the current project that may be accessed.
 class GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugs
   implements SdkJsonModel {
@@ -103,29 +102,18 @@ sealed class GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvi
   const GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemTo();
   factory GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemTo.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugs.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugsModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPreset.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPresetModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemTo>(
+        json,
+        [
+          () => GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugsModel(
+            GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugs.fromJson(json)
+          ),
+          () => GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPresetModel(
+            GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPreset.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugsModel(
-        GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithSlugs.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPresetModel(
-        GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemToWithPreset.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for GetMicrofrontendsInGroupResponseProjectsItemTrustedSourcesOidcProvidersValueItemTo"
     );

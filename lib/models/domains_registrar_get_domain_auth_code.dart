@@ -3,26 +3,16 @@
 
 part of 'domains_registrar_get.dart';
 
-// domains_registrar_get domain models
 sealed class GetDomainAuthCodeBadRequestError extends SdkUnion {
   const GetDomainAuthCodeBadRequestError();
   factory GetDomainAuthCodeBadRequestError.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = DomainNotRegistered.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDomainAuthCodeBadRequestErrorNotRegistered(value); }
-      } catch (_) {}
-      try {
-        final value = HttpApiDecodeError.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDomainAuthCodeBadRequestErrorHttpApiDecode(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetDomainAuthCodeBadRequestError>(json, [
+        () => GetDomainAuthCodeBadRequestErrorNotRegistered(DomainNotRegistered.fromJson(json)),
+        () => GetDomainAuthCodeBadRequestErrorHttpApiDecode(HttpApiDecodeError.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetDomainAuthCodeBadRequestErrorNotRegistered(DomainNotRegistered.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return GetDomainAuthCodeBadRequestErrorHttpApiDecode(HttpApiDecodeError.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
     throw FormatException("No variant matched for GetDomainAuthCodeBadRequestError");
   }
 }
@@ -43,25 +33,12 @@ sealed class GetDomainAuthCodePermissionDeniedError extends SdkUnion {
   const GetDomainAuthCodePermissionDeniedError();
   factory GetDomainAuthCodePermissionDeniedError.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = Forbidden.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDomainAuthCodePermissionDeniedErrorForbidden(value); }
-      } catch (_) {}
-      try {
-        final value = NotAuthorizedForScope.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDomainAuthCodePermissionDeniedErrorNotAuthorizedForScope(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetDomainAuthCodePermissionDeniedError>(json, [
+        () => GetDomainAuthCodePermissionDeniedErrorForbidden(Forbidden.fromJson(json)),
+        () => GetDomainAuthCodePermissionDeniedErrorNotAuthorizedForScope(NotAuthorizedForScope.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetDomainAuthCodePermissionDeniedErrorForbidden(Forbidden.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return GetDomainAuthCodePermissionDeniedErrorNotAuthorizedForScope(
-        NotAuthorizedForScope.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     if (
       json is Map<String, dynamic> && json["code"] is String && !const {
         "forbidden",

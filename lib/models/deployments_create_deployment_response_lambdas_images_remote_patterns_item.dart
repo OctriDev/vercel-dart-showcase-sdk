@@ -3,7 +3,6 @@
 
 part of 'deployments_create_deployment_response.dart';
 
-// deployments_create_deployment_response domain models
 class CreateDeploymentResponseLambdasImagesRemotePatternsItem implements SdkJsonModel {
   /// Can be literal or wildcard. Single `*` matches a single subdomain. Double `**` matches any number of subdomains.
   final String hostname;

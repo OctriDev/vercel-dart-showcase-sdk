@@ -3,7 +3,6 @@
 
 part of 'log_drains.dart';
 
-// log_drains domain models
 class ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttp
   implements SdkJsonModel {
   final ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpCompression? compression;
@@ -489,62 +488,27 @@ sealed class ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationCo
   const ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDelivery();
   factory ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDelivery.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouse.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouseModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Model(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternal.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternalModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDelivery>(
+        json,
+        [
+          () => ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpModel(
+            ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttp.fromJson(json)
+          ),
+          () => ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpModel(
+            ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttp.fromJson(json)
+          ),
+          () => ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouseModel(
+            ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouse.fromJson(json)
+          ),
+          () => ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Model(
+            ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3.fromJson(json)
+          ),
+          () => ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternalModel(
+            ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternal.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttpModel(
-        ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryHttp.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttpModel(
-        ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryOtlphttp.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouseModel(
-        ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryClickhouse.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3Model(
-        ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryS3.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternalModel(
-        ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDeliveryInternal.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for ListLogDrainsResponseObjectDrainsObjectListWithoutItemIntegrationConfigurationUriItemDelivery"
     );

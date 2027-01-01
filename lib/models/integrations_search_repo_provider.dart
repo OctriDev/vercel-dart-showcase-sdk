@@ -3,7 +3,6 @@
 
 part of 'integrations_search.dart';
 
-// integrations_search domain models
 final class SearchRepoProvider {
 
   final String value;

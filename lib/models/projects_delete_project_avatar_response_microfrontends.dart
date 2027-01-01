@@ -3,7 +3,6 @@
 
 part of 'projects_delete.dart';
 
-// projects_delete domain models
 class DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultApp implements SdkJsonModel {
   /// A path that is used to take screenshots and as the default path in preview links when a domain for this
   /// microfrontend is shown in the UI. Includes the leading slash, e.g. `/docs`
@@ -301,40 +300,19 @@ sealed class DeleteProjectAvatarResponseMicrofrontends extends SdkUnion {
   const DeleteProjectAvatarResponseMicrofrontends();
   factory DeleteProjectAvatarResponseMicrofrontends.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultApp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithRouting(value);
-        }
-      } catch (_) {}
-      try {
-        final value = DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalse.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<DeleteProjectAvatarResponseMicrofrontends>(json, [
+        () => DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppModel(
+          DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultApp.fromJson(json)
+        ),
+        () => DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithRouting(
+          DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting.fromJson(json)
+        ),
+        () => DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseModel(
+          DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalse.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultAppModel(
-        DeleteProjectAvatarResponseMicrofrontendsWithIsDefaultApp.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithRouting(
-        DeleteProjectAvatarResponseMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalseModel(
-        DeleteProjectAvatarResponseMicrofrontendsWithEnabledFalse.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for DeleteProjectAvatarResponseMicrofrontends");
   }
 }

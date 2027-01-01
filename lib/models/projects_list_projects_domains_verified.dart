@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_domains.dart';
 
-// projects_list_projects_domains domain models
 /// Filters domains based on their verification status.
 final class ListProjectsDomainsVerified {
 

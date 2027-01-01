@@ -3,7 +3,6 @@
 
 part of 'feature_flags_update.dart';
 
-// feature_flags_update domain models
 class UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemLhsSegment implements SdkJsonModel {
   final UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemLhsSegmentType type;
 
@@ -92,29 +91,16 @@ sealed class UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemLhs exten
   const UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemLhs();
   factory UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemLhs.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemLhsSegment.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemLhsSegmentModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemLhsEntity.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemLhsEntityModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemLhs>(json, [
+        () => UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemLhsSegmentModel(
+          UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemLhsSegment.fromJson(json)
+        ),
+        () => UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemLhsEntityModel(
+          UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemLhsEntity.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemLhsSegmentModel(
-        UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemLhsSegment.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemLhsEntityModel(
-        UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemLhsEntity.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateFlagResponseEnvironmentsValueRulesItemConditionsItemLhs");
   }
 }

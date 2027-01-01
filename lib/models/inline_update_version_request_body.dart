@@ -175,7 +175,6 @@ class ListProjectChecksResponseChecksItem implements SdkJsonModel {
   final String ownerId;
   final String projectId;
   final ListProjectChecksResponseChecksItemRequires requires;
-  /// Typed representation of the `ListProjectChecksResponseChecksItemSource` API schema.
   final ListProjectChecksResponseChecksItemSource source;
   final String? sourceIntegrationConfigurationId;
   final ListProjectChecksResponseChecksItemSourceKind sourceKind;
@@ -373,7 +372,6 @@ class CreateProjectCheckRequestBody implements SdkJsonModel {
   final CreateProjectCheckRequestBodyRequires requires;
   final List<String>? targets;
   final CreateProjectCheckRequestBodyBlocks? blocks;
-  /// Typed representation of the `CreateProjectCheckRequestSource` API schema.
   final CreateProjectCheckRequestSource? source;
   final double? timeout;
 

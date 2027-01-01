@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontendsWithIsDefaultApp
   implements SdkJsonModel {
   /// A path that is used to take screenshots and as the default path in preview links when a domain for this
@@ -310,40 +309,21 @@ sealed class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsIt
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontends();
   factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontends.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontendsWithIsDefaultApp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontendsIsApp(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontendsDoNotRouteRouting(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontendsWithEnabledFalse.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontendsEnabledFalse(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontends>(
+        json,
+        [
+          () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontendsIsApp(
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontendsWithIsDefaultApp.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontendsDoNotRouteRouting(
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontendsEnabledFalse(
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontendsWithEnabledFalse.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontendsIsApp(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontendsWithIsDefaultApp.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontendsDoNotRouteRouting(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontendsEnabledFalse(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontendsWithEnabledFalse.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemMicrofrontends"
     );

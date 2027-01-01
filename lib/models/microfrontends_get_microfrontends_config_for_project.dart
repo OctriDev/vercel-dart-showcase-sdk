@@ -3,7 +3,6 @@
 
 part of 'microfrontends.dart';
 
-// microfrontends domain models
 /// Development configuration for the default application.
 class GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentDevelopment
   implements SdkJsonModel {
@@ -319,29 +318,16 @@ sealed class GetMicrofrontendsConfigForProjectResponseConfigApplicationsValue ex
   const GetMicrofrontendsConfigForProjectResponseConfigApplicationsValue();
   factory GetMicrofrontendsConfigForProjectResponseConfigApplicationsValue.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopment.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRouting.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetMicrofrontendsConfigForProjectResponseConfigApplicationsValue>(json, [
+        () => GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentModel(
+          GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopment.fromJson(json)
+        ),
+        () => GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingModel(
+          GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRouting.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopmentModel(
-        GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithDevelopment.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRoutingModel(
-        GetMicrofrontendsConfigForProjectResponseConfigApplicationsValueWithRouting.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetMicrofrontendsConfigForProjectResponseConfigApplicationsValue");
   }
 }

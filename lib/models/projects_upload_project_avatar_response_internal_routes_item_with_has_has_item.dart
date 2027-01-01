@@ -3,7 +3,6 @@
 
 part of 'projects_upload.dart';
 
-// projects_upload domain models
 class UploadProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderValue implements SdkJsonModel {
   final String eq;
 
@@ -172,29 +171,16 @@ sealed class UploadProjectAvatarResponseInternalRoutesItemWithHasHasItem extends
   const UploadProjectAvatarResponseInternalRoutesItemWithHasHasItem();
   factory UploadProjectAvatarResponseInternalRoutesItemWithHasHasItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UploadProjectAvatarResponseInternalRoutesItemWithHasHasItemHeader.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UploadProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UploadProjectAvatarResponseInternalRoutesItemWithHasHasItemHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UploadProjectAvatarResponseInternalRoutesItemWithHasHasItemHostModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UploadProjectAvatarResponseInternalRoutesItemWithHasHasItem>(json, [
+        () => UploadProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderModel(
+          UploadProjectAvatarResponseInternalRoutesItemWithHasHasItemHeader.fromJson(json)
+        ),
+        () => UploadProjectAvatarResponseInternalRoutesItemWithHasHasItemHostModel(
+          UploadProjectAvatarResponseInternalRoutesItemWithHasHasItemHost.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UploadProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderModel(
-        UploadProjectAvatarResponseInternalRoutesItemWithHasHasItemHeader.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UploadProjectAvatarResponseInternalRoutesItemWithHasHasItemHostModel(
-        UploadProjectAvatarResponseInternalRoutesItemWithHasHasItemHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UploadProjectAvatarResponseInternalRoutesItemWithHasHasItem");
   }
 }

@@ -3,7 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
 /// Environments enabled for a connector project connection.
 class ConnectUpsertProjectConnectionRequest implements SdkJsonModel {
   /// One or more built-in environment names or stable custom environment IDs that belong to the project. Duplicate

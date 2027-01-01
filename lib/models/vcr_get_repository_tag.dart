@@ -3,7 +3,6 @@
 
 part of 'vcr.dart';
 
-// vcr domain models
 /// A tag pointing at an image in a Vercel Container Registry repository, enriched with the backing image's metadata and
 /// VHS-readiness status.
 class VcrTag implements SdkJsonModel {

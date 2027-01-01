@@ -3,7 +3,6 @@
 
 part of 'projects_list.dart';
 
-// projects_list domain models
 class ListPromoteAliasesResponseObjectAliasesItem implements SdkJsonModel {
   final String alias;
   final String id;

@@ -3,7 +3,6 @@
 
 part of 'projects_update_microfrontends.dart';
 
-// projects_update_microfrontends domain models
 class UpdateMicrofrontendsResponseCreatorUserViaAppApp implements SdkJsonModel {
   /// The protocol-facing OAuth client ID. This may differ from {@link id} when Client ID Metadata Documents (CIMD) are
   /// used.
@@ -169,29 +168,16 @@ sealed class UpdateMicrofrontendsResponseCreatorUserVia extends SdkUnion {
   const UpdateMicrofrontendsResponseCreatorUserVia();
   factory UpdateMicrofrontendsResponseCreatorUserVia.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateMicrofrontendsResponseCreatorUserViaApp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseCreatorUserViaAppModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseCreatorUserViaIntegration.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseCreatorUserViaIntegrationModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateMicrofrontendsResponseCreatorUserVia>(json, [
+        () => UpdateMicrofrontendsResponseCreatorUserViaAppModel(
+          UpdateMicrofrontendsResponseCreatorUserViaApp.fromJson(json)
+        ),
+        () => UpdateMicrofrontendsResponseCreatorUserViaIntegrationModel(
+          UpdateMicrofrontendsResponseCreatorUserViaIntegration.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateMicrofrontendsResponseCreatorUserViaAppModel(
-        UpdateMicrofrontendsResponseCreatorUserViaApp.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseCreatorUserViaIntegrationModel(
-        UpdateMicrofrontendsResponseCreatorUserViaIntegration.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateMicrofrontendsResponseCreatorUserVia");
   }
 }

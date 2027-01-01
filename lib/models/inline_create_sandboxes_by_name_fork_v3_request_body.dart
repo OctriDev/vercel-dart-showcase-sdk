@@ -5,7 +5,6 @@ part of 'inline.dart';
 
 // Inline operation models
 class CreateSandboxesByNameForkV3RequestBody implements SdkJsonModel {
-  /// Typed representation of the `CreateSandboxesByNameForkV3RequestNetworkPolicy` API schema.
   final CreateSandboxesByNameForkV3RequestNetworkPolicy? networkPolicy;
   /// Resources to define the VM
   final CreateSandboxesByNameForkV3RequestBodyResources? resources;
@@ -311,7 +310,6 @@ class CreateSandboxesV4RequestBodyMountsValue implements SdkJsonModel {
 }
 
 class CreateSandboxesV4RequestBody implements SdkJsonModel {
-  /// Typed representation of the `CreateSandboxesV4RequestNetworkPolicy` API schema.
   final CreateSandboxesV4RequestNetworkPolicy? networkPolicy;
   /// CPU architecture. Inherits a snapshot or single image manifest when omitted. Image indexes default to amd64. Must
   /// match the source. ARM64 creation requires API v3 or v4 without runtime and team access.

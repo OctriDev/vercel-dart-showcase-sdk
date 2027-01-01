@@ -3,7 +3,6 @@
 
 part of 'ai_gateway.dart';
 
-// ai_gateway domain models
 final class ListAiGatewayVirtualModelConfigsIncludeArchived {
 
   final String value;

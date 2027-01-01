@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderValue
   implements SdkJsonModel {
   final String eq;
@@ -196,29 +195,18 @@ sealed class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsIt
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItem();
   factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeader.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItem>(
+        json,
+        [
+          () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderModel(
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeader.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostModel(
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHost.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeaderModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHeader.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHostModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItemHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemInternalRoutesItemWithHasHasItem"
     );

@@ -31,7 +31,6 @@ Future<GetConfigurableLogDrainResponse>
       .data;
 }
 
-
 /// Deletes a configurable log drain owned by the authenticated team. Call this deprecated operation with a team
 /// AccessToken; integration OAuth2 clients are not allowed.
 ///
@@ -54,7 +53,6 @@ Future<void> deleteConfigurableLogDrain(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists log drains owned by the authenticated account. Use `projectId` or `projectIdOrName` to scope the list to a
 /// project, and `includeMetadata` to control whether project metadata is included; this deprecated operation requires
@@ -91,7 +89,6 @@ Future<ListLogDrainsResponse> listLogDrains(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Creates a configurable log drain for the authenticated team. Supply `deliveryFormat`, `url`, and `sources`; use the
 /// remaining fields to select projects, environments, headers, and sampling behavior. Call this deprecated operation
@@ -155,7 +152,6 @@ Future<Map<String, dynamic>> createConfigurableLogDrain(ClientConfig config,
       .data;
 }
 
-
 /// Lists integration log drains defined for the authenticated user or team. When you use an OAuth2 token, the results
 /// are limited to log drains created by the authenticated integration. Use `teamId` or `slug` to scope the request to a
 /// team.
@@ -178,7 +174,6 @@ Future<List<GetIntegrationLogDrainsResponseItem>> getIntegrationLogDrains(Client
           options: requestOptions))
       .data;
 }
-
 
 /// Creates an integration log drain for delivering logs to a destination URL. Use an OAuth2 client token because log
 /// drains created through this operation are tied to integrations. Provide `name` and `url`; you can also configure
@@ -245,7 +240,6 @@ Future<CreateLogDrainResponse> createLogDrain(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes an integration log drain by its identifier. When using an OAuth2 token, you can delete only a log drain
 /// owned by the authenticated integration. Use `teamId` or `slug` to make the request on behalf of a team.

@@ -3,7 +3,6 @@
 
 part of 'microfrontends.dart';
 
-// microfrontends domain models
 class GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomationBypass
   implements SdkJsonModel {
   final String configurationId;
@@ -151,29 +150,16 @@ sealed class GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValue e
   const GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValue();
   factory GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValue.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomationBypass.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomation(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypass.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomation(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValue>(json, [
+        () => GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomation(
+          GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomationBypass.fromJson(json)
+        ),
+        () => GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomation(
+          GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypass.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomation(
-        GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueIntegrationAutomationBypass.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomation(
-        GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValueAutomationBypass.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetMicrofrontendsInGroupResponseProjectsItemProtectionBypassValue");
   }
 }

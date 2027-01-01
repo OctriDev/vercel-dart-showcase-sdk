@@ -3,10 +3,8 @@
 
 part of 'user.dart';
 
-// user domain models
 /// The payload of the event, if requested.
 class UserEventPayloadWithFileId implements SdkJsonModel {
-  /// Required `string` value serialized in the `fileId` wire field.
   final String fileId;
 
   const UserEventPayloadWithFileId({required this.fileId});
@@ -29,7 +27,6 @@ class UserEventPayloadWithFileId implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithOnlySlugAndOptionalSlug implements SdkJsonModel {
-  /// Optional `string` value serialized in the `slug` wire field.
   final String? slug;
 
   const UserEventPayloadWithOnlySlugAndOptionalSlug({this.slug});
@@ -55,13 +52,10 @@ class UserEventPayloadWithOnlySlugAndOptionalSlug implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadAdminWithSlug implements SdkJsonModel {
-  /// Optional `string` value serialized in the `slug` wire field.
   final String? slug;
   /// Okta user id.
   final String actorId;
-  /// Optional `string` value serialized in the `actorName` wire field.
   final String? actorName;
-  /// Required enumerated value serialized in the `actorType` wire field.
   final UserEventPayloadAdminWithSlugActorType actorType;
 
   const UserEventPayloadAdminWithSlug({this.slug, required this.actorId, this.actorName, required this.actorType});
@@ -108,15 +102,10 @@ class UserEventPayloadAdminWithSlug implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `sampling[]` wire field.
 class UserEventPayloadWithSamplingSamplingItem implements SdkJsonModel {
-  /// Optional enumerated value serialized in the `env` wire field.
   final UserEventPayloadWithSamplingSamplingItemEnv? env;
-  /// Required `number` value serialized in the `rate` wire field.
   final double rate;
-  /// Optional `string` value serialized in the `requestPath` wire field.
   final String? requestPath;
-  /// Required enumerated value serialized in the `type` wire field.
   final UserEventPayloadWithSamplingSamplingItemType type;
 
   const UserEventPayloadWithSamplingSamplingItem({this.env, required this.rate, this.requestPath, required this.type});
@@ -162,11 +151,8 @@ class UserEventPayloadWithSamplingSamplingItem implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithSampling implements SdkJsonModel {
-  /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
-  /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
-  /// Optional array value serialized in the `sampling` wire field.
   final List<UserEventPayloadWithSamplingSamplingItem>? sampling;
 
   const UserEventPayloadWithSampling({required this.projectId, required this.projectName, this.sampling});
@@ -209,7 +195,6 @@ class UserEventPayloadWithSampling implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadLimitsExceeded implements SdkJsonModel {
-  /// Required enumerated value serialized in the `reason` wire field.
   final UserEventPayloadLimitsExceededReason reason;
 
   const UserEventPayloadLimitsExceeded({required this.reason});
@@ -236,7 +221,6 @@ class UserEventPayloadLimitsExceeded implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithOnlyOrganizationId implements SdkJsonModel {
-  /// Required `string` value serialized in the `organizationId` wire field.
   final String organizationId;
 
   const UserEventPayloadWithOnlyOrganizationId({required this.organizationId});
@@ -262,9 +246,7 @@ class UserEventPayloadWithOnlyOrganizationId implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithTeamIds implements SdkJsonModel {
-  /// Required `string` value serialized in the `organizationId` wire field.
   final String organizationId;
-  /// Required array value serialized in the `teamIds` wire field.
   final List<String> teamIds;
 
   const UserEventPayloadWithTeamIds({required this.organizationId, required this.teamIds});
@@ -293,7 +275,6 @@ class UserEventPayloadWithTeamIds implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithOptionalTeamName implements SdkJsonModel {
-  /// Optional `string` value serialized in the `teamName` wire field.
   final String? teamName;
 
   const UserEventPayloadWithOptionalTeamName({this.teamName});
@@ -314,5 +295,78 @@ class UserEventPayloadWithOptionalTeamName implements SdkJsonModel {
   @override
   Map<String, dynamic> toJson() => {
     if (teamName case final value?) 'teamName': value,
+  };
+}
+
+/// The payload of the event, if requested.
+class UserEventPayloadWithRecoveryCodes implements SdkJsonModel {
+  final String? actorId;
+  /// Human-readable admin who performed the removal.
+  final String? actorName;
+  final UserEventPayloadWithRecoveryCodesActorType? actorType;
+  final String? reason;
+  final double recoveryCodes;
+  final UserEventPayloadWithRecoveryCodesTotp totp;
+
+  const UserEventPayloadWithRecoveryCodes({
+    this.actorId,
+    this.actorName,
+    this.actorType,
+    this.reason,
+    required this.recoveryCodes,
+    required this.totp,
+  });
+
+  UserEventPayloadWithRecoveryCodes Function({
+    String? actorId,
+    String? actorName,
+    UserEventPayloadWithRecoveryCodesActorType? actorType,
+    String? reason,
+    double recoveryCodes,
+    UserEventPayloadWithRecoveryCodesTotp totp,
+  }) get copyWith => _copyWith;
+
+  UserEventPayloadWithRecoveryCodes _copyWith({
+    Object? actorId = sdkOmittedValue,
+    Object? actorName = sdkOmittedValue,
+    Object? actorType = sdkOmittedValue,
+    Object? reason = sdkOmittedValue,
+    Object? recoveryCodes = sdkOmittedValue,
+    Object? totp = sdkOmittedValue,
+  }) => UserEventPayloadWithRecoveryCodes(
+    actorId: identical(actorId, sdkOmittedValue) ? this.actorId : actorId as String?,
+    actorName: identical(actorName, sdkOmittedValue) ? this.actorName : actorName as String?,
+    actorType: identical(
+      actorType,
+      sdkOmittedValue,
+    ) ? this.actorType : actorType as UserEventPayloadWithRecoveryCodesActorType?,
+    reason: identical(reason, sdkOmittedValue) ? this.reason : reason as String?,
+    recoveryCodes: identical(recoveryCodes, sdkOmittedValue) ? this.recoveryCodes : recoveryCodes as double,
+    totp: identical(totp, sdkOmittedValue) ? this.totp : totp as UserEventPayloadWithRecoveryCodesTotp,
+  );
+
+  factory UserEventPayloadWithRecoveryCodes.fromJson(Map<String, dynamic> json) =>
+    sdkKeepRawJson(UserEventPayloadWithRecoveryCodes(
+    actorId: json['actorId'] as String?,
+    actorName: json['actorName'] as String?,
+    actorType: json['actorType'] != null
+      ? UserEventPayloadWithRecoveryCodesActorType.fromJson(json['actorType'] as String)
+      : null,
+    reason: json['reason'] as String?,
+    recoveryCodes: sdkRequired<double>((json['recoveryCodes'] as num?)?.toDouble(), 'recoveryCodes'),
+    totp: sdkRequired<UserEventPayloadWithRecoveryCodesTotp>(
+      json['totp'] != null ? UserEventPayloadWithRecoveryCodesTotp.fromJson(json['totp'] as bool) : null,
+      'totp',
+    ),
+  ), json);
+
+  @override
+  Map<String, dynamic> toJson() => {
+    if (actorId case final value?) 'actorId': value,
+    if (actorName case final value?) 'actorName': value,
+    if (actorType case final value?) 'actorType': value.toJson(),
+    if (reason case final value?) 'reason': value,
+    'recoveryCodes': recoveryCodes,
+    'totp': totp.toJson(),
   };
 }

@@ -3,7 +3,6 @@
 
 part of 'security.dart';
 
-// security domain models
 class AddBypassIpResponseWithPaginationResultItem implements SdkJsonModel {
   final String domain;
   final String id;
@@ -304,25 +303,12 @@ sealed class AddBypassIpResponse extends SdkUnion {
   const AddBypassIpResponse();
   factory AddBypassIpResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = AddBypassIpResponseWithPagination.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return AddBypassIpResponseWithPaginationModel(value); }
-      } catch (_) {}
-      try {
-        final value = AddBypassIpResponseWithOnlyOkAndResult.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return AddBypassIpResponseWithOnlyOkAndResultModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<AddBypassIpResponse>(json, [
+        () => AddBypassIpResponseWithPaginationModel(AddBypassIpResponseWithPagination.fromJson(json)),
+        () => AddBypassIpResponseWithOnlyOkAndResultModel(AddBypassIpResponseWithOnlyOkAndResult.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return AddBypassIpResponseWithPaginationModel(
-        AddBypassIpResponseWithPagination.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return AddBypassIpResponseWithOnlyOkAndResultModel(
-        AddBypassIpResponseWithOnlyOkAndResult.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for AddBypassIpResponse");
   }
 }

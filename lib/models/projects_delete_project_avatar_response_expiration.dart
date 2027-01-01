@@ -3,7 +3,6 @@
 
 part of 'projects_delete.dart';
 
-// projects_delete domain models
 class DeleteProjectAvatarResponseExpirationWithExpiresAt implements SdkJsonModel {
   /// Unix ms timestamp when the project is scheduled to expire.
   final double expiresAt;
@@ -67,29 +66,16 @@ sealed class DeleteProjectAvatarResponseExpiration extends SdkUnion {
   const DeleteProjectAvatarResponseExpiration();
   factory DeleteProjectAvatarResponseExpiration.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = DeleteProjectAvatarResponseExpirationWithExpiresAt.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseExpirationWithExpiresAtModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = DeleteProjectAvatarResponseExpirationWithLockedAt.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseExpirationWithLockedAtModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<DeleteProjectAvatarResponseExpiration>(json, [
+        () => DeleteProjectAvatarResponseExpirationWithExpiresAtModel(
+          DeleteProjectAvatarResponseExpirationWithExpiresAt.fromJson(json)
+        ),
+        () => DeleteProjectAvatarResponseExpirationWithLockedAtModel(
+          DeleteProjectAvatarResponseExpirationWithLockedAt.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return DeleteProjectAvatarResponseExpirationWithExpiresAtModel(
-        DeleteProjectAvatarResponseExpirationWithExpiresAt.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return DeleteProjectAvatarResponseExpirationWithLockedAtModel(
-        DeleteProjectAvatarResponseExpirationWithLockedAt.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for DeleteProjectAvatarResponseExpiration");
   }
 }

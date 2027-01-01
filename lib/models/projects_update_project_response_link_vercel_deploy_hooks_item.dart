@@ -3,7 +3,6 @@
 
 part of 'projects_update_project.dart';
 
-// projects_update_project domain models
 class UpdateProjectResponseLinkVercelDeployHooksItem implements SdkJsonModel {
   final double? createdAt;
   final String id;

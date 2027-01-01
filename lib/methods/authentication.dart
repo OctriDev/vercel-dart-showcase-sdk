@@ -31,7 +31,6 @@ Future<ExchangeSsoTokenResponse> exchangeSsoToken(ClientConfig config,
       .data;
 }
 
-
 /// Lists authentication tokens for the authenticated user. The response includes token records and pagination metadata
 /// for reviewing the user's tokens.
 ///
@@ -45,7 +44,6 @@ Future<ListAuthTokensResponse> listAuthTokens(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Creates an authentication token for the authenticated user, optionally scoped to a team or project and with an
 /// optional expiration time. Supply `name` to identify the token. Save the returned `bearerToken` when you create it,
@@ -78,7 +76,6 @@ Future<CreateAuthTokenResponse> createAuthToken(ClientConfig config,
       .data;
 }
 
-
 /// Retrieves metadata for an authentication token belonging to the authenticated user. Use `tokenId` to identify the
 /// token, or pass `current` to retrieve metadata for the token used to authenticate the request.
 ///
@@ -97,7 +94,6 @@ Future<GetAuthTokenResponse> getAuthToken(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes an authentication token, invalidating it for future HTTP requests. Pass `current` as `tokenId` to invalidate
 /// the token used to authenticate the request; the logout parameters apply only when deleting that token.

@@ -3,7 +3,6 @@
 
 part of 'sandboxes.dart';
 
-// sandboxes domain models
 class StopSessionResponseWithOnlySession implements SdkJsonModel {
   /// This object contains information related to a Vercel Sandbox Session. v2 endpoints return "session" instead of
   /// "sandbox" as the response wrapper key.
@@ -88,21 +87,12 @@ sealed class StopSessionResponse extends SdkUnion {
   const StopSessionResponse();
   factory StopSessionResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = StopSessionResponseWithOnlySession.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return StopSessionResponseWithOnly(value); }
-      } catch (_) {}
-      try {
-        final value = StopSessionResponseWithSandbox.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return StopSessionResponseWithSandboxModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<StopSessionResponse>(json, [
+        () => StopSessionResponseWithOnly(StopSessionResponseWithOnlySession.fromJson(json)),
+        () => StopSessionResponseWithSandboxModel(StopSessionResponseWithSandbox.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return StopSessionResponseWithOnly(StopSessionResponseWithOnlySession.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return StopSessionResponseWithSandboxModel(StopSessionResponseWithSandbox.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
     throw FormatException("No variant matched for StopSessionResponse");
   }
 }

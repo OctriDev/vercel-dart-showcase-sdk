@@ -3,7 +3,6 @@
 
 part of 'user.dart';
 
-// user domain models
 final class UserEventPayloadWithEnvIdModel extends UserEventPayload {
   final UserEventPayloadWithEnvId value;
   const UserEventPayloadWithEnvIdModel(this.value);

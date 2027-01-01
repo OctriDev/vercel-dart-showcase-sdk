@@ -4,7 +4,6 @@
 part of 'inline.dart';
 
 // Inline operation models
-/// Required enumerated value serialized in the `active` wire field.
 final class AiGatewayBudgetDefaultActive {
 
   final bool value;
@@ -26,7 +25,6 @@ final class AiGatewayBudgetDefaultActive {
 
 }
 
-/// Required enumerated value serialized in the `refreshPeriod` wire field.
 final class AiGatewayBudgetDefaultRefreshPeriod {
 
   final String value;
@@ -50,7 +48,6 @@ final class AiGatewayBudgetDefaultRefreshPeriod {
 
 }
 
-/// Required enumerated value serialized in the `scopeType` wire field.
 final class AiGatewayBudgetDefaultScopeType {
 
   final String value;
@@ -74,7 +71,6 @@ final class AiGatewayBudgetDefaultScopeType {
 
 }
 
-/// Optional enumerated value serialized in the `deleted` wire field.
 final class AiGatewayRuleDeleted {
 
   final bool value;
@@ -96,7 +92,6 @@ final class AiGatewayRuleDeleted {
 
 }
 
-/// Required enumerated value serialized in the `enabled` wire field.
 final class AiGatewayRuleEnabled {
 
   final bool value;
@@ -118,7 +113,6 @@ final class AiGatewayRuleEnabled {
 
 }
 
-/// Required enumerated value serialized in the `type` wire field.
 final class AiGatewayRuleType {
 
   final String value;
@@ -275,6 +269,32 @@ final class AiGatewayVirtualModelConfigHipaaCompliant {
 
   @override
   bool operator ==(Object other) => other is AiGatewayVirtualModelConfigHipaaCompliant && other.value == value;
+
+  @override int get hashCode => value.hashCode;
+
+}
+
+/// Pin scope: `specific` (one provider region), `zone` (geo zone), or `global`.
+final class AiGatewayVirtualModelConfigInferenceRegionProvidersValueScope {
+
+  final String value;
+
+  const AiGatewayVirtualModelConfigInferenceRegionProvidersValueScope._(this.value);
+
+  factory AiGatewayVirtualModelConfigInferenceRegionProvidersValueScope.fromJson(String value) =>
+    AiGatewayVirtualModelConfigInferenceRegionProvidersValueScope._(value);
+
+  static const global = AiGatewayVirtualModelConfigInferenceRegionProvidersValueScope._('global');
+  static const specific = AiGatewayVirtualModelConfigInferenceRegionProvidersValueScope._('specific');
+  static const zone = AiGatewayVirtualModelConfigInferenceRegionProvidersValueScope._('zone');
+
+  String toJson() => value;
+
+  @override String toString() => value.toString();
+
+  @override
+  bool operator ==(Object other) =>
+    other is AiGatewayVirtualModelConfigInferenceRegionProvidersValueScope && other.value == value;
 
   @override int get hashCode => value.hashCode;
 

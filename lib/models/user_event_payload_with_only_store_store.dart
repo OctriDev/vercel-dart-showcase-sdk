@@ -3,14 +3,9 @@
 
 part of 'user.dart';
 
-// user domain models
-/// Required object value serialized in the `store` wire field.
 class UserEventPayloadWithOnlyStoreStore implements SdkJsonModel {
-  /// Required `string` value serialized in the `id` wire field.
   final String id;
-  /// Optional `string` value serialized in the `name` wire field.
   final String? name;
-  /// Required enumerated value serialized in the `type` wire field.
   final UserEventPayloadWithOnlyStoreStoreType type;
 
   const UserEventPayloadWithOnlyStoreStore({required this.id, this.name, required this.type});
@@ -51,7 +46,6 @@ class UserEventPayloadWithOnlyStoreStore implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithOnlyStore implements SdkJsonModel {
-  /// Required object value serialized in the `store` wire field.
   final UserEventPayloadWithOnlyStoreStore store;
 
   const UserEventPayloadWithOnlyStore({required this.store});
@@ -76,13 +70,9 @@ class UserEventPayloadWithOnlyStore implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `store` wire field.
 class UserEventPayloadWithDestinationTeamIdAndStoreStore implements SdkJsonModel {
-  /// Required `string` value serialized in the `id` wire field.
   final String id;
-  /// Optional `string` value serialized in the `name` wire field.
   final String? name;
-  /// Required enumerated value serialized in the `type` wire field.
   final UserEventPayloadWithDestinationTeamIdAndStoreStoreType type;
 
   const UserEventPayloadWithDestinationTeamIdAndStoreStore({required this.id, this.name, required this.type});
@@ -125,11 +115,8 @@ class UserEventPayloadWithDestinationTeamIdAndStoreStore implements SdkJsonModel
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithDestinationTeamIdAndStore implements SdkJsonModel {
-  /// Required object value serialized in the `store` wire field.
   final UserEventPayloadWithDestinationTeamIdAndStoreStore store;
-  /// Required `string` value serialized in the `destinationTeamId` wire field.
   final String destinationTeamId;
-  /// Required `string` value serialized in the `destinationTeamName` wire field.
   final String destinationTeamName;
 
   const UserEventPayloadWithDestinationTeamIdAndStore({
@@ -180,13 +167,9 @@ class UserEventPayloadWithDestinationTeamIdAndStore implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `store` wire field.
 class UserEventPayloadWithOriginTeamIdAndStoreStore implements SdkJsonModel {
-  /// Required `string` value serialized in the `id` wire field.
   final String id;
-  /// Optional `string` value serialized in the `name` wire field.
   final String? name;
-  /// Required enumerated value serialized in the `type` wire field.
   final UserEventPayloadWithOriginTeamIdAndStoreStoreType type;
 
   const UserEventPayloadWithOriginTeamIdAndStoreStore({required this.id, this.name, required this.type});
@@ -227,11 +210,8 @@ class UserEventPayloadWithOriginTeamIdAndStoreStore implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithOriginTeamIdAndStore implements SdkJsonModel {
-  /// Required object value serialized in the `store` wire field.
   final UserEventPayloadWithOriginTeamIdAndStoreStore store;
-  /// Required `string` value serialized in the `originTeamId` wire field.
   final String originTeamId;
-  /// Required `string` value serialized in the `originTeamName` wire field.
   final String originTeamName;
 
   const UserEventPayloadWithOriginTeamIdAndStore({
@@ -278,19 +258,12 @@ class UserEventPayloadWithOriginTeamIdAndStore implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithAccessWithoutLocked implements SdkJsonModel {
-  /// Optional enumerated value serialized in the `access` wire field.
   final UserEventPayloadWithAccessWithoutLockedAccess? access;
-  /// Optional `number` value serialized in the `computeUnitsMax` wire field.
   final double? computeUnitsMax;
-  /// Optional `number` value serialized in the `computeUnitsMin` wire field.
   final double? computeUnitsMin;
-  /// Required `string` value serialized in the `id` wire field.
   final String id;
-  /// Optional `string` value serialized in the `name` wire field.
   final String? name;
-  /// Optional `number` value serialized in the `suspendTimeoutSeconds` wire field.
   final double? suspendTimeoutSeconds;
-  /// Required enumerated value serialized in the `type` wire field.
   final UserEventPayloadWithAccessWithoutLockedType type;
 
   const UserEventPayloadWithAccessWithoutLocked({
@@ -362,11 +335,8 @@ class UserEventPayloadWithAccessWithoutLocked implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `store` wire field.
 class UserEventPayloadWithOnlyStoreAndOwnerIdStore implements SdkJsonModel {
-  /// Required `string` value serialized in the `id` wire field.
   final String id;
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
 
   const UserEventPayloadWithOnlyStoreAndOwnerIdStore({required this.id, required this.name});
@@ -391,5 +361,43 @@ class UserEventPayloadWithOnlyStoreAndOwnerIdStore implements SdkJsonModel {
   Map<String, dynamic> toJson() => {
     'id': id,
     'name': name,
+  };
+}
+
+/// The payload of the event, if requested.
+class UserEventPayloadWithOnlyStoreAndOwnerId implements SdkJsonModel {
+  final String? ownerId;
+  final UserEventPayloadWithOnlyStoreAndOwnerIdStore store;
+
+  const UserEventPayloadWithOnlyStoreAndOwnerId({this.ownerId, required this.store});
+
+  UserEventPayloadWithOnlyStoreAndOwnerId Function({
+    String? ownerId,
+    UserEventPayloadWithOnlyStoreAndOwnerIdStore store,
+  }) get copyWith => _copyWith;
+
+  UserEventPayloadWithOnlyStoreAndOwnerId _copyWith({
+    Object? ownerId = sdkOmittedValue,
+    Object? store = sdkOmittedValue,
+  }) => UserEventPayloadWithOnlyStoreAndOwnerId(
+    ownerId: identical(ownerId, sdkOmittedValue) ? this.ownerId : ownerId as String?,
+    store: identical(store, sdkOmittedValue) ? this.store : store as UserEventPayloadWithOnlyStoreAndOwnerIdStore,
+  );
+
+  factory UserEventPayloadWithOnlyStoreAndOwnerId.fromJson(Map<String, dynamic> json) =>
+    sdkKeepRawJson(UserEventPayloadWithOnlyStoreAndOwnerId(
+    ownerId: json['ownerId'] as String?,
+    store: sdkRequired<UserEventPayloadWithOnlyStoreAndOwnerIdStore>(
+      json['store'] != null
+        ? UserEventPayloadWithOnlyStoreAndOwnerIdStore.fromJson(json['store'] as Map<String, dynamic>)
+        : null,
+      'store',
+    ),
+  ), json);
+
+  @override
+  Map<String, dynamic> toJson() => {
+    if (ownerId case final value?) 'ownerId': value,
+    'store': store.toJson(),
   };
 }

@@ -3,7 +3,6 @@
 
 part of 'sandboxes_update.dart';
 
-// sandboxes_update domain models
 sealed class UpdateSandboxRequestNetworkPolicyWithAllowAllow extends SdkUnion {
   const UpdateSandboxRequestNetworkPolicyWithAllowAllow();
   factory UpdateSandboxRequestNetworkPolicyWithAllowAllow.fromJson(Object? json) {

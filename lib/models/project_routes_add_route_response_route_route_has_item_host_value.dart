@@ -3,7 +3,6 @@
 
 part of 'project_routes_add.dart';
 
-// project_routes_add domain models
 class AddRouteResponseRouteRouteHasItemHostValueObject implements SdkJsonModel {
   final AddRouteResponseRouteRouteHasItemHostValueObjectEq? eq;
   final double? gt;

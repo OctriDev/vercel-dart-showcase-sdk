@@ -3,7 +3,6 @@
 
 part of 'billing.dart';
 
-// billing domain models
 /// Configuration for the Orb subscription intent.
 class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantity
   implements SdkJsonModel {
@@ -84,51 +83,24 @@ sealed class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentCon
   const BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfiguration();
   factory BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfiguration.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantity.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantity.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantity.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantity.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfiguration>(
+        json,
+        [
+          () => BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityModel(
+            BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantity.fromJson(json)
+          ),
+          () => BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityModel(
+            BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantity.fromJson(json)
+          ),
+          () => BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityModel(
+            BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantity.fromJson(json)
+          ),
+          () => BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityModel(
+            BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantity.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantityModel(
-        BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationSetPlanItemQuantity.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityModel(
-        BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantity.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityModel(
-        BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantity.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantityModel(
-        BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationAdjustPlanItemQuantity.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfiguration"
     );

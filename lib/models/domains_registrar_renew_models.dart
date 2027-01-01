@@ -3,61 +3,21 @@
 
 part of 'domains_registrar_renew.dart';
 
-// domains_registrar_renew domain models
 sealed class RenewDomainBadRequestError extends SdkUnion {
   const RenewDomainBadRequestError();
   factory RenewDomainBadRequestError.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = BadRequest.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return RenewDomainBadRequestErrorBadRequest(value); }
-      } catch (_) {}
-      try {
-        final value = DomainTooShort.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return RenewDomainBadRequestErrorTooShort(value); }
-      } catch (_) {}
-      try {
-        final value = DomainNotRegistered.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return RenewDomainBadRequestErrorNotRegistered(value); }
-      } catch (_) {}
-      try {
-        final value = ExpectedPriceMismatch.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return RenewDomainBadRequestErrorExpectedPriceMismatch(value); }
-      } catch (_) {}
-      try {
-        final value = DomainNotAvailable.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return RenewDomainBadRequestErrorNotAvailable(value); }
-      } catch (_) {}
-      try {
-        final value = TldNotSupported.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return RenewDomainBadRequestErrorTldNotSupported(value); }
-      } catch (_) {}
-      try {
-        final value = HttpApiDecodeError.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return RenewDomainBadRequestErrorHttpApiDecode(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<RenewDomainBadRequestError>(json, [
+        () => RenewDomainBadRequestErrorBadRequest(BadRequest.fromJson(json)),
+        () => RenewDomainBadRequestErrorTooShort(DomainTooShort.fromJson(json)),
+        () => RenewDomainBadRequestErrorNotRegistered(DomainNotRegistered.fromJson(json)),
+        () => RenewDomainBadRequestErrorExpectedPriceMismatch(ExpectedPriceMismatch.fromJson(json)),
+        () => RenewDomainBadRequestErrorNotAvailable(DomainNotAvailable.fromJson(json)),
+        () => RenewDomainBadRequestErrorTldNotSupported(TldNotSupported.fromJson(json)),
+        () => RenewDomainBadRequestErrorHttpApiDecode(HttpApiDecodeError.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try { return RenewDomainBadRequestErrorBadRequest(BadRequest.fromJson(json as Map<String, dynamic>)); } catch (_) {}
-    try {
-      return RenewDomainBadRequestErrorTooShort(DomainTooShort.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return RenewDomainBadRequestErrorNotRegistered(DomainNotRegistered.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return RenewDomainBadRequestErrorExpectedPriceMismatch(
-        ExpectedPriceMismatch.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RenewDomainBadRequestErrorNotAvailable(DomainNotAvailable.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return RenewDomainBadRequestErrorTldNotSupported(TldNotSupported.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return RenewDomainBadRequestErrorHttpApiDecode(HttpApiDecodeError.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
     throw FormatException("No variant matched for RenewDomainBadRequestError");
   }
 }
@@ -108,25 +68,12 @@ sealed class RenewDomainPermissionDeniedError extends SdkUnion {
   const RenewDomainPermissionDeniedError();
   factory RenewDomainPermissionDeniedError.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = Forbidden.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return RenewDomainPermissionDeniedErrorForbidden(value); }
-      } catch (_) {}
-      try {
-        final value = NotAuthorizedForScope.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RenewDomainPermissionDeniedErrorNotAuthorizedForScope(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<RenewDomainPermissionDeniedError>(json, [
+        () => RenewDomainPermissionDeniedErrorForbidden(Forbidden.fromJson(json)),
+        () => RenewDomainPermissionDeniedErrorNotAuthorizedForScope(NotAuthorizedForScope.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return RenewDomainPermissionDeniedErrorForbidden(Forbidden.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return RenewDomainPermissionDeniedErrorNotAuthorizedForScope(
-        NotAuthorizedForScope.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     if (
       json is Map<String, dynamic> && json["code"] is String && !const {
         "forbidden",

@@ -3,14 +3,10 @@
 
 part of 'domains_registrar.dart';
 
-// domains_registrar domain models
 /// Additional contact information provided for the TLD is invalid.
 class InvalidAdditionalContactInfo implements SdkJsonModel {
-  /// Required enumerated value serialized in the `status` wire field.
   final InvalidAdditionalContactInfoStatus status;
-  /// Required enumerated value serialized in the `code` wire field.
   final InvalidAdditionalContactInfoCode code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const InvalidAdditionalContactInfo({required this.status, required this.code, required this.message});

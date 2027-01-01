@@ -3,7 +3,6 @@
 
 part of 'security_create.dart';
 
-// security_create domain models
 class CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueActionMitigateRateLimit
   implements SdkJsonModel {
   final CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueActionMitigateRateLimitAction? action;

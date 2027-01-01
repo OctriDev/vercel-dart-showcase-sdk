@@ -3,7 +3,6 @@
 
 part of 'projects_update_microfrontends.dart';
 
-// projects_update_microfrontends domain models
 sealed class UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssigned extends SdkUnion {
   const UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssigned();
   factory UpdateMicrofrontendsResponseLatestDeploymentsItemAliasAssigned.fromJson(Object? json) {

@@ -3,7 +3,6 @@
 
 part of 'project_members.dart';
 
-// project_members domain models
 class GetProjectMembersResponseObjectPagination implements SdkJsonModel {
   /// Amount of items in the current page.
   final double count;

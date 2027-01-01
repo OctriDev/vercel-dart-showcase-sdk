@@ -3,7 +3,6 @@
 
 part of 'projects_filter.dart';
 
-// projects_filter domain models
 class FilterProjectEnvsResponseWithKeyContentHintRedisUrl implements SdkJsonModel {
   final String storeId;
   final FilterProjectEnvsResponseWithKeyContentHintRedisUrlType type;

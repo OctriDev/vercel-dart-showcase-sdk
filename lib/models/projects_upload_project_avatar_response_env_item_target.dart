@@ -3,7 +3,6 @@
 
 part of 'projects_upload.dart';
 
-// projects_upload domain models
 sealed class UploadProjectAvatarResponseEnvItemTarget extends SdkUnion {
   const UploadProjectAvatarResponseEnvItemTarget();
   factory UploadProjectAvatarResponseEnvItemTarget.fromJson(Object? json) {

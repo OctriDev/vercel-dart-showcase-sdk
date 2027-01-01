@@ -3,7 +3,6 @@
 
 part of 'deployments_create_deployment_response.dart';
 
-// deployments_create_deployment_response domain models
 class CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTarget implements SdkJsonModel {
   final CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetTargetKey key;
 
@@ -194,29 +193,16 @@ sealed class CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransform
   const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItem();
   factory CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTarget.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemTarget(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPath.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPathModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItem>(json, [
+        () => CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemTarget(
+          CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTarget.fromJson(json)
+        ),
+        () => CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPathModel(
+          CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPath.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemTarget(
-        CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTarget.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPathModel(
-        CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemRequestPath.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItem"
     );

@@ -3,7 +3,6 @@
 
 part of 'deployments_cancel_deployment_response.dart';
 
-// deployments_cancel_deployment_response domain models
 class CancelDeploymentResponseAtprotoWithEnabledFalse implements SdkJsonModel {
   final CancelDeploymentResponseAtprotoWithEnabledFalseEnabled enabled;
 
@@ -147,29 +146,16 @@ sealed class CancelDeploymentResponseAtproto extends SdkUnion {
   const CancelDeploymentResponseAtproto();
   factory CancelDeploymentResponseAtproto.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CancelDeploymentResponseAtprotoWithEnabledFalse.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseAtprotoWithEnabledFalseModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseAtprotoWithSubscription.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseAtprotoWithSubscriptionModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CancelDeploymentResponseAtproto>(json, [
+        () => CancelDeploymentResponseAtprotoWithEnabledFalseModel(
+          CancelDeploymentResponseAtprotoWithEnabledFalse.fromJson(json)
+        ),
+        () => CancelDeploymentResponseAtprotoWithSubscriptionModel(
+          CancelDeploymentResponseAtprotoWithSubscription.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CancelDeploymentResponseAtprotoWithEnabledFalseModel(
-        CancelDeploymentResponseAtprotoWithEnabledFalse.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseAtprotoWithSubscriptionModel(
-        CancelDeploymentResponseAtprotoWithSubscription.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CancelDeploymentResponseAtproto");
   }
 }

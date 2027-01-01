@@ -3,7 +3,6 @@
 
 part of 'deployments_get_deployment_response.dart';
 
-// deployments_get_deployment_response domain models
 sealed class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDuration extends SdkUnion {
   const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDuration();
   factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2FunctionsValueMaxDuration.fromJson(Object? json) {

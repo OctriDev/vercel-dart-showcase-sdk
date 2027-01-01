@@ -3,16 +3,11 @@
 
 part of 'user.dart';
 
-// user domain models
 /// The payload of the event, if requested.
 class UserEventPayloadWithNullableJustificationAndHeaderName implements SdkJsonModel {
-  /// Required `string` value serialized in the `headerName` wire field.
   final String headerName;
-  /// Required `string` value serialized in the `justification` wire field.
   final String? justification;
-  /// Required `string` value serialized in the `previousStatus` wire field.
   final String previousStatus;
-  /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
 
   const UserEventPayloadWithNullableJustificationAndHeaderName({
@@ -60,23 +55,14 @@ class UserEventPayloadWithNullableJustificationAndHeaderName implements SdkJsonM
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithConnectSrcCount implements SdkJsonModel {
-  /// Required `number` value serialized in the `connectSrcCount` wire field.
   final double connectSrcCount;
-  /// Optional enumerated value serialized in the `connectSrcNormalizationRulesCleared` wire field.
   final UserEventPayloadWithConnectSrcCountConnectSrcNormalizationRulesCleared? connectSrcNormalizationRulesCleared;
-  /// Required `number` value serialized in the `connectSrcOriginCount` wire field.
   final double connectSrcOriginCount;
-  /// Optional `number` value serialized in the `connectSrcUserNormalizationRuleCount` wire field.
   final double? connectSrcUserNormalizationRuleCount;
-  /// Required `number` value serialized in the `deletedCount` wire field.
   final double deletedCount;
-  /// Required `number` value serialized in the `headerCount` wire field.
   final double headerCount;
-  /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
-  /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
-  /// Required `number` value serialized in the `scriptCount` wire field.
   final double scriptCount;
 
   const UserEventPayloadWithConnectSrcCount({
@@ -171,17 +157,11 @@ class UserEventPayloadWithConnectSrcCount implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithApprovalScope implements SdkJsonModel {
-  /// Optional enumerated value serialized in the `approvalScope` wire field.
   final UserEventPayloadWithApprovalScopeApprovalScope? approvalScope;
-  /// Required `string` value serialized in the `justification` wire field.
   final String justification;
-  /// Optional enumerated value serialized in the `kind` wire field.
   final UserEventPayloadWithApprovalScopeKind? kind;
-  /// Required `string` value serialized in the `previousStatus` wire field.
   final String previousStatus;
-  /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
-  /// Required `string` value serialized in the `url` wire field.
   final String url;
 
   const UserEventPayloadWithApprovalScope({
@@ -246,11 +226,8 @@ class UserEventPayloadWithApprovalScope implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadScript implements SdkJsonModel {
-  /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
-  /// Required `string` value serialized in the `resourceUrl` wire field.
   final String resourceUrl;
-  /// Required enumerated value serialized in the `type` wire field.
   final UserEventPayloadScriptType type;
 
   const UserEventPayloadScript({required this.projectId, required this.resourceUrl, required this.type});
@@ -290,11 +267,8 @@ class UserEventPayloadScript implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadHeader implements SdkJsonModel {
-  /// Required `string` value serialized in the `headerName` wire field.
   final String headerName;
-  /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
-  /// Required enumerated value serialized in the `type` wire field.
   final UserEventPayloadHeaderType type;
 
   const UserEventPayloadHeader({required this.headerName, required this.projectId, required this.type});
@@ -334,11 +308,8 @@ class UserEventPayloadHeader implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadConnectSrc implements SdkJsonModel {
-  /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
-  /// Required `string` value serialized in the `resourceUrl` wire field.
   final String resourceUrl;
-  /// Required enumerated value serialized in the `type` wire field.
   final UserEventPayloadConnectSrcType type;
 
   const UserEventPayloadConnectSrc({required this.projectId, required this.resourceUrl, required this.type});
@@ -373,5 +344,69 @@ class UserEventPayloadConnectSrc implements SdkJsonModel {
     'projectId': projectId,
     'resourceUrl': resourceUrl,
     'type': type.toJson(),
+  };
+}
+
+/// The payload of the event, if requested.
+class UserEventPayloadWithOptionalHeaderName implements SdkJsonModel {
+  final String? headerName;
+  final String? justification;
+  final UserEventPayloadWithOptionalHeaderNameKind? kind;
+  final String previousStatus;
+  final String projectId;
+  final String? url;
+
+  const UserEventPayloadWithOptionalHeaderName({
+    this.headerName,
+    required this.justification,
+    this.kind,
+    required this.previousStatus,
+    required this.projectId,
+    this.url,
+  });
+
+  UserEventPayloadWithOptionalHeaderName Function({
+    String? headerName,
+    String? justification,
+    UserEventPayloadWithOptionalHeaderNameKind? kind,
+    String previousStatus,
+    String projectId,
+    String? url,
+  }) get copyWith => _copyWith;
+
+  UserEventPayloadWithOptionalHeaderName _copyWith({
+    Object? headerName = sdkOmittedValue,
+    Object? justification = sdkOmittedValue,
+    Object? kind = sdkOmittedValue,
+    Object? previousStatus = sdkOmittedValue,
+    Object? projectId = sdkOmittedValue,
+    Object? url = sdkOmittedValue,
+  }) => UserEventPayloadWithOptionalHeaderName(
+    headerName: identical(headerName, sdkOmittedValue) ? this.headerName : headerName as String?,
+    justification: identical(justification, sdkOmittedValue) ? this.justification : justification as String?,
+    kind: identical(kind, sdkOmittedValue) ? this.kind : kind as UserEventPayloadWithOptionalHeaderNameKind?,
+    previousStatus: identical(previousStatus, sdkOmittedValue) ? this.previousStatus : previousStatus as String,
+    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
+    url: identical(url, sdkOmittedValue) ? this.url : url as String?,
+  );
+
+  factory UserEventPayloadWithOptionalHeaderName.fromJson(Map<String, dynamic> json) =>
+    sdkKeepRawJson(UserEventPayloadWithOptionalHeaderName(
+    headerName: json['headerName'] as String?,
+    justification: json['justification'] as String?,
+    kind: json['kind'] != null ? UserEventPayloadWithOptionalHeaderNameKind.fromJson(json['kind'] as String) : null,
+    previousStatus: sdkRequired<String>(json['previousStatus'] as String?, 'previousStatus'),
+    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+    url: json['url'] as String?,
+  ), json);
+
+  @override
+  Map<String, dynamic> toJson() => {
+    if (headerName case final value?) 'headerName': value,
+    'justification': justification,
+    if (kind case final value?) 'kind': value.toJson(),
+    'previousStatus': previousStatus,
+    'projectId': projectId,
+    if (url case final value?) 'url': value,
   };
 }

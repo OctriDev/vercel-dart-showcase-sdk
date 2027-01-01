@@ -3,7 +3,6 @@
 
 part of 'aliases.dart';
 
-// aliases domain models
 /// The protection bypass for the alias
 class GetAliasResponseProtectionBypassValueShareableLink implements SdkJsonModel {
   final double createdAt;
@@ -243,47 +242,20 @@ sealed class GetAliasResponseProtectionBypassValue extends SdkUnion {
   const GetAliasResponseProtectionBypassValue();
   factory GetAliasResponseProtectionBypassValue.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetAliasResponseProtectionBypassValueShareableLink.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetAliasResponseProtectionBypassValueShareableLinkModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetAliasResponseProtectionBypassValueUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetAliasResponseProtectionBypassValueUserModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetAliasResponseProtectionBypassValueAliasProtectionOverride.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetAliasResponseProtectionBypassValueOverride(value); }
-      } catch (_) {}
-      try {
-        final value = GetAliasResponseProtectionBypassValueEmailInvite.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetAliasResponseProtectionBypassValueEmailInviteModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetAliasResponseProtectionBypassValue>(json, [
+        () => GetAliasResponseProtectionBypassValueShareableLinkModel(
+          GetAliasResponseProtectionBypassValueShareableLink.fromJson(json)
+        ),
+        () => GetAliasResponseProtectionBypassValueUserModel(GetAliasResponseProtectionBypassValueUser.fromJson(json)),
+        () => GetAliasResponseProtectionBypassValueOverride(
+          GetAliasResponseProtectionBypassValueAliasProtectionOverride.fromJson(json)
+        ),
+        () => GetAliasResponseProtectionBypassValueEmailInviteModel(
+          GetAliasResponseProtectionBypassValueEmailInvite.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetAliasResponseProtectionBypassValueShareableLinkModel(
-        GetAliasResponseProtectionBypassValueShareableLink.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetAliasResponseProtectionBypassValueUserModel(
-        GetAliasResponseProtectionBypassValueUser.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetAliasResponseProtectionBypassValueOverride(
-        GetAliasResponseProtectionBypassValueAliasProtectionOverride.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetAliasResponseProtectionBypassValueEmailInviteModel(
-        GetAliasResponseProtectionBypassValueEmailInvite.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetAliasResponseProtectionBypassValue");
   }
 }

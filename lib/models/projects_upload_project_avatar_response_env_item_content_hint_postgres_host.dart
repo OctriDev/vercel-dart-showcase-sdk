@@ -3,7 +3,6 @@
 
 part of 'projects_upload.dart';
 
-// projects_upload domain models
 class UploadProjectAvatarResponseEnvItemContentHintPostgresHost implements SdkJsonModel {
   final String storeId;
   final UploadProjectAvatarResponseEnvItemContentHintPostgresHostType type;
@@ -284,194 +283,61 @@ sealed class UploadProjectAvatarResponseEnvItemContentHint extends SdkUnion {
   const UploadProjectAvatarResponseEnvItemContentHint();
   factory UploadProjectAvatarResponseEnvItemContentHint.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UploadProjectAvatarResponseEnvItemContentHintRedisUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UploadProjectAvatarResponseEnvItemContentHintRedisUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UploadProjectAvatarResponseEnvItemContentHintRedisRestApiToken.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UploadProjectAvatarResponseEnvItemContentHintRedisRestApiTokenModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteToken.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UploadProjectAvatarResponseEnvItemContentHintBlobStoreId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UploadProjectAvatarResponseEnvItemContentHintBlobStoreIdModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UploadProjectAvatarResponseEnvItemContentHintPostgresUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UploadProjectAvatarResponseEnvItemContentHintPostgresUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UploadProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UploadProjectAvatarResponseEnvItemContentHintPostgresPrismaUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UploadProjectAvatarResponseEnvItemContentHintPostgresUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UploadProjectAvatarResponseEnvItemContentHintPostgresUserModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UploadProjectAvatarResponseEnvItemContentHintPostgresHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UploadProjectAvatarResponseEnvItemContentHintPostgresHostModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UploadProjectAvatarResponseEnvItemContentHintPostgresPassword.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UploadProjectAvatarResponseEnvItemContentHintPostgresPasswordModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UploadProjectAvatarResponseEnvItemContentHintPostgresDatabase.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UploadProjectAvatarResponseEnvItemContentHintPostgresDatabaseModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNoSsl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UploadProjectAvatarResponseEnvItemContentHintIntegrationStoreSecret.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UploadProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UploadProjectAvatarResponseEnvItemContentHintFlagsConnectionString.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UploadProjectAvatarResponseEnvItemContentHintFlagsConnectionStringModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UploadProjectAvatarResponseEnvItemContentHint>(json, [
+        () => UploadProjectAvatarResponseEnvItemContentHintRedisUrlModel(
+          UploadProjectAvatarResponseEnvItemContentHintRedisUrl.fromJson(json)
+        ),
+        () => UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrlModel(
+          UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrl.fromJson(json)
+        ),
+        () => UploadProjectAvatarResponseEnvItemContentHintRedisRestApiTokenModel(
+          UploadProjectAvatarResponseEnvItemContentHintRedisRestApiToken.fromJson(json)
+        ),
+        () => UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenModel(
+          UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken.fromJson(json)
+        ),
+        () => UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenModel(
+          UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteToken.fromJson(json)
+        ),
+        () => UploadProjectAvatarResponseEnvItemContentHintBlobStoreIdModel(
+          UploadProjectAvatarResponseEnvItemContentHintBlobStoreId.fromJson(json)
+        ),
+        () => UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyModel(
+          UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey.fromJson(json)
+        ),
+        () => UploadProjectAvatarResponseEnvItemContentHintPostgresUrlModel(
+          UploadProjectAvatarResponseEnvItemContentHintPostgresUrl.fromJson(json)
+        ),
+        () => UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingModel(
+          UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling.fromJson(json)
+        ),
+        () => UploadProjectAvatarResponseEnvItemContentHintPostgresPrismaUrlModel(
+          UploadProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl.fromJson(json)
+        ),
+        () => UploadProjectAvatarResponseEnvItemContentHintPostgresUserModel(
+          UploadProjectAvatarResponseEnvItemContentHintPostgresUser.fromJson(json)
+        ),
+        () => UploadProjectAvatarResponseEnvItemContentHintPostgresHostModel(
+          UploadProjectAvatarResponseEnvItemContentHintPostgresHost.fromJson(json)
+        ),
+        () => UploadProjectAvatarResponseEnvItemContentHintPostgresPasswordModel(
+          UploadProjectAvatarResponseEnvItemContentHintPostgresPassword.fromJson(json)
+        ),
+        () => UploadProjectAvatarResponseEnvItemContentHintPostgresDatabaseModel(
+          UploadProjectAvatarResponseEnvItemContentHintPostgresDatabase.fromJson(json)
+        ),
+        () => UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslModel(
+          UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNoSsl.fromJson(json)
+        ),
+        () => UploadProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretModel(
+          UploadProjectAvatarResponseEnvItemContentHintIntegrationStoreSecret.fromJson(json)
+        ),
+        () => UploadProjectAvatarResponseEnvItemContentHintFlagsConnectionStringModel(
+          UploadProjectAvatarResponseEnvItemContentHintFlagsConnectionString.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UploadProjectAvatarResponseEnvItemContentHintRedisUrlModel(
-        UploadProjectAvatarResponseEnvItemContentHintRedisUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrlModel(
-        UploadProjectAvatarResponseEnvItemContentHintRedisRestApiUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UploadProjectAvatarResponseEnvItemContentHintRedisRestApiTokenModel(
-        UploadProjectAvatarResponseEnvItemContentHintRedisRestApiToken.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyTokenModel(
-        UploadProjectAvatarResponseEnvItemContentHintRedisRestApiReadOnlyToken.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteTokenModel(
-        UploadProjectAvatarResponseEnvItemContentHintBlobReadWriteToken.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UploadProjectAvatarResponseEnvItemContentHintBlobStoreIdModel(
-        UploadProjectAvatarResponseEnvItemContentHintBlobStoreId.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKeyModel(
-        UploadProjectAvatarResponseEnvItemContentHintBlobWebhookPublicKey.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UploadProjectAvatarResponseEnvItemContentHintPostgresUrlModel(
-        UploadProjectAvatarResponseEnvItemContentHintPostgresUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNonPoolingModel(
-        UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNonPooling.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UploadProjectAvatarResponseEnvItemContentHintPostgresPrismaUrlModel(
-        UploadProjectAvatarResponseEnvItemContentHintPostgresPrismaUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UploadProjectAvatarResponseEnvItemContentHintPostgresUserModel(
-        UploadProjectAvatarResponseEnvItemContentHintPostgresUser.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UploadProjectAvatarResponseEnvItemContentHintPostgresHostModel(
-        UploadProjectAvatarResponseEnvItemContentHintPostgresHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UploadProjectAvatarResponseEnvItemContentHintPostgresPasswordModel(
-        UploadProjectAvatarResponseEnvItemContentHintPostgresPassword.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UploadProjectAvatarResponseEnvItemContentHintPostgresDatabaseModel(
-        UploadProjectAvatarResponseEnvItemContentHintPostgresDatabase.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNoSslModel(
-        UploadProjectAvatarResponseEnvItemContentHintPostgresUrlNoSsl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UploadProjectAvatarResponseEnvItemContentHintIntegrationStoreSecretModel(
-        UploadProjectAvatarResponseEnvItemContentHintIntegrationStoreSecret.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UploadProjectAvatarResponseEnvItemContentHintFlagsConnectionStringModel(
-        UploadProjectAvatarResponseEnvItemContentHintFlagsConnectionString.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UploadProjectAvatarResponseEnvItemContentHint");
   }
 }
@@ -557,5 +423,19 @@ final class UploadProjectAvatarResponseEnvItemContentHintPostgresHostModel
   extends UploadProjectAvatarResponseEnvItemContentHint {
   final UploadProjectAvatarResponseEnvItemContentHintPostgresHost value;
   const UploadProjectAvatarResponseEnvItemContentHintPostgresHostModel(this.value);
+  @override Object? toJson() => value.toJson();
+}
+
+final class UploadProjectAvatarResponseEnvItemContentHintPostgresPasswordModel
+  extends UploadProjectAvatarResponseEnvItemContentHint {
+  final UploadProjectAvatarResponseEnvItemContentHintPostgresPassword value;
+  const UploadProjectAvatarResponseEnvItemContentHintPostgresPasswordModel(this.value);
+  @override Object? toJson() => value.toJson();
+}
+
+final class UploadProjectAvatarResponseEnvItemContentHintPostgresDatabaseModel
+  extends UploadProjectAvatarResponseEnvItemContentHint {
+  final UploadProjectAvatarResponseEnvItemContentHintPostgresDatabase value;
+  const UploadProjectAvatarResponseEnvItemContentHintPostgresDatabaseModel(this.value);
   @override Object? toJson() => value.toJson();
 }

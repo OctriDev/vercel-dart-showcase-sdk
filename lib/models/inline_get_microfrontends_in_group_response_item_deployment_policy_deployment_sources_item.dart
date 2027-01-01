@@ -201,7 +201,6 @@ class GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItem implements
   final GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemAction action;
   final double dismissedAt;
   final String key;
-  /// Typed representation of the `GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValue` API schema.
   final GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValue? value;
 
   const GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItem({
@@ -309,7 +308,6 @@ class GetMicrofrontendsInGroupResponseProjectsItemEnvItemInternalContentHint imp
 class GetMicrofrontendsInGroupResponseProjectsItemEnvItem implements SdkJsonModel {
   final String? comment;
   final String? configurationId;
-  /// Typed representation of the `GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHint` API schema.
   final GetMicrofrontendsInGroupResponseProjectsItemEnvItemContentHint? contentHint;
   final double? createdAt;
   final String? createdBy;

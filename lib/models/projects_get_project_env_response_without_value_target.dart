@@ -3,7 +3,6 @@
 
 part of 'projects_get.dart';
 
-// projects_get domain models
 sealed class GetProjectEnvResponseWithoutValueTarget extends SdkUnion {
   const GetProjectEnvResponseWithoutValueTarget();
   factory GetProjectEnvResponseWithoutValueTarget.fromJson(Object? json) {

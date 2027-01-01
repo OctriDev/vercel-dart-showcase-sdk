@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 sealed class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemTarget extends SdkUnion {
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemTarget();
   factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemTarget.fromJson(Object? json) {

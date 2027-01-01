@@ -3,7 +3,6 @@
 
 part of 'registrant_field.dart';
 
-// registrant_field domain models
 class RegistrantFieldStringOptionsItem implements SdkJsonModel {
   final String value;
   final String label;
@@ -407,33 +406,14 @@ sealed class RegistrantField extends SdkUnion {
   const RegistrantField();
   factory RegistrantField.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = RegistrantFieldString.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return RegistrantFieldStringModel(value); }
-      } catch (_) {}
-      try {
-        final value = RegistrantFieldEnum.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return RegistrantFieldEnumModel(value); }
-      } catch (_) {}
-      try {
-        final value = RegistrantFieldAcknowledgement.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return RegistrantFieldAcknowledgementModel(value); }
-      } catch (_) {}
-      try {
-        final value = RegistrantFieldNotice.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return RegistrantFieldNoticeModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<RegistrantField>(json, [
+        () => RegistrantFieldStringModel(RegistrantFieldString.fromJson(json)),
+        () => RegistrantFieldEnumModel(RegistrantFieldEnum.fromJson(json)),
+        () => RegistrantFieldAcknowledgementModel(RegistrantFieldAcknowledgement.fromJson(json)),
+        () => RegistrantFieldNoticeModel(RegistrantFieldNotice.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return RegistrantFieldStringModel(RegistrantFieldString.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try { return RegistrantFieldEnumModel(RegistrantFieldEnum.fromJson(json as Map<String, dynamic>)); } catch (_) {}
-    try {
-      return RegistrantFieldAcknowledgementModel(RegistrantFieldAcknowledgement.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return RegistrantFieldNoticeModel(RegistrantFieldNotice.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
     throw FormatException("No variant matched for RegistrantField");
   }
 }

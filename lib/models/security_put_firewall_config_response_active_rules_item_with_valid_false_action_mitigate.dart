@@ -3,7 +3,6 @@
 
 part of 'security_put.dart';
 
-// security_put domain models
 class PutFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigate implements SdkJsonModel {
   final PutFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateAction action;
   final String? actionDuration;
@@ -371,29 +370,16 @@ sealed class PutFirewallConfigResponseActiveRulesItem extends SdkUnion {
   const PutFirewallConfigResponseActiveRulesItem();
   factory PutFirewallConfigResponseActiveRulesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = PutFirewallConfigResponseActiveRulesItemWithValidTrue.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return PutFirewallConfigResponseActiveRulesItemWithValidTrueModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = PutFirewallConfigResponseActiveRulesItemWithValidFalse.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return PutFirewallConfigResponseActiveRulesItemWithValidFalseModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<PutFirewallConfigResponseActiveRulesItem>(json, [
+        () => PutFirewallConfigResponseActiveRulesItemWithValidTrueModel(
+          PutFirewallConfigResponseActiveRulesItemWithValidTrue.fromJson(json)
+        ),
+        () => PutFirewallConfigResponseActiveRulesItemWithValidFalseModel(
+          PutFirewallConfigResponseActiveRulesItemWithValidFalse.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return PutFirewallConfigResponseActiveRulesItemWithValidTrueModel(
-        PutFirewallConfigResponseActiveRulesItemWithValidTrue.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return PutFirewallConfigResponseActiveRulesItemWithValidFalseModel(
-        PutFirewallConfigResponseActiveRulesItemWithValidFalse.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for PutFirewallConfigResponseActiveRulesItem");
   }
 }

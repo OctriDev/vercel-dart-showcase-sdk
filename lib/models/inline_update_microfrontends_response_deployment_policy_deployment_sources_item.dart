@@ -193,7 +193,6 @@ class UpdateMicrofrontendsResponseDismissedToastsItem implements SdkJsonModel {
   final UpdateMicrofrontendsResponseDismissedToastsItemAction action;
   final double dismissedAt;
   final String key;
-  /// Typed representation of the `UpdateMicrofrontendsResponseDismissedToastsItemValue` API schema.
   final UpdateMicrofrontendsResponseDismissedToastsItemValue? value;
 
   const UpdateMicrofrontendsResponseDismissedToastsItem({
@@ -296,7 +295,6 @@ class UpdateMicrofrontendsResponseEnvItemInternalContentHint implements SdkJsonM
 class UpdateMicrofrontendsResponseEnvItem implements SdkJsonModel {
   final String? comment;
   final String? configurationId;
-  /// Typed representation of the `UpdateMicrofrontendsResponseEnvItemContentHint` API schema.
   final UpdateMicrofrontendsResponseEnvItemContentHint? contentHint;
   final double? createdAt;
   final String? createdBy;

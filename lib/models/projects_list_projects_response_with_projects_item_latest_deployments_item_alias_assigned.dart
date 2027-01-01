@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 sealed class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLatestDeploymentsItemAliasAssigned
   extends SdkUnion {
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemLatestDeploymentsItemAliasAssigned();

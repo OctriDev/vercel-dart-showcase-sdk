@@ -3,7 +3,6 @@
 
 part of 'projects_upload.dart';
 
-// projects_upload domain models
 class UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystem implements SdkJsonModel {
   final UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget target;
   final UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType type;
@@ -102,29 +101,18 @@ sealed class UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmen
   const UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItem();
   factory UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystem.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustom.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>(
+        json,
+        [
+          () => UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemModel(
+            UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystem.fromJson(json)
+          ),
+          () => UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomModel(
+            UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustom.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemModel(
-        UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystem.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomModel(
-        UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustom.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemEnvironmentsItem"
     );

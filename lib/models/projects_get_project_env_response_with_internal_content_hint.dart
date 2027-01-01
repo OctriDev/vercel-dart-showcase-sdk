@@ -3,7 +3,6 @@
 
 part of 'projects_get.dart';
 
-// projects_get domain models
 class GetProjectEnvResponseWithInternalContentHint implements SdkJsonModel {
   final String? comment;
   final String? configurationId;
@@ -216,34 +215,17 @@ sealed class GetProjectEnvResponse extends SdkUnion {
   const GetProjectEnvResponse();
   factory GetProjectEnvResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetProjectEnvResponseWithoutValue.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetProjectEnvResponseWithoutValueModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetProjectEnvResponseWithValueAndDecrypted.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetProjectEnvResponseWithValueAndDecryptedModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetProjectEnvResponseWithInternalContentHint.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetProjectEnvResponseWithInternalContentHintModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetProjectEnvResponse>(json, [
+        () => GetProjectEnvResponseWithoutValueModel(GetProjectEnvResponseWithoutValue.fromJson(json)),
+        () => GetProjectEnvResponseWithValueAndDecryptedModel(
+          GetProjectEnvResponseWithValueAndDecrypted.fromJson(json)
+        ),
+        () => GetProjectEnvResponseWithInternalContentHintModel(
+          GetProjectEnvResponseWithInternalContentHint.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetProjectEnvResponseWithoutValueModel(
-        GetProjectEnvResponseWithoutValue.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetProjectEnvResponseWithValueAndDecryptedModel(
-        GetProjectEnvResponseWithValueAndDecrypted.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetProjectEnvResponseWithInternalContentHintModel(
-        GetProjectEnvResponseWithInternalContentHint.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetProjectEnvResponse");
   }
 }

@@ -3,7 +3,6 @@
 
 part of 'projects_update_project.dart';
 
-// projects_update_project domain models
 sealed class UpdateProjectResponseSecurityRulesetsValueLogHeaders extends SdkUnion {
   const UpdateProjectResponseSecurityRulesetsValueLogHeaders();
   factory UpdateProjectResponseSecurityRulesetsValueLogHeaders.fromJson(Object? json) {

@@ -194,7 +194,6 @@ class UpdateProjectRequestBodyDismissedToastsItem implements SdkJsonModel {
   final double dismissedAt;
   /// Whether the toast was dismissed, the action was accepted, or the dismissal with this key should be removed
   final UpdateProjectRequestBodyDismissedToastsItemAction action;
-  /// Typed representation of the `UpdateProjectRequestDismissedToastsItemValue` API schema.
   final UpdateProjectRequestDismissedToastsItemValue value;
 
   const UpdateProjectRequestBodyDismissedToastsItem({

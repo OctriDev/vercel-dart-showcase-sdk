@@ -3,7 +3,6 @@
 
 part of 'feature_flags_flag.dart';
 
-// feature_flags_flag domain models
 class FlagEnvironmentsValueFallthroughVariant implements SdkJsonModel {
   final FlagEnvironmentsValueFallthroughVariantType type;
   final String variantId;
@@ -344,43 +343,16 @@ sealed class FlagEnvironmentsValueFallthrough extends SdkUnion {
   const FlagEnvironmentsValueFallthrough();
   factory FlagEnvironmentsValueFallthrough.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = FlagEnvironmentsValueFallthroughVariant.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return FlagEnvironmentsValueFallthroughVariantModel(value); }
-      } catch (_) {}
-      try {
-        final value = FlagEnvironmentsValueFallthroughSplit.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return FlagEnvironmentsValueFallthroughSplitModel(value); }
-      } catch (_) {}
-      try {
-        final value = FlagEnvironmentsValueFallthroughRollout.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return FlagEnvironmentsValueFallthroughRolloutModel(value); }
-      } catch (_) {}
-      try {
-        final value = FlagEnvironmentsValueFallthroughExperiment.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return FlagEnvironmentsValueFallthroughExperimentModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<FlagEnvironmentsValueFallthrough>(json, [
+        () => FlagEnvironmentsValueFallthroughVariantModel(FlagEnvironmentsValueFallthroughVariant.fromJson(json)),
+        () => FlagEnvironmentsValueFallthroughSplitModel(FlagEnvironmentsValueFallthroughSplit.fromJson(json)),
+        () => FlagEnvironmentsValueFallthroughRolloutModel(FlagEnvironmentsValueFallthroughRollout.fromJson(json)),
+        () => FlagEnvironmentsValueFallthroughExperimentModel(
+          FlagEnvironmentsValueFallthroughExperiment.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return FlagEnvironmentsValueFallthroughVariantModel(
-        FlagEnvironmentsValueFallthroughVariant.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return FlagEnvironmentsValueFallthroughSplitModel(
-        FlagEnvironmentsValueFallthroughSplit.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return FlagEnvironmentsValueFallthroughRolloutModel(
-        FlagEnvironmentsValueFallthroughRollout.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return FlagEnvironmentsValueFallthroughExperimentModel(
-        FlagEnvironmentsValueFallthroughExperiment.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for FlagEnvironmentsValueFallthrough");
   }
 }

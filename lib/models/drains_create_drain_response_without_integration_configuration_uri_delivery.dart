@@ -3,7 +3,6 @@
 
 part of 'drains_create.dart';
 
-// drains_create domain models
 class CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttp implements SdkJsonModel {
   final CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpCompression? compression;
   final CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpEncoding encoding;
@@ -449,62 +448,25 @@ sealed class CreateDrainResponseWithoutIntegrationConfigurationUriDelivery exten
   const CreateDrainResponseWithoutIntegrationConfigurationUriDelivery();
   factory CreateDrainResponseWithoutIntegrationConfigurationUriDelivery.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouse.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouseModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Model(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternal.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateDrainResponseWithoutIntegrationConfigurationUriDelivery>(json, [
+        () => CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpModel(
+          CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttp.fromJson(json)
+        ),
+        () => CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpModel(
+          CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttp.fromJson(json)
+        ),
+        () => CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouseModel(
+          CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouse.fromJson(json)
+        ),
+        () => CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Model(
+          CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3.fromJson(json)
+        ),
+        () => CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalModel(
+          CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternal.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpModel(
-        CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttp.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttpModel(
-        CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryOtlphttp.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouseModel(
-        CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryClickhouse.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3Model(
-        CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryS3.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternalModel(
-        CreateDrainResponseWithoutIntegrationConfigurationUriDeliveryInternal.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateDrainResponseWithoutIntegrationConfigurationUriDelivery");
   }
 }

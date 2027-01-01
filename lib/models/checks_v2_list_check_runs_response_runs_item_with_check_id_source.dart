@@ -3,7 +3,6 @@
 
 part of 'checks_v2.dart';
 
-// checks_v2 domain models
 class ListCheckRunsResponseRunsItemWithCheckIdSourceIntegration implements SdkJsonModel {
   final String? externalResourceId;
   final String integrationConfigurationId;
@@ -292,62 +291,25 @@ sealed class ListCheckRunsResponseRunsItemWithCheckIdSource extends SdkUnion {
   const ListCheckRunsResponseRunsItemWithCheckIdSource();
   factory ListCheckRunsResponseRunsItemWithCheckIdSource.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListCheckRunsResponseRunsItemWithCheckIdSourceIntegration.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListCheckRunsResponseRunsItemWithCheckIdSourceIntegrationModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListCheckRunsResponseRunsItemWithCheckIdSourceWebhook.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListCheckRunsResponseRunsItemWithCheckIdSourceWebhookModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListCheckRunsResponseRunsItemWithCheckIdSourceGitProvider.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheck.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNative(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListCheckRunsResponseRunsItemWithCheckIdSourceApi.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListCheckRunsResponseRunsItemWithCheckIdSourceApiModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListCheckRunsResponseRunsItemWithCheckIdSource>(json, [
+        () => ListCheckRunsResponseRunsItemWithCheckIdSourceIntegrationModel(
+          ListCheckRunsResponseRunsItemWithCheckIdSourceIntegration.fromJson(json)
+        ),
+        () => ListCheckRunsResponseRunsItemWithCheckIdSourceWebhookModel(
+          ListCheckRunsResponseRunsItemWithCheckIdSourceWebhook.fromJson(json)
+        ),
+        () => ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderModel(
+          ListCheckRunsResponseRunsItemWithCheckIdSourceGitProvider.fromJson(json)
+        ),
+        () => ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNative(
+          ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheck.fromJson(json)
+        ),
+        () => ListCheckRunsResponseRunsItemWithCheckIdSourceApiModel(
+          ListCheckRunsResponseRunsItemWithCheckIdSourceApi.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListCheckRunsResponseRunsItemWithCheckIdSourceIntegrationModel(
-        ListCheckRunsResponseRunsItemWithCheckIdSourceIntegration.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListCheckRunsResponseRunsItemWithCheckIdSourceWebhookModel(
-        ListCheckRunsResponseRunsItemWithCheckIdSourceWebhook.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListCheckRunsResponseRunsItemWithCheckIdSourceGitProviderModel(
-        ListCheckRunsResponseRunsItemWithCheckIdSourceGitProvider.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNative(
-        ListCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheck.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListCheckRunsResponseRunsItemWithCheckIdSourceApiModel(
-        ListCheckRunsResponseRunsItemWithCheckIdSourceApi.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for ListCheckRunsResponseRunsItemWithCheckIdSource");
   }
 }

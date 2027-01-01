@@ -50,7 +50,6 @@ Future<void> recordEvents(ClientConfig config,
       .data;
 }
 
-
 /// Retrieves the Remote Caching status for a team or user. Use `teamId` or `slug` to make the request on behalf of a
 /// team; the response indicates whether Remote Caching is enabled, disabled, or disabled due to usage limits.
 ///
@@ -69,7 +68,6 @@ Future<StatusResponse> status(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Uploads an artifact to the cache using its hash. Send the artifact as an octet-stream body and provide its size in
 /// the `Content-Length` header. The uploaded artifact can then be downloaded using the same hash.
@@ -141,7 +139,6 @@ Future<UploadArtifactResponse> uploadArtifact(ClientConfig config,
       .data;
 }
 
-
 /// Retrieves an artifact from the cache by its hash. Use `hash` to identify the artifact and check the response content
 /// length and body when downloading the octet-stream data. You can use the client headers to identify the CI
 /// environment and whether the client is interactive.
@@ -184,7 +181,6 @@ Future<List<int>> downloadArtifact(ClientConfig config,
       .data;
 }
 
-
 /// Checks whether an artifact with the specified hash exists in the cache. Use `hash` to identify the artifact; the
 /// response contains headers only and no body. The request otherwise has the same behavior as a `GET` request to the
 /// artifact path.
@@ -209,7 +205,6 @@ Future<void> artifactExists(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves cache information for multiple artifacts. Supply the artifact hashes in the `hashes` array to query
 /// information about each one. Use `teamId` or `slug` to make the request on behalf of a team.
@@ -237,7 +232,6 @@ Future<Map<String, ArtifactQueryResponseValue?>>
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes all cache artifacts stored for the authenticated team or user, clearing the Remote Cache. Use `teamId` or
 /// `slug` to select a team; subsequent builds repopulate the cache.

@@ -65,7 +65,6 @@ Future<ListNamedSandboxesResponse> listNamedSandboxes(ClientConfig config,
       .data;
 }
 
-
 /// Creates a named sandbox with an initialized filesystem and runtime configuration. Supply `name` and `projectId` to
 /// assign it to a project, and optionally configure its source, resources, network policy, ports, or mounted drives. A
 /// 200 response includes the sandbox, session, and exposed routes.
@@ -75,8 +74,6 @@ Future<ListNamedSandboxesResponse> listNamedSandboxes(ClientConfig config,
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-/// [networkPolicy] Typed representation of the
-///   `CreateSandboxesV2RequestNetworkPolicy` API schema.
 /// [runtime] The runtime environment for the sandbox. Determines the
 ///   pre-installed language runtimes and tools available.
 /// [architecture] CPU architecture. Inherits a snapshot or single image
@@ -184,7 +181,6 @@ Future<CreateSandboxesV2Response> createSandboxesV2(ClientConfig config,
       .data;
 }
 
-
 /// Lists drives associated with a project in a paginated response. Use `projectId` to select the project unless the
 /// request uses a Vercel OIDC token scoped to one, and use `namePrefix` to filter by name when sorting by name.
 /// Continue through the results with the pagination cursor returned in the response.
@@ -234,7 +230,6 @@ Future<ListDrivesResponse> listDrives(ClientConfig config,
       .data;
 }
 
-
 /// Retrieves a drive by its name or ID within a project. Supply `projectId` unless the request uses a Vercel OIDC token
 /// scoped to a project. The drive name or ID must use only letters, digits, hyphens, or underscores and be no longer
 /// than 64 characters.
@@ -264,7 +259,6 @@ Future<GetDriveResponse> getDrive(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Creates a drive with the specified name or retrieves the existing drive with that name in the project. Use
 /// `projectId` to associate the drive with a project unless your Vercel OIDC token is scoped to one; configure its size
@@ -308,7 +302,6 @@ Future<GetOrCreateDriveResponse> getOrCreateDrive(ClientConfig config,
       .data;
 }
 
-
 /// Deletes a drive identified by its name and project. Use this operation to remove a drive that is no longer needed; a
 /// drive attached to a session cannot be deleted, so stop or replace the session using it before retrying. A successful
 /// response includes the deleted drive object.
@@ -340,7 +333,6 @@ Future<DeleteDriveResponse> deleteDrive(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Forks a source drive into a new drive that inherits the source drive's region and maximum size. Provide the new
 /// drive's name in the request body and identify the project unless your Vercel OIDC token is scoped to one. The
@@ -377,7 +369,6 @@ Future<ForkDriveResponse> forkDrive(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists snapshots for a project, with results paginated by an opaque cursor. Filter by project and sandbox name, and
 /// use `limit` and `cursor` to control pagination. Results are sorted by creation time in the selected direction.
@@ -429,7 +420,6 @@ Future<ListSessionSnapshotsResponse> listSessionSnapshots(ClientConfig config,
       .data;
 }
 
-
 /// Retrieves details for a specific sandbox snapshot, including its creation time, size, expiration, and source
 /// session. Use `snapshotId` to identify the snapshot whose details you need. The response contains the snapshot
 /// object.
@@ -450,7 +440,7 @@ Future<GetSessionSnapshotResponse> getSessionSnapshot(ClientConfig config,
 
   return (await sdkRequest<GetSessionSnapshotResponse>('GET',
           '/v2/sandboxes/snapshots'
-'/${SdkUtils.pathSegment('snapshotId', snapshotId)}',
+              '/${SdkUtils.pathSegment('snapshotId', snapshotId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getSessionSnapshot',
@@ -458,7 +448,6 @@ Future<GetSessionSnapshotResponse> getSessionSnapshot(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a sandbox snapshot and frees its associated storage. Use `snapshotId` to select the snapshot to remove; a
 /// deleted snapshot cannot be used to create new sessions. &lt;Callout type="warning"&gt;Deletion is permanent and
@@ -480,7 +469,7 @@ Future<DeleteSessionSnapshotResponse> deleteSessionSnapshot(ClientConfig config,
 
   return (await sdkRequest<DeleteSessionSnapshotResponse>('DELETE',
           '/v2/sandboxes/snapshots'
-'/${SdkUtils.pathSegment('snapshotId', snapshotId)}',
+              '/${SdkUtils.pathSegment('snapshotId', snapshotId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'deleteSessionSnapshot',
@@ -488,7 +477,6 @@ Future<DeleteSessionSnapshotResponse> deleteSessionSnapshot(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists sessions for a sandbox, with results paginated by an opaque cursor and sorted by creation time. Filter by
 /// project and sandbox name, and use `limit`, `cursor`, and `sortOrder` to shape the results. The response includes
@@ -541,7 +529,6 @@ Future<ListSessionsResponse> listSessions(ClientConfig config,
       .data;
 }
 
-
 /// Retrieves details for a specific sandbox session, including its status, resource configuration, and exposed routes.
 /// Use `sessionId` to identify the session to inspect. The response includes the session object and its routes.
 ///
@@ -558,7 +545,7 @@ Future<GetSessionResponse> getSession(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetSessionResponse>('GET',
           '/v2/sandboxes/sessions'
-'/${SdkUtils.pathSegment('sessionId', sessionId)}',
+              '/${SdkUtils.pathSegment('sessionId', sessionId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getSession',
@@ -566,7 +553,6 @@ Future<GetSessionResponse> getSession(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves a named sandbox, its current session, and its exposed routes. Set `resume` to true to create a new sandbox
 /// instance from the most recent snapshot when the named sandbox is stopped; it defaults to false. The response
@@ -608,7 +594,6 @@ Future<GetNamedSandboxResponse> getNamedSandbox(ClientConfig config,
       .data;
 }
 
-
 /// Updates the configuration of a named sandbox, changing only the fields you provide. Use the request body to adjust
 /// its resources, runtime, networking, storage mounts, environment, or other settings; omitted fields remain unchanged.
 /// Set `resume` to true to resume a stopped sandbox from its snapshot.
@@ -634,8 +619,6 @@ Future<GetNamedSandboxResponse> getNamedSandbox(ClientConfig config,
 ///   expiration for all snapshots created for this sandbox.
 /// [keepLastSnapshots] Protect the N most recent snapshots with different
 ///   expiration/deletion behavior. Set to null to clear.
-/// [networkPolicy] Typed representation of the
-///   `UpdateSandboxRequestNetworkPolicy` API schema.
 /// [region] The Vercel region in which to create the sandbox.
 /// [failoverRegions] The regions the sandbox falls back to when it cannot be
 ///   created in `region`.
@@ -724,7 +707,6 @@ Future<UpdateSandboxResponse> updateSandbox(ClientConfig config,
       .data;
 }
 
-
 /// Deletes a named sandbox and its metadata, stopping any running sandbox processes first. Use `deleteOrphanSnapshots`
 /// to request asynchronous deletion of snapshots that are not referenced by another sandbox; when the config item is
 /// missing, returned sandbox fields may be stale.
@@ -769,7 +751,6 @@ Future<DeleteSandboxResponse> deleteSandbox(ClientConfig config,
       .data;
 }
 
-
 /// Lists commands executed in a session, including their current status, exit codes, and execution times. Use
 /// `sessionId` to select the session; results are ordered from most recent to oldest.
 ///
@@ -786,7 +767,7 @@ Future<ListSessionCommandsResponse> listSessionCommands(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<ListSessionCommandsResponse>('GET',
           '/v2/sandboxes/sessions'
-'/${SdkUtils.pathSegment('sessionId', sessionId)}/cmd',
+              '/${SdkUtils.pathSegment('sessionId', sessionId)}/cmd',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'listSessionCommands',
@@ -794,7 +775,6 @@ Future<ListSessionCommandsResponse> listSessionCommands(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Submits a shell command for execution in a session and returns a command ID for tracking its progress. Use `wait` to
 /// stream status updates until the command finishes; set `logs` as well to stream execution output in real time.
@@ -849,7 +829,7 @@ Future<RunSessionCommandResponseData> runSessionCommand(ClientConfig config,
 
   return (await sdkRequest<RunSessionCommandResponseData>('POST',
           '/v2/sandboxes/sessions'
-'/${SdkUtils.pathSegment('sessionId', sessionId)}/cmd',
+              '/${SdkUtils.pathSegment('sessionId', sessionId)}/cmd',
           config: config,
           query: {'cmdId': cmdId, 'teamId': teamId, 'slug': slug},
           body: {
@@ -868,7 +848,6 @@ Future<RunSessionCommandResponseData> runSessionCommand(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Submits a shell command for execution in a session and returns a command ID for tracking its progress. Use `wait` to
 /// stream status updates until the command finishes; set `logs` as well to stream execution output in real time.
@@ -924,7 +903,7 @@ Stream<RunSessionCommandResponse> runSessionCommandStream(
   await for (final event in sdkStream(
     'POST',
     '/v2/sandboxes/sessions'
-'/${SdkUtils.pathSegment('sessionId', sessionId)}/cmd',
+              '/${SdkUtils.pathSegment('sessionId', sessionId)}/cmd',
     query: {
     'cmdId': cmdId,
     'teamId': teamId,
@@ -949,7 +928,11 @@ Stream<RunSessionCommandResponse> runSessionCommandStream(
     options: requestOptions,
   )) {
     if (event.data == '[DONE]') return;
-    yield sdkEventValue(event, () => sdkDecode(() => RunSessionCommandResponse.fromJson(event.data)));
+    yield sdkEventValue(
+      event,
+      () => sdkDecode(() => RunSessionCommandResponse.fromJson(event.data)),
+      errorFrames: true,
+    );
   }
 }
 /// Retrieves the status and details of a command executed in a session, including its exit code if it has finished. Set
@@ -973,8 +956,8 @@ Future<GetSessionCommandResponse> getSessionCommand(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetSessionCommandResponse>('GET',
           '/v2/sandboxes/sessions'
-'/${SdkUtils.pathSegment('sessionId', sessionId)}/cmd'
-'/${SdkUtils.pathSegment('cmdId', cmdId)}',
+              '/${SdkUtils.pathSegment('sessionId', sessionId)}/cmd'
+              '/${SdkUtils.pathSegment('cmdId', cmdId)}',
           config: config,
           query: {'wait': wait, 'teamId': teamId, 'slug': slug},
           operationId: 'getSessionCommand',
@@ -982,7 +965,6 @@ Future<GetSessionCommandResponse> getSessionCommand(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Triggers termination of a running command in a session by sending it a signal. Use signal 15 (SIGTERM) for graceful
 /// termination or signal 9 (SIGKILL) to forcefully stop the process; the command must still be running.
@@ -1005,8 +987,8 @@ Future<KillSessionCommandResponse> killSessionCommand(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<KillSessionCommandResponse>('POST',
           '/v2/sandboxes/sessions'
-'/${SdkUtils.pathSegment('sessionId', sessionId)}/cmd'
-'/${SdkUtils.pathSegment('cmdId', cmdId)}/kill',
+              '/${SdkUtils.pathSegment('sessionId', sessionId)}/cmd'
+              '/${SdkUtils.pathSegment('cmdId', cmdId)}/kill',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'signal': signal},
@@ -1015,7 +997,6 @@ Future<KillSessionCommandResponse> killSessionCommand(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Writes data to a running command's stdin and can close stdin after the write. The command must have started with
 /// `attachStdin` enabled; send writes one at a time to preserve order, and use `offset` to make retries safe when the
@@ -1063,8 +1044,8 @@ Future<WriteSessionCommandStdinResponse>
 
   return (await sdkRequest<WriteSessionCommandStdinResponse>('POST',
           '/v2/sandboxes/sessions'
-'/${SdkUtils.pathSegment('sessionId', sessionId)}/cmd'
-'/${SdkUtils.pathSegment('cmdId', cmdId)}/stdin',
+              '/${SdkUtils.pathSegment('sessionId', sessionId)}/cmd'
+              '/${SdkUtils.pathSegment('cmdId', cmdId)}/stdin',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -1077,7 +1058,6 @@ Future<WriteSessionCommandStdinResponse>
           options: requestOptions))
       .data;
 }
-
 
 /// Streams command output in real time as newline-delimited JSON (ND-JSON). Each stream entry includes output data and
 /// a stream type such as `stdout`, `stderr`, or `error`.
@@ -1096,8 +1076,8 @@ Stream<GetSessionCommandLogsResponse> getSessionCommandLogs(
   await for (final event in sdkStream(
     'GET',
     '/v2/sandboxes/sessions'
-'/${SdkUtils.pathSegment('sessionId', sessionId)}/cmd'
-'/${SdkUtils.pathSegment('cmdId', cmdId)}/logs',
+              '/${SdkUtils.pathSegment('sessionId', sessionId)}/cmd'
+              '/${SdkUtils.pathSegment('cmdId', cmdId)}/logs',
     query: {
     'teamId': teamId,
     'slug': slug,
@@ -1110,7 +1090,11 @@ Stream<GetSessionCommandLogsResponse> getSessionCommandLogs(
     options: requestOptions,
   )) {
     if (event.data == '[DONE]') return;
-    yield sdkEventValue(event, () => sdkDecode(() => GetSessionCommandLogsResponse.fromJson(event.data)));
+    yield sdkEventValue(
+      event,
+      () => sdkDecode(() => GetSessionCommandLogsResponse.fromJson(event.data)),
+      errorFrames: true,
+    );
   }
 }
 /// Stops a running session and releases its allocated resources, terminating all processes within it. This action
@@ -1129,7 +1113,7 @@ Future<StopSessionResponse> stopSession(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<StopSessionResponse>('POST',
           '/v2/sandboxes/sessions'
-'/${SdkUtils.pathSegment('sessionId', sessionId)}/stop',
+              '/${SdkUtils.pathSegment('sessionId', sessionId)}/stop',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'stopSession',
@@ -1137,7 +1121,6 @@ Future<StopSessionResponse> stopSession(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Extends the maximum execution time of a running session. Supply the additional duration in milliseconds; the session
 /// must be active, and the resulting timeout cannot exceed your account's maximum allowed limit.
@@ -1160,7 +1143,7 @@ Future<ExtendSessionTimeoutResponse> extendSessionTimeout(ClientConfig config,
 
   return (await sdkRequest<ExtendSessionTimeoutResponse>('POST',
           '/v2/sandboxes/sessions'
-'/${SdkUtils.pathSegment('sessionId', sessionId)}/extend-timeout',
+              '/${SdkUtils.pathSegment('sessionId', sessionId)}/extend-timeout',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'duration': duration},
@@ -1169,7 +1152,6 @@ Future<ExtendSessionTimeoutResponse> extendSessionTimeout(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Replaces the network access policy for a running session, controlling which external hosts it can reach. This is a
 /// full replacement, so any previously configured network rules are overwritten; choose the policy mode and rules for
@@ -1191,7 +1173,7 @@ Future<UpdateSessionNetworkPolicyResponse>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<UpdateSessionNetworkPolicyResponse>('POST',
           '/v2/sandboxes/sessions'
-'/${SdkUtils.pathSegment('sessionId', sessionId)}/network-policy',
+              '/${SdkUtils.pathSegment('sessionId', sessionId)}/network-policy',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: SdkUtils.optional(body),
@@ -1200,7 +1182,6 @@ Future<UpdateSessionNetworkPolicyResponse>
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves a file from a session's filesystem. Supply `path` to identify the file and optionally use `cwd` to resolve
 /// a relative path from a different base directory. The file is returned as a binary stream for download.
@@ -1224,7 +1205,7 @@ Future<List<int>> readSessionFile(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<List<int>>('POST',
           '/v2/sandboxes/sessions'
-'/${SdkUtils.pathSegment('sessionId', sessionId)}/fs/read',
+              '/${SdkUtils.pathSegment('sessionId', sessionId)}/fs/read',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'path': path, 'cwd': SdkUtils.optional(cwd)},
@@ -1233,7 +1214,6 @@ Future<List<int>> readSessionFile(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Creates a directory in a session's filesystem. Supply `path` for the directory location and use `cwd` to resolve a
 /// relative path from a different base directory. Parent directories are created recursively by default; set
@@ -1261,7 +1241,7 @@ Future<Map<String, dynamic>> createSessionDirectory(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<Map<String, dynamic>>('POST',
           '/v2/sandboxes/sessions'
-'/${SdkUtils.pathSegment('sessionId', sessionId)}/fs/mkdir',
+              '/${SdkUtils.pathSegment('sessionId', sessionId)}/fs/mkdir',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -1274,7 +1254,6 @@ Future<Map<String, dynamic>> createSessionDirectory(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Writes files to a session's filesystem by uploading and extracting a gzipped tarball. Send the archive with
 /// `Content-Type: application/gzip`; use `x-cwd` to choose an extraction directory. When `x-cwd` is omitted, files are
@@ -1297,7 +1276,7 @@ Future<Map<String, dynamic>> writeSessionFiles(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<Map<String, dynamic>>('POST',
           '/v2/sandboxes/sessions'
-'/${SdkUtils.pathSegment('sessionId', sessionId)}/fs/write',
+              '/${SdkUtils.pathSegment('sessionId', sessionId)}/fs/write',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           extraHeaders: SdkUtils.serializeHeaders({'x-cwd': xCwd}),
@@ -1306,7 +1285,6 @@ Future<Map<String, dynamic>> writeSessionFiles(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Creates a point-in-time snapshot of a running session's filesystem. Use a snapshot to restore the filesystem later
 /// or initialize another session with the same environment; the session must be running and able to accept commands.
@@ -1331,7 +1309,7 @@ Future<CreateSandboxesSessionsBySessionIdSnapshotV2Response>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<CreateSandboxesSessionsBySessionIdSnapshotV2Response>('POST',
           '/v2/sandboxes/sessions'
-'/${SdkUtils.pathSegment('sessionId', sessionId)}/snapshot',
+              '/${SdkUtils.pathSegment('sessionId', sessionId)}/snapshot',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'expiration': SdkUtils.optional(expiration)},
@@ -1340,7 +1318,6 @@ Future<CreateSandboxesSessionsBySessionIdSnapshotV2Response>
           options: requestOptions))
       .data;
 }
-
 
 /// Forks a named sandbox into a new named sandbox, copying its configuration and environment variables. Supply `name`
 /// to identify the source and `projectId` unless you authenticate with an OIDC token; request fields override values
@@ -1358,8 +1335,6 @@ Future<CreateSandboxesSessionsBySessionIdSnapshotV2Response>
 ///   unless authenticating with an OIDC token.
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-/// [networkPolicy] Typed representation of the
-///   `CreateSandboxesByNameForkV2RequestNetworkPolicy` API schema.
 /// [resources] Resources to define the VM
 /// [ports] List of ports to expose from the sandbox. Each port will be
 ///   accessible via a unique URL. Maximum of 15 ports can be exposed.
@@ -1459,7 +1434,6 @@ Future<CreateSandboxesByNameForkV2Response>
       .data;
 }
 
-
 /// Creates a named sandbox environment with automatic snapshotting on shutdown. Configure its resources, source,
 /// networking, and other settings in the request body; when `image` and a snapshot source are both absent, the sandbox
 /// uses the default universal image. This API version does not accept a `runtime` parameter.
@@ -1470,8 +1444,6 @@ Future<CreateSandboxesByNameForkV2Response>
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-/// [networkPolicy] Typed representation of the
-///   `CreateSandboxesV3RequestNetworkPolicy` API schema.
 /// [architecture] CPU architecture. Inherits a snapshot or single image
 ///   manifest when omitted. Image indexes default to amd64. Must match the
 ///   source. ARM64 creation requires API v3 or v4 without runtime and team
@@ -1575,7 +1547,6 @@ Future<CreateSandboxesV3Response> createSandboxesV3(ClientConfig config,
       .data;
 }
 
-
 /// Creates a point-in-time snapshot of a running session's filesystem. Use a snapshot to restore the filesystem later
 /// or initialize another session with the same environment; the session must be running and able to accept commands.
 /// The source session is terminated after the snapshot is created, and snapshots default to a seven-day expiration when
@@ -1602,7 +1573,7 @@ Future<CreateSandboxesSessionsBySessionIdSnapshotV3Response>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<CreateSandboxesSessionsBySessionIdSnapshotV3Response>('POST',
           '/v3/sandboxes/sessions'
-'/${SdkUtils.pathSegment('sessionId', sessionId)}/snapshot',
+              '/${SdkUtils.pathSegment('sessionId', sessionId)}/snapshot',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'expiration': SdkUtils.optional(expiration)},
@@ -1611,7 +1582,6 @@ Future<CreateSandboxesSessionsBySessionIdSnapshotV3Response>
           options: requestOptions))
       .data;
 }
-
 
 /// Forks a named sandbox into a new named sandbox, copying its configuration and environment variables. Supply `name`
 /// to identify the source and `projectId` unless you authenticate with an OIDC token; request fields override values
@@ -1631,8 +1601,6 @@ Future<CreateSandboxesSessionsBySessionIdSnapshotV3Response>
 ///   unless authenticating with an OIDC token.
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-/// [networkPolicy] Typed representation of the
-///   `CreateSandboxesByNameForkV3RequestNetworkPolicy` API schema.
 /// [resources] Resources to define the VM
 /// [ports] List of ports to expose from the sandbox. Each port will be
 ///   accessible via a unique URL. Maximum of 15 ports can be exposed.
@@ -1734,7 +1702,6 @@ Future<CreateSandboxesByNameForkV3Response>
       .data;
 }
 
-
 /// Creates a named sandbox environment with automatic snapshotting on shutdown. Configure its resources, source,
 /// networking, and other settings in the request body; when `image` and a snapshot source are both absent, the sandbox
 /// uses the default universal image. Persistent sandboxes keep only their most recent snapshot by default, and
@@ -1748,8 +1715,6 @@ Future<CreateSandboxesByNameForkV3Response>
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-/// [networkPolicy] Typed representation of the
-///   `CreateSandboxesV4RequestNetworkPolicy` API schema.
 /// [architecture] CPU architecture. Inherits a snapshot or single image
 ///   manifest when omitted. Image indexes default to amd64. Must match the
 ///   source. ARM64 creation requires API v3 or v4 without runtime and team

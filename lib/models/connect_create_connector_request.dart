@@ -3,7 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
 /// Create a connector with full provider configuration or with a known service connection method.
 class ConnectCreateConnectorRequest implements SdkJsonModel {
   /// Provider configuration for the selected connector type or connection method.

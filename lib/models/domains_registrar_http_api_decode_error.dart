@@ -3,12 +3,9 @@
 
 part of 'domains_registrar.dart';
 
-// domains_registrar domain models
 /// The request did not match the expected schema
 class HttpApiDecodeError implements SdkJsonModel {
-  /// Required array value serialized in the `issues` wire field.
   final List<Issue> issues;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const HttpApiDecodeError({required this.issues, required this.message});

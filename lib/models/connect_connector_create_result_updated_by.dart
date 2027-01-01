@@ -3,7 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
 /// Principal that most recently mutated the connector. Same shape as {@link createdBy} but tracks the most recent
 /// updater, not the original creator. At create time the two fields point at the same principal; they diverge on the
 /// first subsequent update.
@@ -103,25 +102,14 @@ sealed class ConnectConnectorCreateResultUpdatedBy extends SdkUnion {
   const ConnectConnectorCreateResultUpdatedBy();
   factory ConnectConnectorCreateResultUpdatedBy.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ConnectConnectorCreateResultUpdatedByUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorCreateResultUpdatedByUserModel(value); }
-      } catch (_) {}
-      try {
-        final value = ConnectConnectorCreateResultUpdatedByProject.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorCreateResultUpdatedByProjectModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<ConnectConnectorCreateResultUpdatedBy>(json, [
+        () => ConnectConnectorCreateResultUpdatedByUserModel(ConnectConnectorCreateResultUpdatedByUser.fromJson(json)),
+        () => ConnectConnectorCreateResultUpdatedByProjectModel(
+          ConnectConnectorCreateResultUpdatedByProject.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ConnectConnectorCreateResultUpdatedByUserModel(
-        ConnectConnectorCreateResultUpdatedByUser.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ConnectConnectorCreateResultUpdatedByProjectModel(
-        ConnectConnectorCreateResultUpdatedByProject.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for ConnectConnectorCreateResultUpdatedBy");
   }
 }

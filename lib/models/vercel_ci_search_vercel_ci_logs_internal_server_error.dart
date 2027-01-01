@@ -3,12 +3,8 @@
 
 part of 'vercel_ci_search.dart';
 
-// vercel_ci_search domain models
-/// Required object value serialized in the `error` wire field.
 class SearchVercelCiLogsInternalServerErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const SearchVercelCiLogsInternalServerErrorError({required this.code, required this.message});
@@ -36,9 +32,7 @@ class SearchVercelCiLogsInternalServerErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `SearchVercelCiLogsInternalServerError` API schema.
 class SearchVercelCiLogsInternalServerError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final SearchVercelCiLogsInternalServerErrorError error;
 
   const SearchVercelCiLogsInternalServerError({required this.error});

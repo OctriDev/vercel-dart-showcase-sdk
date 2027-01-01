@@ -5,7 +5,6 @@ part of 'inline.dart';
 
 // Inline operation models
 class CreateSandboxesV2RequestBody implements SdkJsonModel {
-  /// Typed representation of the `CreateSandboxesV2RequestNetworkPolicy` API schema.
   final CreateSandboxesV2RequestNetworkPolicy? networkPolicy;
   /// The runtime environment for the sandbox. Determines the pre-installed language runtimes and tools available.
   final CreateSandboxesV2RequestBodyRuntime? runtime;
@@ -418,6 +417,31 @@ class GetOrCreateDriveResponse implements SdkJsonModel {
   );
 
   factory GetOrCreateDriveResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(GetOrCreateDriveResponse(
+    drive: sdkRequired<Drive>(
+      json['drive'] != null ? Drive.fromJson(json['drive'] as Map<String, dynamic>) : null,
+      'drive',
+    ),
+  ), json);
+
+  @override
+  Map<String, dynamic> toJson() => {
+    'drive': drive.toJson(),
+  };
+}
+
+class DeleteDriveResponse implements SdkJsonModel {
+  /// This object contains information related to a Vercel Sandbox Drive.
+  final Drive drive;
+
+  const DeleteDriveResponse({required this.drive});
+
+  DeleteDriveResponse Function({Drive drive}) get copyWith => _copyWith;
+
+  DeleteDriveResponse _copyWith({Object? drive = sdkOmittedValue}) => DeleteDriveResponse(
+    drive: identical(drive, sdkOmittedValue) ? this.drive : drive as Drive,
+  );
+
+  factory DeleteDriveResponse.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(DeleteDriveResponse(
     drive: sdkRequired<Drive>(
       json['drive'] != null ? Drive.fromJson(json['drive'] as Map<String, dynamic>) : null,
       'drive',

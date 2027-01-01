@@ -3,8 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
-/// Required object value serialized in the `data` wire field.
 class ConnectConnectorCreateDataTypeOauth implements SdkJsonModel {
   /// Authorization server base URL used for discovery.
   final String? serverUrl;
@@ -230,7 +228,6 @@ class ConnectConnectorCreateDataTypeOauth implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `values[]` wire field.
 class ConnectConnectorCreateDataTypeApiKeyValuesItem implements SdkJsonModel {
   /// Optional scope associated with the API key value.
   final String? scope;
@@ -262,7 +259,6 @@ class ConnectConnectorCreateDataTypeApiKeyValuesItem implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `data` wire field.
 class ConnectConnectorCreateDataTypeApiKey implements SdkJsonModel {
   /// Which subject the connector issues tokens for. Defaults to \"app\" (connector-level keys). \"user\" connectors
   /// store no connector-level values; each user supplies their own key during authorization.
@@ -380,7 +376,6 @@ class ConnectConnectorCreateDataTypeGithubOwner implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `data` wire field.
 class ConnectConnectorCreateDataTypeGithub implements SdkJsonModel {
   /// GitHub App numeric ID.
   final int appId;
@@ -449,5 +444,59 @@ class ConnectConnectorCreateDataTypeGithub implements SdkJsonModel {
     'clientId': clientId,
     if (owner case final value?) 'owner': value.toJson(),
     if (extras case final value?) 'extras': value,
+  };
+}
+
+/// Linear organization that owns the OAuth application.
+class ConnectConnectorCreateDataTypeLinearOwnerOrganization implements SdkJsonModel {
+  /// Linear organization ID.
+  final String id;
+  /// Linear organization slug.
+  final String slug;
+  /// Linear organization name.
+  final String name;
+  /// Linear organization logo URL.
+  final String? logoUrl;
+
+  const ConnectConnectorCreateDataTypeLinearOwnerOrganization({
+    required this.id,
+    required this.slug,
+    required this.name,
+    this.logoUrl,
+  });
+
+  ConnectConnectorCreateDataTypeLinearOwnerOrganization Function({
+    String id,
+    String slug,
+    String name,
+    String? logoUrl,
+  }) get copyWith => _copyWith;
+
+  ConnectConnectorCreateDataTypeLinearOwnerOrganization _copyWith({
+    Object? id = sdkOmittedValue,
+    Object? slug = sdkOmittedValue,
+    Object? name = sdkOmittedValue,
+    Object? logoUrl = sdkOmittedValue,
+  }) => ConnectConnectorCreateDataTypeLinearOwnerOrganization(
+    id: identical(id, sdkOmittedValue) ? this.id : id as String,
+    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+    name: identical(name, sdkOmittedValue) ? this.name : name as String,
+    logoUrl: identical(logoUrl, sdkOmittedValue) ? this.logoUrl : logoUrl as String?,
+  );
+
+  factory ConnectConnectorCreateDataTypeLinearOwnerOrganization.fromJson(Map<String, dynamic> json) =>
+    sdkKeepRawJson(ConnectConnectorCreateDataTypeLinearOwnerOrganization(
+    id: sdkRequired<String>(json['id'] as String?, 'id'),
+    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+    name: sdkRequired<String>(json['name'] as String?, 'name'),
+    logoUrl: json['logoUrl'] as String?,
+  ), json);
+
+  @override
+  Map<String, dynamic> toJson() => {
+    'id': id,
+    'slug': slug,
+    'name': name,
+    if (logoUrl case final value?) 'logoUrl': value,
   };
 }

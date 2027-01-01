@@ -3,7 +3,6 @@
 
 part of 'project_routes_get_routes_response.dart';
 
-// project_routes_get_routes_response domain models
 class GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTarget implements SdkJsonModel {
   final GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKey key;
 
@@ -192,29 +191,16 @@ sealed class GetRoutesResponseWithLimitRoutesItemRouteTransformsItem extends Sdk
   const GetRoutesResponseWithLimitRoutesItemRouteTransformsItem();
   factory GetRoutesResponseWithLimitRoutesItemRouteTransformsItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTarget.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetRoutesResponseWithLimitRoutesItemRouteTransformsItemTarget(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPath.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetRoutesResponseWithLimitRoutesItemRouteTransformsItem>(json, [
+        () => GetRoutesResponseWithLimitRoutesItemRouteTransformsItemTarget(
+          GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTarget.fromJson(json)
+        ),
+        () => GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathModel(
+          GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPath.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetRoutesResponseWithLimitRoutesItemRouteTransformsItemTarget(
-        GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTarget.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPathModel(
-        GetRoutesResponseWithLimitRoutesItemRouteTransformsItemRequestPath.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetRoutesResponseWithLimitRoutesItemRouteTransformsItem");
   }
 }

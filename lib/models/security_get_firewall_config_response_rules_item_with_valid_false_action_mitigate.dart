@@ -3,7 +3,6 @@
 
 part of 'security_get_firewall.dart';
 
-// security_get_firewall domain models
 class GetFirewallConfigResponseRulesItemWithValidFalseActionMitigate implements SdkJsonModel {
   final GetFirewallConfigResponseRulesItemWithValidFalseActionMitigateAction action;
   final String? actionDuration;
@@ -367,29 +366,16 @@ sealed class GetFirewallConfigResponseRulesItem extends SdkUnion {
   const GetFirewallConfigResponseRulesItem();
   factory GetFirewallConfigResponseRulesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetFirewallConfigResponseRulesItemWithValidTrue.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetFirewallConfigResponseRulesItemWithValidTrueModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetFirewallConfigResponseRulesItemWithValidFalse.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetFirewallConfigResponseRulesItemWithValidFalseModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetFirewallConfigResponseRulesItem>(json, [
+        () => GetFirewallConfigResponseRulesItemWithValidTrueModel(
+          GetFirewallConfigResponseRulesItemWithValidTrue.fromJson(json)
+        ),
+        () => GetFirewallConfigResponseRulesItemWithValidFalseModel(
+          GetFirewallConfigResponseRulesItemWithValidFalse.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetFirewallConfigResponseRulesItemWithValidTrueModel(
-        GetFirewallConfigResponseRulesItemWithValidTrue.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetFirewallConfigResponseRulesItemWithValidFalseModel(
-        GetFirewallConfigResponseRulesItemWithValidFalse.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetFirewallConfigResponseRulesItem");
   }
 }

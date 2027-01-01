@@ -3,7 +3,6 @@
 
 part of 'deployments_cancel_deployment_response.dart';
 
-// deployments_cancel_deployment_response domain models
 class CancelDeploymentResponseGitSourceGithub implements SdkJsonModel {
   final double? prId;
   final String? ref;

@@ -3,12 +3,8 @@
 
 part of 'ai_gateway.dart';
 
-// ai_gateway domain models
-/// Typed representation of the `AiGatewayRuleList` API schema.
 class AiGatewayRuleList implements SdkJsonModel {
-  /// Required `string` value serialized in the `nextCursor` wire field.
   final String? nextCursor;
-  /// Required array value serialized in the `rules` wire field.
   final List<AiGatewayRule> rules;
 
   const AiGatewayRuleList({required this.nextCursor, required this.rules});

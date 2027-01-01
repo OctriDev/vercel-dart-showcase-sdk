@@ -3,7 +3,6 @@
 
 part of 'microfrontends.dart';
 
-// microfrontends domain models
 class GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHost implements SdkJsonModel {
   final double? createdAt;
   final List<GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostDeployHooksItem> deployHooks;

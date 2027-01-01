@@ -3,7 +3,6 @@
 
 part of 'feature_flags_update.dart';
 
-// feature_flags_update domain models
 class UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAll implements SdkJsonModel {
   final UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllType type;
 
@@ -150,29 +149,16 @@ sealed class UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcome extend
   const UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcome();
   factory UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcome.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAll.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplit.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcome>(json, [
+        () => UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllModel(
+          UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAll.fromJson(json)
+        ),
+        () => UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitModel(
+          UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplit.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAllModel(
-        UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeAll.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplitModel(
-        UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcomeSplit.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateFlagSegmentResponseWithoutMetadataDataRulesItemOutcome");
   }
 }

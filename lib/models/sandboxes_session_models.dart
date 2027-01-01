@@ -3,13 +3,10 @@
 
 part of 'sandboxes_session.dart';
 
-// sandboxes_session domain models
 /// The quantity of data transfered to and from the sandbox, in bytes. This value is only available once the sandbox is
 /// stopped, and only if it stopped successfully.
 class SessionNetworkTransfer implements SdkJsonModel {
-  /// Required `number` value serialized in the `egress` wire field.
   final double egress;
-  /// Required `number` value serialized in the `ingress` wire field.
   final double ingress;
 
   const SessionNetworkTransfer({required this.egress, required this.ingress});

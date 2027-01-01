@@ -3,7 +3,6 @@
 
 part of 'deployments_cancel_deployment_response.dart';
 
-// deployments_cancel_deployment_response domain models
 sealed class CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueMaxDuration extends SdkUnion {
   const CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueMaxDuration();
   factory CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueMaxDuration.fromJson(Object? json) {

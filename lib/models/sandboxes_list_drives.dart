@@ -3,7 +3,6 @@
 
 part of 'sandboxes_list.dart';
 
-// sandboxes_list domain models
 /// Field to sort drives by.
 final class ListDrivesSortBy {
 

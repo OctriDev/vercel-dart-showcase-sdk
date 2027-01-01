@@ -3,7 +3,6 @@
 
 part of 'projects_upload.dart';
 
-// projects_upload domain models
 class UploadProjectAvatarResponseLinkGithubCustomHost implements SdkJsonModel {
   final double? createdAt;
   final List<UploadProjectAvatarResponseLinkGithubCustomHostDeployHooksItem> deployHooks;

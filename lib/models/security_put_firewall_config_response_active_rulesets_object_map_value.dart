@@ -3,7 +3,6 @@
 
 part of 'security_put.dart';
 
-// security_put domain models
 class PutFirewallConfigResponseActiveRulesetsObjectMapValue implements SdkJsonModel {
   final PutFirewallConfigResponseActiveRulesetsObjectMapValueAction action;
   final String? actionDuration;

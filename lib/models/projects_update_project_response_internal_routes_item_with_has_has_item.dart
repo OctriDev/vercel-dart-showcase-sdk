@@ -3,7 +3,6 @@
 
 part of 'projects_update_project.dart';
 
-// projects_update_project domain models
 class UpdateProjectResponseInternalRoutesItemWithHasHasItemHeaderValue implements SdkJsonModel {
   final String eq;
 
@@ -170,29 +169,16 @@ sealed class UpdateProjectResponseInternalRoutesItemWithHasHasItem extends SdkUn
   const UpdateProjectResponseInternalRoutesItemWithHasHasItem();
   factory UpdateProjectResponseInternalRoutesItemWithHasHasItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateProjectResponseInternalRoutesItemWithHasHasItemHeader.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateProjectResponseInternalRoutesItemWithHasHasItemHeaderModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateProjectResponseInternalRoutesItemWithHasHasItemHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateProjectResponseInternalRoutesItemWithHasHasItemHostModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateProjectResponseInternalRoutesItemWithHasHasItem>(json, [
+        () => UpdateProjectResponseInternalRoutesItemWithHasHasItemHeaderModel(
+          UpdateProjectResponseInternalRoutesItemWithHasHasItemHeader.fromJson(json)
+        ),
+        () => UpdateProjectResponseInternalRoutesItemWithHasHasItemHostModel(
+          UpdateProjectResponseInternalRoutesItemWithHasHasItemHost.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateProjectResponseInternalRoutesItemWithHasHasItemHeaderModel(
-        UpdateProjectResponseInternalRoutesItemWithHasHasItemHeader.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateProjectResponseInternalRoutesItemWithHasHasItemHostModel(
-        UpdateProjectResponseInternalRoutesItemWithHasHasItemHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateProjectResponseInternalRoutesItemWithHasHasItem");
   }
 }

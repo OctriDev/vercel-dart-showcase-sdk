@@ -3,7 +3,6 @@
 
 part of 'projects_edit.dart';
 
-// projects_edit domain models
 class EditProjectEnvResponseContentHintRedisUrl implements SdkJsonModel {
   final String storeId;
   final EditProjectEnvResponseContentHintRedisUrlType type;

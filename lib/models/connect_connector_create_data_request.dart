@@ -3,7 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
 sealed class ConnectConnectorCreateDataRequest extends SdkUnion {
   const ConnectConnectorCreateDataRequest();
   factory ConnectConnectorCreateDataRequest.fromJson(Object? json) {

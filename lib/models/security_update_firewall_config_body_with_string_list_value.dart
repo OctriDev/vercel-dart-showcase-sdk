@@ -3,7 +3,6 @@
 
 part of 'security_update.dart';
 
-// security_update domain models
 /// Update log headers configuration
 class UpdateFirewallConfigBodyWithStringListValue implements SdkJsonModel {
   final String action;
@@ -47,211 +46,48 @@ sealed class UpdateFirewallConfigBody extends SdkUnion {
   const UpdateFirewallConfigBody();
   factory UpdateFirewallConfigBody.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateFirewallConfigBodyFirewallEnabled.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateFirewallConfigBodyEnabled(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateFirewallConfigBodyRulesInsert.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateFirewallConfigBodyRulesInsertModel(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateFirewallConfigBodyRulesUpdate.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateFirewallConfigBodyRules(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateFirewallConfigBodyRulesRemove.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateFirewallConfigBodyRulesRemoveModel(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateFirewallConfigBodyRulesPriority.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateFirewallConfigBodyRulesPriorityModel(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateFirewallConfigBodyCrsUpdate.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateFirewallConfigBodyCrs(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateFirewallConfigBodyCrsDisable.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateFirewallConfigBodyCrsDisableModel(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateFirewallConfigBodyIpInsert.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateFirewallConfigBodyIpInsertModel(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateFirewallConfigBodyIpUpdate.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateFirewallConfigBodyIp(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateFirewallConfigBodyIpRemove.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateFirewallConfigBodyIpRemoveModel(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateFirewallConfigBodyManagedRulesUpdate.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateFirewallConfigBodyManagedRules(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateFirewallConfigBodyWithActionMitigateRateLimitAndId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateFirewallConfigBodyWithStringValueAndStringActionAndId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateFirewallConfigBodyWithStringValueAndStringActionAndIdModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateFirewallConfigBodyWithNumberValue.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateFirewallConfigBodyWithNumberValueModel(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateFirewallConfigBodyWithIdSd.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateFirewallConfigBodyWithIdSdModel(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateFirewallConfigBodyWithStringValueAndOptionalId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateFirewallConfigBodyWithStringValueAndOptionalIdModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateFirewallConfigBodyWithValueHostnameAndOptionalId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateFirewallConfigBodyWithValueHostnameAndOptionalIdModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateFirewallConfigBodyWithValueHostnameAndId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateFirewallConfigBodyWithValueHostnameAndIdModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateFirewallConfigBodyWithIdAiBotsAndObjectValue.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateFirewallConfigBodyWithIdAiBotsAndObjectValueModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateFirewallConfigBodyWithObjectMapValue.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateFirewallConfigBodyWithObjectMapValueModel(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateFirewallConfigBodyWithBooleanValue.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateFirewallConfigBodyWithBooleanValueModel(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateFirewallConfigBodyWithStringListValue.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateFirewallConfigBodyWithStringListValueModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateFirewallConfigBody>(json, [
+        () => UpdateFirewallConfigBodyEnabled(UpdateFirewallConfigBodyFirewallEnabled.fromJson(json)),
+        () => UpdateFirewallConfigBodyRulesInsertModel(UpdateFirewallConfigBodyRulesInsert.fromJson(json)),
+        () => UpdateFirewallConfigBodyRules(UpdateFirewallConfigBodyRulesUpdate.fromJson(json)),
+        () => UpdateFirewallConfigBodyRulesRemoveModel(UpdateFirewallConfigBodyRulesRemove.fromJson(json)),
+        () => UpdateFirewallConfigBodyRulesPriorityModel(UpdateFirewallConfigBodyRulesPriority.fromJson(json)),
+        () => UpdateFirewallConfigBodyCrs(UpdateFirewallConfigBodyCrsUpdate.fromJson(json)),
+        () => UpdateFirewallConfigBodyCrsDisableModel(UpdateFirewallConfigBodyCrsDisable.fromJson(json)),
+        () => UpdateFirewallConfigBodyIpInsertModel(UpdateFirewallConfigBodyIpInsert.fromJson(json)),
+        () => UpdateFirewallConfigBodyIp(UpdateFirewallConfigBodyIpUpdate.fromJson(json)),
+        () => UpdateFirewallConfigBodyIpRemoveModel(UpdateFirewallConfigBodyIpRemove.fromJson(json)),
+        () => UpdateFirewallConfigBodyManagedRules(UpdateFirewallConfigBodyManagedRulesUpdate.fromJson(json)),
+        () => UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdModel(
+          UpdateFirewallConfigBodyWithActionMitigateRateLimitAndId.fromJson(json)
+        ),
+        () => UpdateFirewallConfigBodyWithStringValueAndStringActionAndIdModel(
+          UpdateFirewallConfigBodyWithStringValueAndStringActionAndId.fromJson(json)
+        ),
+        () => UpdateFirewallConfigBodyWithNumberValueModel(UpdateFirewallConfigBodyWithNumberValue.fromJson(json)),
+        () => UpdateFirewallConfigBodyWithIdSdModel(UpdateFirewallConfigBodyWithIdSd.fromJson(json)),
+        () => UpdateFirewallConfigBodyWithStringValueAndOptionalIdModel(
+          UpdateFirewallConfigBodyWithStringValueAndOptionalId.fromJson(json)
+        ),
+        () => UpdateFirewallConfigBodyWithValueHostnameAndOptionalIdModel(
+          UpdateFirewallConfigBodyWithValueHostnameAndOptionalId.fromJson(json)
+        ),
+        () => UpdateFirewallConfigBodyWithValueHostnameAndIdModel(
+          UpdateFirewallConfigBodyWithValueHostnameAndId.fromJson(json)
+        ),
+        () => UpdateFirewallConfigBodyWithIdAiBotsAndObjectValueModel(
+          UpdateFirewallConfigBodyWithIdAiBotsAndObjectValue.fromJson(json)
+        ),
+        () => UpdateFirewallConfigBodyWithObjectMapValueModel(
+          UpdateFirewallConfigBodyWithObjectMapValue.fromJson(json)
+        ),
+        () => UpdateFirewallConfigBodyWithBooleanValueModel(UpdateFirewallConfigBodyWithBooleanValue.fromJson(json)),
+        () => UpdateFirewallConfigBodyWithStringListValueModel(
+          UpdateFirewallConfigBodyWithStringListValue.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateFirewallConfigBodyEnabled(
-        UpdateFirewallConfigBodyFirewallEnabled.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateFirewallConfigBodyRulesInsertModel(
-        UpdateFirewallConfigBodyRulesInsert.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateFirewallConfigBodyRules(UpdateFirewallConfigBodyRulesUpdate.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return UpdateFirewallConfigBodyRulesRemoveModel(
-        UpdateFirewallConfigBodyRulesRemove.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateFirewallConfigBodyRulesPriorityModel(
-        UpdateFirewallConfigBodyRulesPriority.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateFirewallConfigBodyCrs(UpdateFirewallConfigBodyCrsUpdate.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return UpdateFirewallConfigBodyCrsDisableModel(
-        UpdateFirewallConfigBodyCrsDisable.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateFirewallConfigBodyIpInsertModel(
-        UpdateFirewallConfigBodyIpInsert.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateFirewallConfigBodyIp(UpdateFirewallConfigBodyIpUpdate.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return UpdateFirewallConfigBodyIpRemoveModel(
-        UpdateFirewallConfigBodyIpRemove.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateFirewallConfigBodyManagedRules(
-        UpdateFirewallConfigBodyManagedRulesUpdate.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateFirewallConfigBodyWithActionMitigateRateLimitAndIdModel(
-        UpdateFirewallConfigBodyWithActionMitigateRateLimitAndId.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateFirewallConfigBodyWithStringValueAndStringActionAndIdModel(
-        UpdateFirewallConfigBodyWithStringValueAndStringActionAndId.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateFirewallConfigBodyWithNumberValueModel(
-        UpdateFirewallConfigBodyWithNumberValue.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateFirewallConfigBodyWithIdSdModel(
-        UpdateFirewallConfigBodyWithIdSd.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateFirewallConfigBodyWithStringValueAndOptionalIdModel(
-        UpdateFirewallConfigBodyWithStringValueAndOptionalId.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateFirewallConfigBodyWithValueHostnameAndOptionalIdModel(
-        UpdateFirewallConfigBodyWithValueHostnameAndOptionalId.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateFirewallConfigBodyWithValueHostnameAndIdModel(
-        UpdateFirewallConfigBodyWithValueHostnameAndId.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateFirewallConfigBodyWithIdAiBotsAndObjectValueModel(
-        UpdateFirewallConfigBodyWithIdAiBotsAndObjectValue.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateFirewallConfigBodyWithObjectMapValueModel(
-        UpdateFirewallConfigBodyWithObjectMapValue.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateFirewallConfigBodyWithBooleanValueModel(
-        UpdateFirewallConfigBodyWithBooleanValue.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateFirewallConfigBodyWithStringListValueModel(
-        UpdateFirewallConfigBodyWithStringListValue.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateFirewallConfigBody");
   }
 }

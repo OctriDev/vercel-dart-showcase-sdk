@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 class ListProjectsResponseItemTrustedSourcesProjectsValue implements SdkJsonModel {
   /// Optional overrides for the default same-env-by-slug matching. Provide explicit rules to allow cross-env access or
   /// presets. An empty array denies all access and is only allowed for the current project.

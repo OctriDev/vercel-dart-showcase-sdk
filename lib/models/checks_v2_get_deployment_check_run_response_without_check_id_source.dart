@@ -3,7 +3,6 @@
 
 part of 'checks_v2.dart';
 
-// checks_v2 domain models
 /// Config-driven CI task — check run `source` only (no parent check).
 class GetDeploymentCheckRunResponseWithoutCheckIdSourceConfig implements SdkJsonModel {
   final double? invocationAttempt;
@@ -133,29 +132,16 @@ sealed class GetDeploymentCheckRunResponseWithoutCheckIdSource extends SdkUnion 
   const GetDeploymentCheckRunResponseWithoutCheckIdSource();
   factory GetDeploymentCheckRunResponseWithoutCheckIdSource.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetDeploymentCheckRunResponseWithoutCheckIdSourceConfig.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentCheckRunResponseWithoutCheckIdSourceConfigModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentCheckRunResponseWithoutCheckIdSourcePlatform.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentCheckRunResponseWithoutCheckIdSourcePlatformModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetDeploymentCheckRunResponseWithoutCheckIdSource>(json, [
+        () => GetDeploymentCheckRunResponseWithoutCheckIdSourceConfigModel(
+          GetDeploymentCheckRunResponseWithoutCheckIdSourceConfig.fromJson(json)
+        ),
+        () => GetDeploymentCheckRunResponseWithoutCheckIdSourcePlatformModel(
+          GetDeploymentCheckRunResponseWithoutCheckIdSourcePlatform.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetDeploymentCheckRunResponseWithoutCheckIdSourceConfigModel(
-        GetDeploymentCheckRunResponseWithoutCheckIdSourceConfig.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentCheckRunResponseWithoutCheckIdSourcePlatformModel(
-        GetDeploymentCheckRunResponseWithoutCheckIdSourcePlatform.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetDeploymentCheckRunResponseWithoutCheckIdSource");
   }
 }

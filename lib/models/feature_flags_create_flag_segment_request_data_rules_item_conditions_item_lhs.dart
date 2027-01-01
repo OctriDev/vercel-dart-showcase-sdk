@@ -3,7 +3,6 @@
 
 part of 'feature_flags_create.dart';
 
-// feature_flags_create domain models
 class CreateFlagSegmentRequestDataRulesItemConditionsItemLhsWithOnlyType implements SdkJsonModel {
   final dynamic type;
 
@@ -74,29 +73,16 @@ sealed class CreateFlagSegmentRequestDataRulesItemConditionsItemLhs extends SdkU
   const CreateFlagSegmentRequestDataRulesItemConditionsItemLhs();
   factory CreateFlagSegmentRequestDataRulesItemConditionsItemLhs.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateFlagSegmentRequestDataRulesItemConditionsItemLhsWithOnlyType.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateFlagSegmentRequestDataRulesItemConditionsItemLhsWithOnlyTypeModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateFlagSegmentRequestDataRulesItemConditionsItemLhsWithKind.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateFlagSegmentRequestDataRulesItemConditionsItemLhsWithKindModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateFlagSegmentRequestDataRulesItemConditionsItemLhs>(json, [
+        () => CreateFlagSegmentRequestDataRulesItemConditionsItemLhsWithOnlyTypeModel(
+          CreateFlagSegmentRequestDataRulesItemConditionsItemLhsWithOnlyType.fromJson(json)
+        ),
+        () => CreateFlagSegmentRequestDataRulesItemConditionsItemLhsWithKindModel(
+          CreateFlagSegmentRequestDataRulesItemConditionsItemLhsWithKind.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateFlagSegmentRequestDataRulesItemConditionsItemLhsWithOnlyTypeModel(
-        CreateFlagSegmentRequestDataRulesItemConditionsItemLhsWithOnlyType.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateFlagSegmentRequestDataRulesItemConditionsItemLhsWithKindModel(
-        CreateFlagSegmentRequestDataRulesItemConditionsItemLhsWithKind.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateFlagSegmentRequestDataRulesItemConditionsItemLhs");
   }
 }

@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 /// Server-owned Elastic assignment; responses may fall back to the legacy label. Not accepted as input. Memory is
 /// measured in MiB.
 class ListProjectsResponseItemResourceConfigElasticBuildMachine implements SdkJsonModel {

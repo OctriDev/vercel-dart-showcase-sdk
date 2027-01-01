@@ -3,7 +3,6 @@
 
 part of 'rolling_release.dart';
 
-// rolling_release domain models
 /// Filter by rolling release state
 final class GetRollingReleaseState {
 

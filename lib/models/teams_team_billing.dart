@@ -3,10 +3,8 @@
 
 part of 'teams.dart';
 
-// teams domain models
 /// The team's billing plan.
 class TeamBilling implements SdkJsonModel {
-  /// Required enumerated value serialized in the `plan` wire field.
   final TeamBillingPlan plan;
 
   const TeamBilling({required this.plan});
@@ -30,9 +28,7 @@ class TeamBilling implements SdkJsonModel {
   };
 }
 
-/// Optional object value serialized in the `connect` wire field.
 class TeamConnect implements SdkJsonModel {
-  /// Optional enumerated value serialized in the `enabled` wire field.
   final TeamConnectEnabled? enabled;
 
   const TeamConnect({this.enabled});
@@ -53,9 +49,7 @@ class TeamConnect implements SdkJsonModel {
   };
 }
 
-/// Optional object value serialized in the `passwordProtection` wire field.
 class TeamDefaultDeploymentProtectionPasswordProtection implements SdkJsonModel {
-  /// Required `string` value serialized in the `deploymentType` wire field.
   final String deploymentType;
 
   const TeamDefaultDeploymentProtectionPasswordProtection({required this.deploymentType});
@@ -79,9 +73,7 @@ class TeamDefaultDeploymentProtectionPasswordProtection implements SdkJsonModel 
   };
 }
 
-/// Optional object value serialized in the `ssoProtection` wire field.
 class TeamDefaultDeploymentProtectionSsoProtection implements SdkJsonModel {
-  /// Required `string` value serialized in the `deploymentType` wire field.
   final String deploymentType;
 
   const TeamDefaultDeploymentProtectionSsoProtection({required this.deploymentType});
@@ -107,9 +99,7 @@ class TeamDefaultDeploymentProtectionSsoProtection implements SdkJsonModel {
 
 /// Default deployment protection for this team null indicates protection is disabled
 class TeamDefaultDeploymentProtection implements SdkJsonModel {
-  /// Optional object value serialized in the `passwordProtection` wire field.
   final TeamDefaultDeploymentProtectionPasswordProtection? passwordProtection;
-  /// Optional object value serialized in the `ssoProtection` wire field.
   final TeamDefaultDeploymentProtectionSsoProtection? ssoProtection;
 
   const TeamDefaultDeploymentProtection({this.passwordProtection, this.ssoProtection});

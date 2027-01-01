@@ -189,7 +189,6 @@ class GetProjectsResponseDismissedToastsItem implements SdkJsonModel {
   final GetProjectsResponseDismissedToastsItemAction action;
   final double dismissedAt;
   final String key;
-  /// Typed representation of the `GetProjectsResponseDismissedToastsItemValue` API schema.
   final GetProjectsResponseDismissedToastsItemValue? value;
 
   const GetProjectsResponseDismissedToastsItem({
@@ -279,7 +278,6 @@ class GetProjectsResponseEnvItemInternalContentHint implements SdkJsonModel {
 class GetProjectsResponseEnvItem implements SdkJsonModel {
   final String? comment;
   final String? configurationId;
-  /// Typed representation of the `GetProjectsResponseEnvItemContentHint` API schema.
   final GetProjectsResponseEnvItemContentHint? contentHint;
   final double? createdAt;
   final String? createdBy;

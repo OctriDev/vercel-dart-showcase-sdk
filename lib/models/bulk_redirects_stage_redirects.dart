@@ -3,7 +3,6 @@
 
 part of 'bulk_redirects.dart';
 
-// bulk_redirects domain models
 sealed class StageRedirectsBodyRedirectsItemStatusCode extends SdkUnion {
   const StageRedirectsBodyRedirectsItemStatusCode();
   factory StageRedirectsBodyRedirectsItemStatusCode.fromJson(Object? json) {

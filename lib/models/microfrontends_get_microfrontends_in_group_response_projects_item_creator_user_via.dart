@@ -3,7 +3,6 @@
 
 part of 'microfrontends.dart';
 
-// microfrontends domain models
 class GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppApp implements SdkJsonModel {
   /// The protocol-facing OAuth client ID. This may differ from {@link id} when Client ID Metadata Documents (CIMD) are
   /// used.
@@ -186,29 +185,16 @@ sealed class GetMicrofrontendsInGroupResponseProjectsItemCreatorUserVia extends 
   const GetMicrofrontendsInGroupResponseProjectsItemCreatorUserVia();
   factory GetMicrofrontendsInGroupResponseProjectsItemCreatorUserVia.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaApp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegration.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetMicrofrontendsInGroupResponseProjectsItemCreatorUserVia>(json, [
+        () => GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppModel(
+          GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaApp.fromJson(json)
+        ),
+        () => GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationModel(
+          GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegration.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaAppModel(
-        GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaApp.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegrationModel(
-        GetMicrofrontendsInGroupResponseProjectsItemCreatorUserViaIntegration.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetMicrofrontendsInGroupResponseProjectsItemCreatorUserVia");
   }
 }

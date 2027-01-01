@@ -3,31 +3,21 @@
 
 part of 'feature_flags.dart';
 
-// feature_flags domain models
 /// Representation of a Flags SDK key returned by CREATE. Includes cleartext secrets (`keyValue`, `tokenValue`,
 /// `connectionString`) which are only ever disclosed once, on creation.
 class FlagsSdkKeyWithSecrets implements SdkJsonModel {
-  /// Required `number` value serialized in the `createdAt` wire field.
   final double createdAt;
-  /// Required `string` value serialized in the `createdBy` wire field.
   final String createdBy;
-  /// Optional `number` value serialized in the `deletedAt` wire field.
   final double? deletedAt;
-  /// Required `string` value serialized in the `environment` wire field.
   final String environment;
-  /// Required `string` value serialized in the `hashKey` wire field.
   final String hashKey;
-  /// Optional `string` value serialized in the `label` wire field.
   final String? label;
   /// Partially-masked representation of the SDK key value, safe to display in UIs. The value is the `vf_&lt;type&gt;_`
   /// prefix followed by the first 3 characters of the secret portion and a fixed 8-character `*` mask (e.g.
   /// `vf_server_abc********`).
   final String partialKeyValue;
-  /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
-  /// Required enumerated value serialized in the `type` wire field.
   final FlagsSdkKeyWithSecretsType type;
-  /// Required `number` value serialized in the `updatedAt` wire field.
   final double updatedAt;
   /// Cleartext value of the SDK key.
   final String keyValue;
@@ -127,37 +117,21 @@ class FlagsSdkKeyWithSecrets implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `MarketplaceFlag` API schema.
 class MarketplaceFlag implements SdkJsonModel {
-  /// Optional enumerated value serialized in the `category` wire field.
   final MarketplaceFlagCategory? category;
-  /// Optional `number` value serialized in the `createdAt` wire field.
   final double? createdAt;
-  /// Optional `string` value serialized in the `description` wire field.
   final String? description;
-  /// Required `string` value serialized in the `externalId` wire field.
   final String externalId;
-  /// Required `string` value serialized in the `id` wire field.
   final String id;
-  /// Required `string` value serialized in the `integrationConfigurationId` wire field.
   final String integrationConfigurationId;
-  /// Optional `string` value serialized in the `name` wire field.
   final String? name;
-  /// Required `string` value serialized in the `origin` wire field.
   final String origin;
-  /// Required `string` value serialized in the `ownerId` wire field.
   final String ownerId;
-  /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
-  /// Required `string` value serialized in the `resourceId` wire field.
   final String resourceId;
-  /// Required `string` value serialized in the `slug` wire field.
   final String slug;
-  /// Required enumerated value serialized in the `state` wire field.
   final MarketplaceFlagState state;
-  /// Required enumerated value serialized in the `typeName` wire field.
   final MarketplaceFlagTypeName typeName;
-  /// Optional `number` value serialized in the `updatedAt` wire field.
   final double? updatedAt;
 
   const MarketplaceFlag({

@@ -38,7 +38,6 @@ Future<CreateRepositoryResponse> createRepository(ClientConfig config,
       .data;
 }
 
-
 /// Lists container registry repositories for a project in the authenticated team. Supply `projectId` to select the
 /// project; use `cursor` to continue through paginated results and `limit` to control the page size.
 ///
@@ -77,8 +76,6 @@ Future<VcrRepositoryList> listRepositories(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
-
 
 /// Lists container registry repositories for a project in the authenticated team. Supply `projectId` to select the
 /// project; use `cursor` to continue through paginated results and `limit` to control the page size.
@@ -135,7 +132,6 @@ Stream<SdkPage<VcrRepositoryList, VcrRepository>> listRepositoriesPages(
   }
 }
 
-
 /// Retrieves a container registry repository for a project by its identifier or name. Supply `projectId` to select the
 /// project; IDs take precedence over names when identifying the project.
 ///
@@ -162,7 +158,6 @@ Future<GetRepositoryResponse> getRepository(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a container registry repository by scheduling it for removal. The repository disappears from list and get
 /// results immediately, while its images and associated data are reclaimed asynchronously.
@@ -192,7 +187,6 @@ Future<dynamic> deleteRepository(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists images and their tags for a container registry repository. Supply `projectId` and `idOrName` to identify the
 /// repository, and use `untagged` to filter for images without tags. Use `cursor` to continue through paginated
@@ -224,7 +218,7 @@ Future<VcrImageList> listRepositoryImages(ClientConfig config,
 
   return (await sdkRequest<VcrImageList>('GET',
           '/v1/vcr/repository/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/images',
+              '/images',
           config: config,
           query: {
             'projectId': projectId,
@@ -239,8 +233,6 @@ Future<VcrImageList> listRepositoryImages(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
-
 
 /// Lists images and their tags for a container registry repository. Supply `projectId` and `idOrName` to identify the
 /// repository, and use `untagged` to filter for images without tags. Use `cursor` to continue through paginated
@@ -320,7 +312,6 @@ Stream<SdkPage<VcrImageList, VcrImageListItem>> listRepositoryImagesPages(
   }
 }
 
-
 /// Grants a team access to a VCR repository, with sharing applied to the entire repository. Supply the repository and
 /// project identifiers, then identify the team using the request body. The response includes the permission grant and
 /// its creation time.
@@ -354,7 +345,7 @@ Future<AddRepositoryPermissionResponse>
 
   return (await sdkRequest<AddRepositoryPermissionResponse>('POST',
           '/v1/vcr/repository/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/permissions',
+              '/permissions',
           config: config,
           query: {'projectId': projectId, 'teamId': teamId, 'slug': slug},
           body: {
@@ -366,7 +357,6 @@ Future<AddRepositoryPermissionResponse>
           options: requestOptions))
       .data;
 }
-
 
 /// Revokes a team's access to a VCR repository. Supply the repository and project identifiers, then identify the team
 /// whose permission you want to remove. The operation removes the team's repository-wide access grant.
@@ -399,7 +389,7 @@ Future<void> removeRepositoryPermission(ClientConfig config,
 
   return (await sdkRequest<void>('DELETE',
           '/v1/vcr/repository/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/permissions',
+              '/permissions',
           config: config,
           query: {'projectId': projectId, 'teamId': teamId, 'slug': slug},
           body: {
@@ -411,7 +401,6 @@ Future<void> removeRepositoryPermission(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists the teams that a container registry repository is shared with. Supply `projectId` and `idOrName` to identify
 /// the repository, and use `cursor` to continue through paginated results.
@@ -442,7 +431,7 @@ Future<VcrRepositoryPermissionList>
 
   return (await sdkRequest<VcrRepositoryPermissionList>('GET',
           '/v1/vcr/repository/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/permissions',
+              '/permissions',
           config: config,
           query: {
             'projectId': projectId,
@@ -456,8 +445,6 @@ Future<VcrRepositoryPermissionList>
           options: requestOptions))
       .data;
 }
-
-
 
 /// Lists the teams that a container registry repository is shared with. Supply `projectId` and `idOrName` to identify
 /// the repository, and use `cursor` to continue through paginated results.
@@ -532,7 +519,6 @@ Stream<SdkPage<VcrRepositoryPermissionList, VcrRepositoryPermission>> listReposi
   }
 }
 
-
 /// Revokes every team's access to a VCR repository. Use this operation to clear all repository permissions at once;
 /// clearing a repository with no shared access has no effect. The operation requires the repository and project
 /// identifiers.
@@ -553,7 +539,7 @@ Future<void> clearRepositoryPermissions(ClientConfig config,
 
   return (await sdkRequest<void>('DELETE',
           '/v1/vcr/repository/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/permissions/all',
+              '/permissions/all',
           config: config,
           query: {'projectId': projectId, 'teamId': teamId, 'slug': slug},
           decoder: SdkResponseDecoder.empty,
@@ -561,7 +547,6 @@ Future<void> clearRepositoryPermissions(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists tags in a VCR repository, with optional pagination and sorting for non-pinned tags. Use `cursor` to continue
 /// from a previous page and the sort parameters to control tag ordering. The response includes a `nextCursor` when
@@ -592,7 +577,7 @@ Future<ListRepositoryTagsResponse> listRepositoryTags(ClientConfig config,
 
   return (await sdkRequest<ListRepositoryTagsResponse>('GET',
           '/v1/vcr/repository/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/tags',
+              '/tags',
           config: config,
           query: {
             'projectId': projectId,
@@ -608,8 +593,6 @@ Future<ListRepositoryTagsResponse> listRepositoryTags(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
-
 
 /// Lists tags in a VCR repository, with optional pagination and sorting for non-pinned tags. Use `cursor` to continue
 /// from a previous page and the sort parameters to control tag ordering. The response includes a `nextCursor` when
@@ -694,7 +677,6 @@ Stream<SdkPage<ListRepositoryTagsResponse, ListRepositoryTagsResponseTagsItem>> 
   }
 }
 
-
 /// Retrieves a single tag from a VCR repository, including metadata for its backing image and its VHS-readiness status.
 /// Use the repository and tag identifiers to select the tag you want to inspect. The response contains the tag and its
 /// associated image details.
@@ -717,7 +699,7 @@ Future<GetRepositoryTagResponse> getRepositoryTag(ClientConfig config,
 
   return (await sdkRequest<GetRepositoryTagResponse>('GET',
           '/v1/vcr/repository/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/tags/${SdkUtils.pathSegment('tag', tag)}',
+              '/tags/${SdkUtils.pathSegment('tag', tag)}',
           config: config,
           query: {'projectId': projectId, 'teamId': teamId, 'slug': slug},
           operationId: 'getRepositoryTag',
@@ -725,7 +707,6 @@ Future<GetRepositoryTagResponse> getRepositoryTag(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves an image from a VCR repository, including its tags and resolved Dockerfile layer history. Identify the
 /// image by its internal ID or manifest digest to inspect its metadata and layer details. The image identifier may use
@@ -753,7 +734,7 @@ Future<GetRepositoryImageResponse> getRepositoryImage(ClientConfig config,
 
   return (await sdkRequest<GetRepositoryImageResponse>('GET',
           '/v1/vcr/repository/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/images/${SdkUtils.pathSegment('imageIdOrDigest', imageIdOrDigest)}',
+              '/images/${SdkUtils.pathSegment('imageIdOrDigest', imageIdOrDigest)}',
           config: config,
           query: {'projectId': projectId, 'teamId': teamId, 'slug': slug},
           operationId: 'getRepositoryImage',
@@ -761,7 +742,6 @@ Future<GetRepositoryImageResponse> getRepositoryImage(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Schedules a VCR repository image for deletion. The image disappears from list and retrieve results immediately,
 /// while its manifest, blobs, tags, and database record are reclaimed asynchronously. The cleanup is performed through
@@ -786,7 +766,7 @@ Future<dynamic> deleteRepositoryImage(ClientConfig config,
 
   return (await sdkRequest<dynamic>('DELETE',
           '/v1/vcr/repository/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/images/${SdkUtils.pathSegment('imageId', imageId)}',
+              '/images/${SdkUtils.pathSegment('imageId', imageId)}',
           config: config,
           query: {'projectId': projectId, 'teamId': teamId, 'slug': slug},
           operationId: 'deleteRepositoryImage',
@@ -794,7 +774,6 @@ Future<dynamic> deleteRepositoryImage(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Checks whether the Docker Registry API v2 is supported. Send valid credentials in the `Authorization` header to
 /// receive a successful response and proceed with registry requests. Without credentials, the registry returns an
@@ -811,7 +790,6 @@ Future<Map<String, dynamic>> getRoot(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Checks whether a blob exists in a Docker repository. Docker clients use this check before pushing a layer to avoid
 /// uploading content that is already present. Supply the repository components and the blob's content-addressable
@@ -842,16 +820,15 @@ Future<void>
 
   return (await sdkRequest<void>('HEAD',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
-'/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
-'/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
-'/${SdkUtils.pathSegment('digest', digest)}',
+              '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
+              '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
+              '/${SdkUtils.pathSegment('digest', digest)}',
           config: config,
           decoder: SdkResponseDecoder.empty,
           operationId: 'headByTeamSlugByProjectSlugByRepositoryNameBlobsByDigest',
           options: requestOptions))
       .data;
 }
-
 
 /// Downloads a blob from a Docker Registry repository by its content-addressable digest. Supply the team, project,
 /// repository, and digest as path components to identify the blob. The digest must use an algorithm followed by a colon
@@ -881,16 +858,15 @@ Future<void>
 
   return (await sdkRequest<void>('GET',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
-'/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
-'/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
-'/${SdkUtils.pathSegment('digest', digest)}',
+              '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
+              '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
+              '/${SdkUtils.pathSegment('digest', digest)}',
           config: config,
           decoder: SdkResponseDecoder.empty,
           operationId: 'getByTeamSlugByProjectSlugByRepositoryNameBlobsByDigest',
           options: requestOptions))
       .data;
 }
-
 
 /// Rejects attempts to delete a blob from a Docker Registry repository because blob deletion is intentionally
 /// unsupported. Use the team, project, repository, and digest path components to identify the blob involved in the
@@ -921,16 +897,15 @@ Future<void>
 
   return (await sdkRequest<void>('DELETE',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
-'/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
-'/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
-'/${SdkUtils.pathSegment('digest', digest)}',
+              '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
+              '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
+              '/${SdkUtils.pathSegment('digest', digest)}',
           config: config,
           decoder: SdkResponseDecoder.empty,
           operationId: 'deleteByTeamSlugByProjectSlugByRepositoryNameBlobsByDigest',
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves the status of an in-progress blob upload in a Docker repository. Use this operation to check an upload
 /// session before resuming a partial upload after an interruption. Supply the repository components and the session's
@@ -961,16 +936,15 @@ Future<void>
 
   return (await sdkRequest<void>('GET',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
-'/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
-'/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
-'/uploads/${SdkUtils.pathSegment('uuid', uuid)}',
+              '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
+              '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
+              '/uploads/${SdkUtils.pathSegment('uuid', uuid)}',
           config: config,
           decoder: SdkResponseDecoder.empty,
           operationId: 'getByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid',
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes an in-progress blob upload from a Docker repository and discards its session. Use this operation to cancel
 /// an upload; it also aborts the underlying multipart upload if one was started. Supply the repository components and
@@ -1001,16 +975,15 @@ Future<void>
 
   return (await sdkRequest<void>('DELETE',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
-'/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
-'/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
-'/uploads/${SdkUtils.pathSegment('uuid', uuid)}',
+              '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
+              '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
+              '/uploads/${SdkUtils.pathSegment('uuid', uuid)}',
           config: config,
           decoder: SdkResponseDecoder.empty,
           operationId: 'deleteByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid',
           options: requestOptions))
       .data;
 }
-
 
 /// Uploads a chunk of blob data to an in-progress Docker repository upload. The chunk is streamed to storage and hashed
 /// incrementally, so you can call this operation multiple times for a chunked upload. Supply the repository components
@@ -1042,16 +1015,15 @@ Future<dynamic>
 
   return (await sdkRequest<dynamic>('PATCH',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
-'/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
-'/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
-'/uploads/${SdkUtils.pathSegment('uuid', uuid)}',
+              '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
+              '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
+              '/uploads/${SdkUtils.pathSegment('uuid', uuid)}',
           config: config,
           operationId: 'updateByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid',
           fromJsonRaw: (value) => value,
           options: requestOptions))
       .data;
 }
-
 
 /// Completes a blob upload to a Docker repository. Include the final data chunk in the request body for a monolithic
 /// upload, or omit it to finalize a previously uploaded chunked blob. Supply the upload session `uuid` and the blob's
@@ -1087,9 +1059,9 @@ Future<dynamic>
 
   return (await sdkRequest<dynamic>('PUT',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
-'/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
-'/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
-'/uploads/${SdkUtils.pathSegment('uuid', uuid)}',
+              '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
+              '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
+              '/uploads/${SdkUtils.pathSegment('uuid', uuid)}',
           config: config,
           query: {'digest': digest},
           operationId: 'replaceByTeamSlugByProjectSlugByRepositoryNameBlobsUploadsByUuid',
@@ -1097,7 +1069,6 @@ Future<dynamic>
           options: requestOptions))
       .data;
 }
-
 
 /// Starts a blob upload to a Docker repository. Use the optional `mount` and `from` query parameters to request
 /// mounting a blob from another repository; otherwise, the operation initiates an upload session. Use the UUID in the
@@ -1141,9 +1112,9 @@ Future<dynamic>
 
   return (await sdkRequest<dynamic>('POST',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
-'/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
-'/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
-'/uploads/',
+              '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
+              '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/blobs'
+              '/uploads/',
           config: config,
           query: {'mount': mount, 'from': from},
           operationId: 'createByTeamSlugByProjectSlugByRepositoryNameBlobsUploads',
@@ -1151,7 +1122,6 @@ Future<dynamic>
           options: requestOptions))
       .data;
 }
-
 
 /// Uploads an image manifest to a Docker repository and associates it with the specified tag or digest reference. Use
 /// this operation to push a manifest after uploading its referenced blobs. The server computes the manifest digest and
@@ -1182,16 +1152,15 @@ Future<dynamic>
 
   return (await sdkRequest<dynamic>('PUT',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
-'/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
-'/${SdkUtils.pathSegment('repositoryName', repositoryName)}/manifests'
-'/${SdkUtils.pathSegment('reference', reference)}',
+              '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
+              '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/manifests'
+              '/${SdkUtils.pathSegment('reference', reference)}',
           config: config,
           operationId: 'replaceByTeamSlugByProjectSlugByRepositoryNameManifestsByReference',
           fromJsonRaw: (value) => value,
           options: requestOptions))
       .data;
 }
-
 
 /// Checks whether a manifest exists in a Docker repository by its tag or digest reference. Docker clients use this
 /// check during a push to determine whether the manifest or a referenced config blob is already present. Supply the
@@ -1222,16 +1191,15 @@ Future<void>
 
   return (await sdkRequest<void>('HEAD',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
-'/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
-'/${SdkUtils.pathSegment('repositoryName', repositoryName)}/manifests'
-'/${SdkUtils.pathSegment('reference', reference)}',
+              '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
+              '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/manifests'
+              '/${SdkUtils.pathSegment('reference', reference)}',
           config: config,
           decoder: SdkResponseDecoder.empty,
           operationId: 'headByTeamSlugByProjectSlugByRepositoryNameManifestsByReference',
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves an image manifest from a Docker repository using its tag or digest as the reference. Use this operation
 /// when you need to fetch the manifest associated with a repository reference. Supply a valid `reference` along with
@@ -1261,16 +1229,15 @@ Future<void>
 
   return (await sdkRequest<void>('GET',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
-'/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
-'/${SdkUtils.pathSegment('repositoryName', repositoryName)}/manifests'
-'/${SdkUtils.pathSegment('reference', reference)}',
+              '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
+              '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/manifests'
+              '/${SdkUtils.pathSegment('reference', reference)}',
           config: config,
           decoder: SdkResponseDecoder.empty,
           operationId: 'getByTeamSlugByProjectSlugByRepositoryNameManifestsByReference',
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes an image manifest from a Docker repository by its content-addressable digest. Use this operation to remove a
 /// manifest by digest rather than by tag. Supply the repository components and a digest-form `reference`.
@@ -1299,16 +1266,15 @@ Future<dynamic>
 
   return (await sdkRequest<dynamic>('DELETE',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
-'/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
-'/${SdkUtils.pathSegment('repositoryName', repositoryName)}/manifests'
-'/${SdkUtils.pathSegment('reference', reference)}',
+              '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
+              '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/manifests'
+              '/${SdkUtils.pathSegment('reference', reference)}',
           config: config,
           operationId: 'deleteByTeamSlugByProjectSlugByRepositoryNameManifestsByReference',
           fromJsonRaw: (value) => value,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists image tags in a Docker repository. Use `teamSlug`, `projectSlug`, and `repositoryName` to identify the
 /// repository, and `n` to control the page size. Pass the opaque cursor from a previous response's `Link` header in
@@ -1345,8 +1311,8 @@ Future<GetByTeamSlugByProjectSlugByRepositoryNameTagsListResponse>
 
   return (await sdkRequest<GetByTeamSlugByProjectSlugByRepositoryNameTagsListResponse>('GET',
           '/v2/${SdkUtils.pathSegment('teamSlug', teamSlug)}'
-'/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
-'/${SdkUtils.pathSegment('repositoryName', repositoryName)}/tags/list',
+              '/${SdkUtils.pathSegment('projectSlug', projectSlug)}'
+              '/${SdkUtils.pathSegment('repositoryName', repositoryName)}/tags/list',
           config: config,
           query: {'n': n, 'last': last},
           operationId: 'getByTeamSlugByProjectSlugByRepositoryNameTagsList',

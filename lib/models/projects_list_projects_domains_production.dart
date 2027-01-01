@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_domains.dart';
 
-// projects_list_projects_domains domain models
 /// Filters only production domains when set to `true`.
 final class ListProjectsDomainsProduction {
 

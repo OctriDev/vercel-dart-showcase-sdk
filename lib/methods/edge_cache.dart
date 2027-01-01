@@ -39,7 +39,6 @@ Future<void> invalidateByTags(ClientConfig config,
       .data;
 }
 
-
 /// Marks cache entries associated with the specified tags as deleted so they are revalidated in the foreground on the
 /// next request. Supply `projectIdOrName` and `tags`, and optionally set `revalidationDeadlineSeconds` or `target`. Use
 /// this operation cautiously: deleting cached entries can send many concurrent requests to the origin; prefer tag
@@ -84,7 +83,6 @@ Future<void> dangerouslyDeleteByTags(ClientConfig config,
       .data;
 }
 
-
 /// Invalidates source images, marking them stale so their transformed images are revalidated in the background on the
 /// next request. Use `projectIdOrName` to scope the operation and supply the image sources in `srcImages`. The request
 /// can include between 1 and 8 source images.
@@ -116,7 +114,6 @@ Future<void> invalidateBySrcImages(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Marks cache entries associated with source images as deleted so they are revalidated in the foreground on the next
 /// request. Provide `projectIdOrName` and between 1 and 8 entries in `srcImages`; you can optionally set

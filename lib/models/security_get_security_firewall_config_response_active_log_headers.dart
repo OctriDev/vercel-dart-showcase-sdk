@@ -3,7 +3,6 @@
 
 part of 'security_get_security.dart';
 
-// security_get_security domain models
 sealed class GetSecurityFirewallConfigResponseActiveLogHeaders extends SdkUnion {
   const GetSecurityFirewallConfigResponseActiveLogHeaders();
   factory GetSecurityFirewallConfigResponseActiveLogHeaders.fromJson(Object? json) {

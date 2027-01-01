@@ -3,7 +3,6 @@
 
 part of 'bulk_redirects.dart';
 
-// bulk_redirects domain models
 class DeleteRedirectsResponseWithOptionalAliasVersion implements SdkJsonModel {
   /// The staging link for previewing redirects in this version.
   final String? alias;
@@ -431,36 +430,15 @@ sealed class DeleteRedirectsResponse extends SdkUnion {
   const DeleteRedirectsResponse();
   factory DeleteRedirectsResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = DeleteRedirectsResponseWithOptionalAlias.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return DeleteRedirectsResponseWithOptionalAliasModel(value); }
-      } catch (_) {}
-      try {
-        final value = DeleteRedirectsResponseWithAnyAlias.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return DeleteRedirectsResponseWithAnyAliasModel(value); }
-      } catch (_) {}
-      try {
-        final value = DeleteRedirectsResponseWithAliasAndStringAlias.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteRedirectsResponseWithAliasAndStringAliasModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<DeleteRedirectsResponse>(json, [
+        () => DeleteRedirectsResponseWithOptionalAliasModel(DeleteRedirectsResponseWithOptionalAlias.fromJson(json)),
+        () => DeleteRedirectsResponseWithAnyAliasModel(DeleteRedirectsResponseWithAnyAlias.fromJson(json)),
+        () => DeleteRedirectsResponseWithAliasAndStringAliasModel(
+          DeleteRedirectsResponseWithAliasAndStringAlias.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return DeleteRedirectsResponseWithOptionalAliasModel(
-        DeleteRedirectsResponseWithOptionalAlias.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return DeleteRedirectsResponseWithAnyAliasModel(
-        DeleteRedirectsResponseWithAnyAlias.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return DeleteRedirectsResponseWithAliasAndStringAliasModel(
-        DeleteRedirectsResponseWithAliasAndStringAlias.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for DeleteRedirectsResponse");
   }
 }

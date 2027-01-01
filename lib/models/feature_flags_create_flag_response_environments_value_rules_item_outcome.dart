@@ -3,7 +3,6 @@
 
 part of 'feature_flags_create.dart';
 
-// feature_flags_create domain models
 class CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariant implements SdkJsonModel {
   final CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariantType type;
   final String variantId;
@@ -391,51 +390,22 @@ sealed class CreateFlagResponseEnvironmentsValueRulesItemOutcome extends SdkUnio
   const CreateFlagResponseEnvironmentsValueRulesItemOutcome();
   factory CreateFlagResponseEnvironmentsValueRulesItemOutcome.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariant.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariantModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplit.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateFlagResponseEnvironmentsValueRulesItemOutcomeRollout.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperiment.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateFlagResponseEnvironmentsValueRulesItemOutcome>(json, [
+        () => CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariantModel(
+          CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariant.fromJson(json)
+        ),
+        () => CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitModel(
+          CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplit.fromJson(json)
+        ),
+        () => CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutModel(
+          CreateFlagResponseEnvironmentsValueRulesItemOutcomeRollout.fromJson(json)
+        ),
+        () => CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentModel(
+          CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperiment.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariantModel(
-        CreateFlagResponseEnvironmentsValueRulesItemOutcomeVariant.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplitModel(
-        CreateFlagResponseEnvironmentsValueRulesItemOutcomeSplit.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateFlagResponseEnvironmentsValueRulesItemOutcomeRolloutModel(
-        CreateFlagResponseEnvironmentsValueRulesItemOutcomeRollout.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperimentModel(
-        CreateFlagResponseEnvironmentsValueRulesItemOutcomeExperiment.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateFlagResponseEnvironmentsValueRulesItemOutcome");
   }
 }

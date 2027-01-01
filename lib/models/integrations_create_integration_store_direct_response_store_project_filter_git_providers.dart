@@ -3,7 +3,6 @@
 
 part of 'integrations_create_integration_store.dart';
 
-// integrations_create_integration_store domain models
 sealed class CreateIntegrationStoreDirectResponseStoreProjectFilterGitProviders extends SdkUnion {
   const CreateIntegrationStoreDirectResponseStoreProjectFilterGitProviders();
   factory CreateIntegrationStoreDirectResponseStoreProjectFilterGitProviders.fromJson(Object? json) {

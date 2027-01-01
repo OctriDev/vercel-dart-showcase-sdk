@@ -3,7 +3,6 @@
 
 part of 'checks_v2.dart';
 
-// checks_v2 domain models
 /// Config-driven CI task — check run `source` only (no parent check).
 class ListCheckRunsResponseRunsItemWithoutCheckIdSourceConfig implements SdkJsonModel {
   final double? invocationAttempt;
@@ -133,29 +132,16 @@ sealed class ListCheckRunsResponseRunsItemWithoutCheckIdSource extends SdkUnion 
   const ListCheckRunsResponseRunsItemWithoutCheckIdSource();
   factory ListCheckRunsResponseRunsItemWithoutCheckIdSource.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListCheckRunsResponseRunsItemWithoutCheckIdSourceConfig.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListCheckRunsResponseRunsItemWithoutCheckIdSourceConfigModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListCheckRunsResponseRunsItemWithoutCheckIdSourcePlatform.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListCheckRunsResponseRunsItemWithoutCheckIdSource>(json, [
+        () => ListCheckRunsResponseRunsItemWithoutCheckIdSourceConfigModel(
+          ListCheckRunsResponseRunsItemWithoutCheckIdSourceConfig.fromJson(json)
+        ),
+        () => ListCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformModel(
+          ListCheckRunsResponseRunsItemWithoutCheckIdSourcePlatform.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListCheckRunsResponseRunsItemWithoutCheckIdSourceConfigModel(
-        ListCheckRunsResponseRunsItemWithoutCheckIdSourceConfig.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformModel(
-        ListCheckRunsResponseRunsItemWithoutCheckIdSourcePlatform.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for ListCheckRunsResponseRunsItemWithoutCheckIdSource");
   }
 }

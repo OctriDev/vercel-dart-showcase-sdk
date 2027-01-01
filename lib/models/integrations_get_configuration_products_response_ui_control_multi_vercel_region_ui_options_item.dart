@@ -3,7 +3,6 @@
 
 part of 'integrations_get_configuration_products.dart';
 
-// integrations_get_configuration_products domain models
 class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabel
   implements SdkJsonModel {
   final String? description;
@@ -147,29 +146,18 @@ sealed class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertie
       return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemString(json);
     }
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabel.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemLabel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabel.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabelModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItem>(
+        json,
+        [
+          () => GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemLabel(
+            GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabel.fromJson(json)
+          ),
+          () => GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabelModel(
+            GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabel.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemLabel(
-        GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithLabel.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabelModel(
-        GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItemWithoutLabel.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionUiOptionsItem"
     );

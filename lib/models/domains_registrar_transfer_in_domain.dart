@@ -3,14 +3,10 @@
 
 part of 'domains_registrar.dart';
 
-// domains_registrar domain models
 /// The operation cannot be completed because DNSSEC is enabled for the domain.
 class DNSSECEnabled implements SdkJsonModel {
-  /// Required enumerated value serialized in the `status` wire field.
   final DNSSECEnabledStatus status;
-  /// Required enumerated value serialized in the `code` wire field.
   final DNSSECEnabledCode code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const DNSSECEnabled({required this.status, required this.code, required this.message});

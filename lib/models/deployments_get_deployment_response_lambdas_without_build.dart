@@ -3,7 +3,6 @@
 
 part of 'deployments_get_deployment_response.dart';
 
-// deployments_get_deployment_response domain models
 /// Returns a reduced view of the deployment with public information only. Private fields are omitted when the requester
 /// is not the deployment owner.
 class GetDeploymentResponseLambdasWithoutBuild implements SdkJsonModel {
@@ -678,32 +677,13 @@ sealed class GetDeploymentResponse extends SdkUnion {
   const GetDeploymentResponse();
   factory GetDeploymentResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetDeploymentResponseWithoutBootedAt.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDeploymentResponseWithoutBootedAtModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentResponseLambdas.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDeploymentResponseLambdasModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentResponseLambdasWithoutBuild.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDeploymentResponseLambdasWithoutBuildModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetDeploymentResponse>(json, [
+        () => GetDeploymentResponseWithoutBootedAtModel(GetDeploymentResponseWithoutBootedAt.fromJson(json)),
+        () => GetDeploymentResponseLambdasModel(GetDeploymentResponseLambdas.fromJson(json)),
+        () => GetDeploymentResponseLambdasWithoutBuildModel(GetDeploymentResponseLambdasWithoutBuild.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetDeploymentResponseWithoutBootedAtModel(
-        GetDeploymentResponseWithoutBootedAt.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentResponseLambdasModel(GetDeploymentResponseLambdas.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return GetDeploymentResponseLambdasWithoutBuildModel(
-        GetDeploymentResponseLambdasWithoutBuild.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetDeploymentResponse");
   }
 }

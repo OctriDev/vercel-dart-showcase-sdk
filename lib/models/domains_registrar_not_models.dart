@@ -3,14 +3,9 @@
 
 part of 'domains_registrar_not.dart';
 
-// domains_registrar_not domain models
-/// Typed representation of the `NotAuthorizedForScope` API schema.
 class NotAuthorizedForScope implements SdkJsonModel {
-  /// Required enumerated value serialized in the `status` wire field.
   final NotAuthorizedForScopeStatus status;
-  /// Required enumerated value serialized in the `code` wire field.
   final NotAuthorizedForScopeCode code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const NotAuthorizedForScope({required this.status, required this.code, required this.message});
@@ -51,13 +46,9 @@ class NotAuthorizedForScope implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `NotFound` API schema.
 class NotFound implements SdkJsonModel {
-  /// Required enumerated value serialized in the `status` wire field.
   final NotFoundStatus status;
-  /// Required enumerated value serialized in the `code` wire field.
   final NotFoundCode code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const NotFound({required this.status, required this.code, required this.message});

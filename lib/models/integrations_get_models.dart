@@ -3,7 +3,6 @@
 
 part of 'integrations_get.dart';
 
-// integrations_get domain models
 final class GetBillingPlansSource {
 
   final String value;

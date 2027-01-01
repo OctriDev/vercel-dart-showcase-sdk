@@ -3,7 +3,6 @@
 
 part of 'projects_update_project.dart';
 
-// projects_update_project domain models
 class UpdateProjectResponseExpirationWithExpiresAt implements SdkJsonModel {
   /// Unix ms timestamp when the project is scheduled to expire.
   final double expiresAt;
@@ -64,25 +63,16 @@ sealed class UpdateProjectResponseExpiration extends SdkUnion {
   const UpdateProjectResponseExpiration();
   factory UpdateProjectResponseExpiration.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateProjectResponseExpirationWithExpiresAt.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateProjectResponseExpirationWithExpiresAtModel(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateProjectResponseExpirationWithLockedAt.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateProjectResponseExpirationWithLockedAtModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateProjectResponseExpiration>(json, [
+        () => UpdateProjectResponseExpirationWithExpiresAtModel(
+          UpdateProjectResponseExpirationWithExpiresAt.fromJson(json)
+        ),
+        () => UpdateProjectResponseExpirationWithLockedAtModel(
+          UpdateProjectResponseExpirationWithLockedAt.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateProjectResponseExpirationWithExpiresAtModel(
-        UpdateProjectResponseExpirationWithExpiresAt.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateProjectResponseExpirationWithLockedAtModel(
-        UpdateProjectResponseExpirationWithLockedAt.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateProjectResponseExpiration");
   }
 }

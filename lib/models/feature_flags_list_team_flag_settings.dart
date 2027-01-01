@@ -3,7 +3,6 @@
 
 part of 'feature_flags_list.dart';
 
-// feature_flags_list domain models
 class ListTeamFlagSettingsResponseObjectPagination implements SdkJsonModel {
   final String? next;
 

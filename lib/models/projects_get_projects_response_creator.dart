@@ -3,7 +3,6 @@
 
 part of 'projects_get.dart';
 
-// projects_get domain models
 class GetProjectsResponseCreatorUserUser implements SdkJsonModel {
   final String id;
 
@@ -244,39 +243,14 @@ sealed class GetProjectsResponseCreator extends SdkUnion {
   const GetProjectsResponseCreator();
   factory GetProjectsResponseCreator.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetProjectsResponseCreatorUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetProjectsResponseCreatorUserModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetProjectsResponseCreatorApp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetProjectsResponseCreatorAppModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetProjectsResponseCreatorIntegration.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetProjectsResponseCreatorIntegrationModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetProjectsResponseCreatorSystem.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetProjectsResponseCreatorSystemModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetProjectsResponseCreator>(json, [
+        () => GetProjectsResponseCreatorUserModel(GetProjectsResponseCreatorUser.fromJson(json)),
+        () => GetProjectsResponseCreatorAppModel(GetProjectsResponseCreatorApp.fromJson(json)),
+        () => GetProjectsResponseCreatorIntegrationModel(GetProjectsResponseCreatorIntegration.fromJson(json)),
+        () => GetProjectsResponseCreatorSystemModel(GetProjectsResponseCreatorSystem.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetProjectsResponseCreatorUserModel(GetProjectsResponseCreatorUser.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return GetProjectsResponseCreatorAppModel(GetProjectsResponseCreatorApp.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return GetProjectsResponseCreatorIntegrationModel(
-        GetProjectsResponseCreatorIntegration.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetProjectsResponseCreatorSystemModel(
-        GetProjectsResponseCreatorSystem.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetProjectsResponseCreator");
   }
 }

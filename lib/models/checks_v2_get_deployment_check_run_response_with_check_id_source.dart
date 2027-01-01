@@ -3,7 +3,6 @@
 
 part of 'checks_v2.dart';
 
-// checks_v2 domain models
 class GetDeploymentCheckRunResponseWithCheckIdSourceIntegration implements SdkJsonModel {
   final String? externalResourceId;
   final String integrationConfigurationId;
@@ -292,62 +291,25 @@ sealed class GetDeploymentCheckRunResponseWithCheckIdSource extends SdkUnion {
   const GetDeploymentCheckRunResponseWithCheckIdSource();
   factory GetDeploymentCheckRunResponseWithCheckIdSource.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetDeploymentCheckRunResponseWithCheckIdSourceIntegration.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentCheckRunResponseWithCheckIdSourceIntegrationModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentCheckRunResponseWithCheckIdSourceWebhook.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentCheckRunResponseWithCheckIdSourceWebhookModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentCheckRunResponseWithCheckIdSourceGitProvider.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentCheckRunResponseWithCheckIdSourceGitProviderModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheck.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentCheckRunResponseWithCheckIdSourceVercelNative(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentCheckRunResponseWithCheckIdSourceApi.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentCheckRunResponseWithCheckIdSourceApiModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetDeploymentCheckRunResponseWithCheckIdSource>(json, [
+        () => GetDeploymentCheckRunResponseWithCheckIdSourceIntegrationModel(
+          GetDeploymentCheckRunResponseWithCheckIdSourceIntegration.fromJson(json)
+        ),
+        () => GetDeploymentCheckRunResponseWithCheckIdSourceWebhookModel(
+          GetDeploymentCheckRunResponseWithCheckIdSourceWebhook.fromJson(json)
+        ),
+        () => GetDeploymentCheckRunResponseWithCheckIdSourceGitProviderModel(
+          GetDeploymentCheckRunResponseWithCheckIdSourceGitProvider.fromJson(json)
+        ),
+        () => GetDeploymentCheckRunResponseWithCheckIdSourceVercelNative(
+          GetDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheck.fromJson(json)
+        ),
+        () => GetDeploymentCheckRunResponseWithCheckIdSourceApiModel(
+          GetDeploymentCheckRunResponseWithCheckIdSourceApi.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetDeploymentCheckRunResponseWithCheckIdSourceIntegrationModel(
-        GetDeploymentCheckRunResponseWithCheckIdSourceIntegration.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentCheckRunResponseWithCheckIdSourceWebhookModel(
-        GetDeploymentCheckRunResponseWithCheckIdSourceWebhook.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentCheckRunResponseWithCheckIdSourceGitProviderModel(
-        GetDeploymentCheckRunResponseWithCheckIdSourceGitProvider.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentCheckRunResponseWithCheckIdSourceVercelNative(
-        GetDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheck.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentCheckRunResponseWithCheckIdSourceApiModel(
-        GetDeploymentCheckRunResponseWithCheckIdSourceApi.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetDeploymentCheckRunResponseWithCheckIdSource");
   }
 }

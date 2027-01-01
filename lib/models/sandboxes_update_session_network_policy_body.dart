@@ -3,7 +3,6 @@
 
 part of 'sandboxes_update.dart';
 
-// sandboxes_update domain models
 /// Match on the request path. Comparison is case-sensitive.
 class UpdateSessionNetworkPolicyBodyWithModeInjectionRulesItemMatchPath implements SdkJsonModel {
   /// Match the value exactly. Case-sensitive for paths, header values, and methods; case-insensitive for domains and

@@ -3,7 +3,6 @@
 
 part of 'drains_update.dart';
 
-// drains_update domain models
 class UpdateDrainResponseWithoutIntegrationConfigurationUriSchemas implements SdkJsonModel {
   final Map<String, dynamic>? aiGateway;
   final Map<String, dynamic>? analytics;

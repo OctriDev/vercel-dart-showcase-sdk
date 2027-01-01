@@ -38,7 +38,6 @@ class CountEventsResponseQuery implements SdkJsonModel {
 }
 
 class CountEventsResponse implements SdkJsonModel {
-  /// Typed representation of the `CountEventsResponseData` API schema.
   final CountEventsResponseData data;
   final CountEventsResponseQuery query;
   final double version;

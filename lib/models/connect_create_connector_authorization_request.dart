@@ -3,7 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
 class CreateConnectorAuthorizationRequestRequestSubjectTypeApp implements SdkJsonModel {
   final CreateConnectorAuthorizationRequestRequestSubjectTypeAppType type;
   final Map<String, dynamic> additionalProperties;
@@ -255,62 +254,31 @@ sealed class CreateConnectorAuthorizationRequestRequestSubject extends SdkUnion 
   const CreateConnectorAuthorizationRequestRequestSubject();
   factory CreateConnectorAuthorizationRequestRequestSubject.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateConnectorAuthorizationRequestRequestSubjectTypeApp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateConnectorAuthorizationRequestRequestSubjectTypeAppModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateConnectorAuthorizationRequestRequestSubjectTypeUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateConnectorAuthorizationRequestRequestSubjectTypeUserModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearer.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearerModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateConnectorAuthorizationRequestRequestSubjectTypeToken.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateConnectorAuthorizationRequestRequestSubjectTypeTokenModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateConnectorAuthorizationRequestRequestSubjectTypeOther.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateConnectorAuthorizationRequestRequestSubjectTypeOtherModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateConnectorAuthorizationRequestRequestSubject>(json, [
+        () => CreateConnectorAuthorizationRequestRequestSubjectTypeAppModel(
+          CreateConnectorAuthorizationRequestRequestSubjectTypeApp.fromJson(json)
+        ),
+        () => CreateConnectorAuthorizationRequestRequestSubjectTypeUserModel(
+          CreateConnectorAuthorizationRequestRequestSubjectTypeUser.fromJson(json)
+        ),
+        () => CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearerModel(
+          CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearer.fromJson(json)
+        ),
+        () => CreateConnectorAuthorizationRequestRequestSubjectTypeTokenModel(
+          CreateConnectorAuthorizationRequestRequestSubjectTypeToken.fromJson(json)
+        ),
+        () => CreateConnectorAuthorizationRequestRequestSubjectTypeOtherModel(
+          CreateConnectorAuthorizationRequestRequestSubjectTypeOther.fromJson(json)
+        ),
+      ], undeclared: (member) => switch (member) {
+        CreateConnectorAuthorizationRequestRequestSubjectTypeAppModel(:final value) => value.additionalProperties,
+        CreateConnectorAuthorizationRequestRequestSubjectTypeUserModel(:final value) => value.additionalProperties,
+        CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearerModel(:final value) => value.additionalProperties,
+        CreateConnectorAuthorizationRequestRequestSubjectTypeOtherModel(:final value) => value.additionalProperties,
+        _ => null,
+      });
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateConnectorAuthorizationRequestRequestSubjectTypeAppModel(
-        CreateConnectorAuthorizationRequestRequestSubjectTypeApp.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateConnectorAuthorizationRequestRequestSubjectTypeUserModel(
-        CreateConnectorAuthorizationRequestRequestSubjectTypeUser.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearerModel(
-        CreateConnectorAuthorizationRequestRequestSubjectTypeJwtBearer.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateConnectorAuthorizationRequestRequestSubjectTypeTokenModel(
-        CreateConnectorAuthorizationRequestRequestSubjectTypeToken.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateConnectorAuthorizationRequestRequestSubjectTypeOtherModel(
-        CreateConnectorAuthorizationRequestRequestSubjectTypeOther.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateConnectorAuthorizationRequestRequestSubject");
   }
 }

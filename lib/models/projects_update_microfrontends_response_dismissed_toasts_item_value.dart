@@ -3,7 +3,6 @@
 
 part of 'projects_update_microfrontends.dart';
 
-// projects_update_microfrontends domain models
 class UpdateMicrofrontendsResponseDismissedToastsItemValueObject implements SdkJsonModel {
   final UpdateMicrofrontendsResponseDismissedToastsItemValueObjectCurrentValue currentValue;
   final UpdateMicrofrontendsResponseDismissedToastsItemValueObjectPreviousValue previousValue;

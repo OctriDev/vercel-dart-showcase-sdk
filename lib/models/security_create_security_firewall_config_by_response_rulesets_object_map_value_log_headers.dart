@@ -3,7 +3,6 @@
 
 part of 'security_create.dart';
 
-// security_create domain models
 sealed class CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueLogHeaders
   extends SdkUnion {
   const CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesetsObjectMapValueLogHeaders();

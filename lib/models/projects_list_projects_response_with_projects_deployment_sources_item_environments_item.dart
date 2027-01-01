@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem
   implements SdkJsonModel {
   final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget target;
@@ -111,29 +110,18 @@ sealed class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsIt
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItem();
   factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>(
+        json,
+        [
+          () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemModel(
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomModel(
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyDeploymentSourcesItemEnvironmentsItem"
     );

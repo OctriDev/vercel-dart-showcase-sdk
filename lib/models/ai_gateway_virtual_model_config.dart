@@ -3,7 +3,6 @@
 
 part of 'ai_gateway.dart';
 
-// ai_gateway domain models
 /// Active and archived router configurations owned by the authenticated team.
 class AiGatewayVirtualModelConfig implements SdkJsonModel {
   /// Allow fallback from fast to standard providers on failure.

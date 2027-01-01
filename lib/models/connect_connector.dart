@@ -3,7 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
 /// A connector that defines how Vercel accesses an external service.
 class ConnectConnector implements SdkJsonModel {
   /// Hex accent color (e.g., `#000000`) for branding.

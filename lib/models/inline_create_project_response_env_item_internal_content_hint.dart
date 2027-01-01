@@ -47,7 +47,6 @@ class CreateProjectResponseEnvItemInternalContentHint implements SdkJsonModel {
 class CreateProjectResponseEnvItem implements SdkJsonModel {
   final String? comment;
   final String? configurationId;
-  /// Typed representation of the `CreateProjectResponseEnvItemContentHint` API schema.
   final CreateProjectResponseEnvItemContentHint? contentHint;
   final double? createdAt;
   final String? createdBy;

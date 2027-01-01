@@ -142,7 +142,6 @@ class ListUserEventsResponse implements SdkJsonModel {
 
 /// Successful response.
 class GetAuthUserResponse implements SdkJsonModel {
-  /// Typed representation of the `GetAuthUserResponseUser` API schema.
   final GetAuthUserResponseUser user;
 
   const GetAuthUserResponse({required this.user});

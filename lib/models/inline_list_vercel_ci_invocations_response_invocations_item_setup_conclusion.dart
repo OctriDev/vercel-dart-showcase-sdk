@@ -80,7 +80,6 @@ class ListVercelCiInvocationsResponseInvocationsItem implements SdkJsonModel {
   final String invocationId;
   final double attempt;
   final String teamId;
-  /// Typed representation of the `ListVercelCiInvocationsResponseInvocationsItemSource` API schema.
   final ListVercelCiInvocationsResponseInvocationsItemSource source;
   final double createdAt;
   final String repositoryKey;

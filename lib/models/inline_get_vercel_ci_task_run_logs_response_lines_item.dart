@@ -360,7 +360,6 @@ class CountPageviewsResponseQuery implements SdkJsonModel {
 }
 
 class CountPageviewsResponse implements SdkJsonModel {
-  /// Typed representation of the `CountPageviewsResponseData` API schema.
   final CountPageviewsResponseData data;
   final CountPageviewsResponseQuery query;
   final double version;

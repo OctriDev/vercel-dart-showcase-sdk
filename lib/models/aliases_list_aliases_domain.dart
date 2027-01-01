@@ -3,7 +3,6 @@
 
 part of 'aliases.dart';
 
-// aliases domain models
 sealed class ListAliasesDomain extends SdkUnion {
   const ListAliasesDomain();
   factory ListAliasesDomain.fromJson(Object? json) {

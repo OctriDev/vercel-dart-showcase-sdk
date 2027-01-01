@@ -3,7 +3,6 @@
 
 part of 'projects_edit.dart';
 
-// projects_edit domain models
 class EditProjectEnvResponseContentHintPostgresHost implements SdkJsonModel {
   final String storeId;
   final EditProjectEnvResponseContentHintPostgresHostType type;
@@ -267,188 +266,59 @@ sealed class EditProjectEnvResponseContentHint extends SdkUnion {
   const EditProjectEnvResponseContentHint();
   factory EditProjectEnvResponseContentHint.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = EditProjectEnvResponseContentHintRedisUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return EditProjectEnvResponseContentHintRedisUrlModel(value); }
-      } catch (_) {}
-      try {
-        final value = EditProjectEnvResponseContentHintRedisRestApiUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return EditProjectEnvResponseContentHintRedisRestApiUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = EditProjectEnvResponseContentHintRedisRestApiToken.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return EditProjectEnvResponseContentHintRedisRestApiTokenModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = EditProjectEnvResponseContentHintRedisRestApiReadOnlyToken.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return EditProjectEnvResponseContentHintRedisRestApiReadOnlyTokenModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = EditProjectEnvResponseContentHintBlobReadWriteToken.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return EditProjectEnvResponseContentHintBlobReadWriteTokenModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = EditProjectEnvResponseContentHintBlobStoreId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return EditProjectEnvResponseContentHintBlobStoreIdModel(value); }
-      } catch (_) {}
-      try {
-        final value = EditProjectEnvResponseContentHintBlobWebhookPublicKey.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return EditProjectEnvResponseContentHintBlobWebhookPublicKeyModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = EditProjectEnvResponseContentHintPostgresUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return EditProjectEnvResponseContentHintPostgresUrlModel(value); }
-      } catch (_) {}
-      try {
-        final value = EditProjectEnvResponseContentHintPostgresUrlNonPooling.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return EditProjectEnvResponseContentHintPostgresUrlNonPoolingModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = EditProjectEnvResponseContentHintPostgresPrismaUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return EditProjectEnvResponseContentHintPostgresPrismaUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = EditProjectEnvResponseContentHintPostgresUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return EditProjectEnvResponseContentHintPostgresUserModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = EditProjectEnvResponseContentHintPostgresHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return EditProjectEnvResponseContentHintPostgresHostModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = EditProjectEnvResponseContentHintPostgresPassword.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return EditProjectEnvResponseContentHintPostgresPasswordModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = EditProjectEnvResponseContentHintPostgresDatabase.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return EditProjectEnvResponseContentHintPostgresDatabaseModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = EditProjectEnvResponseContentHintPostgresUrlNoSsl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return EditProjectEnvResponseContentHintPostgresUrlNoSslModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = EditProjectEnvResponseContentHintIntegrationStoreSecret.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return EditProjectEnvResponseContentHintIntegrationStoreSecretModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = EditProjectEnvResponseContentHintFlagsConnectionString.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return EditProjectEnvResponseContentHintFlagsConnectionStringModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<EditProjectEnvResponseContentHint>(json, [
+        () => EditProjectEnvResponseContentHintRedisUrlModel(EditProjectEnvResponseContentHintRedisUrl.fromJson(json)),
+        () => EditProjectEnvResponseContentHintRedisRestApiUrlModel(
+          EditProjectEnvResponseContentHintRedisRestApiUrl.fromJson(json)
+        ),
+        () => EditProjectEnvResponseContentHintRedisRestApiTokenModel(
+          EditProjectEnvResponseContentHintRedisRestApiToken.fromJson(json)
+        ),
+        () => EditProjectEnvResponseContentHintRedisRestApiReadOnlyTokenModel(
+          EditProjectEnvResponseContentHintRedisRestApiReadOnlyToken.fromJson(json)
+        ),
+        () => EditProjectEnvResponseContentHintBlobReadWriteTokenModel(
+          EditProjectEnvResponseContentHintBlobReadWriteToken.fromJson(json)
+        ),
+        () => EditProjectEnvResponseContentHintBlobStoreIdModel(
+          EditProjectEnvResponseContentHintBlobStoreId.fromJson(json)
+        ),
+        () => EditProjectEnvResponseContentHintBlobWebhookPublicKeyModel(
+          EditProjectEnvResponseContentHintBlobWebhookPublicKey.fromJson(json)
+        ),
+        () => EditProjectEnvResponseContentHintPostgresUrlModel(
+          EditProjectEnvResponseContentHintPostgresUrl.fromJson(json)
+        ),
+        () => EditProjectEnvResponseContentHintPostgresUrlNonPoolingModel(
+          EditProjectEnvResponseContentHintPostgresUrlNonPooling.fromJson(json)
+        ),
+        () => EditProjectEnvResponseContentHintPostgresPrismaUrlModel(
+          EditProjectEnvResponseContentHintPostgresPrismaUrl.fromJson(json)
+        ),
+        () => EditProjectEnvResponseContentHintPostgresUserModel(
+          EditProjectEnvResponseContentHintPostgresUser.fromJson(json)
+        ),
+        () => EditProjectEnvResponseContentHintPostgresHostModel(
+          EditProjectEnvResponseContentHintPostgresHost.fromJson(json)
+        ),
+        () => EditProjectEnvResponseContentHintPostgresPasswordModel(
+          EditProjectEnvResponseContentHintPostgresPassword.fromJson(json)
+        ),
+        () => EditProjectEnvResponseContentHintPostgresDatabaseModel(
+          EditProjectEnvResponseContentHintPostgresDatabase.fromJson(json)
+        ),
+        () => EditProjectEnvResponseContentHintPostgresUrlNoSslModel(
+          EditProjectEnvResponseContentHintPostgresUrlNoSsl.fromJson(json)
+        ),
+        () => EditProjectEnvResponseContentHintIntegrationStoreSecretModel(
+          EditProjectEnvResponseContentHintIntegrationStoreSecret.fromJson(json)
+        ),
+        () => EditProjectEnvResponseContentHintFlagsConnectionStringModel(
+          EditProjectEnvResponseContentHintFlagsConnectionString.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return EditProjectEnvResponseContentHintRedisUrlModel(
-        EditProjectEnvResponseContentHintRedisUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return EditProjectEnvResponseContentHintRedisRestApiUrlModel(
-        EditProjectEnvResponseContentHintRedisRestApiUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return EditProjectEnvResponseContentHintRedisRestApiTokenModel(
-        EditProjectEnvResponseContentHintRedisRestApiToken.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return EditProjectEnvResponseContentHintRedisRestApiReadOnlyTokenModel(
-        EditProjectEnvResponseContentHintRedisRestApiReadOnlyToken.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return EditProjectEnvResponseContentHintBlobReadWriteTokenModel(
-        EditProjectEnvResponseContentHintBlobReadWriteToken.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return EditProjectEnvResponseContentHintBlobStoreIdModel(
-        EditProjectEnvResponseContentHintBlobStoreId.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return EditProjectEnvResponseContentHintBlobWebhookPublicKeyModel(
-        EditProjectEnvResponseContentHintBlobWebhookPublicKey.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return EditProjectEnvResponseContentHintPostgresUrlModel(
-        EditProjectEnvResponseContentHintPostgresUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return EditProjectEnvResponseContentHintPostgresUrlNonPoolingModel(
-        EditProjectEnvResponseContentHintPostgresUrlNonPooling.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return EditProjectEnvResponseContentHintPostgresPrismaUrlModel(
-        EditProjectEnvResponseContentHintPostgresPrismaUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return EditProjectEnvResponseContentHintPostgresUserModel(
-        EditProjectEnvResponseContentHintPostgresUser.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return EditProjectEnvResponseContentHintPostgresHostModel(
-        EditProjectEnvResponseContentHintPostgresHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return EditProjectEnvResponseContentHintPostgresPasswordModel(
-        EditProjectEnvResponseContentHintPostgresPassword.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return EditProjectEnvResponseContentHintPostgresDatabaseModel(
-        EditProjectEnvResponseContentHintPostgresDatabase.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return EditProjectEnvResponseContentHintPostgresUrlNoSslModel(
-        EditProjectEnvResponseContentHintPostgresUrlNoSsl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return EditProjectEnvResponseContentHintIntegrationStoreSecretModel(
-        EditProjectEnvResponseContentHintIntegrationStoreSecret.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return EditProjectEnvResponseContentHintFlagsConnectionStringModel(
-        EditProjectEnvResponseContentHintFlagsConnectionString.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for EditProjectEnvResponseContentHint");
   }
 }
@@ -522,5 +392,17 @@ final class EditProjectEnvResponseContentHintPostgresUserModel extends EditProje
 final class EditProjectEnvResponseContentHintPostgresHostModel extends EditProjectEnvResponseContentHint {
   final EditProjectEnvResponseContentHintPostgresHost value;
   const EditProjectEnvResponseContentHintPostgresHostModel(this.value);
+  @override Object? toJson() => value.toJson();
+}
+
+final class EditProjectEnvResponseContentHintPostgresPasswordModel extends EditProjectEnvResponseContentHint {
+  final EditProjectEnvResponseContentHintPostgresPassword value;
+  const EditProjectEnvResponseContentHintPostgresPasswordModel(this.value);
+  @override Object? toJson() => value.toJson();
+}
+
+final class EditProjectEnvResponseContentHintPostgresDatabaseModel extends EditProjectEnvResponseContentHint {
+  final EditProjectEnvResponseContentHintPostgresDatabase value;
+  const EditProjectEnvResponseContentHintPostgresDatabaseModel(this.value);
   @override Object? toJson() => value.toJson();
 }

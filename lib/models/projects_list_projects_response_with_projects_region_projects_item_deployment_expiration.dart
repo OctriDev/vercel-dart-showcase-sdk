@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 /// Retention policies for deployments. These are enforced at the project level, but we also maintain an instance of
 /// this at the team level as a default policy that gets applied to new projects.
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemDeploymentExpiration

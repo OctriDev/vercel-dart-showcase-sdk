@@ -3,7 +3,6 @@
 
 part of 'rolling_release.dart';
 
-// rolling_release domain models
 class UpdateRollingReleaseConfigResponseWithAnyRollingRelease implements SdkJsonModel {
   final dynamic rollingRelease;
 
@@ -169,25 +168,16 @@ sealed class UpdateRollingReleaseConfigResponse extends SdkUnion {
   const UpdateRollingReleaseConfigResponse();
   factory UpdateRollingReleaseConfigResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateRollingReleaseConfigResponseWithAnyRollingRelease.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateRollingReleaseConfigResponseWithAny(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateRollingReleaseConfigResponseWithObjectRollingRelease.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateRollingReleaseConfigResponseWithObject(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateRollingReleaseConfigResponse>(json, [
+        () => UpdateRollingReleaseConfigResponseWithAny(
+          UpdateRollingReleaseConfigResponseWithAnyRollingRelease.fromJson(json)
+        ),
+        () => UpdateRollingReleaseConfigResponseWithObject(
+          UpdateRollingReleaseConfigResponseWithObjectRollingRelease.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateRollingReleaseConfigResponseWithAny(
-        UpdateRollingReleaseConfigResponseWithAnyRollingRelease.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateRollingReleaseConfigResponseWithObject(
-        UpdateRollingReleaseConfigResponseWithObjectRollingRelease.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateRollingReleaseConfigResponse");
   }
 }

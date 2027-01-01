@@ -3,7 +3,6 @@
 
 part of 'projects_update_microfrontends.dart';
 
-// projects_update_microfrontends domain models
 class UpdateMicrofrontendsResponseEnvItemContentHintPostgresHost implements SdkJsonModel {
   final String storeId;
   final UpdateMicrofrontendsResponseEnvItemContentHintPostgresHostType type;
@@ -284,194 +283,61 @@ sealed class UpdateMicrofrontendsResponseEnvItemContentHint extends SdkUnion {
   const UpdateMicrofrontendsResponseEnvItemContentHint();
   factory UpdateMicrofrontendsResponseEnvItemContentHint.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateMicrofrontendsResponseEnvItemContentHintRedisUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseEnvItemContentHintRedisUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiToken.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiTokenModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiReadOnlyToken.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiReadOnlyTokenModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseEnvItemContentHintBlobReadWriteToken.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseEnvItemContentHintBlobReadWriteTokenModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseEnvItemContentHintBlobStoreId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseEnvItemContentHintBlobStoreIdModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseEnvItemContentHintBlobWebhookPublicKey.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseEnvItemContentHintBlobWebhookPublicKeyModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNonPooling.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNonPoolingModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseEnvItemContentHintPostgresPrismaUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseEnvItemContentHintPostgresPrismaUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseEnvItemContentHintPostgresUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseEnvItemContentHintPostgresUserModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseEnvItemContentHintPostgresHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseEnvItemContentHintPostgresHostModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseEnvItemContentHintPostgresPassword.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseEnvItemContentHintPostgresPasswordModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabase.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabaseModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSsl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSslModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecret.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecretModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionString.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionStringModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateMicrofrontendsResponseEnvItemContentHint>(json, [
+        () => UpdateMicrofrontendsResponseEnvItemContentHintRedisUrlModel(
+          UpdateMicrofrontendsResponseEnvItemContentHintRedisUrl.fromJson(json)
+        ),
+        () => UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiUrlModel(
+          UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiUrl.fromJson(json)
+        ),
+        () => UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiTokenModel(
+          UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiToken.fromJson(json)
+        ),
+        () => UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiReadOnlyTokenModel(
+          UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiReadOnlyToken.fromJson(json)
+        ),
+        () => UpdateMicrofrontendsResponseEnvItemContentHintBlobReadWriteTokenModel(
+          UpdateMicrofrontendsResponseEnvItemContentHintBlobReadWriteToken.fromJson(json)
+        ),
+        () => UpdateMicrofrontendsResponseEnvItemContentHintBlobStoreIdModel(
+          UpdateMicrofrontendsResponseEnvItemContentHintBlobStoreId.fromJson(json)
+        ),
+        () => UpdateMicrofrontendsResponseEnvItemContentHintBlobWebhookPublicKeyModel(
+          UpdateMicrofrontendsResponseEnvItemContentHintBlobWebhookPublicKey.fromJson(json)
+        ),
+        () => UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlModel(
+          UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrl.fromJson(json)
+        ),
+        () => UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNonPoolingModel(
+          UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNonPooling.fromJson(json)
+        ),
+        () => UpdateMicrofrontendsResponseEnvItemContentHintPostgresPrismaUrlModel(
+          UpdateMicrofrontendsResponseEnvItemContentHintPostgresPrismaUrl.fromJson(json)
+        ),
+        () => UpdateMicrofrontendsResponseEnvItemContentHintPostgresUserModel(
+          UpdateMicrofrontendsResponseEnvItemContentHintPostgresUser.fromJson(json)
+        ),
+        () => UpdateMicrofrontendsResponseEnvItemContentHintPostgresHostModel(
+          UpdateMicrofrontendsResponseEnvItemContentHintPostgresHost.fromJson(json)
+        ),
+        () => UpdateMicrofrontendsResponseEnvItemContentHintPostgresPasswordModel(
+          UpdateMicrofrontendsResponseEnvItemContentHintPostgresPassword.fromJson(json)
+        ),
+        () => UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabaseModel(
+          UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabase.fromJson(json)
+        ),
+        () => UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSslModel(
+          UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSsl.fromJson(json)
+        ),
+        () => UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecretModel(
+          UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecret.fromJson(json)
+        ),
+        () => UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionStringModel(
+          UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionString.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateMicrofrontendsResponseEnvItemContentHintRedisUrlModel(
-        UpdateMicrofrontendsResponseEnvItemContentHintRedisUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiUrlModel(
-        UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiTokenModel(
-        UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiToken.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiReadOnlyTokenModel(
-        UpdateMicrofrontendsResponseEnvItemContentHintRedisRestApiReadOnlyToken.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseEnvItemContentHintBlobReadWriteTokenModel(
-        UpdateMicrofrontendsResponseEnvItemContentHintBlobReadWriteToken.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseEnvItemContentHintBlobStoreIdModel(
-        UpdateMicrofrontendsResponseEnvItemContentHintBlobStoreId.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseEnvItemContentHintBlobWebhookPublicKeyModel(
-        UpdateMicrofrontendsResponseEnvItemContentHintBlobWebhookPublicKey.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlModel(
-        UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNonPoolingModel(
-        UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNonPooling.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseEnvItemContentHintPostgresPrismaUrlModel(
-        UpdateMicrofrontendsResponseEnvItemContentHintPostgresPrismaUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseEnvItemContentHintPostgresUserModel(
-        UpdateMicrofrontendsResponseEnvItemContentHintPostgresUser.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseEnvItemContentHintPostgresHostModel(
-        UpdateMicrofrontendsResponseEnvItemContentHintPostgresHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseEnvItemContentHintPostgresPasswordModel(
-        UpdateMicrofrontendsResponseEnvItemContentHintPostgresPassword.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabaseModel(
-        UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabase.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSslModel(
-        UpdateMicrofrontendsResponseEnvItemContentHintPostgresUrlNoSsl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecretModel(
-        UpdateMicrofrontendsResponseEnvItemContentHintIntegrationStoreSecret.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionStringModel(
-        UpdateMicrofrontendsResponseEnvItemContentHintFlagsConnectionString.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateMicrofrontendsResponseEnvItemContentHint");
   }
 }
@@ -557,5 +423,19 @@ final class UpdateMicrofrontendsResponseEnvItemContentHintPostgresHostModel
   extends UpdateMicrofrontendsResponseEnvItemContentHint {
   final UpdateMicrofrontendsResponseEnvItemContentHintPostgresHost value;
   const UpdateMicrofrontendsResponseEnvItemContentHintPostgresHostModel(this.value);
+  @override Object? toJson() => value.toJson();
+}
+
+final class UpdateMicrofrontendsResponseEnvItemContentHintPostgresPasswordModel
+  extends UpdateMicrofrontendsResponseEnvItemContentHint {
+  final UpdateMicrofrontendsResponseEnvItemContentHintPostgresPassword value;
+  const UpdateMicrofrontendsResponseEnvItemContentHintPostgresPasswordModel(this.value);
+  @override Object? toJson() => value.toJson();
+}
+
+final class UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabaseModel
+  extends UpdateMicrofrontendsResponseEnvItemContentHint {
+  final UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabase value;
+  const UpdateMicrofrontendsResponseEnvItemContentHintPostgresDatabaseModel(this.value);
   @override Object? toJson() => value.toJson();
 }

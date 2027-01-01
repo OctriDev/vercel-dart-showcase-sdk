@@ -3,7 +3,6 @@
 
 part of 'projects_update_project.dart';
 
-// projects_update_project domain models
 sealed class UpdateProjectResponseEnvItemTarget extends SdkUnion {
   const UpdateProjectResponseEnvItemTarget();
   factory UpdateProjectResponseEnvItemTarget.fromJson(Object? json) {

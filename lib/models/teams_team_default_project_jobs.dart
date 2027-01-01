@@ -3,7 +3,6 @@
 
 part of 'teams.dart';
 
-// teams domain models
 /// Default job configuration applied to new projects created in this team.
 class TeamDefaultProjectJobs implements SdkJsonModel {
   /// Default job configuration applied to new projects created in this team.
@@ -67,9 +66,7 @@ class TeamDefaultProjectJobs implements SdkJsonModel {
 
 /// Default roles for the team.
 class TeamDefaultRoles implements SdkJsonModel {
-  /// Optional array value serialized in the `teamPermissions` wire field.
   final List<TeamDefaultRolesTeamPermissionsItem>? teamPermissions;
-  /// Optional array value serialized in the `teamRoles` wire field.
   final List<TeamDefaultRolesTeamRolesItem>? teamRoles;
 
   const TeamDefaultRoles({this.teamPermissions, this.teamRoles});
@@ -109,11 +106,8 @@ class TeamDefaultRoles implements SdkJsonModel {
 
 /// `enabled: true` with empty `sources` is deny-all.
 class TeamDeploymentPolicyDeploymentSourcesItem implements SdkJsonModel {
-  /// Required enumerated value serialized in the `enabled` wire field.
   final TeamDeploymentPolicyDeploymentSourcesItemEnabled enabled;
-  /// Required array value serialized in the `environments` wire field.
   final List<TeamDeploymentPolicyDeploymentSourcesItemEnvironmentsItem> environments;
-  /// Required array value serialized in the `sources` wire field.
   final List<TeamDeploymentPolicyDeploymentSourcesItemSourcesItem> sources;
 
   const TeamDeploymentPolicyDeploymentSourcesItem({
@@ -179,11 +173,8 @@ class TeamDeploymentPolicyDeploymentSourcesItem implements SdkJsonModel {
 
 /// `enabled: true` with empty `sources` is deny-all.
 class TeamDeploymentPolicyGitSourcesItem implements SdkJsonModel {
-  /// Required enumerated value serialized in the `enabled` wire field.
   final TeamDeploymentPolicyGitSourcesItemEnabled enabled;
-  /// Required array value serialized in the `environments` wire field.
   final List<TeamDeploymentPolicyGitSourcesItemEnvironmentsItem> environments;
-  /// Required array value serialized in the `sources` wire field.
   final List<TeamDeploymentPolicyGitSourcesItemSourcesItem> sources;
 
   const TeamDeploymentPolicyGitSourcesItem({required this.enabled, required this.environments, required this.sources});
@@ -239,9 +230,7 @@ class TeamDeploymentPolicyGitSourcesItem implements SdkJsonModel {
 /// Composable deployment-time policy for the team. Used as the default for every project on the team, with optional
 /// per-project overrides on `project.deploymentPolicy`.
 class TeamDeploymentPolicy implements SdkJsonModel {
-  /// Optional array value serialized in the `deploymentSources` wire field.
   final List<TeamDeploymentPolicyDeploymentSourcesItem>? deploymentSources;
-  /// Optional array value serialized in the `gitSources` wire field.
   final List<TeamDeploymentPolicyGitSourcesItem>? gitSources;
 
   const TeamDeploymentPolicy({this.deploymentSources, this.gitSources});
@@ -284,11 +273,9 @@ class TeamDeploymentPolicy implements SdkJsonModel {
 /// Pro deployment-storage pricing rollout cohort and milestones. Absent when the team has not been placed in a rollout
 /// cohort yet.
 class TeamDeploymentStorageRollout implements SdkJsonModel {
-  /// Required enumerated value serialized in the `cohort` wire field.
   final TeamDeploymentStorageRolloutCohort cohort;
   /// When team-wide metering was recorded for this rollout.
   final double? meteredAt;
-  /// Optional enumerated value serialized in the `meterReason` wire field.
   final TeamDeploymentStorageRolloutMeterReason? meterReason;
   /// When the calendar retention-reduce migration applied 30d retention.
   final double? retentionAppliedAt;
@@ -358,29 +345,17 @@ class TeamDeploymentStorageRollout implements SdkJsonModel {
   };
 }
 
-/// Optional object value serialized in the `joinedFrom` wire field.
 class TeamMembershipJoinedFrom implements SdkJsonModel {
-  /// Optional `string` value serialized in the `commitId` wire field.
   final String? commitId;
-  /// Optional `number` value serialized in the `dsyncConnectedAt` wire field.
   final double? dsyncConnectedAt;
-  /// Optional `string` value serialized in the `dsyncUserId` wire field.
   final String? dsyncUserId;
-  /// Optional API value serialized in the `gitUserId` wire field.
   final TeamMembershipJoinedFromGitUserId? gitUserId;
-  /// Optional `string` value serialized in the `gitUserLogin` wire field.
   final String? gitUserLogin;
-  /// Optional `string` value serialized in the `idpUserId` wire field.
   final String? idpUserId;
-  /// Required enumerated value serialized in the `origin` wire field.
   final TeamMembershipJoinedFromOrigin origin;
-  /// Optional `string` value serialized in the `repoId` wire field.
   final String? repoId;
-  /// Optional `string` value serialized in the `repoPath` wire field.
   final String? repoPath;
-  /// Optional `number` value serialized in the `ssoConnectedAt` wire field.
   final double? ssoConnectedAt;
-  /// Optional `string` value serialized in the `ssoUserId` wire field.
   final String? ssoUserId;
 
   const TeamMembershipJoinedFrom({
@@ -470,5 +445,27 @@ class TeamMembershipJoinedFrom implements SdkJsonModel {
     if (repoPath case final value?) 'repoPath': value,
     if (ssoConnectedAt case final value?) 'ssoConnectedAt': value,
     if (ssoUserId case final value?) 'ssoUserId': value,
+  };
+}
+
+class TeamMembershipEntitlementsItem implements SdkJsonModel {
+  final String entitlement;
+
+  const TeamMembershipEntitlementsItem({required this.entitlement});
+
+  TeamMembershipEntitlementsItem Function({String entitlement}) get copyWith => _copyWith;
+
+  TeamMembershipEntitlementsItem _copyWith({Object? entitlement = sdkOmittedValue}) => TeamMembershipEntitlementsItem(
+    entitlement: identical(entitlement, sdkOmittedValue) ? this.entitlement : entitlement as String,
+  );
+
+  factory TeamMembershipEntitlementsItem.fromJson(Map<String, dynamic> json) =>
+    sdkKeepRawJson(TeamMembershipEntitlementsItem(
+    entitlement: sdkRequired<String>(json['entitlement'] as String?, 'entitlement'),
+  ), json);
+
+  @override
+  Map<String, dynamic> toJson() => {
+    'entitlement': entitlement,
   };
 }

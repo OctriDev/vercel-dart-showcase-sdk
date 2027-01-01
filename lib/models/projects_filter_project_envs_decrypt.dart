@@ -3,7 +3,6 @@
 
 part of 'projects_filter.dart';
 
-// projects_filter domain models
 /// If true, the environment variable value will be decrypted
 final class FilterProjectEnvsDecrypt {
 

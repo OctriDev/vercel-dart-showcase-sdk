@@ -3,7 +3,6 @@
 
 part of 'authentication.dart';
 
-// authentication domain models
 class ExchangeSsoTokenBodyAuthorizationCode implements SdkJsonModel {
   /// The sensitive code received from Vercel
   final String code;
@@ -146,23 +145,12 @@ sealed class ExchangeSsoTokenBody extends SdkUnion {
   const ExchangeSsoTokenBody();
   factory ExchangeSsoTokenBody.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ExchangeSsoTokenBodyAuthorizationCode.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ExchangeSsoTokenBodyAuthorizationCodeModel(value); }
-      } catch (_) {}
-      try {
-        final value = ExchangeSsoTokenBodyRefreshToken.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ExchangeSsoTokenBodyRefresh(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<ExchangeSsoTokenBody>(json, [
+        () => ExchangeSsoTokenBodyAuthorizationCodeModel(ExchangeSsoTokenBodyAuthorizationCode.fromJson(json)),
+        () => ExchangeSsoTokenBodyRefresh(ExchangeSsoTokenBodyRefreshToken.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ExchangeSsoTokenBodyAuthorizationCodeModel(
-        ExchangeSsoTokenBodyAuthorizationCode.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ExchangeSsoTokenBodyRefresh(ExchangeSsoTokenBodyRefreshToken.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
     throw FormatException("No variant matched for ExchangeSsoTokenBody");
   }
 }
@@ -295,27 +283,14 @@ sealed class ExchangeSsoTokenResponse extends SdkUnion {
   const ExchangeSsoTokenResponse();
   factory ExchangeSsoTokenResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ExchangeSsoTokenResponseWithOptionalExpiresIn.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ExchangeSsoTokenResponseWithOptionalExpiresInModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ExchangeSsoTokenResponseWithExpiresIn.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ExchangeSsoTokenResponseWithExpiresInModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<ExchangeSsoTokenResponse>(json, [
+        () => ExchangeSsoTokenResponseWithOptionalExpiresInModel(
+          ExchangeSsoTokenResponseWithOptionalExpiresIn.fromJson(json)
+        ),
+        () => ExchangeSsoTokenResponseWithExpiresInModel(ExchangeSsoTokenResponseWithExpiresIn.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ExchangeSsoTokenResponseWithOptionalExpiresInModel(
-        ExchangeSsoTokenResponseWithOptionalExpiresIn.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ExchangeSsoTokenResponseWithExpiresInModel(
-        ExchangeSsoTokenResponseWithExpiresIn.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for ExchangeSsoTokenResponse");
   }
 }

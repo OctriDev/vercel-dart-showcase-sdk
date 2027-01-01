@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 class ListProjectsResponseItemCreatorUserUser implements SdkJsonModel {
   final String id;
 
@@ -255,43 +254,16 @@ sealed class ListProjectsResponseItemCreator extends SdkUnion {
   const ListProjectsResponseItemCreator();
   factory ListProjectsResponseItemCreator.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListProjectsResponseItemCreatorUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListProjectsResponseItemCreatorUserModel(value); }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseItemCreatorApp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListProjectsResponseItemCreatorAppModel(value); }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseItemCreatorIntegration.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListProjectsResponseItemCreatorIntegrationModel(value); }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseItemCreatorSystem.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListProjectsResponseItemCreatorSystemModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListProjectsResponseItemCreator>(json, [
+        () => ListProjectsResponseItemCreatorUserModel(ListProjectsResponseItemCreatorUser.fromJson(json)),
+        () => ListProjectsResponseItemCreatorAppModel(ListProjectsResponseItemCreatorApp.fromJson(json)),
+        () => ListProjectsResponseItemCreatorIntegrationModel(
+          ListProjectsResponseItemCreatorIntegration.fromJson(json)
+        ),
+        () => ListProjectsResponseItemCreatorSystemModel(ListProjectsResponseItemCreatorSystem.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListProjectsResponseItemCreatorUserModel(
-        ListProjectsResponseItemCreatorUser.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseItemCreatorAppModel(
-        ListProjectsResponseItemCreatorApp.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseItemCreatorIntegrationModel(
-        ListProjectsResponseItemCreatorIntegration.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseItemCreatorSystemModel(
-        ListProjectsResponseItemCreatorSystem.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for ListProjectsResponseItemCreator");
   }
 }

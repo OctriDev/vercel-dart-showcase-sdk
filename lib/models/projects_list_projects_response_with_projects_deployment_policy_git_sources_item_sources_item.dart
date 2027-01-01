@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 /// Allowlist entry for GitHub and Bitbucket, whose repos are identified by a flat `org`/`repo` (Bitbucket's
 /// workspace/owner maps to `org`, its repo slug to `repo`). Omit `repo` to match any repo in the org. Org is matched
 /// case-insensitively.
@@ -121,29 +120,18 @@ sealed class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsIt
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyGitSourcesItemSourcesItem();
   factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyGitSourcesItemSourcesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrg.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyGitSourcesItemSourcesItemOrg(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlab.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlabModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyGitSourcesItemSourcesItem>(
+        json,
+        [
+          () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyGitSourcesItemSourcesItemOrg(
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrg.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlabModel(
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlab.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyGitSourcesItemSourcesItemOrg(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyGitSourcesItemSourcesItemWithOrg.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlabModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyGitSourcesItemSourcesItemGitlab.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemDeploymentPolicyGitSourcesItemSourcesItem"
     );

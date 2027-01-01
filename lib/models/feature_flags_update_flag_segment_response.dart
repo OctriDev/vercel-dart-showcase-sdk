@@ -3,7 +3,6 @@
 
 part of 'feature_flags_update.dart';
 
-// feature_flags_update domain models
 class UpdateFlagSegmentResponseWithoutMetadataDataExcludeValueValueItem implements SdkJsonModel {
   final String? note;
   final String value;
@@ -451,21 +450,12 @@ sealed class UpdateFlagSegmentResponse extends SdkUnion {
   const UpdateFlagSegmentResponse();
   factory UpdateFlagSegmentResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateFlagSegmentResponseWithoutMetadata.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateFlagSegmentResponseWithoutMetadataModel(value); }
-      } catch (_) {}
-      try {
-        final value = Segment.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateFlagSegmentResponseSegment(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateFlagSegmentResponse>(json, [
+        () => UpdateFlagSegmentResponseWithoutMetadataModel(UpdateFlagSegmentResponseWithoutMetadata.fromJson(json)),
+        () => UpdateFlagSegmentResponseSegment(Segment.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateFlagSegmentResponseWithoutMetadataModel(
-        UpdateFlagSegmentResponseWithoutMetadata.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try { return UpdateFlagSegmentResponseSegment(Segment.fromJson(json as Map<String, dynamic>)); } catch (_) {}
     throw FormatException("No variant matched for UpdateFlagSegmentResponse");
   }
 }

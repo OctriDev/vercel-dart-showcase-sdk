@@ -3,7 +3,6 @@
 
 part of 'registrant_field.dart';
 
-// registrant_field domain models
 class RegistrantFieldStringRequiredWhenObject implements SdkJsonModel {
   final List<String> valueIn;
 

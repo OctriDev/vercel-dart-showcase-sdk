@@ -3,7 +3,6 @@
 
 part of 'feature_flags_create.dart';
 
-// feature_flags_create domain models
 class CreateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItems implements SdkJsonModel {
   final CreateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsType type;
   final List<CreateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsItemsItem> items;
@@ -101,29 +100,16 @@ sealed class CreateFlagSegmentRequestDataRulesItemConditionsItemRhs extends SdkU
     if (json is num) { return CreateFlagSegmentRequestDataRulesItemConditionsItemRhsDouble(json.toDouble()); }
     if (json is bool) { return CreateFlagSegmentRequestDataRulesItemConditionsItemRhsBool(json); }
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItems.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateFlagSegmentRequestDataRulesItemConditionsItemRhsWithPattern.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateFlagSegmentRequestDataRulesItemConditionsItemRhsWithPatternModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateFlagSegmentRequestDataRulesItemConditionsItemRhs>(json, [
+        () => CreateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsModel(
+          CreateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItems.fromJson(json)
+        ),
+        () => CreateFlagSegmentRequestDataRulesItemConditionsItemRhsWithPatternModel(
+          CreateFlagSegmentRequestDataRulesItemConditionsItemRhsWithPattern.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItemsModel(
-        CreateFlagSegmentRequestDataRulesItemConditionsItemRhsWithItems.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateFlagSegmentRequestDataRulesItemConditionsItemRhsWithPatternModel(
-        CreateFlagSegmentRequestDataRulesItemConditionsItemRhsWithPattern.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateFlagSegmentRequestDataRulesItemConditionsItemRhs");
   }
 }

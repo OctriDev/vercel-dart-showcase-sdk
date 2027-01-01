@@ -417,6 +417,7 @@ class MarketplaceNamespace {
   /// to Vercel, the user should redeploy their application and the expire the old credentials.
   ///
   /// **Deprecated:** this operation is deprecated and may be removed in a future release.
+  @Deprecated('This operation is deprecated and may be removed in a future release.')
   Future<void> updateResourceSecrets(
       {required String integrationConfigurationId,
       required String integrationProductIdOrSlug,

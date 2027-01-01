@@ -3,7 +3,6 @@
 
 part of 'deployments_get_deployment_events.dart';
 
-// deployments_get_deployment_events domain models
 /// Order of the returned events based on the timestamp.
 final class GetDeploymentEventsDirection {
 

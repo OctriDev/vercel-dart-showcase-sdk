@@ -3,7 +3,6 @@
 
 part of 'user.dart';
 
-// user domain models
 final class UserEventPayloadWithScopeDashboardModel extends UserEventPayload {
   final UserEventPayloadWithScopeDashboard value;
   const UserEventPayloadWithScopeDashboardModel(this.value);

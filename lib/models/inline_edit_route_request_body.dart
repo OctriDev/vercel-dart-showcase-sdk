@@ -100,7 +100,6 @@ class EditRouteResponseRouteRoute implements SdkJsonModel {
   final EditRouteResponseRouteRouteCheck? check;
   final EditRouteResponseRouteRouteContinue? continue_;
   final String? dest;
-  /// Typed representation of the `EditRouteResponseRouteRouteDestination` API schema.
   final EditRouteResponseRouteRouteDestination? destination;
   final List<String>? env;
   final List<EditRouteResponseRouteRouteHasItem>? has;

@@ -3,7 +3,6 @@
 
 part of 'deployments_create_deployment_response.dart';
 
-// deployments_create_deployment_response domain models
 class CreateDeploymentResponseLambdasAtprotoWithEnabledFalse implements SdkJsonModel {
   final CreateDeploymentResponseLambdasAtprotoWithEnabledFalseEnabled enabled;
 
@@ -147,29 +146,16 @@ sealed class CreateDeploymentResponseLambdasAtproto extends SdkUnion {
   const CreateDeploymentResponseLambdasAtproto();
   factory CreateDeploymentResponseLambdasAtproto.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateDeploymentResponseLambdasAtprotoWithEnabledFalse.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDeploymentResponseLambdasAtprotoWithEnabledFalseModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateDeploymentResponseLambdasAtprotoWithSubscription.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDeploymentResponseLambdasAtprotoWithSubscriptionModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateDeploymentResponseLambdasAtproto>(json, [
+        () => CreateDeploymentResponseLambdasAtprotoWithEnabledFalseModel(
+          CreateDeploymentResponseLambdasAtprotoWithEnabledFalse.fromJson(json)
+        ),
+        () => CreateDeploymentResponseLambdasAtprotoWithSubscriptionModel(
+          CreateDeploymentResponseLambdasAtprotoWithSubscription.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateDeploymentResponseLambdasAtprotoWithEnabledFalseModel(
-        CreateDeploymentResponseLambdasAtprotoWithEnabledFalse.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDeploymentResponseLambdasAtprotoWithSubscriptionModel(
-        CreateDeploymentResponseLambdasAtprotoWithSubscription.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateDeploymentResponseLambdasAtproto");
   }
 }

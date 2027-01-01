@@ -3,7 +3,6 @@
 
 part of 'projects_delete.dart';
 
-// projects_delete domain models
 sealed class DeleteProjectAvatarResponseDismissedToastsItemValueObjectPreviousValue extends SdkUnion {
   const DeleteProjectAvatarResponseDismissedToastsItemValueObjectPreviousValue();
   factory DeleteProjectAvatarResponseDismissedToastsItemValueObjectPreviousValue.fromJson(Object? json) {

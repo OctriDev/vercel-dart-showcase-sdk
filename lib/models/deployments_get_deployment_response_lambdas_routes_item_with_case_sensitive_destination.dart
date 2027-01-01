@@ -3,7 +3,6 @@
 
 part of 'deployments_get_deployment_response.dart';
 
-// deployments_get_deployment_response domain models
 class GetDeploymentResponseLambdasRoutesItemWithCaseSensitiveDestinationService implements SdkJsonModel {
   /// Routing-only path used to select a route inside the target service.
   final String? path;

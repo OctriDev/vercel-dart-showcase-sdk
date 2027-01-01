@@ -3,7 +3,6 @@
 
 part of 'checks_v2.dart';
 
-// checks_v2 domain models
 class CreateDeploymentCheckRunResponseWithCheckIdExpectationRef implements SdkJsonModel {
   final double invocationAttempt;
   final String invocationId;

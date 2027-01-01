@@ -3,7 +3,6 @@
 
 part of 'projects_create.dart';
 
-// projects_create domain models
 class CreateProjectEnvResponseCreatedItemContentHintRedisUrl implements SdkJsonModel {
   final String storeId;
   final CreateProjectEnvResponseCreatedItemContentHintRedisUrlType type;

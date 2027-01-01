@@ -3,7 +3,6 @@
 
 part of 'sandboxes_create.dart';
 
-// sandboxes_create domain models
 /// Clone a Git repository into the sandbox.
 class CreateSandboxesV2RequestSourceWithUsername implements SdkJsonModel {
   /// Indicates the source is a Git repository.
@@ -144,36 +143,19 @@ sealed class CreateSandboxesV2RequestSource extends SdkUnion {
   const CreateSandboxesV2RequestSource();
   factory CreateSandboxesV2RequestSource.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateSandboxesV2RequestSourceWithUsername.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateSandboxesV2RequestSourceWithUsernameModel(value); }
-      } catch (_) {}
-      try {
-        final value = CreateSandboxesV2RequestSourceWithOnlyTypeAndUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateSandboxesV2RequestSourceWithOnlyTypeAndUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateSandboxesV2RequestSourceWithSnapshotId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateSandboxesV2RequestSourceWithSnapshotIdModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateSandboxesV2RequestSource>(json, [
+        () => CreateSandboxesV2RequestSourceWithUsernameModel(
+          CreateSandboxesV2RequestSourceWithUsername.fromJson(json)
+        ),
+        () => CreateSandboxesV2RequestSourceWithOnlyTypeAndUrlModel(
+          CreateSandboxesV2RequestSourceWithOnlyTypeAndUrl.fromJson(json)
+        ),
+        () => CreateSandboxesV2RequestSourceWithSnapshotIdModel(
+          CreateSandboxesV2RequestSourceWithSnapshotId.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateSandboxesV2RequestSourceWithUsernameModel(
-        CreateSandboxesV2RequestSourceWithUsername.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateSandboxesV2RequestSourceWithOnlyTypeAndUrlModel(
-        CreateSandboxesV2RequestSourceWithOnlyTypeAndUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateSandboxesV2RequestSourceWithSnapshotIdModel(
-        CreateSandboxesV2RequestSourceWithSnapshotId.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateSandboxesV2RequestSource");
   }
 }

@@ -24,8 +24,42 @@ Map<String, dynamic> sdkClearedFields(Set<String> fields, Set<String> known) {
   return {for (final field in fields) field: null};
 }
 
+/// Of the [members] of a union that can read [json], the one that knows the most
+/// of its keys, and the first of several.
+///
+/// Of several, one that keeps the other keys as well goes before one that drops
+/// them. [undeclared] gives the keys such a member keeps, and null for the rest.
+T? sdkClosestMember<T extends SdkUnion>(
+    Map<String, dynamic> json, List<T Function()> members,
+    {Map<String, dynamic>? Function(T member)? undeclared}) {
+  T? closest;
+  var most = -1;
+  var keepsAll = false;
+  for (final read in members) {
+    try {
+      final member = read();
+      final kept = member.toJson();
+      // A nested union that does not know the payload keeps it as it is.
+      if (kept is! Map || identical(kept, json)) continue;
+      final others = undeclared?.call(member);
+      final known = json.keys
+          .where((key) => kept.containsKey(key) && !(others?.containsKey(key) ?? false))
+          .length;
+      if (known == json.length) return member;
+      if (known > most || (known == most && others != null && !keepsAll)) {
+        closest = member;
+        most = known;
+        keepsAll = others != null;
+      }
+    } catch (_) {
+      // Another member may read it.
+    }
+  }
+  return closest;
+}
+
 /// Whether [encoded], a decoded union branch written back to JSON, still holds
-/// every key of the [raw] payload: an untagged union takes such a branch first.
+/// every key of the [raw] payload: beside a free-form map only such a branch counts.
 bool sdkKeepsEveryKey(Map<String, dynamic> raw, Object? encoded) =>
     encoded is Map &&
     raw.entries.every((entry) => entry.value == null || encoded.containsKey(entry.key));

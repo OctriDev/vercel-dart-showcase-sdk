@@ -3,7 +3,6 @@
 
 part of 'deployments_get_deployment_response.dart';
 
-// deployments_get_deployment_response domain models
 /// Returns the deployment object for the authenticated owner, including private fields such as environment variables,
 /// build log URLs, and internal metadata.
 class GetDeploymentResponseLambdas implements SdkJsonModel {

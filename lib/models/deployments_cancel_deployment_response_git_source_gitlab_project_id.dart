@@ -3,7 +3,6 @@
 
 part of 'deployments_cancel_deployment_response.dart';
 
-// deployments_cancel_deployment_response domain models
 sealed class CancelDeploymentResponseGitSourceGitlabProjectId extends SdkUnion {
   const CancelDeploymentResponseGitSourceGitlabProjectId();
   factory CancelDeploymentResponseGitSourceGitlabProjectId.fromJson(Object? json) {

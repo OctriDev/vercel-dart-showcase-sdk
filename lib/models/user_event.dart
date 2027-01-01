@@ -3,18 +3,12 @@
 
 part of 'user.dart';
 
-// user domain models
 /// Metadata for {@link userId}.
 class UserEventUser implements SdkJsonModel {
-  /// Required `string` value serialized in the `avatar` wire field.
   final String avatar;
-  /// Required `string` value serialized in the `email` wire field.
   final String email;
-  /// Optional `string` value serialized in the `slug` wire field.
   final String? slug;
-  /// Required `string` value serialized in the `uid` wire field.
   final String uid;
-  /// Required `string` value serialized in the `username` wire field.
   final String username;
 
   const UserEventUser({
@@ -119,15 +113,12 @@ class UserEvent implements SdkJsonModel {
   final List<UserEventEntitiesItem> entities;
   /// The unique identifier of the Event.
   final String id;
-  /// Optional API value serialized in the `payload` wire field.
   final UserEventPayload? payload;
-  /// Optional API value serialized in the `principal` wire field.
   final UserEventPrincipal? principal;
   /// The ID of the principal who generated the event. The principal is typically a user, but it could also be an app,
   /// an integration, etc. The principal may have delegated its authority to an acting party, and so {@link viaIds}
   /// should be checked as well.
   final String principalId;
-  /// Optional `string` value serialized in the `requestId` wire field.
   final String? requestId;
   /// The ID of the session that the principal's token belongs to, when it belongs to one.
   final String? sessionId;

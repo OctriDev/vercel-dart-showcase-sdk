@@ -3,7 +3,6 @@
 
 part of 'billing.dart';
 
-// billing domain models
 class BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPriceIntervalOptions implements SdkJsonModel {
   /// The price intervals to add to the subscription
   final List<dynamic>? add;

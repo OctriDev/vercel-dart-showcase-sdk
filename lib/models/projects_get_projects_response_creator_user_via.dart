@@ -3,7 +3,6 @@
 
 part of 'projects_get.dart';
 
-// projects_get domain models
 class GetProjectsResponseCreatorUserViaAppApp implements SdkJsonModel {
   /// The protocol-facing OAuth client ID. This may differ from {@link id} when Client ID Metadata Documents (CIMD) are
   /// used.
@@ -164,25 +163,14 @@ sealed class GetProjectsResponseCreatorUserVia extends SdkUnion {
   const GetProjectsResponseCreatorUserVia();
   factory GetProjectsResponseCreatorUserVia.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetProjectsResponseCreatorUserViaApp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetProjectsResponseCreatorUserViaAppModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetProjectsResponseCreatorUserViaIntegration.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetProjectsResponseCreatorUserViaIntegrationModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetProjectsResponseCreatorUserVia>(json, [
+        () => GetProjectsResponseCreatorUserViaAppModel(GetProjectsResponseCreatorUserViaApp.fromJson(json)),
+        () => GetProjectsResponseCreatorUserViaIntegrationModel(
+          GetProjectsResponseCreatorUserViaIntegration.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetProjectsResponseCreatorUserViaAppModel(
-        GetProjectsResponseCreatorUserViaApp.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetProjectsResponseCreatorUserViaIntegrationModel(
-        GetProjectsResponseCreatorUserViaIntegration.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetProjectsResponseCreatorUserVia");
   }
 }

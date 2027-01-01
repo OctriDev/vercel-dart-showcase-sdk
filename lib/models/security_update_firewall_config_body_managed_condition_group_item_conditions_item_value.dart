@@ -3,7 +3,6 @@
 
 part of 'security_update.dart';
 
-// security_update domain models
 sealed class UpdateFirewallConfigBodyManagedRulesUpdateValueConditionGroupItemConditionsItemValue extends SdkUnion {
   const UpdateFirewallConfigBodyManagedRulesUpdateValueConditionGroupItemConditionsItemValue();
   factory UpdateFirewallConfigBodyManagedRulesUpdateValueConditionGroupItemConditionsItemValue.fromJson(Object? json) {

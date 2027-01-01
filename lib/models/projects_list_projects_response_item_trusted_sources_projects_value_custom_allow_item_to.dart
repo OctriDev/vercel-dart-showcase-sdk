@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 /// The target envs on the current project that may be accessed.
 class ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugs implements SdkJsonModel {
   final ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsPreset? preset;
@@ -97,29 +96,16 @@ sealed class ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemT
   const ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemTo();
   factory ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemTo.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugs.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithPreset.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemTo>(json, [
+        () => ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsModel(
+          ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugs.fromJson(json)
+        ),
+        () => ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetModel(
+          ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithPreset.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugsModel(
-        ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithSlugs.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithPresetModel(
-        ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemToWithPreset.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for ListProjectsResponseItemTrustedSourcesProjectsValueCustomAllowItemTo"
     );

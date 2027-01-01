@@ -3,12 +3,9 @@
 
 part of 'user.dart';
 
-// user domain models
 /// The payload of the event, if requested.
 class UserEventPayloadWithVersion implements SdkJsonModel {
-  /// Required enumerated value serialized in the `decision` wire field.
   final UserEventPayloadWithVersionDecision decision;
-  /// Required `string` value serialized in the `version` wire field.
   final String version;
 
   const UserEventPayloadWithVersion({required this.decision, required this.version});
@@ -43,7 +40,6 @@ class UserEventPayloadWithVersion implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithOnlyConsent implements SdkJsonModel {
-  /// Required enumerated value serialized in the `consent` wire field.
   final UserEventPayloadWithOnlyConsentConsent consent;
 
   const UserEventPayloadWithOnlyConsent({required this.consent});
@@ -70,7 +66,6 @@ class UserEventPayloadWithOnlyConsent implements SdkJsonModel {
 
 /// Represents configuration for remote caching
 class UserEventPayloadWithRemoteCachingRemoteCaching implements SdkJsonModel {
-  /// Optional enumerated value serialized in the `enabled` wire field.
   final UserEventPayloadWithRemoteCachingRemoteCachingEnabled? enabled;
 
   const UserEventPayloadWithRemoteCachingRemoteCaching({this.enabled});
@@ -136,7 +131,6 @@ class UserEventPayloadWithRemoteCaching implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithOnlyDeletedCount implements SdkJsonModel {
-  /// Required `number` value serialized in the `deletedCount` wire field.
   final double deletedCount;
 
   const UserEventPayloadWithOnlyDeletedCount({required this.deletedCount});
@@ -162,7 +156,6 @@ class UserEventPayloadWithOnlyDeletedCount implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithEnabledDefaultAndOnlyEnabled implements SdkJsonModel {
-  /// Required enumerated value serialized in the `enabled` wire field.
   final UserEventPayloadWithEnabledDefaultAndOnlyEnabledEnabled enabled;
 
   const UserEventPayloadWithEnabledDefaultAndOnlyEnabled({required this.enabled});
@@ -198,9 +191,7 @@ class UserEventPayloadWithEnabledDefaultAndOnlyEnabled implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithScopeDashboard implements SdkJsonModel {
-  /// Required enumerated value serialized in the `enabled` wire field.
   final UserEventPayloadWithScopeDashboardEnabled enabled;
-  /// Required enumerated value serialized in the `scope` wire field.
   final UserEventPayloadWithScopeDashboardScope scope;
 
   const UserEventPayloadWithScopeDashboard({required this.enabled, required this.scope});
@@ -239,9 +230,7 @@ class UserEventPayloadWithScopeDashboard implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithChoiceMapNext implements SdkJsonModel {
-  /// Optional object value serialized in the `next` wire field.
   final Map<String, UserEventPayloadWithChoiceMapNextNextValue>? next;
-  /// Optional object value serialized in the `previous` wire field.
   final Map<String, UserEventPayloadWithChoiceMapNextPreviousValue>? previous;
 
   const UserEventPayloadWithChoiceMapNext({this.next, this.previous});
@@ -284,9 +273,7 @@ class UserEventPayloadWithChoiceMapNext implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithIps implements SdkJsonModel {
-  /// Required `string` value serialized in the `domain` wire field.
   final String domain;
-  /// Required array value serialized in the `ips` wire field.
   final List<String> ips;
 
   const UserEventPayloadWithIps({required this.domain, required this.ips});
@@ -315,7 +302,6 @@ class UserEventPayloadWithIps implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithTokenTypes implements SdkJsonModel {
-  /// Required array value serialized in the `tokenTypes` wire field.
   final List<String> tokenTypes;
 
   const UserEventPayloadWithTokenTypes({required this.tokenTypes});
@@ -342,13 +328,9 @@ class UserEventPayloadWithTokenTypes implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithExportId implements SdkJsonModel {
-  /// Required `string` value serialized in the `exportId` wire field.
   final String exportId;
-  /// Required `string` value serialized in the `format` wire field.
   final String format;
-  /// Required `number` value serialized in the `from` wire field.
   final double from;
-  /// Required `number` value serialized in the `to` wire field.
   final double to;
 
   const UserEventPayloadWithExportId({

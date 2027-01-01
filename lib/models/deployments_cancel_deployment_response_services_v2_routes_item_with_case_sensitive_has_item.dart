@@ -3,7 +3,6 @@
 
 part of 'deployments_cancel_deployment_response.dart';
 
-// deployments_cancel_deployment_response domain models
 class CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHost
   implements SdkJsonModel {
   final CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostType type;
@@ -125,29 +124,18 @@ sealed class CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesIte
   const CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItem();
   factory CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKey.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemKey(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItem>(
+        json,
+        [
+          () => CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostModel(
+            CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHost.fromJson(json)
+          ),
+          () => CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemKey(
+            CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKey.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHostModel(
-        CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemKey(
-        CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItemWithKey.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for CancelDeploymentResponseServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveHasItem"
     );

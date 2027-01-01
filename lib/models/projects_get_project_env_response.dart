@@ -3,7 +3,6 @@
 
 part of 'projects_get.dart';
 
-// projects_get domain models
 class GetProjectEnvResponseWithoutValue implements SdkJsonModel {
   final String? comment;
   final String? configurationId;

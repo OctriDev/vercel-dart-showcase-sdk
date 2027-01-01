@@ -3,7 +3,6 @@
 
 part of 'deployments_cancel_deployment_response.dart';
 
-// deployments_cancel_deployment_response domain models
 class CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemHost implements SdkJsonModel {
   final CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemHostType type;
   final CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemHostValue value;
@@ -111,29 +110,16 @@ sealed class CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItem extends 
   const CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItem();
   factory CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemHostModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemWithKey.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemKey(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItem>(json, [
+        () => CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemHostModel(
+          CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemHost.fromJson(json)
+        ),
+        () => CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemKey(
+          CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemWithKey.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemHostModel(
-        CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemKey(
-        CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItemWithKey.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CancelDeploymentResponseRoutesItemWithCaseSensitiveHasItem");
   }
 }

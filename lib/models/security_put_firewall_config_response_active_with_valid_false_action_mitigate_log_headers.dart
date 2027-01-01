@@ -3,7 +3,6 @@
 
 part of 'security_put.dart';
 
-// security_put domain models
 sealed class PutFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateLogHeaders extends SdkUnion {
   const PutFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateLogHeaders();
   factory PutFirewallConfigResponseActiveRulesItemWithValidFalseActionMitigateLogHeaders.fromJson(Object? json) {

@@ -3,7 +3,6 @@
 
 part of 'project_routes_add.dart';
 
-// project_routes_add domain models
 class AddRouteResponseRouteRouteDestinationService implements SdkJsonModel {
   /// Routing-only path used to select a route inside the target service.
   final String? path;

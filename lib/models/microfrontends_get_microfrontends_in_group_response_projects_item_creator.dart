@@ -3,7 +3,6 @@
 
 part of 'microfrontends.dart';
 
-// microfrontends domain models
 class GetMicrofrontendsInGroupResponseProjectsItemCreatorUserUser implements SdkJsonModel {
   final String id;
 
@@ -290,51 +289,22 @@ sealed class GetMicrofrontendsInGroupResponseProjectsItemCreator extends SdkUnio
   const GetMicrofrontendsInGroupResponseProjectsItemCreator();
   factory GetMicrofrontendsInGroupResponseProjectsItemCreator.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetMicrofrontendsInGroupResponseProjectsItemCreatorUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetMicrofrontendsInGroupResponseProjectsItemCreatorUserModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetMicrofrontendsInGroupResponseProjectsItemCreatorApp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetMicrofrontendsInGroupResponseProjectsItemCreatorAppModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetMicrofrontendsInGroupResponseProjectsItemCreatorIntegration.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetMicrofrontendsInGroupResponseProjectsItemCreatorIntegrationModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetMicrofrontendsInGroupResponseProjectsItemCreatorSystem.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetMicrofrontendsInGroupResponseProjectsItemCreatorSystemModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetMicrofrontendsInGroupResponseProjectsItemCreator>(json, [
+        () => GetMicrofrontendsInGroupResponseProjectsItemCreatorUserModel(
+          GetMicrofrontendsInGroupResponseProjectsItemCreatorUser.fromJson(json)
+        ),
+        () => GetMicrofrontendsInGroupResponseProjectsItemCreatorAppModel(
+          GetMicrofrontendsInGroupResponseProjectsItemCreatorApp.fromJson(json)
+        ),
+        () => GetMicrofrontendsInGroupResponseProjectsItemCreatorIntegrationModel(
+          GetMicrofrontendsInGroupResponseProjectsItemCreatorIntegration.fromJson(json)
+        ),
+        () => GetMicrofrontendsInGroupResponseProjectsItemCreatorSystemModel(
+          GetMicrofrontendsInGroupResponseProjectsItemCreatorSystem.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetMicrofrontendsInGroupResponseProjectsItemCreatorUserModel(
-        GetMicrofrontendsInGroupResponseProjectsItemCreatorUser.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetMicrofrontendsInGroupResponseProjectsItemCreatorAppModel(
-        GetMicrofrontendsInGroupResponseProjectsItemCreatorApp.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetMicrofrontendsInGroupResponseProjectsItemCreatorIntegrationModel(
-        GetMicrofrontendsInGroupResponseProjectsItemCreatorIntegration.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetMicrofrontendsInGroupResponseProjectsItemCreatorSystemModel(
-        GetMicrofrontendsInGroupResponseProjectsItemCreatorSystem.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetMicrofrontendsInGroupResponseProjectsItemCreator");
   }
 }

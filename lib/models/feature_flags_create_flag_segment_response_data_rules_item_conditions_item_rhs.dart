@@ -3,7 +3,6 @@
 
 part of 'feature_flags_create.dart';
 
-// feature_flags_create domain models
 class CreateFlagSegmentResponseDataRulesItemConditionsItemRhsWithItems implements SdkJsonModel {
   final List<CreateFlagSegmentResponseDataRulesItemConditionsItemRhsWithItemsItemsItem> items;
   final CreateFlagSegmentResponseDataRulesItemConditionsItemRhsWithItemsType type;
@@ -108,29 +107,16 @@ sealed class CreateFlagSegmentResponseDataRulesItemConditionsItemRhs extends Sdk
     if (json is String) { return CreateFlagSegmentResponseDataRulesItemConditionsItemRhsString(json); }
     if (json is num) { return CreateFlagSegmentResponseDataRulesItemConditionsItemRhsDouble(json.toDouble()); }
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateFlagSegmentResponseDataRulesItemConditionsItemRhsWithItems.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateFlagSegmentResponseDataRulesItemConditionsItemRhsWithItemsModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateFlagSegmentResponseDataRulesItemConditionsItemRhsRegex.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateFlagSegmentResponseDataRulesItemConditionsItemRhsRegexModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateFlagSegmentResponseDataRulesItemConditionsItemRhs>(json, [
+        () => CreateFlagSegmentResponseDataRulesItemConditionsItemRhsWithItemsModel(
+          CreateFlagSegmentResponseDataRulesItemConditionsItemRhsWithItems.fromJson(json)
+        ),
+        () => CreateFlagSegmentResponseDataRulesItemConditionsItemRhsRegexModel(
+          CreateFlagSegmentResponseDataRulesItemConditionsItemRhsRegex.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateFlagSegmentResponseDataRulesItemConditionsItemRhsWithItemsModel(
-        CreateFlagSegmentResponseDataRulesItemConditionsItemRhsWithItems.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateFlagSegmentResponseDataRulesItemConditionsItemRhsRegexModel(
-        CreateFlagSegmentResponseDataRulesItemConditionsItemRhsRegex.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     try {
       return CreateFlagSegmentResponseDataRulesItemConditionsItemRhsPresetModel(
         CreateFlagSegmentResponseDataRulesItemConditionsItemRhsPreset.fromJson(json as bool)

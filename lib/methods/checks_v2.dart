@@ -22,7 +22,7 @@ Future<ListProjectChecksResponse> listProjectChecks(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<ListProjectChecksResponse>('GET',
           '/v2/projects'
-'/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}/checks',
+              '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}/checks',
           config: config,
           query: {'blocks': blocks, 'teamId': teamId, 'slug': slug},
           operationId: 'listProjectChecks',
@@ -30,7 +30,6 @@ Future<ListProjectChecksResponse> listProjectChecks(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Creates a check for a project. Provide `name` and `requires`, and configure its targets, source, blocking behavior,
 /// and timeout as needed. The check uses `deployment-url` for `requires`, `deployment-alias` for `blocks`, and 300
@@ -40,8 +39,6 @@ Future<ListProjectChecksResponse> listProjectChecks(ClientConfig config,
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-/// [source] Typed representation of the `CreateProjectCheckRequestSource` API
-///   schema.
 Future<CreateProjectCheckResponse> createProjectCheck(ClientConfig config,
     {required String projectIdOrName,
     required String name,
@@ -56,7 +53,7 @@ Future<CreateProjectCheckResponse> createProjectCheck(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<CreateProjectCheckResponse>('POST',
           '/v2/projects'
-'/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}/checks',
+              '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}/checks',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -74,7 +71,6 @@ Future<CreateProjectCheckResponse> createProjectCheck(ClientConfig config,
       .data;
 }
 
-
 /// Retrieves the details of a single check configured for a project. Provide the project identifier or name and the
 /// check identifier to select the check you want to inspect.
 ///
@@ -91,8 +87,8 @@ Future<GetProjectCheckResponse> getProjectCheck(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetProjectCheckResponse>('GET',
           '/v2/projects'
-'/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}/checks'
-'/${SdkUtils.pathSegment('checkId', checkId)}',
+              '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}/checks'
+              '/${SdkUtils.pathSegment('checkId', checkId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getProjectCheck',
@@ -100,7 +96,6 @@ Future<GetProjectCheckResponse> getProjectCheck(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Updates a project check's configuration, including its name, targets, and deployment behavior. Supply only the
 /// properties you want to change; `requires`, `blocks`, and `timeout` have defaults when omitted. Use the project and
@@ -124,8 +119,8 @@ Future<UpdateProjectCheckResponse> updateProjectCheck(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<UpdateProjectCheckResponse>('PATCH',
           '/v2/projects'
-'/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}/checks'
-'/${SdkUtils.pathSegment('checkId', checkId)}',
+              '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}/checks'
+              '/${SdkUtils.pathSegment('checkId', checkId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -142,7 +137,6 @@ Future<UpdateProjectCheckResponse> updateProjectCheck(ClientConfig config,
       .data;
 }
 
-
 /// Deletes a project check and all of its runs. Use the project and check identifiers to select the check to remove.
 /// The response confirms whether the deletion succeeded.
 ///
@@ -158,8 +152,8 @@ Future<DeleteProjectCheckResponse> deleteProjectCheck(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<DeleteProjectCheckResponse>('DELETE',
           '/v2/projects'
-'/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}/checks'
-'/${SdkUtils.pathSegment('checkId', checkId)}',
+              '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}/checks'
+              '/${SdkUtils.pathSegment('checkId', checkId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'deleteProjectCheck',
@@ -167,7 +161,6 @@ Future<DeleteProjectCheckResponse> deleteProjectCheck(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists all runs associated with a project check. Use the project and check identifiers to select the check whose run
 /// history you need. The response groups the results in a `runs` array.
@@ -185,8 +178,8 @@ Future<ListCheckRunsResponse> listCheckRuns(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<ListCheckRunsResponse>('GET',
           '/v2/projects'
-'/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}/checks'
-'/${SdkUtils.pathSegment('checkId', checkId)}/runs',
+              '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}/checks'
+              '/${SdkUtils.pathSegment('checkId', checkId)}/runs',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'listCheckRuns',
@@ -194,7 +187,6 @@ Future<ListCheckRunsResponse> listCheckRuns(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists all check runs associated with a deployment. Use `deploymentId` to select the deployment whose check runs you
 /// want to inspect. The response groups the results in a `runs` array.
@@ -211,7 +203,7 @@ Future<ListDeploymentCheckRunsResponse>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<ListDeploymentCheckRunsResponse>('GET',
           '/v2/deployments'
-'/${SdkUtils.pathSegment('deploymentId', deploymentId)}/check-runs',
+              '/${SdkUtils.pathSegment('deploymentId', deploymentId)}/check-runs',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'listDeploymentCheckRuns',
@@ -219,7 +211,6 @@ Future<ListDeploymentCheckRunsResponse>
           options: requestOptions))
       .data;
 }
-
 
 /// Creates a check run for a deployment. Supply `checkId` to associate the run with a project-level check; the request
 /// body is optional in the operation definition, but `checkId` is required when you provide a body. Use the deployment
@@ -238,7 +229,7 @@ Future<CreateDeploymentCheckRunResponse>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<CreateDeploymentCheckRunResponse>('POST',
           '/v2/deployments'
-'/${SdkUtils.pathSegment('deploymentId', deploymentId)}/check-runs',
+              '/${SdkUtils.pathSegment('deploymentId', deploymentId)}/check-runs',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'checkId': checkId},
@@ -247,7 +238,6 @@ Future<CreateDeploymentCheckRunResponse>
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves a single check run for a deployment. Use the deployment and check run identifiers to select the record.
 /// The response includes the run details and supports both runs backed by a project-level check and Vercel CI runs
@@ -266,8 +256,8 @@ Future<GetDeploymentCheckRunResponse> getDeploymentCheckRun(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetDeploymentCheckRunResponse>('GET',
           '/v2/deployments'
-'/${SdkUtils.pathSegment('deploymentId', deploymentId)}/check-runs'
-'/${SdkUtils.pathSegment('checkRunId', checkRunId)}',
+              '/${SdkUtils.pathSegment('deploymentId', deploymentId)}/check-runs'
+              '/${SdkUtils.pathSegment('checkRunId', checkRunId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getDeploymentCheckRun',
@@ -275,7 +265,6 @@ Future<GetDeploymentCheckRunResponse> getDeploymentCheckRun(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Updates a check run's status and related metadata for a deployment. Supply only the fields you want to change;
 /// `status` and `conclusion` are limited to their documented values, and `externalUrl` accepts the specified URL
@@ -306,8 +295,8 @@ Future<UpdateDeploymentCheckRunResponse>
 
   return (await sdkRequest<UpdateDeploymentCheckRunResponse>('PATCH',
           '/v2/deployments'
-'/${SdkUtils.pathSegment('deploymentId', deploymentId)}/check-runs'
-'/${SdkUtils.pathSegment('checkRunId', checkRunId)}',
+              '/${SdkUtils.pathSegment('deploymentId', deploymentId)}/check-runs'
+              '/${SdkUtils.pathSegment('checkRunId', checkRunId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {

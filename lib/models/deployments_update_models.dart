@@ -3,7 +3,6 @@
 
 part of 'deployments_update.dart';
 
-// deployments_update domain models
 class UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsSecretsItem implements SdkJsonModel {
   final String name;
   final String value;
@@ -227,29 +226,16 @@ sealed class UpdateIntegrationDeploymentActionRequestOutcomesItem extends SdkUni
   const UpdateIntegrationDeploymentActionRequestOutcomesItem();
   factory UpdateIntegrationDeploymentActionRequestOutcomesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecrets.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRules.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateIntegrationDeploymentActionRequestOutcomesItem>(json, [
+        () => UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsModel(
+          UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecrets.fromJson(json)
+        ),
+        () => UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesModel(
+          UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRules.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecretsModel(
-        UpdateIntegrationDeploymentActionRequestOutcomesItemWithSecrets.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRulesModel(
-        UpdateIntegrationDeploymentActionRequestOutcomesItemWithClaimRules.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateIntegrationDeploymentActionRequestOutcomesItem");
   }
 }

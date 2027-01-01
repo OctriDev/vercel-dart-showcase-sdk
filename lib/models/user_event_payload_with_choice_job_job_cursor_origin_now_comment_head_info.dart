@@ -3,20 +3,17 @@
 
 part of 'user.dart';
 
-// user domain models
 /// Cursor Origin
 class UserEventPayloadWithChoiceJobJobCursorOriginNowCommentHeadInfo implements SdkJsonModel {
   /// Owner (namespace) slug, e.g. `acme`.
   final String owner;
   /// Origin namespace id (`ns_…`).
   final String ownerId;
-  /// Required `string` value serialized in the `ref` wire field.
   final String ref;
   /// Repository name, e.g. `api`.
   final String repo;
   /// Origin repository id.
   final String repoId;
-  /// Required `string` value serialized in the `sha` wire field.
   final String sha;
 
   const UserEventPayloadWithChoiceJobJobCursorOriginNowCommentHeadInfo({
@@ -74,35 +71,22 @@ class UserEventPayloadWithChoiceJobJobCursorOriginNowCommentHeadInfo implements 
   };
 }
 
-/// Required object value serialized in the `job` wire field.
 class UserEventPayloadWithChoiceJobJobCursorOriginNowComment implements SdkJsonModel {
-  /// Optional `number` value serialized in the `createdAt` wire field.
   final double? createdAt;
-  /// Optional API value serialized in the `customEnvId` wire field.
   final dynamic customEnvId;
-  /// Optional enumerated value serialized in the `eventful` wire field.
   final UserEventPayloadWithChoiceJobJobCursorOriginNowCommentEventful? eventful;
-  /// Optional object value serialized in the `gitComments` wire field.
   final UserEventPayloadWithChoiceJobJobCursorOriginNowCommentGitComments? gitComments;
   /// Cursor Origin
   final UserEventPayloadWithChoiceJobJobCursorOriginNowCommentHeadInfo headInfo;
   /// Origin installation id (`i_…`) used to resolve the credential.
   final String installationId;
-  /// Optional `string` value serialized in the `linkedProjectId` wire field.
   final String? linkedProjectId;
-  /// Required `string` value serialized in the `owner` wire field.
   final String owner;
-  /// Required `number` value serialized in the `prId` wire field.
   final double prId;
-  /// Required API value serialized in the `projectId` wire field.
   final dynamic projectId;
-  /// Required enumerated value serialized in the `provider` wire field.
   final UserEventPayloadWithChoiceJobJobCursorOriginNowCommentProvider provider;
-  /// Required `string` value serialized in the `repo` wire field.
   final String repo;
-  /// Required `string` value serialized in the `repoId` wire field.
   final String repoId;
-  /// Required enumerated value serialized in the `type` wire field.
   final UserEventPayloadWithChoiceJobJobCursorOriginNowCommentType type;
 
   const UserEventPayloadWithChoiceJobJobCursorOriginNowComment({
@@ -247,107 +231,36 @@ sealed class UserEventPayloadWithChoiceJobJob extends SdkUnion {
   const UserEventPayloadWithChoiceJobJob();
   factory UserEventPayloadWithChoiceJobJob.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UserEventPayloadWithChoiceJobJobBitbucketPush.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithChoiceJobJobBitbucketPushModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithChoiceJobJobBitbucketNowComment.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithChoiceJobJobBitbucketNowCommentModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithChoiceJobJobPr.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithChoiceJobJobPrModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithChoiceJobJobPush.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithChoiceJobJobPushModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithChoiceJobJobNowComment.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithChoiceJobJobNowCommentModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithChoiceJobJobGitlabPush.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithChoiceJobJobGitlabPushModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithChoiceJobJobGitlabNowComment.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithChoiceJobJobGitlabNowCommentModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithChoiceJobJobVercelPush.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPayloadWithChoiceJobJobVercelPushModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithChoiceJobJobCursorOriginPush.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithChoiceJobJobCursorOriginPushModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithChoiceJobJobCursorOriginNowComment.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithChoiceJobJobCursorOriginNowCommentModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UserEventPayloadWithChoiceJobJob>(json, [
+        () => UserEventPayloadWithChoiceJobJobBitbucketPushModel(
+          UserEventPayloadWithChoiceJobJobBitbucketPush.fromJson(json)
+        ),
+        () => UserEventPayloadWithChoiceJobJobBitbucketNowCommentModel(
+          UserEventPayloadWithChoiceJobJobBitbucketNowComment.fromJson(json)
+        ),
+        () => UserEventPayloadWithChoiceJobJobPrModel(UserEventPayloadWithChoiceJobJobPr.fromJson(json)),
+        () => UserEventPayloadWithChoiceJobJobPushModel(UserEventPayloadWithChoiceJobJobPush.fromJson(json)),
+        () => UserEventPayloadWithChoiceJobJobNowCommentModel(
+          UserEventPayloadWithChoiceJobJobNowComment.fromJson(json)
+        ),
+        () => UserEventPayloadWithChoiceJobJobGitlabPushModel(
+          UserEventPayloadWithChoiceJobJobGitlabPush.fromJson(json)
+        ),
+        () => UserEventPayloadWithChoiceJobJobGitlabNowCommentModel(
+          UserEventPayloadWithChoiceJobJobGitlabNowComment.fromJson(json)
+        ),
+        () => UserEventPayloadWithChoiceJobJobVercelPushModel(
+          UserEventPayloadWithChoiceJobJobVercelPush.fromJson(json)
+        ),
+        () => UserEventPayloadWithChoiceJobJobCursorOriginPushModel(
+          UserEventPayloadWithChoiceJobJobCursorOriginPush.fromJson(json)
+        ),
+        () => UserEventPayloadWithChoiceJobJobCursorOriginNowCommentModel(
+          UserEventPayloadWithChoiceJobJobCursorOriginNowComment.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UserEventPayloadWithChoiceJobJobBitbucketPushModel(
-        UserEventPayloadWithChoiceJobJobBitbucketPush.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UserEventPayloadWithChoiceJobJobBitbucketNowCommentModel(
-        UserEventPayloadWithChoiceJobJobBitbucketNowComment.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UserEventPayloadWithChoiceJobJobPrModel(
-        UserEventPayloadWithChoiceJobJobPr.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UserEventPayloadWithChoiceJobJobPushModel(
-        UserEventPayloadWithChoiceJobJobPush.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UserEventPayloadWithChoiceJobJobNowCommentModel(
-        UserEventPayloadWithChoiceJobJobNowComment.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UserEventPayloadWithChoiceJobJobGitlabPushModel(
-        UserEventPayloadWithChoiceJobJobGitlabPush.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UserEventPayloadWithChoiceJobJobGitlabNowCommentModel(
-        UserEventPayloadWithChoiceJobJobGitlabNowComment.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UserEventPayloadWithChoiceJobJobVercelPushModel(
-        UserEventPayloadWithChoiceJobJobVercelPush.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UserEventPayloadWithChoiceJobJobCursorOriginPushModel(
-        UserEventPayloadWithChoiceJobJobCursorOriginPush.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UserEventPayloadWithChoiceJobJobCursorOriginNowCommentModel(
-        UserEventPayloadWithChoiceJobJobCursorOriginNowComment.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UserEventPayloadWithChoiceJobJob");
   }
 }

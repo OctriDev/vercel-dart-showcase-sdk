@@ -137,10 +137,8 @@ class CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmpOptions implemen
 }
 
 class CreateFlagSegmentRequestBodyDataRulesItemConditionsItem implements SdkJsonModel {
-  /// Typed representation of the `CreateFlagSegmentRequestDataRulesItemConditionsItemLhs` API schema.
   final CreateFlagSegmentRequestDataRulesItemConditionsItemLhs lhs;
   final CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmp cmp;
-  /// Typed representation of the `CreateFlagSegmentRequestDataRulesItemConditionsItemRhs` API schema.
   final CreateFlagSegmentRequestDataRulesItemConditionsItemRhs? rhs;
   final CreateFlagSegmentRequestBodyDataRulesItemConditionsItemCmpOptions? cmpOptions;
 
@@ -203,7 +201,6 @@ class CreateFlagSegmentRequestBodyDataRulesItemConditionsItem implements SdkJson
 class CreateFlagSegmentRequestBodyDataRulesItem implements SdkJsonModel {
   final String id;
   final List<CreateFlagSegmentRequestBodyDataRulesItemConditionsItem> conditions;
-  /// Typed representation of the `CreateFlagSegmentRequestDataRulesItemOutcome` API schema.
   final CreateFlagSegmentRequestDataRulesItemOutcome outcome;
 
   const CreateFlagSegmentRequestBodyDataRulesItem({required this.id, required this.conditions, required this.outcome});

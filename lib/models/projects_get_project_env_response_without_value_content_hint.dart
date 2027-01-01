@@ -3,7 +3,6 @@
 
 part of 'projects_get.dart';
 
-// projects_get domain models
 class GetProjectEnvResponseWithoutValueContentHintRedisUrl implements SdkJsonModel {
   final String storeId;
   final GetProjectEnvResponseWithoutValueContentHintRedisUrlType type;

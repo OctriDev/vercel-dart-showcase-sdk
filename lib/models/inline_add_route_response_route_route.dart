@@ -10,7 +10,6 @@ class AddRouteResponseRouteRoute implements SdkJsonModel {
   final AddRouteResponseRouteRouteCheck? check;
   final AddRouteResponseRouteRouteContinue? continue_;
   final String? dest;
-  /// Typed representation of the `AddRouteResponseRouteRouteDestination` API schema.
   final AddRouteResponseRouteRouteDestination? destination;
   final List<String>? env;
   final List<AddRouteResponseRouteRouteHasItem>? has;

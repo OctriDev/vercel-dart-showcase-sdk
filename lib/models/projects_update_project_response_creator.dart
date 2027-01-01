@@ -3,7 +3,6 @@
 
 part of 'projects_update_project.dart';
 
-// projects_update_project domain models
 class UpdateProjectResponseCreatorUserUser implements SdkJsonModel {
   final String id;
 
@@ -249,43 +248,14 @@ sealed class UpdateProjectResponseCreator extends SdkUnion {
   const UpdateProjectResponseCreator();
   factory UpdateProjectResponseCreator.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateProjectResponseCreatorUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateProjectResponseCreatorUserModel(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateProjectResponseCreatorApp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateProjectResponseCreatorAppModel(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateProjectResponseCreatorIntegration.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateProjectResponseCreatorIntegrationModel(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateProjectResponseCreatorSystem.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateProjectResponseCreatorSystemModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateProjectResponseCreator>(json, [
+        () => UpdateProjectResponseCreatorUserModel(UpdateProjectResponseCreatorUser.fromJson(json)),
+        () => UpdateProjectResponseCreatorAppModel(UpdateProjectResponseCreatorApp.fromJson(json)),
+        () => UpdateProjectResponseCreatorIntegrationModel(UpdateProjectResponseCreatorIntegration.fromJson(json)),
+        () => UpdateProjectResponseCreatorSystemModel(UpdateProjectResponseCreatorSystem.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateProjectResponseCreatorUserModel(
-        UpdateProjectResponseCreatorUser.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateProjectResponseCreatorAppModel(
-        UpdateProjectResponseCreatorApp.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateProjectResponseCreatorIntegrationModel(
-        UpdateProjectResponseCreatorIntegration.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateProjectResponseCreatorSystemModel(
-        UpdateProjectResponseCreatorSystem.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateProjectResponseCreator");
   }
 }

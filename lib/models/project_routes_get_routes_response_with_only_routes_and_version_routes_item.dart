@@ -3,7 +3,6 @@
 
 part of 'project_routes_get_routes_response.dart';
 
-// project_routes_get_routes_response domain models
 /// A routing rule with metadata for project-level routing.
 class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItem implements SdkJsonModel {
   /// Optional description of what the routing rule does.

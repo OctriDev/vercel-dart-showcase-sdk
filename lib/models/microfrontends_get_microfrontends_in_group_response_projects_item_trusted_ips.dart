@@ -3,7 +3,6 @@
 
 part of 'microfrontends.dart';
 
-// microfrontends domain models
 class GetMicrofrontendsInGroupResponseProjectsItemTrustedIpsWithAddressesAddressesItem implements SdkJsonModel {
   final String? note;
   final String value;
@@ -151,29 +150,16 @@ sealed class GetMicrofrontendsInGroupResponseProjectsItemTrustedIps extends SdkU
   const GetMicrofrontendsInGroupResponseProjectsItemTrustedIps();
   factory GetMicrofrontendsInGroupResponseProjectsItemTrustedIps.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetMicrofrontendsInGroupResponseProjectsItemTrustedIpsWithAddresses.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetMicrofrontendsInGroupResponseProjectsItemTrustedIpsWithAddressesModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetMicrofrontendsInGroupResponseProjectsItemTrustedIpsWithOnlyDeploymentType.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetMicrofrontendsInGroupResponseProjectsItemTrustedIpsWithOnlyDeploymentTypeModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetMicrofrontendsInGroupResponseProjectsItemTrustedIps>(json, [
+        () => GetMicrofrontendsInGroupResponseProjectsItemTrustedIpsWithAddressesModel(
+          GetMicrofrontendsInGroupResponseProjectsItemTrustedIpsWithAddresses.fromJson(json)
+        ),
+        () => GetMicrofrontendsInGroupResponseProjectsItemTrustedIpsWithOnlyDeploymentTypeModel(
+          GetMicrofrontendsInGroupResponseProjectsItemTrustedIpsWithOnlyDeploymentType.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetMicrofrontendsInGroupResponseProjectsItemTrustedIpsWithAddressesModel(
-        GetMicrofrontendsInGroupResponseProjectsItemTrustedIpsWithAddresses.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetMicrofrontendsInGroupResponseProjectsItemTrustedIpsWithOnlyDeploymentTypeModel(
-        GetMicrofrontendsInGroupResponseProjectsItemTrustedIpsWithOnlyDeploymentType.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetMicrofrontendsInGroupResponseProjectsItemTrustedIps");
   }
 }

@@ -3,7 +3,6 @@
 
 part of 'sandboxes_list.dart';
 
-// sandboxes_list domain models
 class ListSessionSnapshotsResponseObjectPagination implements SdkJsonModel {
   final double count;
   final String? next;

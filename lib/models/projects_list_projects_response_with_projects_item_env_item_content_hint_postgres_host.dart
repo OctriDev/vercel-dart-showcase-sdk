@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresHost
   implements SdkJsonModel {
   final String storeId;
@@ -314,194 +313,63 @@ sealed class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsIt
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHint();
   factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHint.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiToken.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiTokenModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiReadOnlyToken.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiReadOnlyTokenModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintBlobReadWriteToken.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintBlobReadWriteTokenModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintBlobStoreId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintBlobStoreIdModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintBlobWebhookPublicKey.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintBlobWebhookPublicKeyModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUrlNonPooling.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUrlNonPoolingModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresPrismaUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresPrismaUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUserModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresHostModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresPassword.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresPasswordModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresDatabase.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresDatabaseModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUrlNoSsl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUrlNoSslModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintIntegrationStoreSecret.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintIntegrationStoreSecretModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintFlagsConnectionString.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintFlagsConnectionStringModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHint>(
+        json,
+        [
+          () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisUrlModel(
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisUrl.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiUrlModel(
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiUrl.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiTokenModel(
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiToken.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiReadOnlyTokenModel(
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiReadOnlyToken.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintBlobReadWriteTokenModel(
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintBlobReadWriteToken.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintBlobStoreIdModel(
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintBlobStoreId.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintBlobWebhookPublicKeyModel(
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintBlobWebhookPublicKey.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUrlModel(
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUrl.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUrlNonPoolingModel(
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUrlNonPooling.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresPrismaUrlModel(
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresPrismaUrl.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUserModel(
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUser.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresHostModel(
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresHost.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresPasswordModel(
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresPassword.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresDatabaseModel(
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresDatabase.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUrlNoSslModel(
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUrlNoSsl.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintIntegrationStoreSecretModel(
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintIntegrationStoreSecret.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintFlagsConnectionStringModel(
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintFlagsConnectionString.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisUrlModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiUrlModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiTokenModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiToken.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiReadOnlyTokenModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintRedisRestApiReadOnlyToken.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintBlobReadWriteTokenModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintBlobReadWriteToken.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintBlobStoreIdModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintBlobStoreId.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintBlobWebhookPublicKeyModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintBlobWebhookPublicKey.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUrlModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUrlNonPoolingModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUrlNonPooling.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresPrismaUrlModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresPrismaUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUserModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUser.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresHostModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresPasswordModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresPassword.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresDatabaseModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresDatabase.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUrlNoSslModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresUrlNoSsl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintIntegrationStoreSecretModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintIntegrationStoreSecret.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintFlagsConnectionStringModel(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintFlagsConnectionString.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHint"
     );
@@ -589,5 +457,19 @@ final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsIte
   extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHint {
   final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresHost value;
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresHostModel(this.value);
+  @override Object? toJson() => value.toJson();
+}
+
+final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresPasswordModel
+  extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHint {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresPassword value;
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresPasswordModel(this.value);
+  @override Object? toJson() => value.toJson();
+}
+
+final class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresDatabaseModel
+  extends ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHint {
+  final ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresDatabase value;
+  const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemEnvItemContentHintPostgresDatabaseModel(this.value);
   @override Object? toJson() => value.toJson();
 }

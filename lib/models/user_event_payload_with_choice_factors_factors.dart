@@ -3,18 +3,11 @@
 
 part of 'user.dart';
 
-// user domain models
-/// Required object value serialized in the `factors[]` wire field.
 class UserEventPayloadWithChoiceFactorsFactorsObjectListItem implements SdkJsonModel {
-  /// Optional enumerated value serialized in the `legacy` wire field.
   final UserEventPayloadWithChoiceFactorsFactorsObjectListItemLegacy? legacy;
-  /// Required enumerated value serialized in the `origin` wire field.
   final UserEventPayloadWithChoiceFactorsFactorsObjectListItemOrigin origin;
-  /// Optional `string` value serialized in the `ssoType` wire field.
   final String? ssoType;
-  /// Optional `string` value serialized in the `teamId` wire field.
   final String? teamId;
-  /// Optional `string` value serialized in the `username` wire field.
   final String? username;
 
   const UserEventPayloadWithChoiceFactorsFactorsObjectListItem({

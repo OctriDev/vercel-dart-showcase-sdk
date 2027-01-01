@@ -3,7 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
 /// Custom environments available on the project. This list can include environments where the connector is not enabled.
 class ConnectProjectConnectionProjectCustomEnvironmentsItem implements SdkJsonModel {
   /// Stable custom environment ID.

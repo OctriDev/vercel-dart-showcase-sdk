@@ -3,7 +3,6 @@
 
 part of 'projects_upload.dart';
 
-// projects_upload domain models
 /// Allowlist entry for GitHub and Bitbucket, whose repos are identified by a flat `org`/`repo` (Bitbucket's
 /// workspace/owner maps to `org`, its repo slug to `repo`). Omit `repo` to match any repo in the org. Org is matched
 /// case-insensitively.
@@ -114,29 +113,16 @@ sealed class UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesIte
   const UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem();
   factory UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem>(json, [
+        () => UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgModel(
+          UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg.fromJson(json)
+        ),
+        () => UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabModel(
+          UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgModel(
-        UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabModel(
-        UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for UploadProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem"
     );

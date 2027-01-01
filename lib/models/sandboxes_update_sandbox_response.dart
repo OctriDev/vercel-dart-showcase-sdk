@@ -3,7 +3,6 @@
 
 part of 'sandboxes_update.dart';
 
-// sandboxes_update domain models
 class UpdateSandboxResponseWithOnlyRoutesAndSandbox implements SdkJsonModel {
   final List<SandboxPublicRoute> routes;
   /// This object contains information related to a Vercel NamedSandbox.
@@ -111,25 +110,12 @@ sealed class UpdateSandboxResponse extends SdkUnion {
   const UpdateSandboxResponse();
   factory UpdateSandboxResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateSandboxResponseWithOnlyRoutesAndSandbox.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateSandboxResponseWithOnlyRoutesAnd(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateSandboxResponseWithResumed.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateSandboxResponseWithResumedModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateSandboxResponse>(json, [
+        () => UpdateSandboxResponseWithOnlyRoutesAnd(UpdateSandboxResponseWithOnlyRoutesAndSandbox.fromJson(json)),
+        () => UpdateSandboxResponseWithResumedModel(UpdateSandboxResponseWithResumed.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateSandboxResponseWithOnlyRoutesAnd(
-        UpdateSandboxResponseWithOnlyRoutesAndSandbox.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateSandboxResponseWithResumedModel(
-        UpdateSandboxResponseWithResumed.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateSandboxResponse");
   }
 }

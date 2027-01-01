@@ -3,7 +3,6 @@
 
 part of 'projects_update_microfrontends.dart';
 
-// projects_update_microfrontends domain models
 class UpdateMicrofrontendsResponseExpirationWithExpiresAt implements SdkJsonModel {
   /// Unix ms timestamp when the project is scheduled to expire.
   final double expiresAt;
@@ -67,29 +66,16 @@ sealed class UpdateMicrofrontendsResponseExpiration extends SdkUnion {
   const UpdateMicrofrontendsResponseExpiration();
   factory UpdateMicrofrontendsResponseExpiration.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateMicrofrontendsResponseExpirationWithExpiresAt.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseExpirationWithExpiresAtModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseExpirationWithLockedAt.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseExpirationWithLockedAtModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateMicrofrontendsResponseExpiration>(json, [
+        () => UpdateMicrofrontendsResponseExpirationWithExpiresAtModel(
+          UpdateMicrofrontendsResponseExpirationWithExpiresAt.fromJson(json)
+        ),
+        () => UpdateMicrofrontendsResponseExpirationWithLockedAtModel(
+          UpdateMicrofrontendsResponseExpirationWithLockedAt.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateMicrofrontendsResponseExpirationWithExpiresAtModel(
-        UpdateMicrofrontendsResponseExpirationWithExpiresAt.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseExpirationWithLockedAtModel(
-        UpdateMicrofrontendsResponseExpirationWithLockedAt.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateMicrofrontendsResponseExpiration");
   }
 }

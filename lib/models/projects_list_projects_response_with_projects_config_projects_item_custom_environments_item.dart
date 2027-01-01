@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 /// Internal representation of a custom environment with all required properties
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemCustomEnvironmentsItem
   implements SdkJsonModel {

@@ -3,7 +3,6 @@
 
 part of 'projects_filter.dart';
 
-// projects_filter domain models
 sealed class FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTarget extends SdkUnion {
   const FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTarget();
   factory FilterProjectEnvsResponseWithHiddenProductionEnvCountEnvsItemTarget.fromJson(Object? json) {

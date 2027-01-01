@@ -3,7 +3,6 @@
 
 part of 'kms.dart';
 
-// kms domain models
 class GetKmsIssuerResponsePoliciesItemProjectGrant implements SdkJsonModel {
   final String createdAt;
   /// Environments whose OIDC tokens this grant authorizes. Each entry is either a system environment slug
@@ -151,25 +150,16 @@ sealed class GetKmsIssuerResponsePoliciesItem extends SdkUnion {
   const GetKmsIssuerResponsePoliciesItem();
   factory GetKmsIssuerResponsePoliciesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetKmsIssuerResponsePoliciesItemProjectGrant.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetKmsIssuerResponsePoliciesItemProjectGrantModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetKmsIssuerResponsePoliciesItemConnexGrant.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetKmsIssuerResponsePoliciesItemConnexGrantModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetKmsIssuerResponsePoliciesItem>(json, [
+        () => GetKmsIssuerResponsePoliciesItemProjectGrantModel(
+          GetKmsIssuerResponsePoliciesItemProjectGrant.fromJson(json)
+        ),
+        () => GetKmsIssuerResponsePoliciesItemConnexGrantModel(
+          GetKmsIssuerResponsePoliciesItemConnexGrant.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetKmsIssuerResponsePoliciesItemProjectGrantModel(
-        GetKmsIssuerResponsePoliciesItemProjectGrant.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetKmsIssuerResponsePoliciesItemConnexGrantModel(
-        GetKmsIssuerResponsePoliciesItemConnexGrant.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetKmsIssuerResponsePoliciesItem");
   }
 }

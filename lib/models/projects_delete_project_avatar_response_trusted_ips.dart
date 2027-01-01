@@ -3,7 +3,6 @@
 
 part of 'projects_delete.dart';
 
-// projects_delete domain models
 class DeleteProjectAvatarResponseTrustedIpsWithAddressesAddressesItem implements SdkJsonModel {
   final String? note;
   final String value;
@@ -142,29 +141,16 @@ sealed class DeleteProjectAvatarResponseTrustedIps extends SdkUnion {
   const DeleteProjectAvatarResponseTrustedIps();
   factory DeleteProjectAvatarResponseTrustedIps.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = DeleteProjectAvatarResponseTrustedIpsWithAddresses.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseTrustedIpsWithAddressesModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentType.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<DeleteProjectAvatarResponseTrustedIps>(json, [
+        () => DeleteProjectAvatarResponseTrustedIpsWithAddressesModel(
+          DeleteProjectAvatarResponseTrustedIpsWithAddresses.fromJson(json)
+        ),
+        () => DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeModel(
+          DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentType.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return DeleteProjectAvatarResponseTrustedIpsWithAddressesModel(
-        DeleteProjectAvatarResponseTrustedIpsWithAddresses.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentTypeModel(
-        DeleteProjectAvatarResponseTrustedIpsWithOnlyDeploymentType.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for DeleteProjectAvatarResponseTrustedIps");
   }
 }

@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 /// This object contains information related to the pagination of the current request using continuation tokens. Since
 /// CosmosDB doesn't support going to previous pages, only count and next are provided.
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationWithStringNext implements SdkJsonModel {
@@ -47,29 +46,14 @@ sealed class ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginat
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionPagination();
   factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionPagination.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationWithStringNext.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationStringNext(value);
-        }
-      } catch (_) {}
-      try {
-        final value = Pagination.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationPagination(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListProjectsResponseWithProjectsItemServerlessFunctionRegionPagination>(json, [
+        () => ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationStringNext(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationWithStringNext.fromJson(json)
+        ),
+        () => ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationPagination(Pagination.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationStringNext(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationWithStringNext.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemServerlessFunctionRegionPaginationPagination(
-        Pagination.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for ListProjectsResponseWithProjectsItemServerlessFunctionRegionPagination"
     );

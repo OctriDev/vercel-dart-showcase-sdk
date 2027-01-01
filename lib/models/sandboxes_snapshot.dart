@@ -3,7 +3,6 @@
 
 part of 'sandboxes.dart';
 
-// sandboxes domain models
 /// This object contains information related to a Snapshot of a Vercel Sandbox session (v2 API).
 class Snapshot implements SdkJsonModel {
   /// CPU architecture required to restore the snapshot.

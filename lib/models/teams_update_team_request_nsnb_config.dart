@@ -3,7 +3,6 @@
 
 part of 'teams.dart';
 
-// teams domain models
 /// NSNB configuration for the team.
 class UpdateTeamRequestNsnbConfigObject implements SdkJsonModel {
   /// The NSNB preference for the team.

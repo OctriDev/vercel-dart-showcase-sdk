@@ -3,12 +3,8 @@
 
 part of 'vercel_ci_get_vercel_ci.dart';
 
-// vercel_ci_get_vercel_ci domain models
-/// Required object value serialized in the `error` wire field.
 class GetVercelCiRepositorySettingsInternalServerErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const GetVercelCiRepositorySettingsInternalServerErrorError({required this.code, required this.message});
@@ -39,9 +35,7 @@ class GetVercelCiRepositorySettingsInternalServerErrorError implements SdkJsonMo
   };
 }
 
-/// Typed representation of the `GetVercelCiRepositorySettingsInternalServerError` API schema.
 class GetVercelCiRepositorySettingsInternalServerError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final GetVercelCiRepositorySettingsInternalServerErrorError error;
 
   const GetVercelCiRepositorySettingsInternalServerError({required this.error});
@@ -75,11 +69,8 @@ class GetVercelCiRepositorySettingsInternalServerError implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `error` wire field.
 class GetVercelCiRepositorySettingsPermissionDeniedErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const GetVercelCiRepositorySettingsPermissionDeniedErrorError({required this.code, required this.message});
@@ -110,9 +101,7 @@ class GetVercelCiRepositorySettingsPermissionDeniedErrorError implements SdkJson
   };
 }
 
-/// Typed representation of the `GetVercelCiRepositorySettingsPermissionDeniedError` API schema.
 class GetVercelCiRepositorySettingsPermissionDeniedError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final GetVercelCiRepositorySettingsPermissionDeniedErrorError error;
 
   const GetVercelCiRepositorySettingsPermissionDeniedError({required this.error});
@@ -171,15 +160,10 @@ final class GetVercelCiRepositorySettingsProvider {
 
 }
 
-/// Required object value serialized in the `error` wire field.
 class GetVercelCiRepositorySettingsRateLimitErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
-  /// Required `number` value serialized in the `limit` wire field.
   final double limit;
 
   const GetVercelCiRepositorySettingsRateLimitErrorError({
@@ -225,9 +209,7 @@ class GetVercelCiRepositorySettingsRateLimitErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `GetVercelCiRepositorySettingsRateLimitError` API schema.
 class GetVercelCiRepositorySettingsRateLimitError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final GetVercelCiRepositorySettingsRateLimitErrorError error;
 
   const GetVercelCiRepositorySettingsRateLimitError({required this.error});
@@ -258,11 +240,8 @@ class GetVercelCiRepositorySettingsRateLimitError implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `error` wire field.
 class GetVercelCiRepositorySettingsUnauthorizedErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const GetVercelCiRepositorySettingsUnauthorizedErrorError({required this.code, required this.message});
@@ -290,9 +269,7 @@ class GetVercelCiRepositorySettingsUnauthorizedErrorError implements SdkJsonMode
   };
 }
 
-/// Typed representation of the `GetVercelCiRepositorySettingsUnauthorizedError` API schema.
 class GetVercelCiRepositorySettingsUnauthorizedError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final GetVercelCiRepositorySettingsUnauthorizedErrorError error;
 
   const GetVercelCiRepositorySettingsUnauthorizedError({required this.error});

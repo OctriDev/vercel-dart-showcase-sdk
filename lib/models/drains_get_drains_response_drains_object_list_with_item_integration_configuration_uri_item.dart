@@ -3,10 +3,8 @@
 
 part of 'drains_get.dart';
 
-// drains_get domain models
 class GetDrainsResponseDrainsObjectListWithItemIntegrationConfigurationUriItem implements SdkJsonModel {
   final double createdAt;
-  /// Typed representation of the `GetDrainsResponseDrainsItemDeliveryValue` API schema.
   final GetDrainsResponseDrainsItemDeliveryValue delivery;
   final double? disabledAt;
   final String? disabledBy;
@@ -18,7 +16,6 @@ class GetDrainsResponseDrainsObjectListWithItemIntegrationConfigurationUriItem i
   final List<String>? projectIds;
   final List<GetDrainsResponseDrainsObjectListWithItemIntegrationConfigurationUriItemSamplingItem>? sampling;
   final GetDrainsResponseDrainsObjectListWithItemIntegrationConfigurationUriItemSchemas schemas;
-  /// Typed representation of the `GetDrainsResponseDrainsItemSourceValue` API schema.
   final GetDrainsResponseDrainsItemSourceValue source;
   final GetDrainsResponseDrainsObjectListWithItemIntegrationConfigurationUriItemStatus? status;
   final String? teamId;
@@ -27,7 +24,6 @@ class GetDrainsResponseDrainsObjectListWithItemIntegrationConfigurationUriItem i
   final String? integrationConfigurationUri;
   final String? integrationIcon;
   final String? integrationWebsite;
-  /// Typed representation of the `GetDrainsResponseDrainsItemProjectAccess` API schema.
   final GetDrainsResponseDrainsItemProjectAccess? projectAccess;
 
   const GetDrainsResponseDrainsObjectListWithItemIntegrationConfigurationUriItem({

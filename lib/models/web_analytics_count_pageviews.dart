@@ -3,7 +3,6 @@
 
 part of 'web_analytics.dart';
 
-// web_analytics domain models
 class CountPageviewsResponseDataWithBrowserName implements SdkJsonModel {
   final String browserName;
   final String country;
@@ -211,25 +210,15 @@ sealed class CountPageviewsResponseData extends SdkUnion {
   const CountPageviewsResponseData();
   factory CountPageviewsResponseData.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CountPageviewsResponseDataWithBrowserName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CountPageviewsResponseDataWithBrowserNameModel(value); }
-      } catch (_) {}
-      try {
-        final value = CountPageviewsResponseDataWithPageviews.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CountPageviewsResponseDataWith(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<CountPageviewsResponseData>(json, [
+        () => CountPageviewsResponseDataWithBrowserNameModel(CountPageviewsResponseDataWithBrowserName.fromJson(json)),
+        () => CountPageviewsResponseDataWith(CountPageviewsResponseDataWithPageviews.fromJson(json)),
+      ], undeclared: (member) => switch (member) {
+        CountPageviewsResponseDataWithBrowserNameModel(:final value) => value.additionalProperties,
+        _ => null,
+      });
+      if (closest != null) { return closest; }
     }
-    try {
-      return CountPageviewsResponseDataWithBrowserNameModel(
-        CountPageviewsResponseDataWithBrowserName.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CountPageviewsResponseDataWith(
-        CountPageviewsResponseDataWithPageviews.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CountPageviewsResponseData");
   }
 }

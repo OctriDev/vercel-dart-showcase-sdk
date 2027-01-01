@@ -3,7 +3,6 @@
 
 part of 'domains_registrar_get.dart';
 
-// domains_registrar_get domain models
 class GetOrderResponseDomainsItemTransferErrorUnsupportedLanguageCodeDetails implements SdkJsonModel {
   final String detectedLanguageCode;
 

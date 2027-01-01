@@ -3,7 +3,6 @@
 
 part of 'projects_upload.dart';
 
-// projects_upload domain models
 sealed class UploadProjectAvatarResponseTargetsValueAliasAssigned extends SdkUnion {
   const UploadProjectAvatarResponseTargetsValueAliasAssigned();
   factory UploadProjectAvatarResponseTargetsValueAliasAssigned.fromJson(Object? json) {

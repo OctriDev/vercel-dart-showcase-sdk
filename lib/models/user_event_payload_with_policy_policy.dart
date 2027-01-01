@@ -3,27 +3,22 @@
 
 part of 'user.dart';
 
-// user domain models
 /// A full point-in-time snapshot of an OIDC exchange policy, captured on every lifecycle event so the audit trail
 /// records exactly what the policy looked like. Mirrors the management endpoints' public response shape.
 class UserEventPayloadWithPolicyPolicy implements SdkJsonModel {
   /// Claim matchers an OIDC token must satisfy to use the policy.
   final List<UserEventPayloadWithPolicyPolicyClaimsItem> claims;
-  /// Required `string` value serialized in the `clientId` wire field.
   final String clientId;
   /// Creation time (epoch ms).
   final double createdAt;
-  /// Required `string` value serialized in the `issuerUrl` wire field.
   final String issuerUrl;
   /// Human-readable policy name, or `null` when unnamed.
   final String? name;
   /// Permission boundary (`['*']` = the app's full declared permissions).
   final List<String> permissions;
-  /// Required `string` value serialized in the `policyId` wire field.
   final String policyId;
   /// Resource boundary, or `null` when the policy has none.
   final UserEventPayloadWithPolicyPolicyResources? resources;
-  /// Required `string` value serialized in the `teamId` wire field.
   final String teamId;
   /// Last-update time (epoch ms).
   final double updatedAt;
@@ -128,7 +123,6 @@ class UserEventPayloadWithPolicy implements SdkJsonModel {
   /// A full point-in-time snapshot of an OIDC exchange policy, captured on every lifecycle event so the audit trail
   /// records exactly what the policy looked like. Mirrors the management endpoints' public response shape.
   final UserEventPayloadWithPolicyPolicy policy;
-  /// Optional `string` value serialized in the `appName` wire field.
   final String? appName;
 
   const UserEventPayloadWithPolicy({required this.policy, this.appName});
@@ -163,7 +157,6 @@ class UserEventPayloadWithPolicy implements SdkJsonModel {
 
 /// Resource boundary, or `null` when the policy has none.
 class UserEventPayloadWithAfterAfterResources implements SdkJsonModel {
-  /// Required array value serialized in the `projectIds` wire field.
   final List<String> projectIds;
 
   const UserEventPayloadWithAfterAfterResources({required this.projectIds});
@@ -190,11 +183,8 @@ class UserEventPayloadWithAfterAfterResources implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `values[]` wire field.
 class UserEventPayloadWithAfterAfterClaimsItemValuesItem implements SdkJsonModel {
-  /// Required `string` value serialized in the `value` wire field.
   final String value;
-  /// Required enumerated value serialized in the `wildcards` wire field.
   final UserEventPayloadWithAfterAfterClaimsItemValuesItemWildcards wildcards;
 
   const UserEventPayloadWithAfterAfterClaimsItemValuesItem({required this.value, required this.wildcards});
@@ -235,9 +225,7 @@ class UserEventPayloadWithAfterAfterClaimsItemValuesItem implements SdkJsonModel
 
 /// Claim matchers an OIDC token must satisfy to use the policy.
 class UserEventPayloadWithAfterAfterClaimsItem implements SdkJsonModel {
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
-  /// Required array value serialized in the `values` wire field.
   final List<UserEventPayloadWithAfterAfterClaimsItemValuesItem> values;
 
   const UserEventPayloadWithAfterAfterClaimsItem({required this.name, required this.values});
@@ -281,21 +269,17 @@ class UserEventPayloadWithAfterAfterClaimsItem implements SdkJsonModel {
 class UserEventPayloadWithAfterAfter implements SdkJsonModel {
   /// Claim matchers an OIDC token must satisfy to use the policy.
   final List<UserEventPayloadWithAfterAfterClaimsItem> claims;
-  /// Required `string` value serialized in the `clientId` wire field.
   final String clientId;
   /// Creation time (epoch ms).
   final double createdAt;
-  /// Required `string` value serialized in the `issuerUrl` wire field.
   final String issuerUrl;
   /// Human-readable policy name, or `null` when unnamed.
   final String? name;
   /// Permission boundary (`['*']` = the app's full declared permissions).
   final List<String> permissions;
-  /// Required `string` value serialized in the `policyId` wire field.
   final String policyId;
   /// Resource boundary, or `null` when the policy has none.
   final UserEventPayloadWithAfterAfterResources? resources;
-  /// Required `string` value serialized in the `teamId` wire field.
   final String teamId;
   /// Last-update time (epoch ms).
   final double updatedAt;
@@ -394,7 +378,6 @@ class UserEventPayloadWithAfterAfter implements SdkJsonModel {
 
 /// Resource boundary, or `null` when the policy has none.
 class UserEventPayloadWithAfterBeforeResources implements SdkJsonModel {
-  /// Required array value serialized in the `projectIds` wire field.
   final List<String> projectIds;
 
   const UserEventPayloadWithAfterBeforeResources({required this.projectIds});
@@ -421,11 +404,8 @@ class UserEventPayloadWithAfterBeforeResources implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `values[]` wire field.
 class UserEventPayloadWithAfterBeforeClaimsItemValuesItem implements SdkJsonModel {
-  /// Required `string` value serialized in the `value` wire field.
   final String value;
-  /// Required enumerated value serialized in the `wildcards` wire field.
   final UserEventPayloadWithAfterBeforeClaimsItemValuesItemWildcards wildcards;
 
   const UserEventPayloadWithAfterBeforeClaimsItemValuesItem({required this.value, required this.wildcards});

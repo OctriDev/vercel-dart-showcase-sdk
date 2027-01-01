@@ -3,7 +3,6 @@
 
 part of 'projects_update_project.dart';
 
-// projects_update_project domain models
 /// The target envs on the current project that may be accessed.
 class UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithSlugs implements SdkJsonModel {
   final UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset? preset;
@@ -91,29 +90,16 @@ sealed class UpdateProjectResponseTrustedSourcesOidcProvidersValueItemTo extends
   const UpdateProjectResponseTrustedSourcesOidcProvidersValueItemTo();
   factory UpdateProjectResponseTrustedSourcesOidcProvidersValueItemTo.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithSlugs.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithSlugsModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithPreset.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithPresetModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateProjectResponseTrustedSourcesOidcProvidersValueItemTo>(json, [
+        () => UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithSlugsModel(
+          UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithSlugs.fromJson(json)
+        ),
+        () => UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithPresetModel(
+          UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithPreset.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithSlugsModel(
-        UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithSlugs.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithPresetModel(
-        UpdateProjectResponseTrustedSourcesOidcProvidersValueItemToWithPreset.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateProjectResponseTrustedSourcesOidcProvidersValueItemTo");
   }
 }

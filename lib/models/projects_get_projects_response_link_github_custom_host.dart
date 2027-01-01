@@ -3,7 +3,6 @@
 
 part of 'projects_get.dart';
 
-// projects_get domain models
 class GetProjectsResponseLinkGithubCustomHost implements SdkJsonModel {
   final double? createdAt;
   final List<GetProjectsResponseLinkGithubCustomHostDeployHooksItem> deployHooks;

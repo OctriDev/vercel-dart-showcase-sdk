@@ -3,7 +3,6 @@
 
 part of 'checks_v2.dart';
 
-// checks_v2 domain models
 class ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceIntegration implements SdkJsonModel {
   final String? externalResourceId;
   final String integrationConfigurationId;
@@ -292,62 +291,25 @@ sealed class ListDeploymentCheckRunsResponseRunsItemWithCheckIdSource extends Sd
   const ListDeploymentCheckRunsResponseRunsItemWithCheckIdSource();
   factory ListDeploymentCheckRunsResponseRunsItemWithCheckIdSource.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceIntegration.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceIntegrationModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceWebhook.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceWebhookModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceGitProvider.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceGitProviderModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheck.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceVercelNative(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApi.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListDeploymentCheckRunsResponseRunsItemWithCheckIdSource>(json, [
+        () => ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceIntegrationModel(
+          ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceIntegration.fromJson(json)
+        ),
+        () => ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceWebhookModel(
+          ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceWebhook.fromJson(json)
+        ),
+        () => ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceGitProviderModel(
+          ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceGitProvider.fromJson(json)
+        ),
+        () => ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceVercelNative(
+          ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheck.fromJson(json)
+        ),
+        () => ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiModel(
+          ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApi.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceIntegrationModel(
-        ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceIntegration.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceWebhookModel(
-        ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceWebhook.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceGitProviderModel(
-        ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceGitProvider.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceVercelNative(
-        ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceVercelNativeCheck.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiModel(
-        ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApi.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for ListDeploymentCheckRunsResponseRunsItemWithCheckIdSource");
   }
 }

@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 class ListProjectsResponseItemInternalRoutesItemWithStatus implements SdkJsonModel {
   final double? expiry;
   final String src;
@@ -132,29 +131,16 @@ sealed class ListProjectsResponseItemInternalRoutesItem extends SdkUnion {
   const ListProjectsResponseItemInternalRoutesItem();
   factory ListProjectsResponseItemInternalRoutesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListProjectsResponseItemInternalRoutesItemWithStatus.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseItemInternalRoutesItemWithStatusModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseItemInternalRoutesItemWithHas.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseItemInternalRoutesItemWithHasModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListProjectsResponseItemInternalRoutesItem>(json, [
+        () => ListProjectsResponseItemInternalRoutesItemWithStatusModel(
+          ListProjectsResponseItemInternalRoutesItemWithStatus.fromJson(json)
+        ),
+        () => ListProjectsResponseItemInternalRoutesItemWithHasModel(
+          ListProjectsResponseItemInternalRoutesItemWithHas.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListProjectsResponseItemInternalRoutesItemWithStatusModel(
-        ListProjectsResponseItemInternalRoutesItemWithStatus.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseItemInternalRoutesItemWithHasModel(
-        ListProjectsResponseItemInternalRoutesItemWithHas.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for ListProjectsResponseItemInternalRoutesItem");
   }
 }

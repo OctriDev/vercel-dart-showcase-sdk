@@ -3,7 +3,6 @@
 
 part of 'projects_remove.dart';
 
-// projects_remove domain models
 class RemoveProjectEnvResponseWithSystemContentHintPostgresHost implements SdkJsonModel {
   final String storeId;
   final RemoveProjectEnvResponseWithSystemContentHintPostgresHostType type;
@@ -284,194 +283,61 @@ sealed class RemoveProjectEnvResponseWithSystemContentHint extends SdkUnion {
   const RemoveProjectEnvResponseWithSystemContentHint();
   factory RemoveProjectEnvResponseWithSystemContentHint.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = RemoveProjectEnvResponseWithSystemContentHintRedisUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseWithSystemContentHintRedisUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = RemoveProjectEnvResponseWithSystemContentHintRedisRestApiUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseWithSystemContentHintRedisRestApiUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = RemoveProjectEnvResponseWithSystemContentHintRedisRestApiToken.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseWithSystemContentHintRedisRestApiTokenModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = RemoveProjectEnvResponseWithSystemContentHintRedisRestApiReadOnlyToken.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseWithSystemContentHintRedisRestApiReadOnlyTokenModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = RemoveProjectEnvResponseWithSystemContentHintBlobReadWriteToken.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseWithSystemContentHintBlobReadWriteTokenModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = RemoveProjectEnvResponseWithSystemContentHintBlobStoreId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseWithSystemContentHintBlobStoreIdModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = RemoveProjectEnvResponseWithSystemContentHintBlobWebhookPublicKey.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseWithSystemContentHintBlobWebhookPublicKeyModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = RemoveProjectEnvResponseWithSystemContentHintPostgresUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseWithSystemContentHintPostgresUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = RemoveProjectEnvResponseWithSystemContentHintPostgresUrlNonPooling.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseWithSystemContentHintPostgresUrlNonPoolingModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = RemoveProjectEnvResponseWithSystemContentHintPostgresPrismaUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseWithSystemContentHintPostgresPrismaUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = RemoveProjectEnvResponseWithSystemContentHintPostgresUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseWithSystemContentHintPostgresUserModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = RemoveProjectEnvResponseWithSystemContentHintPostgresHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseWithSystemContentHintPostgresHostModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = RemoveProjectEnvResponseWithSystemContentHintPostgresPassword.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseWithSystemContentHintPostgresPasswordModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = RemoveProjectEnvResponseWithSystemContentHintPostgresDatabase.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseWithSystemContentHintPostgresDatabaseModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = RemoveProjectEnvResponseWithSystemContentHintPostgresUrlNoSsl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseWithSystemContentHintPostgresUrlNoSslModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = RemoveProjectEnvResponseWithSystemContentHintIntegrationStoreSecret.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseWithSystemContentHintIntegrationStoreSecretModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = RemoveProjectEnvResponseWithSystemContentHintFlagsConnectionString.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseWithSystemContentHintFlagsConnectionStringModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<RemoveProjectEnvResponseWithSystemContentHint>(json, [
+        () => RemoveProjectEnvResponseWithSystemContentHintRedisUrlModel(
+          RemoveProjectEnvResponseWithSystemContentHintRedisUrl.fromJson(json)
+        ),
+        () => RemoveProjectEnvResponseWithSystemContentHintRedisRestApiUrlModel(
+          RemoveProjectEnvResponseWithSystemContentHintRedisRestApiUrl.fromJson(json)
+        ),
+        () => RemoveProjectEnvResponseWithSystemContentHintRedisRestApiTokenModel(
+          RemoveProjectEnvResponseWithSystemContentHintRedisRestApiToken.fromJson(json)
+        ),
+        () => RemoveProjectEnvResponseWithSystemContentHintRedisRestApiReadOnlyTokenModel(
+          RemoveProjectEnvResponseWithSystemContentHintRedisRestApiReadOnlyToken.fromJson(json)
+        ),
+        () => RemoveProjectEnvResponseWithSystemContentHintBlobReadWriteTokenModel(
+          RemoveProjectEnvResponseWithSystemContentHintBlobReadWriteToken.fromJson(json)
+        ),
+        () => RemoveProjectEnvResponseWithSystemContentHintBlobStoreIdModel(
+          RemoveProjectEnvResponseWithSystemContentHintBlobStoreId.fromJson(json)
+        ),
+        () => RemoveProjectEnvResponseWithSystemContentHintBlobWebhookPublicKeyModel(
+          RemoveProjectEnvResponseWithSystemContentHintBlobWebhookPublicKey.fromJson(json)
+        ),
+        () => RemoveProjectEnvResponseWithSystemContentHintPostgresUrlModel(
+          RemoveProjectEnvResponseWithSystemContentHintPostgresUrl.fromJson(json)
+        ),
+        () => RemoveProjectEnvResponseWithSystemContentHintPostgresUrlNonPoolingModel(
+          RemoveProjectEnvResponseWithSystemContentHintPostgresUrlNonPooling.fromJson(json)
+        ),
+        () => RemoveProjectEnvResponseWithSystemContentHintPostgresPrismaUrlModel(
+          RemoveProjectEnvResponseWithSystemContentHintPostgresPrismaUrl.fromJson(json)
+        ),
+        () => RemoveProjectEnvResponseWithSystemContentHintPostgresUserModel(
+          RemoveProjectEnvResponseWithSystemContentHintPostgresUser.fromJson(json)
+        ),
+        () => RemoveProjectEnvResponseWithSystemContentHintPostgresHostModel(
+          RemoveProjectEnvResponseWithSystemContentHintPostgresHost.fromJson(json)
+        ),
+        () => RemoveProjectEnvResponseWithSystemContentHintPostgresPasswordModel(
+          RemoveProjectEnvResponseWithSystemContentHintPostgresPassword.fromJson(json)
+        ),
+        () => RemoveProjectEnvResponseWithSystemContentHintPostgresDatabaseModel(
+          RemoveProjectEnvResponseWithSystemContentHintPostgresDatabase.fromJson(json)
+        ),
+        () => RemoveProjectEnvResponseWithSystemContentHintPostgresUrlNoSslModel(
+          RemoveProjectEnvResponseWithSystemContentHintPostgresUrlNoSsl.fromJson(json)
+        ),
+        () => RemoveProjectEnvResponseWithSystemContentHintIntegrationStoreSecretModel(
+          RemoveProjectEnvResponseWithSystemContentHintIntegrationStoreSecret.fromJson(json)
+        ),
+        () => RemoveProjectEnvResponseWithSystemContentHintFlagsConnectionStringModel(
+          RemoveProjectEnvResponseWithSystemContentHintFlagsConnectionString.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return RemoveProjectEnvResponseWithSystemContentHintRedisUrlModel(
-        RemoveProjectEnvResponseWithSystemContentHintRedisUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RemoveProjectEnvResponseWithSystemContentHintRedisRestApiUrlModel(
-        RemoveProjectEnvResponseWithSystemContentHintRedisRestApiUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RemoveProjectEnvResponseWithSystemContentHintRedisRestApiTokenModel(
-        RemoveProjectEnvResponseWithSystemContentHintRedisRestApiToken.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RemoveProjectEnvResponseWithSystemContentHintRedisRestApiReadOnlyTokenModel(
-        RemoveProjectEnvResponseWithSystemContentHintRedisRestApiReadOnlyToken.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RemoveProjectEnvResponseWithSystemContentHintBlobReadWriteTokenModel(
-        RemoveProjectEnvResponseWithSystemContentHintBlobReadWriteToken.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RemoveProjectEnvResponseWithSystemContentHintBlobStoreIdModel(
-        RemoveProjectEnvResponseWithSystemContentHintBlobStoreId.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RemoveProjectEnvResponseWithSystemContentHintBlobWebhookPublicKeyModel(
-        RemoveProjectEnvResponseWithSystemContentHintBlobWebhookPublicKey.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RemoveProjectEnvResponseWithSystemContentHintPostgresUrlModel(
-        RemoveProjectEnvResponseWithSystemContentHintPostgresUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RemoveProjectEnvResponseWithSystemContentHintPostgresUrlNonPoolingModel(
-        RemoveProjectEnvResponseWithSystemContentHintPostgresUrlNonPooling.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RemoveProjectEnvResponseWithSystemContentHintPostgresPrismaUrlModel(
-        RemoveProjectEnvResponseWithSystemContentHintPostgresPrismaUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RemoveProjectEnvResponseWithSystemContentHintPostgresUserModel(
-        RemoveProjectEnvResponseWithSystemContentHintPostgresUser.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RemoveProjectEnvResponseWithSystemContentHintPostgresHostModel(
-        RemoveProjectEnvResponseWithSystemContentHintPostgresHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RemoveProjectEnvResponseWithSystemContentHintPostgresPasswordModel(
-        RemoveProjectEnvResponseWithSystemContentHintPostgresPassword.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RemoveProjectEnvResponseWithSystemContentHintPostgresDatabaseModel(
-        RemoveProjectEnvResponseWithSystemContentHintPostgresDatabase.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RemoveProjectEnvResponseWithSystemContentHintPostgresUrlNoSslModel(
-        RemoveProjectEnvResponseWithSystemContentHintPostgresUrlNoSsl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RemoveProjectEnvResponseWithSystemContentHintIntegrationStoreSecretModel(
-        RemoveProjectEnvResponseWithSystemContentHintIntegrationStoreSecret.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RemoveProjectEnvResponseWithSystemContentHintFlagsConnectionStringModel(
-        RemoveProjectEnvResponseWithSystemContentHintFlagsConnectionString.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for RemoveProjectEnvResponseWithSystemContentHint");
   }
 }
@@ -557,5 +423,19 @@ final class RemoveProjectEnvResponseWithSystemContentHintPostgresHostModel
   extends RemoveProjectEnvResponseWithSystemContentHint {
   final RemoveProjectEnvResponseWithSystemContentHintPostgresHost value;
   const RemoveProjectEnvResponseWithSystemContentHintPostgresHostModel(this.value);
+  @override Object? toJson() => value.toJson();
+}
+
+final class RemoveProjectEnvResponseWithSystemContentHintPostgresPasswordModel
+  extends RemoveProjectEnvResponseWithSystemContentHint {
+  final RemoveProjectEnvResponseWithSystemContentHintPostgresPassword value;
+  const RemoveProjectEnvResponseWithSystemContentHintPostgresPasswordModel(this.value);
+  @override Object? toJson() => value.toJson();
+}
+
+final class RemoveProjectEnvResponseWithSystemContentHintPostgresDatabaseModel
+  extends RemoveProjectEnvResponseWithSystemContentHint {
+  final RemoveProjectEnvResponseWithSystemContentHintPostgresDatabase value;
+  const RemoveProjectEnvResponseWithSystemContentHintPostgresDatabaseModel(this.value);
   @override Object? toJson() => value.toJson();
 }

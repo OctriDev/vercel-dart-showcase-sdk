@@ -3,7 +3,6 @@
 
 part of 'deployments_create_deployment_response.dart';
 
-// deployments_create_deployment_response domain models
 sealed class CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetArgs extends SdkUnion {
   const CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetArgs();
   factory CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveTransformsItemWithTargetArgs.fromJson(Object? json) {

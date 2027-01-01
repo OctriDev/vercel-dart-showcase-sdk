@@ -3,7 +3,6 @@
 
 part of 'user.dart';
 
-// user domain models
 sealed class AuthUserPreferredScopesAndGitNamespacesItemGitNamespaceId extends SdkUnion {
   const AuthUserPreferredScopesAndGitNamespacesItemGitNamespaceId();
   factory AuthUserPreferredScopesAndGitNamespacesItemGitNamespaceId.fromJson(Object? json) {

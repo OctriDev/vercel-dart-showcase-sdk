@@ -3,12 +3,9 @@
 
 part of 'user.dart';
 
-// user domain models
 /// The payload of the event, if requested.
 class UserEventPayloadWithSlackConfigured implements SdkJsonModel {
-  /// Required enumerated value serialized in the `enabled` wire field.
   final UserEventPayloadWithSlackConfiguredEnabled enabled;
-  /// Required enumerated value serialized in the `slackConfigured` wire field.
   final UserEventPayloadWithSlackConfiguredSlackConfigured slackConfigured;
 
   const UserEventPayloadWithSlackConfigured({required this.enabled, required this.slackConfigured});
@@ -52,15 +49,10 @@ class UserEventPayloadWithSlackConfigured implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithActionArchived implements SdkJsonModel {
-  /// Required enumerated value serialized in the `action` wire field.
   final UserEventPayloadWithActionArchivedAction action;
-  /// Required `string` value serialized in the `id` wire field.
   final String id;
-  /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
-  /// Optional `string` value serialized in the `projectName` wire field.
   final String? projectName;
-  /// Required `string` value serialized in the `slug` wire field.
   final String slug;
 
   const UserEventPayloadWithActionArchived({
@@ -117,19 +109,12 @@ class UserEventPayloadWithActionArchived implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithState implements SdkJsonModel {
-  /// Required enumerated value serialized in the `action` wire field.
   final UserEventPayloadWithStateAction action;
-  /// Required `string` value serialized in the `id` wire field.
   final String id;
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
-  /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
-  /// Optional `string` value serialized in the `projectName` wire field.
   final String? projectName;
-  /// Required `string` value serialized in the `slug` wire field.
   final String slug;
-  /// Required `string` value serialized in the `state` wire field.
   final String state;
 
   const UserEventPayloadWithState({
@@ -197,15 +182,10 @@ class UserEventPayloadWithState implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithActionAdded implements SdkJsonModel {
-  /// Required enumerated value serialized in the `action` wire field.
   final UserEventPayloadWithActionAddedAction action;
-  /// Required `string` value serialized in the `environment` wire field.
   final String environment;
-  /// Optional `string` value serialized in the `label` wire field.
   final String? label;
-  /// Optional `string` value serialized in the `projectId` wire field.
   final String? projectId;
-  /// Optional `string` value serialized in the `projectName` wire field.
   final String? projectName;
 
   const UserEventPayloadWithActionAdded({
@@ -262,13 +242,9 @@ class UserEventPayloadWithActionAdded implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadRead implements SdkJsonModel {
-  /// Required enumerated value serialized in the `action` wire field.
   final UserEventPayloadReadAction action;
-  /// Required array value serialized in the `environment` wire field.
   final List<String> environment;
-  /// Optional `string` value serialized in the `projectId` wire field.
   final String? projectId;
-  /// Optional `string` value serialized in the `projectName` wire field.
   final String? projectName;
 
   const UserEventPayloadRead({required this.action, required this.environment, this.projectId, this.projectName});
@@ -316,11 +292,8 @@ class UserEventPayloadRead implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithPolicyId implements SdkJsonModel {
-  /// Required `string` value serialized in the `policyId` wire field.
   final String policyId;
-  /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
-  /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
 
   const UserEventPayloadWithPolicyId({required this.policyId, required this.projectId, required this.projectName});
@@ -358,9 +331,7 @@ class UserEventPayloadWithPolicyId implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithOnlyBoardIdAndOperationId implements SdkJsonModel {
-  /// Required `string` value serialized in the `boardId` wire field.
   final String boardId;
-  /// Required `string` value serialized in the `operationId` wire field.
   final String operationId;
 
   const UserEventPayloadWithOnlyBoardIdAndOperationId({required this.boardId, required this.operationId});
@@ -388,5 +359,48 @@ class UserEventPayloadWithOnlyBoardIdAndOperationId implements SdkJsonModel {
   Map<String, dynamic> toJson() => {
     'boardId': boardId,
     'operationId': operationId,
+  };
+}
+
+/// The payload of the event, if requested.
+class UserEventPayloadWithSpaceIdWithoutFields implements SdkJsonModel {
+  final String boardId;
+  final String operationId;
+  final String spaceId;
+
+  const UserEventPayloadWithSpaceIdWithoutFields({
+    required this.boardId,
+    required this.operationId,
+    required this.spaceId,
+  });
+
+  UserEventPayloadWithSpaceIdWithoutFields Function({
+    String boardId,
+    String operationId,
+    String spaceId,
+  }) get copyWith => _copyWith;
+
+  UserEventPayloadWithSpaceIdWithoutFields _copyWith({
+    Object? boardId = sdkOmittedValue,
+    Object? operationId = sdkOmittedValue,
+    Object? spaceId = sdkOmittedValue,
+  }) => UserEventPayloadWithSpaceIdWithoutFields(
+    boardId: identical(boardId, sdkOmittedValue) ? this.boardId : boardId as String,
+    operationId: identical(operationId, sdkOmittedValue) ? this.operationId : operationId as String,
+    spaceId: identical(spaceId, sdkOmittedValue) ? this.spaceId : spaceId as String,
+  );
+
+  factory UserEventPayloadWithSpaceIdWithoutFields.fromJson(Map<String, dynamic> json) =>
+    sdkKeepRawJson(UserEventPayloadWithSpaceIdWithoutFields(
+    boardId: sdkRequired<String>(json['boardId'] as String?, 'boardId'),
+    operationId: sdkRequired<String>(json['operationId'] as String?, 'operationId'),
+    spaceId: sdkRequired<String>(json['spaceId'] as String?, 'spaceId'),
+  ), json);
+
+  @override
+  Map<String, dynamic> toJson() => {
+    'boardId': boardId,
+    'operationId': operationId,
+    'spaceId': spaceId,
   };
 }

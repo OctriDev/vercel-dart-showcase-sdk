@@ -3,7 +3,6 @@
 
 part of 'projects_upload.dart';
 
-// projects_upload domain models
 class UploadProjectAvatarResponseDismissedToastsItemValueObject implements SdkJsonModel {
   final UploadProjectAvatarResponseDismissedToastsItemValueObjectCurrentValue currentValue;
   final UploadProjectAvatarResponseDismissedToastsItemValueObjectPreviousValue previousValue;

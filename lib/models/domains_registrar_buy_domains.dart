@@ -3,14 +3,10 @@
 
 part of 'domains_registrar.dart';
 
-// domains_registrar domain models
 /// Duplicate domains were provided.
 class DuplicateDomains implements SdkJsonModel {
-  /// Required enumerated value serialized in the `status` wire field.
   final DuplicateDomainsStatus status;
-  /// Required enumerated value serialized in the `code` wire field.
   final DuplicateDomainsCode code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const DuplicateDomains({required this.status, required this.code, required this.message});

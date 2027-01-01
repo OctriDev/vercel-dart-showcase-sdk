@@ -3,7 +3,6 @@
 
 part of 'deployments_cancel_deployment_response.dart';
 
-// deployments_cancel_deployment_response domain models
 /// Queue trigger input event for v1beta (from vercel.json config). Requires explicit consumer name.
 class CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV1beta
   implements SdkJsonModel {
@@ -242,40 +241,21 @@ sealed class CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderCo
   const CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItem();
   factory CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV1beta.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV1betaModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV2beta.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1beta.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItem>(
+        json,
+        [
+          () => CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV1betaModel(
+            CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV1beta.fromJson(json)
+          ),
+          () => CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaModel(
+            CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV2beta.fromJson(json)
+          ),
+          () => CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaModel(
+            CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1beta.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV1betaModel(
-        CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV1beta.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV2betaModel(
-        CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemQueueV2beta.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1betaModel(
-        CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItemScheduleV1beta.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for CancelDeploymentResponseServicesItemExperimentalServicesV2BuilderConfigFunctionsValueExperimentalTriggersItem"
     );

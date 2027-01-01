@@ -3,7 +3,6 @@
 
 part of 'drains_update.dart';
 
-// drains_update domain models
 class UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecret implements SdkJsonModel {
   final UpdateDrainResponseWithoutIntegrationConfigurationUriDeliveryHttpSecretIntegrationSecretKind kind;
 

@@ -3,7 +3,6 @@
 
 part of 'project_routes_get_routes_response.dart';
 
-// project_routes_get_routes_response domain models
 class GetRoutesResponseWithDiffCountRoutesItemRouteDestinationService implements SdkJsonModel {
   /// Routing-only path used to select a route inside the target service.
   final String? path;

@@ -3,7 +3,6 @@
 
 part of 'aliases.dart';
 
-// aliases domain models
 /// A list of the deployment routing information for each project.
 class GetAliasResponseMicrofrontendsApplicationsObjectListWithoutItemBranchAliasItem implements SdkJsonModel {
   /// This is always set. In production it is used as a pointer to each apps production deployment. For pre-production,

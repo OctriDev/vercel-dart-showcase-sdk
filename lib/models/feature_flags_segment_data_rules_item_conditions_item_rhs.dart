@@ -3,12 +3,8 @@
 
 part of 'feature_flags_segment.dart';
 
-// feature_flags_segment domain models
-/// Optional object value serialized in the `rhs` wire field.
 class SegmentDataRulesItemConditionsItemRhsWithItems implements SdkJsonModel {
-  /// Required array value serialized in the `items` wire field.
   final List<SegmentDataRulesItemConditionsItemRhsWithItemsItemsItem> items;
-  /// Required enumerated value serialized in the `type` wire field.
   final SegmentDataRulesItemConditionsItemRhsWithItemsType type;
 
   const SegmentDataRulesItemConditionsItemRhsWithItems({required this.items, required this.type});
@@ -50,13 +46,9 @@ class SegmentDataRulesItemConditionsItemRhsWithItems implements SdkJsonModel {
   };
 }
 
-/// Optional object value serialized in the `rhs` wire field.
 class SegmentDataRulesItemConditionsItemRhsRegex implements SdkJsonModel {
-  /// Required `string` value serialized in the `flags` wire field.
   final String flags;
-  /// Required `string` value serialized in the `pattern` wire field.
   final String pattern;
-  /// Required enumerated value serialized in the `type` wire field.
   final SegmentDataRulesItemConditionsItemRhsRegexType type;
 
   const SegmentDataRulesItemConditionsItemRhsRegex({required this.flags, required this.pattern, required this.type});
@@ -101,27 +93,16 @@ sealed class SegmentDataRulesItemConditionsItemRhs extends SdkUnion {
     if (json is String) { return SegmentDataRulesItemConditionsItemRhsString(json); }
     if (json is num) { return SegmentDataRulesItemConditionsItemRhsDouble(json.toDouble()); }
     if (json is Map<String, dynamic>) {
-      try {
-        final value = SegmentDataRulesItemConditionsItemRhsWithItems.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return SegmentDataRulesItemConditionsItemRhsWithItemsModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = SegmentDataRulesItemConditionsItemRhsRegex.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return SegmentDataRulesItemConditionsItemRhsRegexModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<SegmentDataRulesItemConditionsItemRhs>(json, [
+        () => SegmentDataRulesItemConditionsItemRhsWithItemsModel(
+          SegmentDataRulesItemConditionsItemRhsWithItems.fromJson(json)
+        ),
+        () => SegmentDataRulesItemConditionsItemRhsRegexModel(
+          SegmentDataRulesItemConditionsItemRhsRegex.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return SegmentDataRulesItemConditionsItemRhsWithItemsModel(
-        SegmentDataRulesItemConditionsItemRhsWithItems.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return SegmentDataRulesItemConditionsItemRhsRegexModel(
-        SegmentDataRulesItemConditionsItemRhsRegex.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     try {
       return SegmentDataRulesItemConditionsItemRhsPresetModel(
         SegmentDataRulesItemConditionsItemRhsPreset.fromJson(json as bool)

@@ -3,7 +3,6 @@
 
 part of 'deployments_cancel_deployment_response.dart';
 
-// deployments_cancel_deployment_response domain models
 class CancelDeploymentResponseGitSourceVercelWithOrgCommitMetadataCommitter implements SdkJsonModel {
   final String date;
   final String email;
@@ -265,206 +264,59 @@ sealed class CancelDeploymentResponseGitSource extends SdkUnion {
   const CancelDeploymentResponseGitSource();
   factory CancelDeploymentResponseGitSource.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CancelDeploymentResponseGitSourceGithub.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CancelDeploymentResponseGitSourceGithubModel(value); }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseGitSourceGithubWithOrg.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseGitSourceGithubWithOrgModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseGitSourceGithubCustomHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseGitSourceGithubCustomHostModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseGitSourceGithubCustomHostWithOrg.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseGitSourceGithubCustomHostWithOrgModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseGitSourceGithubLimited.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseGitSourceGithubLimitedModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseGitSourceGithubLimitedWithOrg.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseGitSourceGithubLimitedWithOrgModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseGitSourceGitlab.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CancelDeploymentResponseGitSourceGitlabModel(value); }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseGitSourceBitbucket.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CancelDeploymentResponseGitSourceBitbucketModel(value); }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseGitSourceBitbucketWithOwner.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseGitSourceBitbucketWithOwnerModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseGitSourceVercel.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CancelDeploymentResponseGitSourceVercelModel(value); }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseGitSourceCursorOrigin.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseGitSourceCursorOriginModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseGitSourceCustom.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CancelDeploymentResponseGitSourceCustomModel(value); }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseGitSourceGithubWithRef.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseGitSourceGithubWithRefModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseGitSourceGithubCustomHostWithRef.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseGitSourceGithubCustomHostWithRefModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseGitSourceGithubLimitedWithRef.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseGitSourceGithubLimitedWithRefModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseGitSourceGitlabWithRef.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseGitSourceGitlabWithRefModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseGitSourceBitbucketWithRef.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseGitSourceBitbucketWithRefModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseGitSourceVercelWithOrg.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseGitSourceVercelWithOrgModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseGitSourceCursorOriginWithOwner.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseGitSourceCursorOriginWithOwnerModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CancelDeploymentResponseGitSource>(json, [
+        () => CancelDeploymentResponseGitSourceGithubModel(CancelDeploymentResponseGitSourceGithub.fromJson(json)),
+        () => CancelDeploymentResponseGitSourceGithubWithOrgModel(
+          CancelDeploymentResponseGitSourceGithubWithOrg.fromJson(json)
+        ),
+        () => CancelDeploymentResponseGitSourceGithubCustomHostModel(
+          CancelDeploymentResponseGitSourceGithubCustomHost.fromJson(json)
+        ),
+        () => CancelDeploymentResponseGitSourceGithubCustomHostWithOrgModel(
+          CancelDeploymentResponseGitSourceGithubCustomHostWithOrg.fromJson(json)
+        ),
+        () => CancelDeploymentResponseGitSourceGithubLimitedModel(
+          CancelDeploymentResponseGitSourceGithubLimited.fromJson(json)
+        ),
+        () => CancelDeploymentResponseGitSourceGithubLimitedWithOrgModel(
+          CancelDeploymentResponseGitSourceGithubLimitedWithOrg.fromJson(json)
+        ),
+        () => CancelDeploymentResponseGitSourceGitlabModel(CancelDeploymentResponseGitSourceGitlab.fromJson(json)),
+        () => CancelDeploymentResponseGitSourceBitbucketModel(
+          CancelDeploymentResponseGitSourceBitbucket.fromJson(json)
+        ),
+        () => CancelDeploymentResponseGitSourceBitbucketWithOwnerModel(
+          CancelDeploymentResponseGitSourceBitbucketWithOwner.fromJson(json)
+        ),
+        () => CancelDeploymentResponseGitSourceVercelModel(CancelDeploymentResponseGitSourceVercel.fromJson(json)),
+        () => CancelDeploymentResponseGitSourceCursorOriginModel(
+          CancelDeploymentResponseGitSourceCursorOrigin.fromJson(json)
+        ),
+        () => CancelDeploymentResponseGitSourceCustomModel(CancelDeploymentResponseGitSourceCustom.fromJson(json)),
+        () => CancelDeploymentResponseGitSourceGithubWithRefModel(
+          CancelDeploymentResponseGitSourceGithubWithRef.fromJson(json)
+        ),
+        () => CancelDeploymentResponseGitSourceGithubCustomHostWithRefModel(
+          CancelDeploymentResponseGitSourceGithubCustomHostWithRef.fromJson(json)
+        ),
+        () => CancelDeploymentResponseGitSourceGithubLimitedWithRefModel(
+          CancelDeploymentResponseGitSourceGithubLimitedWithRef.fromJson(json)
+        ),
+        () => CancelDeploymentResponseGitSourceGitlabWithRefModel(
+          CancelDeploymentResponseGitSourceGitlabWithRef.fromJson(json)
+        ),
+        () => CancelDeploymentResponseGitSourceBitbucketWithRefModel(
+          CancelDeploymentResponseGitSourceBitbucketWithRef.fromJson(json)
+        ),
+        () => CancelDeploymentResponseGitSourceVercelWithOrgModel(
+          CancelDeploymentResponseGitSourceVercelWithOrg.fromJson(json)
+        ),
+        () => CancelDeploymentResponseGitSourceCursorOriginWithOwnerModel(
+          CancelDeploymentResponseGitSourceCursorOriginWithOwner.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CancelDeploymentResponseGitSourceGithubModel(
-        CancelDeploymentResponseGitSourceGithub.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseGitSourceGithubWithOrgModel(
-        CancelDeploymentResponseGitSourceGithubWithOrg.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseGitSourceGithubCustomHostModel(
-        CancelDeploymentResponseGitSourceGithubCustomHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseGitSourceGithubCustomHostWithOrgModel(
-        CancelDeploymentResponseGitSourceGithubCustomHostWithOrg.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseGitSourceGithubLimitedModel(
-        CancelDeploymentResponseGitSourceGithubLimited.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseGitSourceGithubLimitedWithOrgModel(
-        CancelDeploymentResponseGitSourceGithubLimitedWithOrg.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseGitSourceGitlabModel(
-        CancelDeploymentResponseGitSourceGitlab.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseGitSourceBitbucketModel(
-        CancelDeploymentResponseGitSourceBitbucket.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseGitSourceBitbucketWithOwnerModel(
-        CancelDeploymentResponseGitSourceBitbucketWithOwner.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseGitSourceVercelModel(
-        CancelDeploymentResponseGitSourceVercel.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseGitSourceCursorOriginModel(
-        CancelDeploymentResponseGitSourceCursorOrigin.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseGitSourceCustomModel(
-        CancelDeploymentResponseGitSourceCustom.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseGitSourceGithubWithRefModel(
-        CancelDeploymentResponseGitSourceGithubWithRef.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseGitSourceGithubCustomHostWithRefModel(
-        CancelDeploymentResponseGitSourceGithubCustomHostWithRef.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseGitSourceGithubLimitedWithRefModel(
-        CancelDeploymentResponseGitSourceGithubLimitedWithRef.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseGitSourceGitlabWithRefModel(
-        CancelDeploymentResponseGitSourceGitlabWithRef.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseGitSourceBitbucketWithRefModel(
-        CancelDeploymentResponseGitSourceBitbucketWithRef.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseGitSourceVercelWithOrgModel(
-        CancelDeploymentResponseGitSourceVercelWithOrg.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseGitSourceCursorOriginWithOwnerModel(
-        CancelDeploymentResponseGitSourceCursorOriginWithOwner.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CancelDeploymentResponseGitSource");
   }
 }
@@ -550,5 +402,17 @@ final class CancelDeploymentResponseGitSourceGithubWithRefModel extends CancelDe
 final class CancelDeploymentResponseGitSourceGithubCustomHostWithRefModel extends CancelDeploymentResponseGitSource {
   final CancelDeploymentResponseGitSourceGithubCustomHostWithRef value;
   const CancelDeploymentResponseGitSourceGithubCustomHostWithRefModel(this.value);
+  @override Object? toJson() => value.toJson();
+}
+
+final class CancelDeploymentResponseGitSourceGithubLimitedWithRefModel extends CancelDeploymentResponseGitSource {
+  final CancelDeploymentResponseGitSourceGithubLimitedWithRef value;
+  const CancelDeploymentResponseGitSourceGithubLimitedWithRefModel(this.value);
+  @override Object? toJson() => value.toJson();
+}
+
+final class CancelDeploymentResponseGitSourceGitlabWithRefModel extends CancelDeploymentResponseGitSource {
+  final CancelDeploymentResponseGitSourceGitlabWithRef value;
+  const CancelDeploymentResponseGitSourceGitlabWithRefModel(this.value);
   @override Object? toJson() => value.toJson();
 }

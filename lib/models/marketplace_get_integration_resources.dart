@@ -3,7 +3,6 @@
 
 part of 'marketplace.dart';
 
-// marketplace domain models
 sealed class GetIntegrationResourcesResponseResourcesItemMetadataValue extends SdkUnion {
   const GetIntegrationResourcesResponseResourcesItemMetadataValue();
   factory GetIntegrationResourcesResponseResourcesItemMetadataValue.fromJson(Object? json) {

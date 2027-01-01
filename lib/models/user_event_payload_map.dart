@@ -3,7 +3,6 @@
 
 part of 'user.dart';
 
-// user domain models
 final class UserEventPayloadMap extends UserEventPayload {
   final Map<String, Object?> value;
   const UserEventPayloadMap(this.value);

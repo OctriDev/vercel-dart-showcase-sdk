@@ -3,7 +3,6 @@
 
 part of 'feature_flags_list.dart';
 
-// feature_flags_list domain models
 class ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcomeVariant implements SdkJsonModel {
   final ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcomeVariantType type;
   final String variantId;
@@ -397,51 +396,24 @@ sealed class ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemO
   const ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcome();
   factory ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcome.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcomeVariant.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcomeVariantModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcomeSplit.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcomeSplitModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcomeRollout.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcomeRolloutModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcomeExperiment.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcomeExperimentModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcome>(
+        json,
+        [
+          () => ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcomeVariantModel(
+            ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcomeVariant.fromJson(json)
+          ),
+          () => ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcomeSplitModel(
+            ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcomeSplit.fromJson(json)
+          ),
+          () => ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcomeRolloutModel(
+            ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcomeRollout.fromJson(json)
+          ),
+          () => ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcomeExperimentModel(
+            ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcomeExperiment.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcomeVariantModel(
-        ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcomeVariant.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcomeSplitModel(
-        ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcomeSplit.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcomeRolloutModel(
-        ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcomeRollout.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcomeExperimentModel(
-        ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcomeExperiment.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemOutcome"
     );

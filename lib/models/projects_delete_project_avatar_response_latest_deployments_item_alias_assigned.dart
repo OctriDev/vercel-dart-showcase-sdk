@@ -3,7 +3,6 @@
 
 part of 'projects_delete.dart';
 
-// projects_delete domain models
 sealed class DeleteProjectAvatarResponseLatestDeploymentsItemAliasAssigned extends SdkUnion {
   const DeleteProjectAvatarResponseLatestDeploymentsItemAliasAssigned();
   factory DeleteProjectAvatarResponseLatestDeploymentsItemAliasAssigned.fromJson(Object? json) {

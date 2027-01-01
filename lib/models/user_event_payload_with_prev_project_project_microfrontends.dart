@@ -3,8 +3,6 @@
 
 part of 'user.dart';
 
-// user domain models
-/// Optional object value serialized in the `microfrontends` wire field.
 class UserEventPayloadWithPrevProjectProjectMicrofrontendsWithIsDefaultApp implements SdkJsonModel {
   /// A path that is used to take screenshots and as the default path in preview links when a domain for this
   /// microfrontend is shown in the UI. Includes the leading slash, e.g. `/docs`
@@ -19,7 +17,6 @@ class UserEventPayloadWithPrevProjectProjectMicrofrontendsWithIsDefaultApp imple
   /// The group IDs of microfrontends that this project belongs to. Each microfrontend project must belong to a
   /// microfrontends group that is the set of microfrontends that are used together.
   final List<String> groupIds;
-  /// Required enumerated value serialized in the `isDefaultApp` wire field.
   final UserEventPayloadWithPrevProjectProjectMicrofrontendsWithIsDefaultAppIsDefaultApp isDefaultApp;
   /// Timestamp when the microfrontends settings were last updated.
   final double updatedAt;
@@ -105,7 +102,6 @@ class UserEventPayloadWithPrevProjectProjectMicrofrontendsWithIsDefaultApp imple
   };
 }
 
-/// Optional object value serialized in the `microfrontends` wire field.
 class UserEventPayloadWithPrevProjectProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting
   implements SdkJsonModel {
   /// A path that is used to take screenshots and as the default path in preview links when a domain for this
@@ -124,7 +120,6 @@ class UserEventPayloadWithPrevProjectProjectMicrofrontendsWithDoNotRouteWithMicr
   /// The group IDs of microfrontends that this project belongs to. Each microfrontend project must belong to a
   /// microfrontends group that is the set of microfrontends that are used together.
   final List<String> groupIds;
-  /// Optional enumerated value serialized in the `isDefaultApp` wire field.
   final UserEventPayloadWithPrevProjectProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingIsDefaultApp? isDefaultApp;
   /// Whether observability data should be routed to this microfrontend project or a root project.
   final UserEventPayloadWithPrevProjectProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRoutingRouteObservabilityToThisProject? routeObservabilityToThisProject;
@@ -239,15 +234,10 @@ class UserEventPayloadWithPrevProjectProjectMicrofrontendsWithDoNotRouteWithMicr
   };
 }
 
-/// Optional object value serialized in the `microfrontends` wire field.
 class UserEventPayloadWithPrevProjectProjectMicrofrontendsWithEnabledFalse implements SdkJsonModel {
-  /// Required enumerated value serialized in the `enabled` wire field.
   final UserEventPayloadWithPrevProjectProjectMicrofrontendsWithEnabledFalseEnabled enabled;
-  /// Optional enumerated value serialized in the `freeProjectForLegacyLimits` wire field.
   final UserEventPayloadWithPrevProjectProjectMicrofrontendsWithEnabledFalseFreeProjectForLegacyLimits? freeProjectForLegacyLimits;
-  /// Required array value serialized in the `groupIds` wire field.
   final List<dynamic> groupIds;
-  /// Required `number` value serialized in the `updatedAt` wire field.
   final double updatedAt;
 
   const UserEventPayloadWithPrevProjectProjectMicrofrontendsWithEnabledFalse({
@@ -313,40 +303,19 @@ sealed class UserEventPayloadWithPrevProjectProjectMicrofrontends extends SdkUni
   const UserEventPayloadWithPrevProjectProjectMicrofrontends();
   factory UserEventPayloadWithPrevProjectProjectMicrofrontends.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UserEventPayloadWithPrevProjectProjectMicrofrontendsWithIsDefaultApp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithPrevProjectProjectMicrofrontendsIsDefaultApp(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithPrevProjectProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithPrevProjectProjectMicrofrontendsDoNotRouteRouting(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithPrevProjectProjectMicrofrontendsWithEnabledFalse.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithPrevProjectProjectMicrofrontendsEnabledFalse(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UserEventPayloadWithPrevProjectProjectMicrofrontends>(json, [
+        () => UserEventPayloadWithPrevProjectProjectMicrofrontendsIsDefaultApp(
+          UserEventPayloadWithPrevProjectProjectMicrofrontendsWithIsDefaultApp.fromJson(json)
+        ),
+        () => UserEventPayloadWithPrevProjectProjectMicrofrontendsDoNotRouteRouting(
+          UserEventPayloadWithPrevProjectProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting.fromJson(json)
+        ),
+        () => UserEventPayloadWithPrevProjectProjectMicrofrontendsEnabledFalse(
+          UserEventPayloadWithPrevProjectProjectMicrofrontendsWithEnabledFalse.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UserEventPayloadWithPrevProjectProjectMicrofrontendsIsDefaultApp(
-        UserEventPayloadWithPrevProjectProjectMicrofrontendsWithIsDefaultApp.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UserEventPayloadWithPrevProjectProjectMicrofrontendsDoNotRouteRouting(
-        UserEventPayloadWithPrevProjectProjectMicrofrontendsWithDoNotRouteWithMicrofrontendsRouting.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UserEventPayloadWithPrevProjectProjectMicrofrontendsEnabledFalse(
-        UserEventPayloadWithPrevProjectProjectMicrofrontendsWithEnabledFalse.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UserEventPayloadWithPrevProjectProjectMicrofrontends");
   }
 }

@@ -3,7 +3,6 @@
 
 part of 'deployments_get_deployment_response.dart';
 
-// deployments_get_deployment_response domain models
 sealed class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigExcludeFiles extends SdkUnion {
   const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigExcludeFiles();
   factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2BuilderConfigExcludeFiles.fromJson(Object? json) {

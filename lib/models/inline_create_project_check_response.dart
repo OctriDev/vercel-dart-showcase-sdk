@@ -14,7 +14,6 @@ class CreateProjectCheckResponse implements SdkJsonModel {
   final String ownerId;
   final String projectId;
   final CreateProjectCheckResponseRequires requires;
-  /// Typed representation of the `CreateProjectCheckResponseSource` API schema.
   final CreateProjectCheckResponseSource source;
   final String? sourceIntegrationConfigurationId;
   final CreateProjectCheckResponseSourceKind sourceKind;
@@ -166,7 +165,6 @@ class GetProjectCheckResponse implements SdkJsonModel {
   final String ownerId;
   final String projectId;
   final GetProjectCheckResponseRequires requires;
-  /// Typed representation of the `GetProjectCheckResponseSource` API schema.
   final GetProjectCheckResponseSource source;
   final String? sourceIntegrationConfigurationId;
   final GetProjectCheckResponseSourceKind sourceKind;
@@ -383,7 +381,6 @@ class UpdateProjectCheckResponse implements SdkJsonModel {
   final String ownerId;
   final String projectId;
   final UpdateProjectCheckResponseRequires requires;
-  /// Typed representation of the `UpdateProjectCheckResponseSource` API schema.
   final UpdateProjectCheckResponseSource source;
   final String? sourceIntegrationConfigurationId;
   final UpdateProjectCheckResponseSourceKind sourceKind;

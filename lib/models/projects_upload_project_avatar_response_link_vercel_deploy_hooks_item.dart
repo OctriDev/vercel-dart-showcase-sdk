@@ -3,7 +3,6 @@
 
 part of 'projects_upload.dart';
 
-// projects_upload domain models
 class UploadProjectAvatarResponseLinkVercelDeployHooksItem implements SdkJsonModel {
   final double? createdAt;
   final String id;

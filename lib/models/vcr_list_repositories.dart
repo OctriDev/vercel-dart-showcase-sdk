@@ -3,12 +3,10 @@
 
 part of 'vcr.dart';
 
-// vcr domain models
 /// A paginated list of Vercel Container Registry repositories.
 class VcrRepositoryList implements SdkJsonModel {
   /// Cursor to fetch the next page of results, when more are available.
   final String? nextCursor;
-  /// Required array value serialized in the `repositories` wire field.
   final List<VcrRepository> repositories;
 
   const VcrRepositoryList({this.nextCursor, required this.repositories});

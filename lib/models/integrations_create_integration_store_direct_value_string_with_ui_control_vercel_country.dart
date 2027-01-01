@@ -3,7 +3,6 @@
 
 part of 'integrations_create_integration_store.dart';
 
-// integrations_create_integration_store domain models
 class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountry
   implements SdkJsonModel {
   final String? default_;
@@ -633,4 +632,63 @@ class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesVa
     if (uiPlaceholder case final value?) 'ui:placeholder': value,
     if (uiReadOnly case final value?) 'ui:read-only': value.toJson(),
   };
+}
+
+sealed class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValue extends SdkUnion {
+  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValue();
+  factory CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValue.fromJson(Object? json) {
+    if (json is Map<String, dynamic>) {
+      final closest = sdkClosestMember<CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValue>(
+        json,
+        [
+          () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringModel(
+            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueString.fromJson(json)
+          ),
+          () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumberModel(
+            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueNumber.fromJson(json)
+          ),
+          () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBooleanModel(
+            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueBoolean.fromJson(json)
+          ),
+          () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayModel(
+            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArray.fromJson(json)
+          ),
+          () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlSelectModel(
+            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlSelect.fromJson(json)
+          ),
+          () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButtonModel(
+            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlRadioButton.fromJson(json)
+          ),
+          () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectModel(
+            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiSelect.fromJson(json)
+          ),
+          () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegionModel(
+            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelRegion.fromJson(json)
+          ),
+          () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionModel(
+            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegion.fromJson(json)
+          ),
+          () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountryModel(
+            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlVercelCountry.fromJson(json)
+          ),
+          () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomainModel(
+            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithUiControlDomain.fromJson(json)
+          ),
+          () => CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProvidersModel(
+            CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringWithGitProviders.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
+    }
+    throw FormatException(
+      "No variant matched for CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValue"
+    );
+  }
+}
+
+final class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringModel
+  extends CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValue {
+  final CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueString value;
+  const CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueStringModel(this.value);
+  @override Object? toJson() => value.toJson();
 }

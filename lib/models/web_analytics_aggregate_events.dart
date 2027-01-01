@@ -3,7 +3,6 @@
 
 part of 'web_analytics.dart';
 
-// web_analytics domain models
 sealed class AggregateEventsBy extends SdkUnion {
   const AggregateEventsBy();
   factory AggregateEventsBy.fromJson(Object? json) {

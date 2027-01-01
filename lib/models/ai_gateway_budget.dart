@@ -3,40 +3,25 @@
 
 part of 'ai_gateway.dart';
 
-// ai_gateway domain models
-/// Typed representation of the `AiGatewayBudget` API schema.
 class AiGatewayBudget implements SdkJsonModel {
-  /// Required enumerated value serialized in the `active` wire field.
   final AiGatewayBudgetActive active;
-  /// Optional array value serialized in the `alertThresholds` wire field.
   final List<double>? alertThresholds;
-  /// Required enumerated value serialized in the `archived` wire field.
   final AiGatewayBudgetArchived archived;
-  /// Required `number` value serialized in the `createdAt` wire field.
   final double createdAt;
-  /// Required `number` value serialized in the `currentByokSpend` wire field.
   final double currentByokSpend;
-  /// Required `number` value serialized in the `currentSpend` wire field.
   final double currentSpend;
-  /// Required enumerated value serialized in the `includeByokInQuota` wire field.
   final AiGatewayBudgetIncludeByokInQuota includeByokInQuota;
-  /// Required `number` value serialized in the `limitAmount` wire field.
   final double limitAmount;
-  /// Optional `string` value serialized in the `name` wire field.
   final String? name;
-  /// Required `string` value serialized in the `quotaEntityId` wire field.
   final String quotaEntityId;
-  /// Required enumerated value serialized in the `refreshPeriod` wire field.
   final AiGatewayBudgetRefreshPeriod refreshPeriod;
   /// The native Vercel id of the scoped entity. Team/project ids already carry their prefix, so this equals
   /// `quotaEntityId` (`team_…` / `prj_…`); for the api-key scope it is the api key id (the `api_key_id_` prefix
   /// stripped).
   final String scopeId;
-  /// Required enumerated value serialized in the `scopeType` wire field.
   final AiGatewayBudgetScopeType scopeType;
   /// Set when the row is inherited from the team's budget default.
   final AiGatewayBudgetSource? source;
-  /// Required `number` value serialized in the `updatedAt` wire field.
   final double updatedAt;
 
   const AiGatewayBudget({

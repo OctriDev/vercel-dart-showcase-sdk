@@ -3,7 +3,6 @@
 
 part of 'vercel_ci_list_vercel_ci.dart';
 
-// vercel_ci_list_vercel_ci domain models
 class ListVercelCiInvocationsResponseInvocationsItemSourceVercelCi implements SdkJsonModel {
   final ListVercelCiInvocationsResponseInvocationsItemSourceVercelCiType type;
 
@@ -102,29 +101,16 @@ sealed class ListVercelCiInvocationsResponseInvocationsItemSource extends SdkUni
   const ListVercelCiInvocationsResponseInvocationsItemSource();
   factory ListVercelCiInvocationsResponseInvocationsItemSource.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListVercelCiInvocationsResponseInvocationsItemSourceVercelCi.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListVercelCiInvocationsResponseInvocationsItemSourceListVercelCiInvocationsResponseInvocationsItemSourceVercelCi(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListVercelCiInvocationsResponseInvocationsItemSourceVercelNativeChecks.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListVercelCiInvocationsResponseInvocationsItemSourceNativeChecks(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListVercelCiInvocationsResponseInvocationsItemSource>(json, [
+        () => ListVercelCiInvocationsResponseInvocationsItemSourceListVercelCiInvocationsResponseInvocationsItemSourceVercelCi(
+          ListVercelCiInvocationsResponseInvocationsItemSourceVercelCi.fromJson(json)
+        ),
+        () => ListVercelCiInvocationsResponseInvocationsItemSourceNativeChecks(
+          ListVercelCiInvocationsResponseInvocationsItemSourceVercelNativeChecks.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListVercelCiInvocationsResponseInvocationsItemSourceListVercelCiInvocationsResponseInvocationsItemSourceVercelCi(
-        ListVercelCiInvocationsResponseInvocationsItemSourceVercelCi.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListVercelCiInvocationsResponseInvocationsItemSourceNativeChecks(
-        ListVercelCiInvocationsResponseInvocationsItemSourceVercelNativeChecks.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for ListVercelCiInvocationsResponseInvocationsItemSource");
   }
 }

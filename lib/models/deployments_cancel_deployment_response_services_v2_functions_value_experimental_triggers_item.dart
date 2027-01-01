@@ -3,7 +3,6 @@
 
 part of 'deployments_cancel_deployment_response.dart';
 
-// deployments_cancel_deployment_response domain models
 /// Queue trigger input event for v1beta (from vercel.json config). Requires explicit consumer name.
 class CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1beta
   implements SdkJsonModel {
@@ -242,40 +241,21 @@ sealed class CancelDeploymentResponseServicesItemExperimentalServicesV2Functions
   const CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItem();
   factory CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1beta.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1betaModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2beta.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2betaModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1beta.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1betaModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItem>(
+        json,
+        [
+          () => CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1betaModel(
+            CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1beta.fromJson(json)
+          ),
+          () => CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2betaModel(
+            CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2beta.fromJson(json)
+          ),
+          () => CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1betaModel(
+            CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1beta.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1betaModel(
-        CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV1beta.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2betaModel(
-        CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemQueueV2beta.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1betaModel(
-        CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItemScheduleV1beta.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for CancelDeploymentResponseServicesItemExperimentalServicesV2FunctionsValueExperimentalTriggersItem"
     );

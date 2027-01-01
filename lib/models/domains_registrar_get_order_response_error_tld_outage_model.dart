@@ -3,7 +3,6 @@
 
 part of 'domains_registrar_get.dart';
 
-// domains_registrar_get domain models
 final class GetOrderResponseErrorTldOutageModel extends GetOrderResponseError {
   final GetOrderResponseErrorTldOutage value;
   const GetOrderResponseErrorTldOutageModel(this.value);

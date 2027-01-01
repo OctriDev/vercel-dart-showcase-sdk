@@ -3,7 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
 /// Principal that originally created the connector — either a Vercel user (interactive dashboard / CLI flow) or a
 /// Vercel deployment (OIDC-authenticated project, used by runtime auto-provisioning). See {@link ConnexPrincipal}.
 /// Optional: pre-existing rows from before this shape was introduced may carry no attribution at all.
@@ -100,23 +99,12 @@ sealed class ConnectConnectorCreatedBy extends SdkUnion {
   const ConnectConnectorCreatedBy();
   factory ConnectConnectorCreatedBy.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ConnectConnectorCreatedByUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorCreatedByUserModel(value); }
-      } catch (_) {}
-      try {
-        final value = ConnectConnectorCreatedByProject.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorCreatedByProjectModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<ConnectConnectorCreatedBy>(json, [
+        () => ConnectConnectorCreatedByUserModel(ConnectConnectorCreatedByUser.fromJson(json)),
+        () => ConnectConnectorCreatedByProjectModel(ConnectConnectorCreatedByProject.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ConnectConnectorCreatedByUserModel(ConnectConnectorCreatedByUser.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return ConnectConnectorCreatedByProjectModel(
-        ConnectConnectorCreatedByProject.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for ConnectConnectorCreatedBy");
   }
 }

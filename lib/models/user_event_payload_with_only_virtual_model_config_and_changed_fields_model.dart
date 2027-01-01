@@ -3,7 +3,6 @@
 
 part of 'user.dart';
 
-// user domain models
 final class UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsModel extends UserEventPayload {
   final UserEventPayloadWithOnlyVirtualModelConfigAndChangedFields value;
   const UserEventPayloadWithOnlyVirtualModelConfigAndChangedFieldsModel(this.value);

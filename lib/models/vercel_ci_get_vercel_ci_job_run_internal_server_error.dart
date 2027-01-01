@@ -3,12 +3,8 @@
 
 part of 'vercel_ci_get_vercel_ci.dart';
 
-// vercel_ci_get_vercel_ci domain models
-/// Required object value serialized in the `error` wire field.
 class GetVercelCiJobRunInternalServerErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const GetVercelCiJobRunInternalServerErrorError({required this.code, required this.message});
@@ -36,9 +32,7 @@ class GetVercelCiJobRunInternalServerErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `GetVercelCiJobRunInternalServerError` API schema.
 class GetVercelCiJobRunInternalServerError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final GetVercelCiJobRunInternalServerErrorError error;
 
   const GetVercelCiJobRunInternalServerError({required this.error});

@@ -3,7 +3,6 @@
 
 part of 'checks_v2.dart';
 
-// checks_v2 domain models
 /// Config-driven CI task — check run `source` only (no parent check).
 class ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfig implements SdkJsonModel {
   final double? invocationAttempt;
@@ -136,29 +135,16 @@ sealed class ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSource extends
   const ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSource();
   factory ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSource.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfig.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfigModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatform.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSource>(json, [
+        () => ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfigModel(
+          ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfig.fromJson(json)
+        ),
+        () => ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformModel(
+          ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatform.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfigModel(
-        ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourceConfig.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatformModel(
-        ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSourcePlatform.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for ListDeploymentCheckRunsResponseRunsItemWithoutCheckIdSource");
   }
 }

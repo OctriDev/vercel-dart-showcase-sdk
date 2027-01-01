@@ -3,7 +3,6 @@
 
 part of 'project_routes_get_routes_response.dart';
 
-// project_routes_get_routes_response domain models
 sealed class GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetArgs extends SdkUnion {
   const GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetArgs();
   factory GetRoutesResponseWithDiffCountRoutesItemRouteTransformsItemWithTargetArgs.fromJson(Object? json) {

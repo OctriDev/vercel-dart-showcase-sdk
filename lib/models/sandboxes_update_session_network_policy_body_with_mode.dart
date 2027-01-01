@@ -3,7 +3,6 @@
 
 part of 'sandboxes_update.dart';
 
-// sandboxes_update domain models
 /// Network access policy for the sandbox.\n Controls which external hosts the sandbox can communicate with.\n Use
 /// \"allow-all\" mode to allow all traffic, \"deny-all\" to block all traffic or \"custom\" to provide specific rules.
 class UpdateSessionNetworkPolicyBodyWithMode implements SdkJsonModel {
@@ -153,25 +152,12 @@ sealed class UpdateSessionNetworkPolicyBody extends SdkUnion {
   const UpdateSessionNetworkPolicyBody();
   factory UpdateSessionNetworkPolicyBody.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateSessionNetworkPolicyBodyWithMode.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateSessionNetworkPolicyBodyWithModeModel(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateSessionNetworkPolicyBodyWithAllow.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateSessionNetworkPolicyBodyWithAllowModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateSessionNetworkPolicyBody>(json, [
+        () => UpdateSessionNetworkPolicyBodyWithModeModel(UpdateSessionNetworkPolicyBodyWithMode.fromJson(json)),
+        () => UpdateSessionNetworkPolicyBodyWithAllowModel(UpdateSessionNetworkPolicyBodyWithAllow.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateSessionNetworkPolicyBodyWithModeModel(
-        UpdateSessionNetworkPolicyBodyWithMode.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateSessionNetworkPolicyBodyWithAllowModel(
-        UpdateSessionNetworkPolicyBodyWithAllow.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateSessionNetworkPolicyBody");
   }
 }

@@ -46,7 +46,6 @@ class UpdateTeamRequestBody implements SdkJsonModel {
   /// Default Passport configuration for new projects.
   final UpdateTeamRequestBodyDefaultPassport? defaultPassport;
   final UpdateTeamRequestBodyDefaultExpirationSettings? defaultExpirationSettings;
-  /// Typed representation of the `UpdateTeamRequestDeploymentPolicy` API schema.
   final UpdateTeamRequestDeploymentPolicy? deploymentPolicy;
   /// When enabled, deployment protection settings require stricter permissions (owner-only).
   final UpdateTeamRequestBodyStrictDeploymentProtectionSettings? strictDeploymentProtectionSettings;
@@ -56,9 +55,7 @@ class UpdateTeamRequestBody implements SdkJsonModel {
   final UpdateTeamRequestBodyStrictPasswordProtectionSettings? strictPasswordProtectionSettings;
   /// When enabled, creating and managing connectors requires Owner role.
   final UpdateTeamRequestBodyStrictConnectors? strictConnectors;
-  /// Typed representation of the `UpdateTeamRequestNsnbConfig` API schema.
   final UpdateTeamRequestNsnbConfig? nsnbConfig;
-  /// Typed representation of the `UpdateTeamRequestDefaultProjectJobs` API schema.
   final UpdateTeamRequestDefaultProjectJobs? defaultProjectJobs;
   /// Resource configuration for the team.
   final UpdateTeamRequestBodyResourceConfig? resourceConfig;

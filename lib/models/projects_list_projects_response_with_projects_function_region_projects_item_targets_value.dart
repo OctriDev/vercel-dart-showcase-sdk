@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTargetsValue implements SdkJsonModel {
   final List<String>? alias;
   final ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTargetsValueAliasAssigned? aliasAssigned;

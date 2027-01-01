@@ -3,7 +3,6 @@
 
 part of 'deployments_cancel_deployment_response.dart';
 
-// deployments_cancel_deployment_response domain models
 /// Configuration for matching git branches to this environment
 class CancelDeploymentResponseCustomEnvironmentWithCreatedAtBranchMatcher implements SdkJsonModel {
   /// The pattern to match against branch names
@@ -381,29 +380,16 @@ sealed class CancelDeploymentResponseCustomEnvironment extends SdkUnion {
   const CancelDeploymentResponseCustomEnvironment();
   factory CancelDeploymentResponseCustomEnvironment.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CancelDeploymentResponseCustomEnvironmentWithCreatedAt.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseCustomEnvironmentWithCreatedAtModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseCustomEnvironmentWithOnlyId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseCustomEnvironmentWithOnlyIdModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CancelDeploymentResponseCustomEnvironment>(json, [
+        () => CancelDeploymentResponseCustomEnvironmentWithCreatedAtModel(
+          CancelDeploymentResponseCustomEnvironmentWithCreatedAt.fromJson(json)
+        ),
+        () => CancelDeploymentResponseCustomEnvironmentWithOnlyIdModel(
+          CancelDeploymentResponseCustomEnvironmentWithOnlyId.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CancelDeploymentResponseCustomEnvironmentWithCreatedAtModel(
-        CancelDeploymentResponseCustomEnvironmentWithCreatedAt.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseCustomEnvironmentWithOnlyIdModel(
-        CancelDeploymentResponseCustomEnvironmentWithOnlyId.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CancelDeploymentResponseCustomEnvironment");
   }
 }

@@ -3,7 +3,6 @@
 
 part of 'drains_get.dart';
 
-// drains_get domain models
 class GetDrainsResponseDrainsItemDeliveryValueOtlphttpSecretIntegrationSecret implements SdkJsonModel {
   final GetDrainsResponseDrainsItemDeliveryValueOtlphttpSecretIntegrationSecretKind kind;
 

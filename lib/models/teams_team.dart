@@ -3,7 +3,6 @@
 
 part of 'teams.dart';
 
-// teams domain models
 /// Data representing a Team.
 class Team implements SdkJsonModel {
   /// Timestamp (ms) after which API keys created at or before this time are considered invalid for this team.
@@ -14,7 +13,6 @@ class Team implements SdkJsonModel {
   final String? avatar;
   /// The team's billing plan.
   final TeamBilling? billing;
-  /// Optional object value serialized in the `connect` wire field.
   final TeamConnect? connect;
   /// UNIX timestamp (in milliseconds) when the Team was created.
   final double createdAt;
@@ -40,7 +38,6 @@ class Team implements SdkJsonModel {
   final TeamDeploymentStorageRollout? deploymentStorageRollout;
   /// A short description of the Team.
   final String? description;
-  /// Optional API value serialized in the `disableHardAutoBlocks` wire field.
   final TeamDisableHardAutoBlocks? disableHardAutoBlocks;
   /// Default for projects in the team. When `true`, projects in this team will not emit GitHub repository-dispatch
   /// events on deployment events unless the project explicitly overrides this setting via
@@ -66,7 +63,6 @@ class Team implements SdkJsonModel {
   final double? integrationTokensInvalidatedAt;
   /// Code that can be used to join this Team. Only visible to Team owners.
   final String? inviteCode;
-  /// Optional array value serialized in the `ipBuckets` wire field.
   final List<TeamIpBucketsItem>? ipBuckets;
   /// Property indicating that this Team data contains full information. Limited Team data has `limited: true`.
   final TeamLimitedData limited;
@@ -96,7 +92,6 @@ class Team implements SdkJsonModel {
   /// deployments will be created. Projects may override this via `project.gitProviderOptions.requireVerifiedCommits`
   /// (gated by `Project:Update`).
   final TeamRequireVerifiedCommits? requireVerifiedCommits;
-  /// Optional object value serialized in the `resourceConfig` wire field.
   final TeamResourceConfig? resourceConfig;
   /// When "Single Sign-On (SAML)" is configured, this object contains information regarding the configuration of the
   /// Identity Provider (IdP).

@@ -3,7 +3,6 @@
 
 part of 'sandboxes_create.dart';
 
-// sandboxes_create domain models
 sealed class CreateSandboxesSessionsBySessionIdSnapshotV2BodyExpiration extends SdkUnion {
   const CreateSandboxesSessionsBySessionIdSnapshotV2BodyExpiration();
   factory CreateSandboxesSessionsBySessionIdSnapshotV2BodyExpiration.fromJson(Object? json) {

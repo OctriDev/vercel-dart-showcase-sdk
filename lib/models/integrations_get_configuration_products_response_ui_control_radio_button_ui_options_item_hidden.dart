@@ -3,7 +3,6 @@
 
 part of 'integrations_get_configuration_products.dart';
 
-// integrations_get_configuration_products domain models
 class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlRadioButtonUiOptionsItemHiddenObject
   implements SdkJsonModel {
   final String expr;

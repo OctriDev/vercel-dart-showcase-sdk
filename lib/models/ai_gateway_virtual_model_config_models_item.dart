@@ -3,14 +3,12 @@
 
 part of 'ai_gateway.dart';
 
-// ai_gateway domain models
 /// For kind=router: ordered candidates, bare slugs/references or `{ slug, ...attributes }`. For kind=alias: ordered
 /// fallback model slugs, optionally led by one conditional `{ model, when }` entry, used when the primary model's
 /// answers match `when`.
 class AiGatewayVirtualModelConfigModelsItemWithSlug implements SdkJsonModel {
   /// Highest task level the member handles, in [0, 1]. Read by the intelligence selector.
   final double? intelligence;
-  /// Required `string` value serialized in the `slug` wire field.
   final String slug;
 
   const AiGatewayVirtualModelConfigModelsItemWithSlug({this.intelligence, required this.slug});
@@ -42,9 +40,7 @@ class AiGatewayVirtualModelConfigModelsItemWithSlug implements SdkJsonModel {
 /// fallback model slugs, optionally led by one conditional `{ model, when }` entry, used when the primary model's
 /// answers match `when`.
 class AiGatewayVirtualModelConfigModelsItemWithModel implements SdkJsonModel {
-  /// Required `string` value serialized in the `model` wire field.
   final String model;
-  /// Required API value serialized in the `when` wire field.
   final AiGatewayEvaluationFallbackCondition when;
 
   const AiGatewayVirtualModelConfigModelsItemWithModel({required this.model, required this.when});
@@ -83,27 +79,14 @@ sealed class AiGatewayVirtualModelConfigModelsItem extends SdkUnion {
   factory AiGatewayVirtualModelConfigModelsItem.fromJson(Object? json) {
     if (json is String) { return AiGatewayVirtualModelConfigModelsItemString(json); }
     if (json is Map<String, dynamic>) {
-      try {
-        final value = AiGatewayVirtualModelConfigModelsItemWithSlug.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return AiGatewayVirtualModelConfigModelsItemWithSlugModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = AiGatewayVirtualModelConfigModelsItemWithModel.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return AiGatewayVirtualModelConfigModelsItemWith(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<AiGatewayVirtualModelConfigModelsItem>(json, [
+        () => AiGatewayVirtualModelConfigModelsItemWithSlugModel(
+          AiGatewayVirtualModelConfigModelsItemWithSlug.fromJson(json)
+        ),
+        () => AiGatewayVirtualModelConfigModelsItemWith(AiGatewayVirtualModelConfigModelsItemWithModel.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return AiGatewayVirtualModelConfigModelsItemWithSlugModel(
-        AiGatewayVirtualModelConfigModelsItemWithSlug.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return AiGatewayVirtualModelConfigModelsItemWith(
-        AiGatewayVirtualModelConfigModelsItemWithModel.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for AiGatewayVirtualModelConfigModelsItem");
   }
 }

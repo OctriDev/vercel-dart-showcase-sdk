@@ -3,7 +3,6 @@
 
 part of 'teams.dart';
 
-// teams domain models
 class UpdateTeamRequestDefaultProjectJobsObjectLint implements SdkJsonModel {
   final List<String> targets;
 

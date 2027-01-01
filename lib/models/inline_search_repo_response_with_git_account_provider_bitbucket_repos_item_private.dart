@@ -145,7 +145,6 @@ enum SearchVercelCiLogsResponseInvocationsItemTasksItemConclusionSkippedResult {
   String toString() => toJson();
 }
 
-/// Required enumerated value serialized in the `cmp` wire field.
 final class SegmentDataRulesItemConditionsItemCmp {
 
   final String value;
@@ -189,7 +188,6 @@ final class SegmentDataRulesItemConditionsItemCmp {
 
 }
 
-/// Optional enumerated value serialized in the `ignoreCase` wire field.
 final class SegmentDataRulesItemConditionsItemCmpOptionsIgnoreCase {
 
   final bool value;
@@ -214,7 +212,6 @@ final class SegmentDataRulesItemConditionsItemCmpOptionsIgnoreCase {
 
 }
 
-/// Required enumerated value serialized in the `typeName` wire field.
 final class SegmentTypeName {
 
   final String value;
@@ -235,7 +232,6 @@ final class SegmentTypeName {
 
 }
 
-/// Required enumerated value serialized in the `type` wire field.
 enum SegmentDataRulesItemConditionsItemLhsSegmentType {
   segment;
 
@@ -256,7 +252,6 @@ enum SegmentDataRulesItemConditionsItemLhsSegmentType {
   String toString() => toJson();
 }
 
-/// Required enumerated value serialized in the `type` wire field.
 enum SegmentDataRulesItemConditionsItemLhsEntityType {
   entity;
 
@@ -277,7 +272,6 @@ enum SegmentDataRulesItemConditionsItemLhsEntityType {
   String toString() => toJson();
 }
 
-/// Required enumerated value serialized in the `type` wire field.
 final class SegmentDataRulesItemConditionsItemRhsWithItemsType {
 
   final String value;

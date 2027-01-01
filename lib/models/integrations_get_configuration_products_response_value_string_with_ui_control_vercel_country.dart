@@ -3,7 +3,6 @@
 
 part of 'integrations_get_configuration_products.dart';
 
-// integrations_get_configuration_products domain models
 class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountry
   implements SdkJsonModel {
   final String? default_;
@@ -633,4 +632,63 @@ class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueS
     if (uiPlaceholder case final value?) 'ui:placeholder': value,
     if (uiReadOnly case final value?) 'ui:read-only': value.toJson(),
   };
+}
+
+sealed class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue extends SdkUnion {
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue();
+  factory GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue.fromJson(Object? json) {
+    if (json is Map<String, dynamic>) {
+      final closest = sdkClosestMember<GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue>(
+        json,
+        [
+          () => GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringModel(
+            GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueString.fromJson(json)
+          ),
+          () => GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumberModel(
+            GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueNumber.fromJson(json)
+          ),
+          () => GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBooleanModel(
+            GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueBoolean.fromJson(json)
+          ),
+          () => GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayModel(
+            GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArray.fromJson(json)
+          ),
+          () => GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlSelectModel(
+            GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlSelect.fromJson(json)
+          ),
+          () => GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlRadioButtonModel(
+            GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlRadioButton.fromJson(json)
+          ),
+          () => GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectModel(
+            GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiSelect.fromJson(json)
+          ),
+          () => GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelRegionModel(
+            GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelRegion.fromJson(json)
+          ),
+          () => GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegionModel(
+            GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueArrayWithUiControlMultiVercelRegion.fromJson(json)
+          ),
+          () => GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountryModel(
+            GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlVercelCountry.fromJson(json)
+          ),
+          () => GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlDomainModel(
+            GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithUiControlDomain.fromJson(json)
+          ),
+          () => GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithGitProvidersModel(
+            GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringWithGitProviders.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
+    }
+    throw FormatException(
+      "No variant matched for GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue"
+    );
+  }
+}
+
+final class GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringModel
+  extends GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValue {
+  final GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueString value;
+  const GetConfigurationProductsResponseProductsItemMetadataSchemaPropertiesValueStringModel(this.value);
+  @override Object? toJson() => value.toJson();
 }

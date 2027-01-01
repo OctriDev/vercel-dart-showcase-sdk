@@ -3,7 +3,6 @@
 
 part of 'projects_get.dart';
 
-// projects_get domain models
 class GetProjectsResponseInternalRoutesItemWithHasHasItemHeaderValue implements SdkJsonModel {
   final String eq;
 
@@ -170,29 +169,16 @@ sealed class GetProjectsResponseInternalRoutesItemWithHasHasItem extends SdkUnio
   const GetProjectsResponseInternalRoutesItemWithHasHasItem();
   factory GetProjectsResponseInternalRoutesItemWithHasHasItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetProjectsResponseInternalRoutesItemWithHasHasItemHeader.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetProjectsResponseInternalRoutesItemWithHasHasItemHeaderModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetProjectsResponseInternalRoutesItemWithHasHasItemHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetProjectsResponseInternalRoutesItemWithHasHasItemHostModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetProjectsResponseInternalRoutesItemWithHasHasItem>(json, [
+        () => GetProjectsResponseInternalRoutesItemWithHasHasItemHeaderModel(
+          GetProjectsResponseInternalRoutesItemWithHasHasItemHeader.fromJson(json)
+        ),
+        () => GetProjectsResponseInternalRoutesItemWithHasHasItemHostModel(
+          GetProjectsResponseInternalRoutesItemWithHasHasItemHost.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetProjectsResponseInternalRoutesItemWithHasHasItemHeaderModel(
-        GetProjectsResponseInternalRoutesItemWithHasHasItemHeader.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetProjectsResponseInternalRoutesItemWithHasHasItemHostModel(
-        GetProjectsResponseInternalRoutesItemWithHasHasItemHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetProjectsResponseInternalRoutesItemWithHasHasItem");
   }
 }

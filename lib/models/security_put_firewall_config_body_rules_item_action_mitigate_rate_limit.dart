@@ -3,7 +3,6 @@
 
 part of 'security_put.dart';
 
-// security_put domain models
 class PutFirewallConfigBodyRulesItemActionMitigateRateLimitObject implements SdkJsonModel {
   final PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectAlgo algo;
   final double window;

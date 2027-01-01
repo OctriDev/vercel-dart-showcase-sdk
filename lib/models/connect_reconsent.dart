@@ -3,7 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
 /// Existing authorizations no longer cover the connector's configured scopes, so they must be re-authorized.
 class ConnectReconsent implements SdkJsonModel {
   /// The affected authorization scope. user means each affected user must authorize again.

@@ -3,12 +3,8 @@
 
 part of 'vercel_ci_get_vercel_ci.dart';
 
-// vercel_ci_get_vercel_ci domain models
-/// Required object value serialized in the `error` wire field.
 class GetVercelCiTaskRunLogsInternalServerErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const GetVercelCiTaskRunLogsInternalServerErrorError({required this.code, required this.message});
@@ -36,9 +32,7 @@ class GetVercelCiTaskRunLogsInternalServerErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `GetVercelCiTaskRunLogsInternalServerError` API schema.
 class GetVercelCiTaskRunLogsInternalServerError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final GetVercelCiTaskRunLogsInternalServerErrorError error;
 
   const GetVercelCiTaskRunLogsInternalServerError({required this.error});
@@ -96,11 +90,8 @@ final class GetVercelCiTaskRunLogsLevel {
 
 }
 
-/// Required object value serialized in the `error` wire field.
 class GetVercelCiTaskRunLogsPermissionDeniedErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const GetVercelCiTaskRunLogsPermissionDeniedErrorError({required this.code, required this.message});
@@ -128,9 +119,7 @@ class GetVercelCiTaskRunLogsPermissionDeniedErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `GetVercelCiTaskRunLogsPermissionDeniedError` API schema.
 class GetVercelCiTaskRunLogsPermissionDeniedError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final GetVercelCiTaskRunLogsPermissionDeniedErrorError error;
 
   const GetVercelCiTaskRunLogsPermissionDeniedError({required this.error});
@@ -161,15 +150,10 @@ class GetVercelCiTaskRunLogsPermissionDeniedError implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `error` wire field.
 class GetVercelCiTaskRunLogsRateLimitErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
-  /// Required `number` value serialized in the `limit` wire field.
   final double limit;
 
   const GetVercelCiTaskRunLogsRateLimitErrorError({
@@ -215,9 +199,7 @@ class GetVercelCiTaskRunLogsRateLimitErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `GetVercelCiTaskRunLogsRateLimitError` API schema.
 class GetVercelCiTaskRunLogsRateLimitError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final GetVercelCiTaskRunLogsRateLimitErrorError error;
 
   const GetVercelCiTaskRunLogsRateLimitError({required this.error});
@@ -248,11 +230,8 @@ class GetVercelCiTaskRunLogsRateLimitError implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `error` wire field.
 class GetVercelCiTaskRunLogsUnauthorizedErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const GetVercelCiTaskRunLogsUnauthorizedErrorError({required this.code, required this.message});
@@ -280,9 +259,7 @@ class GetVercelCiTaskRunLogsUnauthorizedErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `GetVercelCiTaskRunLogsUnauthorizedError` API schema.
 class GetVercelCiTaskRunLogsUnauthorizedError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final GetVercelCiTaskRunLogsUnauthorizedErrorError error;
 
   const GetVercelCiTaskRunLogsUnauthorizedError({required this.error});

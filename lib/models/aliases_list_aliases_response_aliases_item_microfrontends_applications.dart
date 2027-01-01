@@ -3,7 +3,6 @@
 
 part of 'aliases.dart';
 
-// aliases domain models
 /// A list of the deployment routing information for each project.
 class ListAliasesResponseAliasesItemMicrofrontendsApplicationsObjectListWithoutItemBranchAliasItem
   implements SdkJsonModel {

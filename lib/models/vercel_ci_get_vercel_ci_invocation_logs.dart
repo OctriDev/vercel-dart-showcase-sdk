@@ -3,12 +3,8 @@
 
 part of 'vercel_ci_get_vercel_ci.dart';
 
-// vercel_ci_get_vercel_ci domain models
-/// Required object value serialized in the `error` wire field.
 class GetVercelCiInvocationLogsInternalServerErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const GetVercelCiInvocationLogsInternalServerErrorError({required this.code, required this.message});
@@ -36,9 +32,7 @@ class GetVercelCiInvocationLogsInternalServerErrorError implements SdkJsonModel 
   };
 }
 
-/// Typed representation of the `GetVercelCiInvocationLogsInternalServerError` API schema.
 class GetVercelCiInvocationLogsInternalServerError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final GetVercelCiInvocationLogsInternalServerErrorError error;
 
   const GetVercelCiInvocationLogsInternalServerError({required this.error});
@@ -96,11 +90,8 @@ final class GetVercelCiInvocationLogsLevel {
 
 }
 
-/// Required object value serialized in the `error` wire field.
 class GetVercelCiInvocationLogsPermissionDeniedErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const GetVercelCiInvocationLogsPermissionDeniedErrorError({required this.code, required this.message});
@@ -128,9 +119,7 @@ class GetVercelCiInvocationLogsPermissionDeniedErrorError implements SdkJsonMode
   };
 }
 
-/// Typed representation of the `GetVercelCiInvocationLogsPermissionDeniedError` API schema.
 class GetVercelCiInvocationLogsPermissionDeniedError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final GetVercelCiInvocationLogsPermissionDeniedErrorError error;
 
   const GetVercelCiInvocationLogsPermissionDeniedError({required this.error});
@@ -164,15 +153,10 @@ class GetVercelCiInvocationLogsPermissionDeniedError implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `error` wire field.
 class GetVercelCiInvocationLogsRateLimitErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
-  /// Required `number` value serialized in the `limit` wire field.
   final double limit;
 
   const GetVercelCiInvocationLogsRateLimitErrorError({
@@ -218,9 +202,7 @@ class GetVercelCiInvocationLogsRateLimitErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `GetVercelCiInvocationLogsRateLimitError` API schema.
 class GetVercelCiInvocationLogsRateLimitError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final GetVercelCiInvocationLogsRateLimitErrorError error;
 
   const GetVercelCiInvocationLogsRateLimitError({required this.error});
@@ -251,11 +233,8 @@ class GetVercelCiInvocationLogsRateLimitError implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `error` wire field.
 class GetVercelCiInvocationLogsUnauthorizedErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const GetVercelCiInvocationLogsUnauthorizedErrorError({required this.code, required this.message});
@@ -283,9 +262,7 @@ class GetVercelCiInvocationLogsUnauthorizedErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `GetVercelCiInvocationLogsUnauthorizedError` API schema.
 class GetVercelCiInvocationLogsUnauthorizedError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final GetVercelCiInvocationLogsUnauthorizedErrorError error;
 
   const GetVercelCiInvocationLogsUnauthorizedError({required this.error});

@@ -3,7 +3,6 @@
 
 part of 'billing.dart';
 
-// billing domain models
 /// Output returned after configuring an OrbSubscriptionIntent.
 class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationDecreasePlanItemQuantityOutput
   implements SdkJsonModel {

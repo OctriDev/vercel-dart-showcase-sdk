@@ -3,7 +3,6 @@
 
 part of 'vercel_ci_search.dart';
 
-// vercel_ci_search domain models
 final class SearchVercelCiLogsLevel {
 
   final String value;

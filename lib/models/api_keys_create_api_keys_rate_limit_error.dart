@@ -3,16 +3,10 @@
 
 part of 'api_keys.dart';
 
-// api_keys domain models
-/// Required object value serialized in the `error` wire field.
 class CreateApiKeysRateLimitErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
-  /// Required `number` value serialized in the `limit` wire field.
   final double limit;
 
   const CreateApiKeysRateLimitErrorError({
@@ -58,9 +52,7 @@ class CreateApiKeysRateLimitErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `CreateApiKeysRateLimitError` API schema.
 class CreateApiKeysRateLimitError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final CreateApiKeysRateLimitErrorError error;
 
   const CreateApiKeysRateLimitError({required this.error});

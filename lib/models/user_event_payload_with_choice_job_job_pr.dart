@@ -3,14 +3,9 @@
 
 part of 'user.dart';
 
-// user domain models
-/// Required object value serialized in the `job` wire field.
 class UserEventPayloadWithChoiceJobJobPr implements SdkJsonModel {
-  /// Optional enumerated value serialized in the `authorized` wire field.
   final UserEventPayloadWithChoiceJobJobPrAuthorized? authorized;
-  /// Optional `string` value serialized in the `authorizedBy` wire field.
   final String? authorizedBy;
-  /// Optional `string` value serialized in the `beforeSha` wire field.
   final String? beforeSha;
   /// Remote account id of the committer details (github id etc, not vercel). Note that the committer name/email are
   /// user input verbatim and not verified. Github does appear to resolve the given email to the username so we can
@@ -30,72 +25,50 @@ class UserEventPayloadWithChoiceJobJobPr implements SdkJsonModel {
   /// Since April 2023 Cached count of how many projects are connected to the repo. Saves a few Cosmos queries down the
   /// road in the main flow.
   final double? connectedProjectCount;
-  /// Optional `number` value serialized in the `createdAt` wire field.
   final double? createdAt;
-  /// Optional `string` value serialized in the `customEnvId` wire field.
   final String? customEnvId;
-  /// Optional `string` value serialized in the `customHost` wire field.
   final String? customHost;
-  /// Optional `string` value serialized in the `defaultBranch` wire field.
   final String? defaultBranch;
-  /// Optional object value serialized in the `deployHook` wire field.
   final UserEventPayloadWithChoiceJobJobPrDeployHook? deployHook;
-  /// Optional `string` value serialized in the `deploymentId` wire field.
   final String? deploymentId;
-  /// Optional enumerated value serialized in the `eventful` wire field.
   final UserEventPayloadWithChoiceJobJobPrEventful? eventful;
-  /// Optional enumerated value serialized in the `forceNew` wire field.
   final UserEventPayloadWithChoiceJobJobPrForceNew? forceNew;
   /// Since June 2023 Determines if comments should be posted to the git host. Replaces `github.silent` in the
   /// vercel.json.
   final UserEventPayloadWithChoiceJobJobPrGitComments? gitComments;
   /// Since February 2022 All the hashtag-vercel tags found in the commit message triggering the deploy. For example, #VERCEL_DO_SOMETHING
   final List<UserEventPayloadWithChoiceJobJobPrGitHashtagVercelItem>? gitHashtagVercel;
-  /// Optional `string` value serialized in the `githubDeploymentId` wire field.
   final String? githubDeploymentId;
   /// Information about the head commit/branch for a GitHub repository
   final UserEventPayloadWithChoiceJobJobPrHeadInfo headInfo;
-  /// Required `number` value serialized in the `installationId` wire field.
   final double installationId;
   /// Since 28 Feb 2024 If set to true, identifies that the git job was created for a manual git deployment
   final UserEventPayloadWithChoiceJobJobPrIsManualGitDeploy? isManualGitDeploy;
-  /// Required enumerated value serialized in the `isPrivate` wire field.
   final UserEventPayloadWithChoiceJobJobPrIsPrivate isPrivate;
   /// Since December 2022 Pairs of projects and owner ids to build for this build request.
   final List<List<String>>? jobPairs;
   /// Since December 2022 All project ids associated to this job. Think monorepo. This job will be for one of these
   /// project.
   final List<String>? jobProjectIds;
-  /// Optional `string` value serialized in the `linkedProjectId` wire field.
   final String? linkedProjectId;
   /// Since March 2026 Records a successful NSNB auto-add result so later GitHub PR comments can deterministically
   /// explain why this SHA was allowed to deploy.
   final UserEventPayloadWithChoiceJobJobPrNsnbSideEffect? nsnbSideEffect;
-  /// Required `string` value serialized in the `org` wire field.
   final String org;
-  /// Required `number` value serialized in the `prId` wire field.
   final double prId;
   /// Since April 2023 If set then it is a cached result of asking the remote for the PR ID the commit that triggered
   /// this Job. Or zero if it was not a PR. This prevents a few git round trips by the git updater.
   final double? prIdOrZero;
-  /// Optional `string` value serialized in the `projectId` wire field.
   final String? projectId;
-  /// Required enumerated value serialized in the `provider` wire field.
   final UserEventPayloadWithChoiceJobJobPrProvider provider;
-  /// Required `string` value serialized in the `repo` wire field.
   final String repo;
-  /// Required `number` value serialized in the `repoId` wire field.
   final double repoId;
   /// Since June 2024 Pairs of projects and owner ids to immediately finish (without building) because we want to create
   /// them in a skipped state.
   final List<List<String>>? skippedJobPairs;
-  /// Optional `string` value serialized in the `target` wire field.
   final String? target;
-  /// Required enumerated value serialized in the `type` wire field.
   final UserEventPayloadWithChoiceJobJobPrType type;
-  /// Optional `string` value serialized in the `url` wire field.
   final String? url;
-  /// Optional enumerated value serialized in the `withCache` wire field.
   final UserEventPayloadWithChoiceJobJobPrWithCache? withCache;
 
   const UserEventPayloadWithChoiceJobJobPr({
@@ -437,11 +410,8 @@ class UserEventPayloadWithChoiceJobJobPr implements SdkJsonModel {
   };
 }
 
-/// Optional object value serialized in the `commitInfo` wire field.
 class UserEventPayloadWithChoiceJobJobPushCommitInfo implements SdkJsonModel {
-  /// Optional `string` value serialized in the `earliestSha` wire field.
   final String? earliestSha;
-  /// Required `number` value serialized in the `total` wire field.
   final double total;
 
   const UserEventPayloadWithChoiceJobJobPushCommitInfo({this.earliestSha, required this.total});
@@ -472,15 +442,10 @@ class UserEventPayloadWithChoiceJobJobPushCommitInfo implements SdkJsonModel {
   };
 }
 
-/// Optional object value serialized in the `deployHook` wire field.
 class UserEventPayloadWithChoiceJobJobPushDeployHook implements SdkJsonModel {
-  /// Required `number` value serialized in the `createdAt` wire field.
   final double createdAt;
-  /// Required `string` value serialized in the `id` wire field.
   final String id;
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
-  /// Required `string` value serialized in the `ref` wire field.
   final String ref;
 
   const UserEventPayloadWithChoiceJobJobPushDeployHook({
@@ -523,5 +488,55 @@ class UserEventPayloadWithChoiceJobJobPushDeployHook implements SdkJsonModel {
     'id': id,
     'name': name,
     'ref': ref,
+  };
+}
+
+/// Since June 2023 Determines if comments should be posted to the git host. Replaces `github.silent` in the
+/// vercel.json.
+class UserEventPayloadWithChoiceJobJobPushGitComments implements SdkJsonModel {
+  final UserEventPayloadWithChoiceJobJobPushGitCommentsOnCommit onCommit;
+  final UserEventPayloadWithChoiceJobJobPushGitCommentsOnPullRequest onPullRequest;
+
+  const UserEventPayloadWithChoiceJobJobPushGitComments({required this.onCommit, required this.onPullRequest});
+
+  UserEventPayloadWithChoiceJobJobPushGitComments Function({
+    UserEventPayloadWithChoiceJobJobPushGitCommentsOnCommit onCommit,
+    UserEventPayloadWithChoiceJobJobPushGitCommentsOnPullRequest onPullRequest,
+  }) get copyWith => _copyWith;
+
+  UserEventPayloadWithChoiceJobJobPushGitComments _copyWith({
+    Object? onCommit = sdkOmittedValue,
+    Object? onPullRequest = sdkOmittedValue,
+  }) => UserEventPayloadWithChoiceJobJobPushGitComments(
+    onCommit: identical(
+      onCommit,
+      sdkOmittedValue,
+    ) ? this.onCommit : onCommit as UserEventPayloadWithChoiceJobJobPushGitCommentsOnCommit,
+    onPullRequest: identical(
+      onPullRequest,
+      sdkOmittedValue,
+    ) ? this.onPullRequest : onPullRequest as UserEventPayloadWithChoiceJobJobPushGitCommentsOnPullRequest,
+  );
+
+  factory UserEventPayloadWithChoiceJobJobPushGitComments.fromJson(Map<String, dynamic> json) =>
+    sdkKeepRawJson(UserEventPayloadWithChoiceJobJobPushGitComments(
+    onCommit: sdkRequired<UserEventPayloadWithChoiceJobJobPushGitCommentsOnCommit>(
+      json['onCommit'] != null
+        ? UserEventPayloadWithChoiceJobJobPushGitCommentsOnCommit.fromJson(json['onCommit'] as bool)
+        : null,
+      'onCommit',
+    ),
+    onPullRequest: sdkRequired<UserEventPayloadWithChoiceJobJobPushGitCommentsOnPullRequest>(
+      json['onPullRequest'] != null
+        ? UserEventPayloadWithChoiceJobJobPushGitCommentsOnPullRequest.fromJson(json['onPullRequest'] as bool)
+        : null,
+      'onPullRequest',
+    ),
+  ), json);
+
+  @override
+  Map<String, dynamic> toJson() => {
+    'onCommit': onCommit.toJson(),
+    'onPullRequest': onPullRequest.toJson(),
   };
 }

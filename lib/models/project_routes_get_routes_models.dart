@@ -3,7 +3,6 @@
 
 part of 'project_routes_get_routes.dart';
 
-// project_routes_get_routes domain models
 sealed class GetRoutesDiff extends SdkUnion {
   const GetRoutesDiff();
   factory GetRoutesDiff.fromJson(Object? json) {

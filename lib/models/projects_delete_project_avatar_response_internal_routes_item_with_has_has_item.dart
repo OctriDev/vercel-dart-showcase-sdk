@@ -3,7 +3,6 @@
 
 part of 'projects_delete.dart';
 
-// projects_delete domain models
 class DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderValue implements SdkJsonModel {
   final String eq;
 
@@ -172,29 +171,16 @@ sealed class DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItem extends
   const DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItem();
   factory DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeader.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItem>(json, [
+        () => DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderModel(
+          DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeader.fromJson(json)
+        ),
+        () => DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostModel(
+          DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHost.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeaderModel(
-        DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHeader.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHostModel(
-        DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItemHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for DeleteProjectAvatarResponseInternalRoutesItemWithHasHasItem");
   }
 }

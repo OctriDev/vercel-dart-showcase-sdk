@@ -3,7 +3,6 @@
 
 part of 'projects_delete.dart';
 
-// projects_delete domain models
 class DeleteProjectAvatarResponseDismissedToastsItemValueObject implements SdkJsonModel {
   final DeleteProjectAvatarResponseDismissedToastsItemValueObjectCurrentValue currentValue;
   final DeleteProjectAvatarResponseDismissedToastsItemValueObjectPreviousValue previousValue;

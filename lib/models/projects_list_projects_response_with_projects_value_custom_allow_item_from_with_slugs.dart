@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 /// The source envs on the trusted project that are allowed to access `to`.
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs
   implements SdkJsonModel {
@@ -104,29 +103,18 @@ sealed class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProject
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemFrom();
   factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemFrom.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromSlugs(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPreset.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromPreset(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemFrom>(
+        json,
+        [
+          () => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromSlugs(
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromPreset(
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPreset.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromSlugs(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromPreset(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemFromWithPreset.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemTrustedSourcesProjectsValueCustomAllowItemFrom"
     );

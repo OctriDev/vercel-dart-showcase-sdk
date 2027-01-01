@@ -3,7 +3,6 @@
 
 part of 'deployments_cancel_deployment_response.dart';
 
-// deployments_cancel_deployment_response domain models
 class CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemMissingItemWithKeyValueObject
   implements SdkJsonModel {
   final CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemMissingItemWithKeyValueObjectEq? eq;

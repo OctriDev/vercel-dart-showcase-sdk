@@ -3,10 +3,7 @@
 
 part of 'feature_flags_segment.dart';
 
-// feature_flags_segment domain models
-/// Required object value serialized in the `lhs` wire field.
 class SegmentDataRulesItemConditionsItemLhsSegment implements SdkJsonModel {
-  /// Required enumerated value serialized in the `type` wire field.
   final SegmentDataRulesItemConditionsItemLhsSegmentType type;
 
   const SegmentDataRulesItemConditionsItemLhsSegment({required this.type});
@@ -35,13 +32,9 @@ class SegmentDataRulesItemConditionsItemLhsSegment implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `lhs` wire field.
 class SegmentDataRulesItemConditionsItemLhsEntity implements SdkJsonModel {
-  /// Required `string` value serialized in the `attribute` wire field.
   final String attribute;
-  /// Required `string` value serialized in the `kind` wire field.
   final String kind;
-  /// Required enumerated value serialized in the `type` wire field.
   final SegmentDataRulesItemConditionsItemLhsEntityType type;
 
   const SegmentDataRulesItemConditionsItemLhsEntity({required this.attribute, required this.kind, required this.type});
@@ -84,27 +77,16 @@ sealed class SegmentDataRulesItemConditionsItemLhs extends SdkUnion {
   const SegmentDataRulesItemConditionsItemLhs();
   factory SegmentDataRulesItemConditionsItemLhs.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = SegmentDataRulesItemConditionsItemLhsSegment.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return SegmentDataRulesItemConditionsItemLhsSegmentDataRulesItemConditionsItemLhsSegment(value);
-        }
-      } catch (_) {}
-      try {
-        final value = SegmentDataRulesItemConditionsItemLhsEntity.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return SegmentDataRulesItemConditionsItemLhsEntityModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<SegmentDataRulesItemConditionsItemLhs>(json, [
+        () => SegmentDataRulesItemConditionsItemLhsSegmentDataRulesItemConditionsItemLhsSegment(
+          SegmentDataRulesItemConditionsItemLhsSegment.fromJson(json)
+        ),
+        () => SegmentDataRulesItemConditionsItemLhsEntityModel(
+          SegmentDataRulesItemConditionsItemLhsEntity.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return SegmentDataRulesItemConditionsItemLhsSegmentDataRulesItemConditionsItemLhsSegment(
-        SegmentDataRulesItemConditionsItemLhsSegment.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return SegmentDataRulesItemConditionsItemLhsEntityModel(
-        SegmentDataRulesItemConditionsItemLhsEntity.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for SegmentDataRulesItemConditionsItemLhs");
   }
 }

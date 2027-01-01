@@ -3,7 +3,6 @@
 
 part of 'projects_remove.dart';
 
-// projects_remove domain models
 /// Similar to `contentHints`, but should not be exposed to the user.
 class RemoveProjectEnvResponseItemInternalContentHint implements SdkJsonModel {
   /// Contains the `value` of the env variable, encrypted with a special key to make decryption possible in the
@@ -47,7 +46,6 @@ class RemoveProjectEnvResponseItemInternalContentHint implements SdkJsonModel {
 class RemoveProjectEnvResponseItem implements SdkJsonModel {
   final String? comment;
   final String? configurationId;
-  /// Typed representation of the `RemoveProjectEnvResponseItemContentHint` API schema.
   final RemoveProjectEnvResponseItemContentHint? contentHint;
   final double? createdAt;
   final String? createdBy;

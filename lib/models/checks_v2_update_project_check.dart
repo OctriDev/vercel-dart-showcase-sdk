@@ -3,7 +3,6 @@
 
 part of 'checks_v2.dart';
 
-// checks_v2 domain models
 class UpdateProjectCheckResponseSourceIntegration implements SdkJsonModel {
   final String? externalResourceId;
   final String integrationConfigurationId;
@@ -167,34 +166,17 @@ sealed class UpdateProjectCheckResponseSource extends SdkUnion {
   const UpdateProjectCheckResponseSource();
   factory UpdateProjectCheckResponseSource.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateProjectCheckResponseSourceIntegration.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateProjectCheckResponseSourceIntegrationModel(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateProjectCheckResponseSourceWebhook.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateProjectCheckResponseSourceWebhookModel(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateProjectCheckResponseSourceGitProvider.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateProjectCheckResponseSourceGitProviderModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateProjectCheckResponseSource>(json, [
+        () => UpdateProjectCheckResponseSourceIntegrationModel(
+          UpdateProjectCheckResponseSourceIntegration.fromJson(json)
+        ),
+        () => UpdateProjectCheckResponseSourceWebhookModel(UpdateProjectCheckResponseSourceWebhook.fromJson(json)),
+        () => UpdateProjectCheckResponseSourceGitProviderModel(
+          UpdateProjectCheckResponseSourceGitProvider.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateProjectCheckResponseSourceIntegrationModel(
-        UpdateProjectCheckResponseSourceIntegration.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateProjectCheckResponseSourceWebhookModel(
-        UpdateProjectCheckResponseSourceWebhook.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateProjectCheckResponseSourceGitProviderModel(
-        UpdateProjectCheckResponseSourceGitProvider.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateProjectCheckResponseSource");
   }
 }

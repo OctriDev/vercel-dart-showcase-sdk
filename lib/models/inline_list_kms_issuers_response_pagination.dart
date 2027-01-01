@@ -84,7 +84,6 @@ class CreateKmsIssuerRequestBody implements SdkJsonModel {
   final CreateKmsIssuerRequestBodyAlgorithm? algorithm;
   /// A JSON Schema used to validate the resolved token claims when signing tokens for this issuer.
   final Map<String, Object?>? claimsSchema;
-  /// Typed representation of the `CreateKmsIssuerRequestPolicy` API schema.
   final CreateKmsIssuerRequestPolicy? policy;
   /// The PEM-encoded private key to use for the issuer.
   final String? importKey;

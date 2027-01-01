@@ -3,7 +3,6 @@
 
 part of 'vercel_ci_get_vercel_ci.dart';
 
-// vercel_ci_get_vercel_ci domain models
 class GetVercelCiTaskLogsResponseTasksItemConclusionSucceeded implements SdkJsonModel {
   final GetVercelCiTaskLogsResponseTasksItemConclusionSucceededResult result;
 
@@ -156,51 +155,22 @@ sealed class GetVercelCiTaskLogsResponseTasksItemConclusion extends SdkUnion {
   const GetVercelCiTaskLogsResponseTasksItemConclusion();
   factory GetVercelCiTaskLogsResponseTasksItemConclusion.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetVercelCiTaskLogsResponseTasksItemConclusionSucceeded.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetVercelCiTaskLogsResponseTasksItemConclusionSucceededModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetVercelCiTaskLogsResponseTasksItemConclusionCached.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetVercelCiTaskLogsResponseTasksItemConclusionCachedModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetVercelCiTaskLogsResponseTasksItemConclusionFailed.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetVercelCiTaskLogsResponseTasksItemConclusionFailedModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetVercelCiTaskLogsResponseTasksItemConclusionSkipped.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetVercelCiTaskLogsResponseTasksItemConclusionSkippedModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetVercelCiTaskLogsResponseTasksItemConclusion>(json, [
+        () => GetVercelCiTaskLogsResponseTasksItemConclusionSucceededModel(
+          GetVercelCiTaskLogsResponseTasksItemConclusionSucceeded.fromJson(json)
+        ),
+        () => GetVercelCiTaskLogsResponseTasksItemConclusionCachedModel(
+          GetVercelCiTaskLogsResponseTasksItemConclusionCached.fromJson(json)
+        ),
+        () => GetVercelCiTaskLogsResponseTasksItemConclusionFailedModel(
+          GetVercelCiTaskLogsResponseTasksItemConclusionFailed.fromJson(json)
+        ),
+        () => GetVercelCiTaskLogsResponseTasksItemConclusionSkippedModel(
+          GetVercelCiTaskLogsResponseTasksItemConclusionSkipped.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetVercelCiTaskLogsResponseTasksItemConclusionSucceededModel(
-        GetVercelCiTaskLogsResponseTasksItemConclusionSucceeded.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetVercelCiTaskLogsResponseTasksItemConclusionCachedModel(
-        GetVercelCiTaskLogsResponseTasksItemConclusionCached.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetVercelCiTaskLogsResponseTasksItemConclusionFailedModel(
-        GetVercelCiTaskLogsResponseTasksItemConclusionFailed.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetVercelCiTaskLogsResponseTasksItemConclusionSkippedModel(
-        GetVercelCiTaskLogsResponseTasksItemConclusionSkipped.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetVercelCiTaskLogsResponseTasksItemConclusion");
   }
 }

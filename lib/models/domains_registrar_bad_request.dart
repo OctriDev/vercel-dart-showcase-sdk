@@ -3,14 +3,9 @@
 
 part of 'domains_registrar.dart';
 
-// domains_registrar domain models
-/// Typed representation of the `BadRequest` API schema.
 class BadRequest implements SdkJsonModel {
-  /// Required enumerated value serialized in the `status` wire field.
   final BadRequestStatus status;
-  /// Required enumerated value serialized in the `code` wire field.
   final BadRequestCode code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const BadRequest({required this.status, required this.code, required this.message});

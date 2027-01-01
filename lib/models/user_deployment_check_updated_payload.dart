@@ -3,10 +3,7 @@
 
 part of 'user.dart';
 
-// user domain models
-/// Optional object value serialized in the `next` wire field.
 class DeploymentCheckUpdatedPayloadNext implements SdkJsonModel {
-  /// Required array value serialized in the `targets` wire field.
   final List<String> targets;
 
   const DeploymentCheckUpdatedPayloadNext({required this.targets});
@@ -28,9 +25,7 @@ class DeploymentCheckUpdatedPayloadNext implements SdkJsonModel {
   };
 }
 
-/// Optional object value serialized in the `previous` wire field.
 class DeploymentCheckUpdatedPayloadPrevious implements SdkJsonModel {
-  /// Required array value serialized in the `targets` wire field.
   final List<String> targets;
 
   const DeploymentCheckUpdatedPayloadPrevious({required this.targets});
@@ -56,17 +51,11 @@ class DeploymentCheckUpdatedPayloadPrevious implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class DeploymentCheckUpdatedPayload implements SdkJsonModel {
-  /// Required `string` value serialized in the `checkId` wire field.
   final String checkId;
-  /// Required `string` value serialized in the `checkName` wire field.
   final String checkName;
-  /// Optional object value serialized in the `next` wire field.
   final DeploymentCheckUpdatedPayloadNext? next;
-  /// Optional object value serialized in the `previous` wire field.
   final DeploymentCheckUpdatedPayloadPrevious? previous;
-  /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
-  /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
 
   const DeploymentCheckUpdatedPayload({

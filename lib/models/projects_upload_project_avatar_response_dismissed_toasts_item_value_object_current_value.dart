@@ -3,7 +3,6 @@
 
 part of 'projects_upload.dart';
 
-// projects_upload domain models
 sealed class UploadProjectAvatarResponseDismissedToastsItemValueObjectCurrentValue extends SdkUnion {
   const UploadProjectAvatarResponseDismissedToastsItemValueObjectCurrentValue();
   factory UploadProjectAvatarResponseDismissedToastsItemValueObjectCurrentValue.fromJson(Object? json) {

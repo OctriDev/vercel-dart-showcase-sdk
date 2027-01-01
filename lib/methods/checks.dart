@@ -25,6 +25,7 @@ import '../types.dart';
 ///   rerun if it fails
 ///
 /// **Deprecated:** this operation is deprecated and may be removed in a future release.
+@Deprecated('This operation is deprecated and may be removed in a future release.')
 Future<CreateCheckResponse> createCheck(ClientConfig config,
     {required String deploymentId,
     required String name,
@@ -43,7 +44,7 @@ Future<CreateCheckResponse> createCheck(ClientConfig config,
 
   return (await sdkRequest<CreateCheckResponse>('POST',
           '/v1/deployments'
-'/${SdkUtils.pathSegment('deploymentId', deploymentId)}/checks',
+              '/${SdkUtils.pathSegment('deploymentId', deploymentId)}/checks',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -60,7 +61,6 @@ Future<CreateCheckResponse> createCheck(ClientConfig config,
       .data;
 }
 
-
 /// Lists the checks created for a deployment. Use `deploymentId` to select the deployment whose checks you want to
 /// inspect. This operation is closing down and will be removed on a date not specified in the API definition.
 ///
@@ -71,6 +71,7 @@ Future<CreateCheckResponse> createCheck(ClientConfig config,
 /// [slug] The Team slug to perform the request on behalf of.
 ///
 /// **Deprecated:** this operation is deprecated and may be removed in a future release.
+@Deprecated('This operation is deprecated and may be removed in a future release.')
 Future<ListChecksResponse> listChecks(ClientConfig config,
     {required String deploymentId,
     String? teamId,
@@ -78,7 +79,7 @@ Future<ListChecksResponse> listChecks(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<ListChecksResponse>('GET',
           '/v1/deployments'
-'/${SdkUtils.pathSegment('deploymentId', deploymentId)}/checks',
+              '/${SdkUtils.pathSegment('deploymentId', deploymentId)}/checks',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'listChecks',
@@ -86,7 +87,6 @@ Future<ListChecksResponse> listChecks(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves the details of a single check for a deployment. Use `deploymentId` and `checkId` to identify the
 /// deployment and check. This operation is closing down and will be removed on a date not specified in the API
@@ -100,6 +100,7 @@ Future<ListChecksResponse> listChecks(ClientConfig config,
 /// [slug] The Team slug to perform the request on behalf of.
 ///
 /// **Deprecated:** this operation is deprecated and may be removed in a future release.
+@Deprecated('This operation is deprecated and may be removed in a future release.')
 Future<GetCheckResponse> getCheck(ClientConfig config,
     {required String deploymentId,
     required String checkId,
@@ -108,8 +109,8 @@ Future<GetCheckResponse> getCheck(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetCheckResponse>('GET',
           '/v1/deployments'
-'/${SdkUtils.pathSegment('deploymentId', deploymentId)}/checks'
-'/${SdkUtils.pathSegment('checkId', checkId)}',
+              '/${SdkUtils.pathSegment('deploymentId', deploymentId)}/checks'
+              '/${SdkUtils.pathSegment('checkId', checkId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getCheck',
@@ -117,7 +118,6 @@ Future<GetCheckResponse> getCheck(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Updates an existing check for a deployment. Supply the check fields you want to change, such as `status`,
 /// `conclusion`, or `output`; call the operation with OAuth2 authentication. A 200 response returns the updated check
@@ -138,6 +138,7 @@ Future<GetCheckResponse> getCheck(ClientConfig config,
 /// [externalId] An identifier that can be used as an external reference
 ///
 /// **Deprecated:** this operation is deprecated and may be removed in a future release.
+@Deprecated('This operation is deprecated and may be removed in a future release.')
 Future<UpdateCheckResponse> updateCheck(ClientConfig config,
     {required String deploymentId,
     required String checkId,
@@ -160,8 +161,8 @@ Future<UpdateCheckResponse> updateCheck(ClientConfig config,
 
   return (await sdkRequest<UpdateCheckResponse>('PATCH',
           '/v1/deployments'
-'/${SdkUtils.pathSegment('deploymentId', deploymentId)}/checks'
-'/${SdkUtils.pathSegment('checkId', checkId)}',
+              '/${SdkUtils.pathSegment('deploymentId', deploymentId)}/checks'
+              '/${SdkUtils.pathSegment('checkId', checkId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -179,7 +180,6 @@ Future<UpdateCheckResponse> updateCheck(ClientConfig config,
       .data;
 }
 
-
 /// Triggers another run of a selected check that has failed. Use `deploymentId` and `checkId` to identify the
 /// deployment and check, and set `autoUpdate` to mark the check as running. This operation is closing down and will be
 /// removed on a date not specified in the API definition.
@@ -193,6 +193,7 @@ Future<UpdateCheckResponse> updateCheck(ClientConfig config,
 /// [slug] The Team slug to perform the request on behalf of.
 ///
 /// **Deprecated:** this operation is deprecated and may be removed in a future release.
+@Deprecated('This operation is deprecated and may be removed in a future release.')
 Future<Map<String, dynamic>> rerequestCheck(ClientConfig config,
     {required String deploymentId,
     required String checkId,
@@ -202,8 +203,8 @@ Future<Map<String, dynamic>> rerequestCheck(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<Map<String, dynamic>>('POST',
           '/v1/deployments'
-'/${SdkUtils.pathSegment('deploymentId', deploymentId)}/checks'
-'/${SdkUtils.pathSegment('checkId', checkId)}/rerequest',
+              '/${SdkUtils.pathSegment('deploymentId', deploymentId)}/checks'
+              '/${SdkUtils.pathSegment('checkId', checkId)}/rerequest',
           config: config,
           query: {'autoUpdate': autoUpdate, 'teamId': teamId, 'slug': slug},
           operationId: 'rerequestCheck',

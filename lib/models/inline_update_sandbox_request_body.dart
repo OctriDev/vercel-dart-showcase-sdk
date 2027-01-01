@@ -18,7 +18,6 @@ class UpdateSandboxRequestBody implements SdkJsonModel {
   final UpdateSandboxBodySnapshotExpiration? snapshotExpiration;
   /// Protect the N most recent snapshots with different expiration/deletion behavior. Set to null to clear.
   final UpdateSandboxRequestKeepLastSnapshots? keepLastSnapshots;
-  /// Typed representation of the `UpdateSandboxRequestNetworkPolicy` API schema.
   final UpdateSandboxRequestNetworkPolicy? networkPolicy;
   /// The Vercel region in which to create the sandbox.
   final UpdateSandboxRequestBodyRegion? region;

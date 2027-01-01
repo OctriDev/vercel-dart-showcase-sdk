@@ -135,7 +135,6 @@ final class PrivateLinkEndpointStatus {
 
 }
 
-/// Required enumerated value serialized in the `_tag` wire field.
 final class PropertyKeySymbolTag {
 
   final String value;

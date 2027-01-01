@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserViaAppApp
   implements SdkJsonModel {
   /// The protocol-facing OAuth client ID. This may differ from {@link id} when Client ID Metadata Documents (CIMD) are
@@ -200,29 +199,18 @@ sealed class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProject
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserVia();
   factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserVia.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserViaApp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserViaAppModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserViaIntegration.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserViaIntegrationModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserVia>(
+        json,
+        [
+          () => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserViaAppModel(
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserViaApp.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserViaIntegrationModel(
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserViaIntegration.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserViaAppModel(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserViaApp.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserViaIntegrationModel(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserViaIntegration.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemCreatorUserVia"
     );

@@ -3,7 +3,6 @@
 
 part of 'projects_delete.dart';
 
-// projects_delete domain models
 class DeleteProjectAvatarResponseCreatorUserViaAppApp implements SdkJsonModel {
   /// The protocol-facing OAuth client ID. This may differ from {@link id} when Client ID Metadata Documents (CIMD) are
   /// used.
@@ -169,27 +168,16 @@ sealed class DeleteProjectAvatarResponseCreatorUserVia extends SdkUnion {
   const DeleteProjectAvatarResponseCreatorUserVia();
   factory DeleteProjectAvatarResponseCreatorUserVia.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = DeleteProjectAvatarResponseCreatorUserViaApp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return DeleteProjectAvatarResponseCreatorUserViaAppModel(value); }
-      } catch (_) {}
-      try {
-        final value = DeleteProjectAvatarResponseCreatorUserViaIntegration.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseCreatorUserViaIntegrationModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<DeleteProjectAvatarResponseCreatorUserVia>(json, [
+        () => DeleteProjectAvatarResponseCreatorUserViaAppModel(
+          DeleteProjectAvatarResponseCreatorUserViaApp.fromJson(json)
+        ),
+        () => DeleteProjectAvatarResponseCreatorUserViaIntegrationModel(
+          DeleteProjectAvatarResponseCreatorUserViaIntegration.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return DeleteProjectAvatarResponseCreatorUserViaAppModel(
-        DeleteProjectAvatarResponseCreatorUserViaApp.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return DeleteProjectAvatarResponseCreatorUserViaIntegrationModel(
-        DeleteProjectAvatarResponseCreatorUserViaIntegration.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for DeleteProjectAvatarResponseCreatorUserVia");
   }
 }

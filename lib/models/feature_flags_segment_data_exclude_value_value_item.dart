@@ -3,7 +3,6 @@
 
 part of 'feature_flags_segment.dart';
 
-// feature_flags_segment domain models
 class SegmentDataExcludeValueValueItem implements SdkJsonModel {
   final String? note;
   final String value;
@@ -62,9 +61,7 @@ class SegmentDataIncludeValueValueItem implements SdkJsonModel {
   };
 }
 
-/// Optional object value serialized in the `cmpOptions` wire field.
 class SegmentDataRulesItemConditionsItemCmpOptions implements SdkJsonModel {
-  /// Optional enumerated value serialized in the `ignoreCase` wire field.
   final SegmentDataRulesItemConditionsItemCmpOptionsIgnoreCase? ignoreCase;
 
   const SegmentDataRulesItemConditionsItemCmpOptions({this.ignoreCase});
@@ -95,15 +92,10 @@ class SegmentDataRulesItemConditionsItemCmpOptions implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `conditions[]` wire field.
 class SegmentDataRulesItemConditionsItem implements SdkJsonModel {
-  /// Required enumerated value serialized in the `cmp` wire field.
   final SegmentDataRulesItemConditionsItemCmp cmp;
-  /// Optional object value serialized in the `cmpOptions` wire field.
   final SegmentDataRulesItemConditionsItemCmpOptions? cmpOptions;
-  /// Required API value serialized in the `lhs` wire field.
   final SegmentDataRulesItemConditionsItemLhs lhs;
-  /// Optional API value serialized in the `rhs` wire field.
   final SegmentDataRulesItemConditionsItemRhs? rhs;
 
   const SegmentDataRulesItemConditionsItem({required this.cmp, this.cmpOptions, required this.lhs, this.rhs});
@@ -155,13 +147,9 @@ class SegmentDataRulesItemConditionsItem implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `rules[]` wire field.
 class SegmentDataRulesItem implements SdkJsonModel {
-  /// Required array value serialized in the `conditions` wire field.
   final List<SegmentDataRulesItemConditionsItem> conditions;
-  /// Required `string` value serialized in the `id` wire field.
   final String id;
-  /// Required API value serialized in the `outcome` wire field.
   final SegmentDataRulesItemOutcome outcome;
 
   const SegmentDataRulesItem({required this.conditions, required this.id, required this.outcome});
@@ -207,13 +195,9 @@ class SegmentDataRulesItem implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `data` wire field.
 class SegmentData implements SdkJsonModel {
-  /// Optional object value serialized in the `exclude` wire field.
   final Map<String, Map<String, List<SegmentDataExcludeValueValueItem>>>? exclude;
-  /// Optional object value serialized in the `include` wire field.
   final Map<String, Map<String, List<SegmentDataIncludeValueValueItem>>>? include;
-  /// Optional array value serialized in the `rules` wire field.
   final List<SegmentDataRulesItem>? rules;
 
   const SegmentData({this.exclude, this.include, this.rules});
@@ -288,11 +272,8 @@ class SegmentData implements SdkJsonModel {
   };
 }
 
-/// Optional object value serialized in the `creator` wire field.
 class SegmentMetadataCreator implements SdkJsonModel {
-  /// Required `string` value serialized in the `id` wire field.
   final String id;
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
 
   const SegmentMetadataCreator({required this.id, required this.name});
@@ -319,9 +300,7 @@ class SegmentMetadataCreator implements SdkJsonModel {
   };
 }
 
-/// Optional object value serialized in the `metadata` wire field.
 class SegmentMetadata implements SdkJsonModel {
-  /// Optional object value serialized in the `creator` wire field.
   final SegmentMetadataCreator? creator;
 
   const SegmentMetadata({this.creator});
@@ -339,5 +318,129 @@ class SegmentMetadata implements SdkJsonModel {
   @override
   Map<String, dynamic> toJson() => {
     if (creator case final value?) 'creator': value.toJson(),
+  };
+}
+
+class Segment implements SdkJsonModel {
+  final double createdAt;
+  final String? createdBy;
+  final SegmentData data;
+  final String? description;
+  final String hint;
+  final String id;
+  final String label;
+  final String projectId;
+  final String slug;
+  final SegmentTypeName typeName;
+  final double updatedAt;
+  final List<String>? usedByFlags;
+  final List<String>? usedBySegments;
+  final SegmentMetadata? metadata;
+
+  const Segment({
+    required this.createdAt,
+    this.createdBy,
+    required this.data,
+    this.description,
+    required this.hint,
+    required this.id,
+    required this.label,
+    required this.projectId,
+    required this.slug,
+    required this.typeName,
+    required this.updatedAt,
+    this.usedByFlags,
+    this.usedBySegments,
+    this.metadata,
+  });
+
+  Segment Function({
+    double createdAt,
+    String? createdBy,
+    SegmentData data,
+    String? description,
+    String hint,
+    String id,
+    String label,
+    String projectId,
+    String slug,
+    SegmentTypeName typeName,
+    double updatedAt,
+    List<String>? usedByFlags,
+    List<String>? usedBySegments,
+    SegmentMetadata? metadata,
+  }) get copyWith => _copyWith;
+
+  Segment _copyWith({
+    Object? createdAt = sdkOmittedValue,
+    Object? createdBy = sdkOmittedValue,
+    Object? data = sdkOmittedValue,
+    Object? description = sdkOmittedValue,
+    Object? hint = sdkOmittedValue,
+    Object? id = sdkOmittedValue,
+    Object? label = sdkOmittedValue,
+    Object? projectId = sdkOmittedValue,
+    Object? slug = sdkOmittedValue,
+    Object? typeName = sdkOmittedValue,
+    Object? updatedAt = sdkOmittedValue,
+    Object? usedByFlags = sdkOmittedValue,
+    Object? usedBySegments = sdkOmittedValue,
+    Object? metadata = sdkOmittedValue,
+  }) => Segment(
+    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
+    createdBy: identical(createdBy, sdkOmittedValue) ? this.createdBy : createdBy as String?,
+    data: identical(data, sdkOmittedValue) ? this.data : data as SegmentData,
+    description: identical(description, sdkOmittedValue) ? this.description : description as String?,
+    hint: identical(hint, sdkOmittedValue) ? this.hint : hint as String,
+    id: identical(id, sdkOmittedValue) ? this.id : id as String,
+    label: identical(label, sdkOmittedValue) ? this.label : label as String,
+    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String,
+    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+    typeName: identical(typeName, sdkOmittedValue) ? this.typeName : typeName as SegmentTypeName,
+    updatedAt: identical(updatedAt, sdkOmittedValue) ? this.updatedAt : updatedAt as double,
+    usedByFlags: identical(usedByFlags, sdkOmittedValue) ? this.usedByFlags : usedByFlags as List<String>?,
+    usedBySegments: identical(usedBySegments, sdkOmittedValue) ? this.usedBySegments : usedBySegments as List<String>?,
+    metadata: identical(metadata, sdkOmittedValue) ? this.metadata : metadata as SegmentMetadata?,
+  );
+
+  factory Segment.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(Segment(
+    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
+    createdBy: json['createdBy'] as String?,
+    data: sdkRequired<SegmentData>(
+      json['data'] != null ? SegmentData.fromJson(json['data'] as Map<String, dynamic>) : null,
+      'data',
+    ),
+    description: json['description'] as String?,
+    hint: sdkRequired<String>(json['hint'] as String?, 'hint'),
+    id: sdkRequired<String>(json['id'] as String?, 'id'),
+    label: sdkRequired<String>(json['label'] as String?, 'label'),
+    projectId: sdkRequired<String>(json['projectId'] as String?, 'projectId'),
+    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+    typeName: sdkRequired<SegmentTypeName>(
+      json['typeName'] != null ? SegmentTypeName.fromJson(json['typeName'] as String) : null,
+      'typeName',
+    ),
+    updatedAt: sdkRequired<double>((json['updatedAt'] as num?)?.toDouble(), 'updatedAt'),
+    usedByFlags: (json['usedByFlags'] as List?)?.map((e) => e as String).toList(),
+    usedBySegments: (json['usedBySegments'] as List?)?.map((e) => e as String).toList(),
+    metadata: json['metadata'] != null ? SegmentMetadata.fromJson(json['metadata'] as Map<String, dynamic>) : null,
+  ), json);
+
+  @override
+  Map<String, dynamic> toJson() => {
+    'createdAt': createdAt,
+    if (createdBy case final value?) 'createdBy': value,
+    'data': data.toJson(),
+    if (description case final value?) 'description': value,
+    'hint': hint,
+    'id': id,
+    'label': label,
+    'projectId': projectId,
+    'slug': slug,
+    'typeName': typeName.toJson(),
+    'updatedAt': updatedAt,
+    if (usedByFlags case final value?) 'usedByFlags': value,
+    if (usedBySegments case final value?) 'usedBySegments': value,
+    if (metadata case final value?) 'metadata': value.toJson(),
   };
 }

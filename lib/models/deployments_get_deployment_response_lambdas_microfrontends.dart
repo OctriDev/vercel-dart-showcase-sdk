@@ -3,7 +3,6 @@
 
 part of 'deployments_get_deployment_response.dart';
 
-// deployments_get_deployment_response domain models
 class GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalse implements SdkJsonModel {
   /// The project name of the default app of this deployment's microfrontends group.
   final String defaultAppProjectName;
@@ -165,29 +164,16 @@ sealed class GetDeploymentResponseLambdasMicrofrontends extends SdkUnion {
   const GetDeploymentResponseLambdasMicrofrontends();
   factory GetDeploymentResponseLambdasMicrofrontends.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalse.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalseModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadState.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetDeploymentResponseLambdasMicrofrontends>(json, [
+        () => GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalseModel(
+          GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalse.fromJson(json)
+        ),
+        () => GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateModel(
+          GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadState.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalseModel(
-        GetDeploymentResponseLambdasMicrofrontendsWithIsDefaultAppFalse.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadStateModel(
-        GetDeploymentResponseLambdasMicrofrontendsWithMfeConfigUploadState.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetDeploymentResponseLambdasMicrofrontends");
   }
 }

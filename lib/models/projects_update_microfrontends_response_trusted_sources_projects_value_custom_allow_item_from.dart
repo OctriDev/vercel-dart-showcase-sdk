@@ -3,7 +3,6 @@
 
 part of 'projects_update_microfrontends.dart';
 
-// projects_update_microfrontends domain models
 /// The source envs on the trusted project that are allowed to access `to`.
 class UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs implements SdkJsonModel {
   final UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset? preset;
@@ -101,29 +100,18 @@ sealed class UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowI
   const UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFrom();
   factory UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFrom.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFrom>(
+        json,
+        [
+          () => UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsModel(
+            UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs.fromJson(json)
+          ),
+          () => UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetModel(
+            UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsModel(
-        UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetModel(
-        UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for UpdateMicrofrontendsResponseTrustedSourcesProjectsValueCustomAllowItemFrom"
     );

@@ -3,7 +3,6 @@
 
 part of 'billing.dart';
 
-// billing domain models
 /// Resources that were changed as part of this intent. Tracks all logical changes including the primary change and any
 /// side effects.
 class BuyCreditsResponseWithOrbSubscriptionIntentOrbSubscriptionIntentConfigurationIncreasePlanItemQuantityOutputChangedResourcesItem

@@ -3,16 +3,10 @@
 
 part of 'domains_registrar.dart';
 
-// domains_registrar domain models
-/// Typed representation of the `Unauthorized` API schema.
 class Unauthorized implements SdkJsonModel {
-  /// Required enumerated value serialized in the `status` wire field.
   final UnauthorizedStatus status;
-  /// Required enumerated value serialized in the `code` wire field.
   final UnauthorizedCode code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
-  /// Optional `string` value serialized in the `reason` wire field.
   final String? reason;
 
   const Unauthorized({required this.status, required this.code, required this.message, this.reason});

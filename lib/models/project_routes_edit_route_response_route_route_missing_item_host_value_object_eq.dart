@@ -3,7 +3,6 @@
 
 part of 'project_routes_edit.dart';
 
-// project_routes_edit domain models
 sealed class EditRouteResponseRouteRouteMissingItemHostValueObjectEq extends SdkUnion {
   const EditRouteResponseRouteRouteMissingItemHostValueObjectEq();
   factory EditRouteResponseRouteRouteMissingItemHostValueObjectEq.fromJson(Object? json) {

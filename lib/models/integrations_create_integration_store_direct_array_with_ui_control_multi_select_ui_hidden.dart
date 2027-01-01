@@ -3,7 +3,6 @@
 
 part of 'integrations_create_integration_store.dart';
 
-// integrations_create_integration_store domain models
 class CreateIntegrationStoreDirectResponseStoreProductMetadataSchemaPropertiesValueArrayWithUiControlMultiSelectUiHiddenObject
   implements SdkJsonModel {
   final String expr;

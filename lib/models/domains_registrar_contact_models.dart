@@ -3,15 +3,12 @@
 
 part of 'domains_registrar_contact.dart';
 
-// domains_registrar_contact domain models
 /// The registrant contact has not yet been verified. The contact must be verified by `verifyBy`, and a verification
 /// email is sent to `email`.
 class ContactPendingVerification implements SdkJsonModel {
-  /// Required enumerated value serialized in the `verified` wire field.
   final ContactPendingVerificationVerified verified;
   /// a string to be decoded into a Date
   final String verifyBy;
-  /// Required `string` value serialized in the `email` wire field.
   final String email;
 
   const ContactPendingVerification({required this.verified, required this.verifyBy, required this.email});
@@ -51,7 +48,6 @@ class ContactPendingVerification implements SdkJsonModel {
 
 /// The registrant contact has been verified.
 class ContactVerified implements SdkJsonModel {
-  /// Required enumerated value serialized in the `verified` wire field.
   final ContactVerifiedVerified verified;
 
   const ContactVerified({required this.verified});

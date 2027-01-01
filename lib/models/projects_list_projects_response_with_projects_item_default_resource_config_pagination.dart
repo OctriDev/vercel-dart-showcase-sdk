@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 /// This object contains information related to the pagination of the current request using continuation tokens. Since
 /// CosmosDB doesn't support going to previous pages, only count and next are provided.
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationWithStringNext implements SdkJsonModel {
@@ -47,29 +46,14 @@ sealed class ListProjectsResponseWithProjectsItemDefaultResourceConfigPagination
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigPagination();
   factory ListProjectsResponseWithProjectsItemDefaultResourceConfigPagination.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationWithStringNext.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationStringNext(value);
-        }
-      } catch (_) {}
-      try {
-        final value = Pagination.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationPagination(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListProjectsResponseWithProjectsItemDefaultResourceConfigPagination>(json, [
+        () => ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationStringNext(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationWithStringNext.fromJson(json)
+        ),
+        () => ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationPagination(Pagination.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationStringNext(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationWithStringNext.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigPaginationPagination(
-        Pagination.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for ListProjectsResponseWithProjectsItemDefaultResourceConfigPagination");
   }
 }

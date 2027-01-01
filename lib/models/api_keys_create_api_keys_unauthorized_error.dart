@@ -3,12 +3,8 @@
 
 part of 'api_keys.dart';
 
-// api_keys domain models
-/// Required object value serialized in the `error` wire field.
 class CreateApiKeysUnauthorizedErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const CreateApiKeysUnauthorizedErrorError({required this.code, required this.message});
@@ -36,9 +32,7 @@ class CreateApiKeysUnauthorizedErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `CreateApiKeysUnauthorizedError` API schema.
 class CreateApiKeysUnauthorizedError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final CreateApiKeysUnauthorizedErrorError error;
 
   const CreateApiKeysUnauthorizedError({required this.error});

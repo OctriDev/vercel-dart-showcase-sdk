@@ -3,7 +3,6 @@
 
 part of 'ai_gateway.dart';
 
-// ai_gateway domain models
 /// The budget scope to archive.
 final class ArchiveAiGatewayBudgetScopeType {
 

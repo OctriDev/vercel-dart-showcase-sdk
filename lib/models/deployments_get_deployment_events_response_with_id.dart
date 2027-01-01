@@ -3,7 +3,6 @@
 
 part of 'deployments_get_deployment_events.dart';
 
-// deployments_get_deployment_events domain models
 class GetDeploymentEventsResponseWithId implements SdkJsonModel {
   final double created;
   final double date;
@@ -254,34 +253,13 @@ sealed class GetDeploymentEventsResponse extends SdkUnion {
   const GetDeploymentEventsResponse();
   factory GetDeploymentEventsResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetDeploymentEventsResponseWithPayload.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDeploymentEventsResponseWithPayloadModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentEventsResponseWithId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDeploymentEventsResponseWithIdModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentEventsResponseAliasAssigned.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDeploymentEventsResponseAliasAssignedModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetDeploymentEventsResponse>(json, [
+        () => GetDeploymentEventsResponseWithPayloadModel(GetDeploymentEventsResponseWithPayload.fromJson(json)),
+        () => GetDeploymentEventsResponseWithIdModel(GetDeploymentEventsResponseWithId.fromJson(json)),
+        () => GetDeploymentEventsResponseAliasAssignedModel(GetDeploymentEventsResponseAliasAssigned.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetDeploymentEventsResponseWithPayloadModel(
-        GetDeploymentEventsResponseWithPayload.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentEventsResponseWithIdModel(
-        GetDeploymentEventsResponseWithId.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentEventsResponseAliasAssignedModel(
-        GetDeploymentEventsResponseAliasAssigned.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetDeploymentEventsResponse");
   }
 }

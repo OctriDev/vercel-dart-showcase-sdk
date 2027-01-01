@@ -3,7 +3,6 @@
 
 part of 'integrations_get_configuration_response.dart';
 
-// integrations_get_configuration_response domain models
 class GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplaceBillingPlan implements SdkJsonModel {
   final String description;
   final String id;
@@ -431,29 +430,16 @@ sealed class GetConfigurationResponseWithNotificationTransferRequest extends Sdk
   const GetConfigurationResponseWithNotificationTransferRequest();
   factory GetConfigurationResponseWithNotificationTransferRequest.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplace.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetConfigurationResponseWithNotificationTransferRequestToMarketplace(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplace.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetConfigurationResponseWithNotificationTransferRequestFromMarketplace(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetConfigurationResponseWithNotificationTransferRequest>(json, [
+        () => GetConfigurationResponseWithNotificationTransferRequestToMarketplace(
+          GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplace.fromJson(json)
+        ),
+        () => GetConfigurationResponseWithNotificationTransferRequestFromMarketplace(
+          GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplace.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetConfigurationResponseWithNotificationTransferRequestToMarketplace(
-        GetConfigurationResponseWithNotificationTransferRequestTransferToMarketplace.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetConfigurationResponseWithNotificationTransferRequestFromMarketplace(
-        GetConfigurationResponseWithNotificationTransferRequestTransferFromMarketplace.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetConfigurationResponseWithNotificationTransferRequest");
   }
 }

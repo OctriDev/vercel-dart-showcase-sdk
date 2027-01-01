@@ -3,7 +3,6 @@
 
 part of 'projects_update_project.dart';
 
-// projects_update_project domain models
 class UpdateProjectProtectionBypassResponseProtectionBypassValueIntegrationAutomationBypass implements SdkJsonModel {
   final String configurationId;
   final double createdAt;
@@ -148,29 +147,16 @@ sealed class UpdateProjectProtectionBypassResponseProtectionBypassValue extends 
   const UpdateProjectProtectionBypassResponseProtectionBypassValue();
   factory UpdateProjectProtectionBypassResponseProtectionBypassValue.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateProjectProtectionBypassResponseProtectionBypassValueIntegrationAutomationBypass.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateProjectProtectionBypassResponseProtectionBypassValueIntegrationAutomation(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateProjectProtectionBypassResponseProtectionBypassValueAutomationBypass.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateProjectProtectionBypassResponseProtectionBypassValueAutomation(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateProjectProtectionBypassResponseProtectionBypassValue>(json, [
+        () => UpdateProjectProtectionBypassResponseProtectionBypassValueIntegrationAutomation(
+          UpdateProjectProtectionBypassResponseProtectionBypassValueIntegrationAutomationBypass.fromJson(json)
+        ),
+        () => UpdateProjectProtectionBypassResponseProtectionBypassValueAutomation(
+          UpdateProjectProtectionBypassResponseProtectionBypassValueAutomationBypass.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateProjectProtectionBypassResponseProtectionBypassValueIntegrationAutomation(
-        UpdateProjectProtectionBypassResponseProtectionBypassValueIntegrationAutomationBypass.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateProjectProtectionBypassResponseProtectionBypassValueAutomation(
-        UpdateProjectProtectionBypassResponseProtectionBypassValueAutomationBypass.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateProjectProtectionBypassResponseProtectionBypassValue");
   }
 }

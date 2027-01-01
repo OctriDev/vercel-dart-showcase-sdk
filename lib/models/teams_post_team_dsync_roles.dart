@@ -3,7 +3,6 @@
 
 part of 'teams.dart';
 
-// teams domain models
 class PostTeamDsyncRolesBodyRolesValueObject implements SdkJsonModel {
   final String accessGroupId;
 

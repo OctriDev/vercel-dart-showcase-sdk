@@ -3,7 +3,6 @@
 
 part of 'deployments_get_deployment_response.dart';
 
-// deployments_get_deployment_response domain models
 /// Allows custom git sources (local folder mounted to the container) in test mode
 class GetDeploymentResponseLambdasGitSourceCustom implements SdkJsonModel {
   final String gitUrl;

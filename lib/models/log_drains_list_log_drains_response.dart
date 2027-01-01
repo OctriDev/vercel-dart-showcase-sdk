@@ -3,7 +3,6 @@
 
 part of 'log_drains.dart';
 
-// log_drains domain models
 class ListLogDrainsResponseItemProjectsMetadataItem implements SdkJsonModel {
   final ListLogDrainsResponseItemProjectsMetadataItemFramework? framework;
   final String id;

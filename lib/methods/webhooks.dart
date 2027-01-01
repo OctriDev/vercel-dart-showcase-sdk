@@ -43,7 +43,6 @@ Future<CreateWebhookResponse> createWebhook(ClientConfig config,
       .data;
 }
 
-
 /// Lists webhooks, optionally scoped to a project. Use `projectId` to retrieve webhooks associated with a specific
 /// project; omit it to list webhooks without that project filter. The project identifier must match the documented
 /// character pattern.
@@ -70,7 +69,6 @@ Future<GetWebhooksResponse> getWebhooks(ClientConfig config,
       .data;
 }
 
-
 /// Retrieves a webhook by its identifier. Use `teamId` or `slug` to specify the team context for the request. The
 /// response includes the webhook URL, subscribed events, associated project IDs, and timestamps.
 ///
@@ -92,7 +90,6 @@ Future<GetWebhookResponse> getWebhook(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a webhook by its identifier. Use `teamId` or `slug` to specify the team context for the request. The
 /// operation returns no response body when the deletion succeeds.

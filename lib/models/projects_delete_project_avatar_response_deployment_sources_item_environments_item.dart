@@ -3,7 +3,6 @@
 
 part of 'projects_delete.dart';
 
-// projects_delete domain models
 class DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem implements SdkJsonModel {
   final DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemTarget target;
   final DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemType type;
@@ -104,29 +103,18 @@ sealed class DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnv
   const DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem();
   factory DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem>(
+        json,
+        [
+          () => DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemModel(
+            DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem.fromJson(json)
+          ),
+          () => DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomModel(
+            DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystemModel(
-        DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemSystem.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustomModel(
-        DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItemCustom.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for DeleteProjectAvatarResponseDeploymentPolicyDeploymentSourcesItemEnvironmentsItem"
     );

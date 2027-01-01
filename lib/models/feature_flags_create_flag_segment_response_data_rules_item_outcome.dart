@@ -3,7 +3,6 @@
 
 part of 'feature_flags_create.dart';
 
-// feature_flags_create domain models
 class CreateFlagSegmentResponseDataRulesItemOutcomeAll implements SdkJsonModel {
   final CreateFlagSegmentResponseDataRulesItemOutcomeAllType type;
 
@@ -141,29 +140,16 @@ sealed class CreateFlagSegmentResponseDataRulesItemOutcome extends SdkUnion {
   const CreateFlagSegmentResponseDataRulesItemOutcome();
   factory CreateFlagSegmentResponseDataRulesItemOutcome.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateFlagSegmentResponseDataRulesItemOutcomeAll.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateFlagSegmentResponseDataRulesItemOutcomeAllModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateFlagSegmentResponseDataRulesItemOutcomeSplit.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateFlagSegmentResponseDataRulesItemOutcomeSplitModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateFlagSegmentResponseDataRulesItemOutcome>(json, [
+        () => CreateFlagSegmentResponseDataRulesItemOutcomeAllModel(
+          CreateFlagSegmentResponseDataRulesItemOutcomeAll.fromJson(json)
+        ),
+        () => CreateFlagSegmentResponseDataRulesItemOutcomeSplitModel(
+          CreateFlagSegmentResponseDataRulesItemOutcomeSplit.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateFlagSegmentResponseDataRulesItemOutcomeAllModel(
-        CreateFlagSegmentResponseDataRulesItemOutcomeAll.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateFlagSegmentResponseDataRulesItemOutcomeSplitModel(
-        CreateFlagSegmentResponseDataRulesItemOutcomeSplit.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateFlagSegmentResponseDataRulesItemOutcome");
   }
 }

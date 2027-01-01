@@ -117,7 +117,6 @@ class GetVercelCiInvocationResponseInvocation implements SdkJsonModel {
   final String invocationId;
   final double attempt;
   final String teamId;
-  /// Typed representation of the `GetVercelCiInvocationResponseInvocationSource` API schema.
   final GetVercelCiInvocationResponseInvocationSource source;
   final double createdAt;
   final String repositoryKey;

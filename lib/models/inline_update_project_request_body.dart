@@ -87,7 +87,6 @@ class UpdateProjectRequestBody implements SdkJsonModel {
   final UpdateProjectRequestBodyTrustedIps? trustedIps;
   /// Deployment Protection Trusted Sources
   final UpdateProjectRequestBodyTrustedSources? trustedSources;
-  /// Typed representation of the `UpdateProjectRequestDeploymentPolicy` API schema.
   final UpdateProjectRequestDeploymentPolicy? deploymentPolicy;
   /// Specify a list of paths that should not be protected by Deployment Protection to enable Cors preflight requests
   final UpdateProjectRequestBodyOptionsAllowlist? optionsAllowlist;

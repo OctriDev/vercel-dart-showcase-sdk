@@ -3,7 +3,6 @@
 
 part of 'deployments_cancel_deployment_response.dart';
 
-// deployments_cancel_deployment_response domain models
 class CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalse implements SdkJsonModel {
   /// The project name of the default app of this deployment's microfrontends group.
   final String defaultAppProjectName;
@@ -161,29 +160,16 @@ sealed class CancelDeploymentResponseMicrofrontends extends SdkUnion {
   const CancelDeploymentResponseMicrofrontends();
   factory CancelDeploymentResponseMicrofrontends.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalse.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalseModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadState.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CancelDeploymentResponseMicrofrontends>(json, [
+        () => CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalseModel(
+          CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalse.fromJson(json)
+        ),
+        () => CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateModel(
+          CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadState.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalseModel(
-        CancelDeploymentResponseMicrofrontendsWithIsDefaultAppFalse.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadStateModel(
-        CancelDeploymentResponseMicrofrontendsWithMfeConfigUploadState.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CancelDeploymentResponseMicrofrontends");
   }
 }

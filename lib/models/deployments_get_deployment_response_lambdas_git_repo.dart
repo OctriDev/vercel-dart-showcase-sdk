@@ -3,7 +3,6 @@
 
 part of 'deployments_get_deployment_response.dart';
 
-// deployments_get_deployment_response domain models
 class GetDeploymentResponseLambdasGitRepoGitlab implements SdkJsonModel {
   final String defaultBranch;
   final String name;
@@ -534,54 +533,25 @@ sealed class GetDeploymentResponseLambdasGitRepo extends SdkUnion {
   const GetDeploymentResponseLambdasGitRepo();
   factory GetDeploymentResponseLambdasGitRepo.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetDeploymentResponseLambdasGitRepoGitlab.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDeploymentResponseLambdasGitRepoGitlabModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentResponseLambdasGitRepoGithub.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDeploymentResponseLambdasGitRepoGithubModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentResponseLambdasGitRepoBitbucket.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDeploymentResponseLambdasGitRepoBitbucketModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentResponseLambdasGitRepoVercel.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDeploymentResponseLambdasGitRepoVercelModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentResponseLambdasGitRepoCursorOrigin.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasGitRepoCursorOriginModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetDeploymentResponseLambdasGitRepo>(json, [
+        () => GetDeploymentResponseLambdasGitRepoGitlabModel(GetDeploymentResponseLambdasGitRepoGitlab.fromJson(json)),
+        () => GetDeploymentResponseLambdasGitRepoGithubModel(GetDeploymentResponseLambdasGitRepoGithub.fromJson(json)),
+        () => GetDeploymentResponseLambdasGitRepoBitbucketModel(
+          GetDeploymentResponseLambdasGitRepoBitbucket.fromJson(json)
+        ),
+        () => GetDeploymentResponseLambdasGitRepoVercelModel(GetDeploymentResponseLambdasGitRepoVercel.fromJson(json)),
+        () => GetDeploymentResponseLambdasGitRepoCursorOriginModel(
+          GetDeploymentResponseLambdasGitRepoCursorOrigin.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetDeploymentResponseLambdasGitRepoGitlabModel(
-        GetDeploymentResponseLambdasGitRepoGitlab.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentResponseLambdasGitRepoGithubModel(
-        GetDeploymentResponseLambdasGitRepoGithub.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentResponseLambdasGitRepoBitbucketModel(
-        GetDeploymentResponseLambdasGitRepoBitbucket.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentResponseLambdasGitRepoVercelModel(
-        GetDeploymentResponseLambdasGitRepoVercel.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentResponseLambdasGitRepoCursorOriginModel(
-        GetDeploymentResponseLambdasGitRepoCursorOrigin.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetDeploymentResponseLambdasGitRepo");
   }
+}
+
+final class GetDeploymentResponseLambdasGitRepoGitlabModel extends GetDeploymentResponseLambdasGitRepo {
+  final GetDeploymentResponseLambdasGitRepoGitlab value;
+  const GetDeploymentResponseLambdasGitRepoGitlabModel(this.value);
+  @override Object? toJson() => value.toJson();
 }

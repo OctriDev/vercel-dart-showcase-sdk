@@ -3,7 +3,6 @@
 
 part of 'projects_update_project.dart';
 
-// projects_update_project domain models
 class UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypass implements SdkJsonModel {
   final String configurationId;
   final double createdAt;
@@ -146,29 +145,16 @@ sealed class UpdateProjectResponseProtectionBypassValue extends SdkUnion {
   const UpdateProjectResponseProtectionBypassValue();
   factory UpdateProjectResponseProtectionBypassValue.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypass.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateProjectResponseProtectionBypassValueIntegrationAutomation(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateProjectResponseProtectionBypassValueAutomationBypass.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateProjectResponseProtectionBypassValueAutomation(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateProjectResponseProtectionBypassValue>(json, [
+        () => UpdateProjectResponseProtectionBypassValueIntegrationAutomation(
+          UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypass.fromJson(json)
+        ),
+        () => UpdateProjectResponseProtectionBypassValueAutomation(
+          UpdateProjectResponseProtectionBypassValueAutomationBypass.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateProjectResponseProtectionBypassValueIntegrationAutomation(
-        UpdateProjectResponseProtectionBypassValueIntegrationAutomationBypass.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateProjectResponseProtectionBypassValueAutomation(
-        UpdateProjectResponseProtectionBypassValueAutomationBypass.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateProjectResponseProtectionBypassValue");
   }
 }

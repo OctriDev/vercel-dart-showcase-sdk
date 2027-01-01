@@ -3,7 +3,6 @@
 
 part of 'feature_flags_list.dart';
 
-// feature_flags_list domain models
 class ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue
   implements SdkJsonModel {
   final String? label;
@@ -95,29 +94,18 @@ sealed class ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemC
   const ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItem();
   factory ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemNumber(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemString(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItem>(
+        json,
+        [
+          () => ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemNumber(
+            ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue.fromJson(json)
+          ),
+          () => ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemString(
+            ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemNumber(
-        ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemString(
-        ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItem"
     );

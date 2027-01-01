@@ -3,7 +3,6 @@
 
 part of 'project_routes_get_routes_response.dart';
 
-// project_routes_get_routes_response domain models
 class GetRoutesResponseWithLimitRoutesItemRouteMissingItemHost implements SdkJsonModel {
   final GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostType type;
   final GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostValue value;
@@ -111,29 +110,16 @@ sealed class GetRoutesResponseWithLimitRoutesItemRouteMissingItem extends SdkUni
   const GetRoutesResponseWithLimitRoutesItemRouteMissingItem();
   factory GetRoutesResponseWithLimitRoutesItemRouteMissingItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetRoutesResponseWithLimitRoutesItemRouteMissingItemHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKey.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetRoutesResponseWithLimitRoutesItemRouteMissingItemKey(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetRoutesResponseWithLimitRoutesItemRouteMissingItem>(json, [
+        () => GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostModel(
+          GetRoutesResponseWithLimitRoutesItemRouteMissingItemHost.fromJson(json)
+        ),
+        () => GetRoutesResponseWithLimitRoutesItemRouteMissingItemKey(
+          GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKey.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostModel(
-        GetRoutesResponseWithLimitRoutesItemRouteMissingItemHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetRoutesResponseWithLimitRoutesItemRouteMissingItemKey(
-        GetRoutesResponseWithLimitRoutesItemRouteMissingItemWithKey.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetRoutesResponseWithLimitRoutesItemRouteMissingItem");
   }
 }

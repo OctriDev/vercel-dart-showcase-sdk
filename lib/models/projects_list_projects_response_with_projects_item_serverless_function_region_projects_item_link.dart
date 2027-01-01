@@ -3,100 +3,40 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 sealed class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLink extends SdkUnion {
   const ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLink();
   factory ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLink.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithub.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimited.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubCustomHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubCustomHostModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGitlab.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGitlabModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkBitbucket.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkBitbucketModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkVercel.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkVercelModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkV0.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkV0Model(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkCursorOrigin.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkCursorOriginModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLink>(
+        json,
+        [
+          () => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubModel(
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithub.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedModel(
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimited.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubCustomHostModel(
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubCustomHost.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGitlabModel(
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGitlab.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkBitbucketModel(
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkBitbucket.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkVercelModel(
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkVercel.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkV0Model(
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkV0.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkCursorOriginModel(
+            ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkCursorOrigin.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubModel(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithub.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimitedModel(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubLimited.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubCustomHostModel(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGithubCustomHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGitlabModel(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkGitlab.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkBitbucketModel(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkBitbucket.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkVercelModel(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkVercel.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkV0Model(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkV0.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkCursorOriginModel(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLinkCursorOrigin.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemLink"
     );

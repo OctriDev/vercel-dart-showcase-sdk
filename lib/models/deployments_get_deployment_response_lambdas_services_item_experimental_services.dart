@@ -3,7 +3,6 @@
 
 part of 'deployments_get_deployment_response.dart';
 
-// deployments_get_deployment_response domain models
 /// Services detected during build from vercel.json experimentalServices or auto-detected from project structure. Used
 /// to inject service URLs as environment variables at runtime.
 class GetDeploymentResponseLambdasServicesItemExperimentalServices implements SdkJsonModel {

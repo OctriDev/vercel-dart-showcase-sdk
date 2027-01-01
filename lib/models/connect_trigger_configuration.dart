@@ -3,7 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
 /// Incoming trigger configuration. Only present when enabled.
 class ConnectTriggerConfiguration implements SdkJsonModel {
   /// Whether incoming triggers are enabled for the connector.

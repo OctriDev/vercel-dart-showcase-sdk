@@ -3,12 +3,8 @@
 
 part of 'vercel_ci_list_vercel_ci.dart';
 
-// vercel_ci_list_vercel_ci domain models
-/// Required object value serialized in the `error` wire field.
 class ListVercelCiJobDefinitionsInternalServerErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const ListVercelCiJobDefinitionsInternalServerErrorError({required this.code, required this.message});
@@ -36,9 +32,7 @@ class ListVercelCiJobDefinitionsInternalServerErrorError implements SdkJsonModel
   };
 }
 
-/// Typed representation of the `ListVercelCiJobDefinitionsInternalServerError` API schema.
 class ListVercelCiJobDefinitionsInternalServerError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final ListVercelCiJobDefinitionsInternalServerErrorError error;
 
   const ListVercelCiJobDefinitionsInternalServerError({required this.error});
@@ -69,11 +63,8 @@ class ListVercelCiJobDefinitionsInternalServerError implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `error` wire field.
 class ListVercelCiJobDefinitionsPermissionDeniedErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const ListVercelCiJobDefinitionsPermissionDeniedErrorError({required this.code, required this.message});
@@ -104,9 +95,7 @@ class ListVercelCiJobDefinitionsPermissionDeniedErrorError implements SdkJsonMod
   };
 }
 
-/// Typed representation of the `ListVercelCiJobDefinitionsPermissionDeniedError` API schema.
 class ListVercelCiJobDefinitionsPermissionDeniedError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final ListVercelCiJobDefinitionsPermissionDeniedErrorError error;
 
   const ListVercelCiJobDefinitionsPermissionDeniedError({required this.error});
@@ -140,15 +129,10 @@ class ListVercelCiJobDefinitionsPermissionDeniedError implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `error` wire field.
 class ListVercelCiJobDefinitionsRateLimitErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
-  /// Required `number` value serialized in the `limit` wire field.
   final double limit;
 
   const ListVercelCiJobDefinitionsRateLimitErrorError({
@@ -194,9 +178,7 @@ class ListVercelCiJobDefinitionsRateLimitErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `ListVercelCiJobDefinitionsRateLimitError` API schema.
 class ListVercelCiJobDefinitionsRateLimitError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final ListVercelCiJobDefinitionsRateLimitErrorError error;
 
   const ListVercelCiJobDefinitionsRateLimitError({required this.error});
@@ -227,11 +209,8 @@ class ListVercelCiJobDefinitionsRateLimitError implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `error` wire field.
 class ListVercelCiJobDefinitionsUnauthorizedErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const ListVercelCiJobDefinitionsUnauthorizedErrorError({required this.code, required this.message});
@@ -259,9 +238,7 @@ class ListVercelCiJobDefinitionsUnauthorizedErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `ListVercelCiJobDefinitionsUnauthorizedError` API schema.
 class ListVercelCiJobDefinitionsUnauthorizedError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final ListVercelCiJobDefinitionsUnauthorizedErrorError error;
 
   const ListVercelCiJobDefinitionsUnauthorizedError({required this.error});

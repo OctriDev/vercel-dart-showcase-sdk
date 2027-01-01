@@ -3,7 +3,6 @@
 
 part of 'integrations_get_configurations.dart';
 
-// integrations_get_configurations domain models
 /// The list of configurations for the authenticated user
 class GetConfigurationsResponseObjectListWithOptionalItemCreatedAtItem implements SdkJsonModel {
   /// Historical parent installation from which acceptedPolicies were inherited. This is immutable provenance, not

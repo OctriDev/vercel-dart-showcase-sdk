@@ -3,7 +3,6 @@
 
 part of 'project_routes_get_routes_response.dart';
 
-// project_routes_get_routes_response domain models
 /// The route definition from @vercel/routing-utils.
 class GetRoutesResponseWithLimitRoutesItemRoute implements SdkJsonModel {
   final GetRoutesResponseWithLimitRoutesItemRouteCaseSensitive? caseSensitive;

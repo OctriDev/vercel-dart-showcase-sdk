@@ -3,7 +3,6 @@
 
 part of 'security_get.dart';
 
-// security_get domain models
 class GetActiveAttackStatusResponseObjectAnomaliesItemAffectedHostMapValueAnomalyAlertsValue implements SdkJsonModel {
   final String atMinute;
   final double avgRequests;

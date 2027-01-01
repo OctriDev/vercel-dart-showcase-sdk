@@ -3,7 +3,6 @@
 
 part of 'sandboxes.dart';
 
-// sandboxes domain models
 class RunSessionCommandResponseWithObjectDataData implements SdkJsonModel {
   final RunSessionCommandResponseWithObjectDataDataCode code;
   final RunSessionCommandResponseWithObjectDataDataMessage message;
@@ -162,34 +161,15 @@ sealed class RunSessionCommandResponse extends SdkUnion {
   const RunSessionCommandResponse();
   factory RunSessionCommandResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = RunSessionCommandResponseWithObjectData.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return RunSessionCommandResponseWithObjectDataModel(value); }
-      } catch (_) {}
-      try {
-        final value = RunSessionCommandResponseWithCommand.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return RunSessionCommandResponseWith(value); }
-      } catch (_) {}
-      try {
-        final value = RunSessionCommandResponseWithStringDataAndOnlyDataAndStream.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RunSessionCommandResponseWithStringDataAndOnlyDataAndStreamModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<RunSessionCommandResponse>(json, [
+        () => RunSessionCommandResponseWithObjectDataModel(RunSessionCommandResponseWithObjectData.fromJson(json)),
+        () => RunSessionCommandResponseWith(RunSessionCommandResponseWithCommand.fromJson(json)),
+        () => RunSessionCommandResponseWithStringDataAndOnlyDataAndStreamModel(
+          RunSessionCommandResponseWithStringDataAndOnlyDataAndStream.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return RunSessionCommandResponseWithObjectDataModel(
-        RunSessionCommandResponseWithObjectData.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RunSessionCommandResponseWith(RunSessionCommandResponseWithCommand.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return RunSessionCommandResponseWithStringDataAndOnlyDataAndStreamModel(
-        RunSessionCommandResponseWithStringDataAndOnlyDataAndStream.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for RunSessionCommandResponse");
   }
 }

@@ -3,7 +3,6 @@
 
 part of 'project_routes_get_routes_response.dart';
 
-// project_routes_get_routes_response domain models
 sealed class GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemWithKeyValueObjectEq extends SdkUnion {
   const GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemWithKeyValueObjectEq();
   factory GetRoutesResponseWithDiffCountRoutesItemRouteMissingItemWithKeyValueObjectEq.fromJson(Object? json) {

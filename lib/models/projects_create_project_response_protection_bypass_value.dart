@@ -3,7 +3,6 @@
 
 part of 'projects_create.dart';
 
-// projects_create domain models
 class CreateProjectResponseProtectionBypassValueIntegrationAutomationBypass implements SdkJsonModel {
   final String configurationId;
   final double createdAt;
@@ -146,29 +145,16 @@ sealed class CreateProjectResponseProtectionBypassValue extends SdkUnion {
   const CreateProjectResponseProtectionBypassValue();
   factory CreateProjectResponseProtectionBypassValue.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateProjectResponseProtectionBypassValueIntegrationAutomationBypass.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateProjectResponseProtectionBypassValueIntegrationAutomation(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateProjectResponseProtectionBypassValueAutomationBypass.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateProjectResponseProtectionBypassValueAutomation(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateProjectResponseProtectionBypassValue>(json, [
+        () => CreateProjectResponseProtectionBypassValueIntegrationAutomation(
+          CreateProjectResponseProtectionBypassValueIntegrationAutomationBypass.fromJson(json)
+        ),
+        () => CreateProjectResponseProtectionBypassValueAutomation(
+          CreateProjectResponseProtectionBypassValueAutomationBypass.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateProjectResponseProtectionBypassValueIntegrationAutomation(
-        CreateProjectResponseProtectionBypassValueIntegrationAutomationBypass.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateProjectResponseProtectionBypassValueAutomation(
-        CreateProjectResponseProtectionBypassValueAutomationBypass.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateProjectResponseProtectionBypassValue");
   }
 }

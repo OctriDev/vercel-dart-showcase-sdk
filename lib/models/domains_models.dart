@@ -3,7 +3,6 @@
 
 part of 'domains.dart';
 
-// domains domain models
 /// When true, the response will only include the nameservers assigned directly to the specified domain. When false and
 /// there are no nameservers assigned directly to the specified domain, the response will include the nameservers of the
 /// domain's parent zone.
@@ -121,23 +120,12 @@ sealed class UpdateDomainsBody extends SdkUnion {
   const UpdateDomainsBody();
   factory UpdateDomainsBody.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateDomainsBodyWithRenew.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateDomainsBodyWithRenewModel(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateDomainsBodyWithDestination.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateDomainsBodyWithDestinationModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateDomainsBody>(json, [
+        () => UpdateDomainsBodyWithRenewModel(UpdateDomainsBodyWithRenew.fromJson(json)),
+        () => UpdateDomainsBodyWithDestinationModel(UpdateDomainsBodyWithDestination.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateDomainsBodyWithRenewModel(UpdateDomainsBodyWithRenew.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return UpdateDomainsBodyWithDestinationModel(
-        UpdateDomainsBodyWithDestination.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateDomainsBody");
   }
 }
@@ -270,32 +258,13 @@ sealed class UpdateDomainsResponse extends SdkUnion {
   const UpdateDomainsResponse();
   factory UpdateDomainsResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateDomainsResponseWithOnlyMoved.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateDomainsResponseWithOnlyMovedModel(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateDomainsResponseWithToken.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateDomainsResponseWithTokenModel(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateDomainsResponseWithEchMode.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateDomainsResponseWithEchModeModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateDomainsResponse>(json, [
+        () => UpdateDomainsResponseWithOnlyMovedModel(UpdateDomainsResponseWithOnlyMoved.fromJson(json)),
+        () => UpdateDomainsResponseWithTokenModel(UpdateDomainsResponseWithToken.fromJson(json)),
+        () => UpdateDomainsResponseWithEchModeModel(UpdateDomainsResponseWithEchMode.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateDomainsResponseWithOnlyMovedModel(
-        UpdateDomainsResponseWithOnlyMoved.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateDomainsResponseWithTokenModel(UpdateDomainsResponseWithToken.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return UpdateDomainsResponseWithEchModeModel(
-        UpdateDomainsResponseWithEchMode.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateDomainsResponse");
   }
 }

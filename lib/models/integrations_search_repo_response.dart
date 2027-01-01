@@ -3,7 +3,6 @@
 
 part of 'integrations_search.dart';
 
-// integrations_search domain models
 class SearchRepoResponseWithErrorError implements SdkJsonModel {
   final SearchRepoResponseWithErrorErrorCode code;
   final String message;

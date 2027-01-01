@@ -3,7 +3,6 @@
 
 part of 'sandboxes.dart';
 
-// sandboxes domain models
 /// This object contains information related to a Vercel Sandbox Drive.
 class Drive implements SdkJsonModel {
   /// The time when the drive was created, in milliseconds since the epoch.

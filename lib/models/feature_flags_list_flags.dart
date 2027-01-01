@@ -3,7 +3,6 @@
 
 part of 'feature_flags_list.dart';
 
-// feature_flags_list domain models
 /// The state of the flags to retrieve. Defaults to `active`.
 final class ListFlagsState {
 

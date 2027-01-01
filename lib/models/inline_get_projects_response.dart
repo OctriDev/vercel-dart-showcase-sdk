@@ -22,7 +22,6 @@ class GetProjectsResponse implements SdkJsonModel {
   final String? connectConfigurationId;
   final List<GetProjectsResponseConnectConfigurationsItem>? connectConfigurations;
   final double? createdAt;
-  /// Typed representation of the `GetProjectsResponseCreator` API schema.
   final GetProjectsResponseCreator? creator;
   final GetProjectsResponseCrons? crons;
   final List<GetProjectsResponseCustomEnvironmentsItem>? customEnvironments;
@@ -45,7 +44,6 @@ class GetProjectsResponse implements SdkJsonModel {
   final GetProjectsResponseEnablePreviewFeedback? enablePreviewFeedback;
   final GetProjectsResponseEnableProductionFeedback? enableProductionFeedback;
   final List<GetProjectsResponseEnvItem>? env;
-  /// Typed representation of the `GetProjectsResponseExpiration` API schema.
   final GetProjectsResponseExpiration? expiration;
   final GetProjectsResponseFeatures? features;
   final GetProjectsResponseFramework? framework;
@@ -64,10 +62,8 @@ class GetProjectsResponse implements SdkJsonModel {
   final GetProjectsResponseLastAliasRequest? lastAliasRequest;
   final Map<String, dynamic>? lastRollbackTarget;
   final List<GetProjectsResponseLatestDeploymentsItem>? latestDeployments;
-  /// Typed representation of the `GetProjectsResponseLink` API schema.
   final GetProjectsResponseLink? link;
   final GetProjectsResponseLive? live;
-  /// Typed representation of the `GetProjectsResponseMicrofrontends` API schema.
   final GetProjectsResponseMicrofrontends? microfrontends;
   final String name;
   final GetProjectsResponseNodeVersion nodeVersion;
@@ -112,7 +108,6 @@ class GetProjectsResponse implements SdkJsonModel {
   final String? transferredFromAccountId;
   final double? transferStartedAt;
   final String? transferToAccountId;
-  /// Typed representation of the `GetProjectsResponseTrustedIps` API schema.
   final GetProjectsResponseTrustedIps? trustedIps;
   final GetProjectsResponseTrustedSources? trustedSources;
   final double? updatedAt;

@@ -3,7 +3,6 @@
 
 part of 'authentication.dart';
 
-// authentication domain models
 class ListAuthTokensResponseWithObjectPaginationPagination implements SdkJsonModel {
   final double count;
   final String? next;
@@ -133,27 +132,16 @@ sealed class ListAuthTokensResponse extends SdkUnion {
   const ListAuthTokensResponse();
   factory ListAuthTokensResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListAuthTokensResponseWithObjectPagination.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListAuthTokensResponseWithObjectPaginationModel(value); }
-      } catch (_) {}
-      try {
-        final value = ListAuthTokensResponseWithPaginationPagination.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListAuthTokensResponseWithPaginationPaginationModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListAuthTokensResponse>(json, [
+        () => ListAuthTokensResponseWithObjectPaginationModel(
+          ListAuthTokensResponseWithObjectPagination.fromJson(json)
+        ),
+        () => ListAuthTokensResponseWithPaginationPaginationModel(
+          ListAuthTokensResponseWithPaginationPagination.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListAuthTokensResponseWithObjectPaginationModel(
-        ListAuthTokensResponseWithObjectPagination.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListAuthTokensResponseWithPaginationPaginationModel(
-        ListAuthTokensResponseWithPaginationPagination.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for ListAuthTokensResponse");
   }
 }

@@ -3,7 +3,6 @@
 
 part of 'checks_v2.dart';
 
-// checks_v2 domain models
 class ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionInvocation implements SdkJsonModel {
   final ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionInvocationKind kind;
 
@@ -198,51 +197,22 @@ sealed class ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelectio
   const ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelection();
   factory ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelection.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionInvocation.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionInvocationModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionDeployment.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionDeployment(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionJob.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionJobModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepo.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelection>(json, [
+        () => ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionInvocationModel(
+          ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionInvocation.fromJson(json)
+        ),
+        () => ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionDeployment(
+          ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionDeployment.fromJson(json)
+        ),
+        () => ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionJobModel(
+          ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionJob.fromJson(json)
+        ),
+        () => ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoModel(
+          ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepo.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionInvocationModel(
-        ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionInvocation.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionDeployment(
-        ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionDeployment.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionJobModel(
-        ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionJob.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepoModel(
-        ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelectionTurborepo.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for ListDeploymentCheckRunsResponseRunsItemWithCheckIdSourceApiSelection"
     );

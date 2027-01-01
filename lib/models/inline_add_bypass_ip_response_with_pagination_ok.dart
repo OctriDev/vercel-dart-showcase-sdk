@@ -119,7 +119,6 @@ final class AddBypassIpResponseWithOnlyOkAndResultResultItemIsProjectRule {
 
 }
 
-/// Required enumerated value serialized in the `code` wire field.
 final class AdditionalContactInfoRequiredCode {
 
   final String value;
@@ -140,7 +139,6 @@ final class AdditionalContactInfoRequiredCode {
 
 }
 
-/// Required enumerated value serialized in the `status` wire field.
 final class AdditionalContactInfoRequiredStatus {
 
   final int value;

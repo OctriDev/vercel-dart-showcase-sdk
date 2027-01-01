@@ -50,7 +50,6 @@ Future<List<Network>> listNetworks(ClientConfig config,
       .data;
 }
 
-
 /// Creates a Secure Compute network. Supply `cidr`, `name`, and `region`; optionally provide two AWS availability zone
 /// IDs for the network. A 201 response returns the created network while it is being provisioned.
 ///
@@ -89,7 +88,6 @@ Future<Network> createNetwork(ClientConfig config,
       .data;
 }
 
-
 /// Deletes a Secure Compute network by its identifier. Use `networkId` to select the network and the optional team
 /// parameters to make the request on behalf of a team. A 204 response confirms the deletion without returning a
 /// response body.
@@ -113,7 +111,6 @@ Future<void> deleteNetwork(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Updates the name of a Secure Compute network. Supply the new `name` in the request body; the network's other
 /// configuration is not changed by this operation. A 200 response returns the updated network object.
@@ -143,7 +140,6 @@ Future<Network> updateNetwork(ClientConfig config,
       .data;
 }
 
-
 /// Retrieves a Secure Compute network by its identifier. Use `networkId` to select the network and the optional team
 /// parameters to make the request on behalf of a team. The response includes network configuration, status, and
 /// associated-resource metadata.
@@ -167,7 +163,6 @@ Future<Network> readNetwork(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Creates a PrivateLink endpoint connecting a project to an AWS VPC endpoint service. Supply `projectId`, `name`,
 /// `vercelRegion`, and `awsServiceName`; Advanced Networking must be enabled for the project in the selected Vercel
@@ -218,7 +213,6 @@ Future<PrivateLinkEndpoint> createPrivateLinkEndpoint(ClientConfig config,
       .data;
 }
 
-
 /// Lists PrivateLink endpoints associated with a project. Supply `projectId` to scope the results, and use the optional
 /// team parameters to make the request on behalf of a team. Each result includes the endpoint's status and connection
 /// details.
@@ -245,7 +239,6 @@ Future<List<PrivateLinkEndpoint>> listPrivateLinkEndpoints(ClientConfig config,
       .data;
 }
 
-
 /// Retrieves a PrivateLink endpoint for a project. Supply `projectId` and `endpointId` to identify the endpoint, and
 /// use the optional team parameters to make the request on behalf of a team. The response includes endpoint status,
 /// service configuration, and available DNS names.
@@ -264,7 +257,7 @@ Future<PrivateLinkEndpoint> readPrivateLinkEndpoint(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<PrivateLinkEndpoint>('GET',
           '/v1/networking/privatelink/endpoints'
-'/${SdkUtils.pathSegment('endpointId', endpointId)}',
+              '/${SdkUtils.pathSegment('endpointId', endpointId)}',
           config: config,
           query: {'projectId': projectId, 'teamId': teamId, 'slug': slug},
           operationId: 'readPrivateLinkEndpoint',
@@ -272,7 +265,6 @@ Future<PrivateLinkEndpoint> readPrivateLinkEndpoint(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a PrivateLink endpoint, including its project connections and installation records. Use this operation when
 /// you no longer need the endpoint or its associated records.
@@ -291,7 +283,7 @@ Future<void> deletePrivateLinkEndpoint(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<void>('DELETE',
           '/v1/networking/privatelink/endpoints'
-'/${SdkUtils.pathSegment('endpointId', endpointId)}',
+              '/${SdkUtils.pathSegment('endpointId', endpointId)}',
           config: config,
           query: {'projectId': projectId, 'teamId': teamId, 'slug': slug},
           decoder: SdkResponseDecoder.empty,
@@ -299,7 +291,6 @@ Future<void> deletePrivateLinkEndpoint(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Updates a PrivateLink endpoint's name or private DNS setting. Supply `name`, `enablePrivateDns`, or both; omitted
 /// values keep their current settings. When `enablePrivateDns` is true, the response includes the endpoint service's
@@ -331,7 +322,7 @@ Future<PrivateLinkEndpoint> updatePrivateLinkEndpoint(ClientConfig config,
 
   return (await sdkRequest<PrivateLinkEndpoint>('PATCH',
           '/v1/networking/privatelink/endpoints'
-'/${SdkUtils.pathSegment('endpointId', endpointId)}',
+              '/${SdkUtils.pathSegment('endpointId', endpointId)}',
           config: config,
           query: {'projectId': projectId, 'teamId': teamId, 'slug': slug},
           body: {
@@ -343,7 +334,6 @@ Future<PrivateLinkEndpoint> updatePrivateLinkEndpoint(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Configures Static IP settings for a project identified by its ID or name. Set `builds` to control Static IP usage
 /// for builds, or provide `regions` to select up to three regions. Include at least one of these fields to submit a
@@ -368,7 +358,7 @@ Future<List<UpdateStaticIpsResponseItem>> updateStaticIps(ClientConfig config,
 
   return (await sdkRequest<List<UpdateStaticIpsResponseItem>>('PATCH',
           '/v1/projects/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/shared-connect-links',
+              '/shared-connect-links',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {

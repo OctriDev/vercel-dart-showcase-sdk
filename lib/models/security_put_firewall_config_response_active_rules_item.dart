@@ -3,7 +3,6 @@
 
 part of 'security_put.dart';
 
-// security_put domain models
 class PutFirewallConfigResponseActiveRulesItemWithValidTrueActionMitigateRateLimit implements SdkJsonModel {
   final PutFirewallConfigResponseActiveRulesItemWithValidTrueActionMitigateRateLimitAction? action;
   final PutFirewallConfigResponseActiveRulesItemWithValidTrueActionMitigateRateLimitAlgo algo;

@@ -157,7 +157,6 @@ class CreateConnectorAuthorizationRequestRequestBodyAuthorizationDetailsItem imp
 }
 
 class CreateConnectorAuthorizationRequestRequestBody implements SdkJsonModel {
-  /// Typed representation of the `CreateConnectorAuthorizationRequestRequestSubject` API schema.
   final CreateConnectorAuthorizationRequestRequestSubject? subject;
   final String? installationId;
   final List<String>? audience;

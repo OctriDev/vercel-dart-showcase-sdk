@@ -3,7 +3,6 @@
 
 part of 'billing.dart';
 
-// billing domain models
 /// Purchase configuration specific options
 class BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationSubscriptionOptions implements SdkJsonModel {
   /// The current plan being replaced by this purchase
@@ -172,84 +171,31 @@ sealed class BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfiguration ext
   const BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfiguration();
   factory BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfiguration.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationCreditTopup.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationCreditTopupModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChange.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPriceInterval.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPriceIntervalModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscription.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationBuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscription(value);
-        }
-      } catch (_) {}
-      try {
-        final value = BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionIntent.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationBuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionIntent(value);
-        }
-      } catch (_) {}
-      try {
-        final value = BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationSubscription.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationSubscriptionModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfiguration>(json, [
+        () => BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationCreditTopupModel(
+          BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationCreditTopup.fromJson(json)
+        ),
+        () => BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameModel(
+          BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainName.fromJson(json)
+        ),
+        () => BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeModel(
+          BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChange.fromJson(json)
+        ),
+        () => BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPriceIntervalModel(
+          BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPriceInterval.fromJson(json)
+        ),
+        () => BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationBuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscription(
+          BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscription.fromJson(json)
+        ),
+        () => BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationBuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionIntent(
+          BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionIntent.fromJson(json)
+        ),
+        () => BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationSubscriptionModel(
+          BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationSubscription.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationCreditTopupModel(
-        BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationCreditTopup.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainNameModel(
-        BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationDomainName.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeModel(
-        BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChange.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPriceIntervalModel(
-        BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPriceInterval.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationBuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscription(
-        BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscription.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationBuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionIntent(
-        BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionIntent.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationSubscriptionModel(
-        BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationSubscription.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfiguration");
   }
 }

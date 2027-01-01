@@ -3,7 +3,6 @@
 
 part of 'user.dart';
 
-// user domain models
 /// Represents a budget for tracking and notifying teams on their spending.
 class UserEventPayloadWithPrevBudgetBudget implements SdkJsonModel {
   /// Date time when budget is created
@@ -360,13 +359,11 @@ class UserEventPayloadWithPrevBudget implements SdkJsonModel {
   final UserEventPayloadWithPrevBudgetBudget budget;
   /// Represents a budget for tracking and notifying teams on their spending.
   final UserEventPayloadWithPrevBudgetPrevBudget? prevBudget;
-  /// Optional `string` value serialized in the `prevWebhookUrl` wire field.
   final String? prevWebhookUrl;
   /// Stored for project budgets. Same value as `budget.scopeId`.
   final String? projectId;
   /// Injected at read time from `payload.projectId`.
   final String? projectName;
-  /// Optional `string` value serialized in the `webhookUrl` wire field.
   final String? webhookUrl;
 
   const UserEventPayloadWithPrevBudget({
@@ -436,11 +433,8 @@ class UserEventPayloadWithPrevBudget implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithWebhookUrlWithoutBudget implements SdkJsonModel {
-  /// Optional `string` value serialized in the `projectId` wire field.
   final String? projectId;
-  /// Optional `string` value serialized in the `projectName` wire field.
   final String? projectName;
-  /// Optional `string` value serialized in the `webhookUrl` wire field.
   final String? webhookUrl;
 
   const UserEventPayloadWithWebhookUrlWithoutBudget({this.projectId, this.projectName, this.webhookUrl});
@@ -478,7 +472,6 @@ class UserEventPayloadWithWebhookUrlWithoutBudget implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithStoreType implements SdkJsonModel {
-  /// Required enumerated value serialized in the `storeType` wire field.
   final UserEventPayloadWithStoreTypeStoreType storeType;
 
   const UserEventPayloadWithStoreType({required this.storeType});

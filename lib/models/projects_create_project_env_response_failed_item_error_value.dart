@@ -3,7 +3,6 @@
 
 part of 'projects_create.dart';
 
-// projects_create domain models
 sealed class CreateProjectEnvResponseFailedItemErrorValue extends SdkUnion {
   const CreateProjectEnvResponseFailedItemErrorValue();
   factory CreateProjectEnvResponseFailedItemErrorValue.fromJson(Object? json) {

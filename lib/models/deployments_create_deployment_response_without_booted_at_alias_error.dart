@@ -3,7 +3,6 @@
 
 part of 'deployments_create_deployment_response.dart';
 
-// deployments_create_deployment_response domain models
 /// An object that will contain a `code` and a `message` when the aliasing fails, otherwise the value will be `null`
 class CreateDeploymentResponseWithoutBootedAtAliasError implements SdkJsonModel {
   final String code;

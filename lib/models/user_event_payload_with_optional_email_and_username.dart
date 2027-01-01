@@ -3,14 +3,10 @@
 
 part of 'user.dart';
 
-// user domain models
 /// The payload of the event, if requested.
 class UserEventPayloadWithOptionalEmailAndUsername implements SdkJsonModel {
-  /// Optional `string` value serialized in the `alias` wire field.
   final String? alias;
-  /// Optional `string` value serialized in the `email` wire field.
   final String? email;
-  /// Optional `string` value serialized in the `username` wire field.
   final String? username;
 
   const UserEventPayloadWithOptionalEmailAndUsername({this.alias, this.email, this.username});
@@ -48,7 +44,6 @@ class UserEventPayloadWithOptionalEmailAndUsername implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithOnlyAlias implements SdkJsonModel {
-  /// Optional `string` value serialized in the `alias` wire field.
   final String? alias;
 
   const UserEventPayloadWithOnlyAlias({this.alias});
@@ -72,9 +67,7 @@ class UserEventPayloadWithOnlyAlias implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithOnlyAliasAndEmail implements SdkJsonModel {
-  /// Optional `string` value serialized in the `alias` wire field.
   final String? alias;
-  /// Optional `string` value serialized in the `email` wire field.
   final String? email;
 
   const UserEventPayloadWithOnlyAliasAndEmail({this.alias, this.email});
@@ -104,13 +97,9 @@ class UserEventPayloadWithOnlyAliasAndEmail implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithOptionalAliasIdAndProjectId implements SdkJsonModel {
-  /// Optional `string` value serialized in the `alias` wire field.
   final String? alias;
-  /// Optional `string` value serialized in the `aliasId` wire field.
   final String? aliasId;
-  /// Optional `string` value serialized in the `projectId` wire field.
   final String? projectId;
-  /// Optional `string` value serialized in the `projectName` wire field.
   final String? projectName;
 
   const UserEventPayloadWithOptionalAliasIdAndProjectId({this.alias, this.aliasId, this.projectId, this.projectName});
@@ -153,13 +142,9 @@ class UserEventPayloadWithOptionalAliasIdAndProjectId implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithActionRemoved implements SdkJsonModel {
-  /// Required enumerated value serialized in the `action` wire field.
   final UserEventPayloadWithActionRemovedAction action;
-  /// Required `string` value serialized in the `alias` wire field.
   final String alias;
-  /// Optional `string` value serialized in the `projectId` wire field.
   final String? projectId;
-  /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
 
   const UserEventPayloadWithActionRemoved({
@@ -210,9 +195,7 @@ class UserEventPayloadWithActionRemoved implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithOnlyAliasAndDeploymentUrl implements SdkJsonModel {
-  /// Required `string` value serialized in the `alias` wire field.
   final String alias;
-  /// Required `string` value serialized in the `deploymentUrl` wire field.
   final String deploymentUrl;
 
   const UserEventPayloadWithOnlyAliasAndDeploymentUrl({required this.alias, required this.deploymentUrl});
@@ -245,11 +228,8 @@ class UserEventPayloadWithOnlyAliasAndDeploymentUrl implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithOptionalUserIdAndAliasWithoutAliasId implements SdkJsonModel {
-  /// Optional `string` value serialized in the `alias` wire field.
   final String? alias;
-  /// Optional `string` value serialized in the `userId` wire field.
   final String? userId;
-  /// Optional `string` value serialized in the `username` wire field.
   final String? username;
 
   const UserEventPayloadWithOptionalUserIdAndAliasWithoutAliasId({this.alias, this.userId, this.username});
@@ -287,13 +267,9 @@ class UserEventPayloadWithOptionalUserIdAndAliasWithoutAliasId implements SdkJso
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithOptionalAliasIdAndUserId implements SdkJsonModel {
-  /// Optional `string` value serialized in the `alias` wire field.
   final String? alias;
-  /// Optional `string` value serialized in the `aliasId` wire field.
   final String? aliasId;
-  /// Optional `string` value serialized in the `userId` wire field.
   final String? userId;
-  /// Optional `string` value serialized in the `username` wire field.
   final String? username;
 
   const UserEventPayloadWithOptionalAliasIdAndUserId({this.alias, this.aliasId, this.userId, this.username});
@@ -331,5 +307,57 @@ class UserEventPayloadWithOptionalAliasIdAndUserId implements SdkJsonModel {
     if (aliasId case final value?) 'aliasId': value,
     if (userId case final value?) 'userId': value,
     if (username case final value?) 'username': value,
+  };
+}
+
+/// The payload of the event, if requested.
+class UserEventPayloadWithScopes implements SdkJsonModel {
+  final String? appId;
+  final String appName;
+  final List<UserEventPayloadWithScopesPermissionsItem>? permissions;
+  final List<UserEventPayloadWithScopesScopesItem> scopes;
+
+  const UserEventPayloadWithScopes({this.appId, required this.appName, this.permissions, required this.scopes});
+
+  UserEventPayloadWithScopes Function({
+    String? appId,
+    String appName,
+    List<UserEventPayloadWithScopesPermissionsItem>? permissions,
+    List<UserEventPayloadWithScopesScopesItem> scopes,
+  }) get copyWith => _copyWith;
+
+  UserEventPayloadWithScopes _copyWith({
+    Object? appId = sdkOmittedValue,
+    Object? appName = sdkOmittedValue,
+    Object? permissions = sdkOmittedValue,
+    Object? scopes = sdkOmittedValue,
+  }) => UserEventPayloadWithScopes(
+    appId: identical(appId, sdkOmittedValue) ? this.appId : appId as String?,
+    appName: identical(appName, sdkOmittedValue) ? this.appName : appName as String,
+    permissions: identical(
+      permissions,
+      sdkOmittedValue,
+    ) ? this.permissions : permissions as List<UserEventPayloadWithScopesPermissionsItem>?,
+    scopes: identical(scopes, sdkOmittedValue) ? this.scopes : scopes as List<UserEventPayloadWithScopesScopesItem>,
+  );
+
+  factory UserEventPayloadWithScopes.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(UserEventPayloadWithScopes(
+    appId: json['appId'] as String?,
+    appName: sdkRequired<String>(json['appName'] as String?, 'appName'),
+    permissions: (json['permissions'] as List?)?.map(
+      (e) => UserEventPayloadWithScopesPermissionsItem.fromJson(e as String)
+    ).toList(),
+    scopes: sdkRequired<List<UserEventPayloadWithScopesScopesItem>>(
+      (json['scopes'] as List?)?.map((e) => UserEventPayloadWithScopesScopesItem.fromJson(e as String)).toList(),
+      'scopes',
+    ),
+  ), json);
+
+  @override
+  Map<String, dynamic> toJson() => {
+    if (appId case final value?) 'appId': value,
+    'appName': appName,
+    if (permissions case final value?) 'permissions': value.map((item) => item.toJson()).toList(),
+    'scopes': scopes.map((item) => item.toJson()).toList(),
   };
 }

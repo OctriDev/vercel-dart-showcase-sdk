@@ -3,7 +3,6 @@
 
 part of 'vcr.dart';
 
-// vcr domain models
 /// A single image with its tags, status and resolved Dockerfile layer history.
 class VcrImageDetail implements SdkJsonModel {
   /// CPU architecture the manifest targets. Only present for single-platform manifests.
@@ -14,7 +13,6 @@ class VcrImageDetail implements SdkJsonModel {
   final String id;
   /// Whether the manifest is a multi-platform image index, a single-platform image manifest or an attestation.
   final VcrImageDetailKind kind;
-  /// Required array value serialized in the `layers` wire field.
   final List<VcrImageLayer> layers;
   /// SHA-256 digest of the image manifest.
   final String manifestDigest;

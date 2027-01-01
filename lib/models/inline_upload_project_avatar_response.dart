@@ -22,7 +22,6 @@ class UploadProjectAvatarResponse implements SdkJsonModel {
   final String? connectConfigurationId;
   final List<UploadProjectAvatarResponseConnectConfigurationsItem>? connectConfigurations;
   final double? createdAt;
-  /// Typed representation of the `UploadProjectAvatarResponseCreator` API schema.
   final UploadProjectAvatarResponseCreator? creator;
   final UploadProjectAvatarResponseCrons? crons;
   final List<UploadProjectAvatarResponseCustomEnvironmentsItem>? customEnvironments;
@@ -45,7 +44,6 @@ class UploadProjectAvatarResponse implements SdkJsonModel {
   final UploadProjectAvatarResponseEnablePreviewFeedback? enablePreviewFeedback;
   final UploadProjectAvatarResponseEnableProductionFeedback? enableProductionFeedback;
   final List<UploadProjectAvatarResponseEnvItem>? env;
-  /// Typed representation of the `UploadProjectAvatarResponseExpiration` API schema.
   final UploadProjectAvatarResponseExpiration? expiration;
   final UploadProjectAvatarResponseFeatures? features;
   final UploadProjectAvatarResponseFramework? framework;
@@ -63,10 +61,8 @@ class UploadProjectAvatarResponse implements SdkJsonModel {
   final UploadProjectAvatarResponseLastAliasRequest? lastAliasRequest;
   final Map<String, dynamic>? lastRollbackTarget;
   final List<UploadProjectAvatarResponseLatestDeploymentsItem>? latestDeployments;
-  /// Typed representation of the `UploadProjectAvatarResponseLink` API schema.
   final UploadProjectAvatarResponseLink? link;
   final UploadProjectAvatarResponseLive? live;
-  /// Typed representation of the `UploadProjectAvatarResponseMicrofrontends` API schema.
   final UploadProjectAvatarResponseMicrofrontends? microfrontends;
   final String name;
   final UploadProjectAvatarResponseNodeVersion nodeVersion;
@@ -111,7 +107,6 @@ class UploadProjectAvatarResponse implements SdkJsonModel {
   final String? transferredFromAccountId;
   final double? transferStartedAt;
   final String? transferToAccountId;
-  /// Typed representation of the `UploadProjectAvatarResponseTrustedIps` API schema.
   final UploadProjectAvatarResponseTrustedIps? trustedIps;
   final UploadProjectAvatarResponseTrustedSources? trustedSources;
   final double? updatedAt;

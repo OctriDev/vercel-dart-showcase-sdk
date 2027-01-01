@@ -3,7 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
 /// Provider-side configuration synchronization result.
 class ConnectServiceSync implements SdkJsonModel {
   /// Provider synchronization errors. Present when serviceSync.status is required.

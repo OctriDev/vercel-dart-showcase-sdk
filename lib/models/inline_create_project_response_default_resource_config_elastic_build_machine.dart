@@ -538,7 +538,6 @@ class CreateProjectResponseDismissedToastsItem implements SdkJsonModel {
   final CreateProjectResponseDismissedToastsItemAction action;
   final double dismissedAt;
   final String key;
-  /// Typed representation of the `CreateProjectResponseDismissedToastsItemValue` API schema.
   final CreateProjectResponseDismissedToastsItemValue? value;
 
   const CreateProjectResponseDismissedToastsItem({

@@ -3,7 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
 class ConnectConnectorUpdateDataRequestTypePhoton implements SdkJsonModel {
   /// Photon project secret.
   final String? projectSecret;

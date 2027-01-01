@@ -3,12 +3,9 @@
 
 part of 'user.dart';
 
-// user domain models
 /// Claim matchers an OIDC token must satisfy to use the policy.
 class UserEventPayloadWithAfterBeforeClaimsItem implements SdkJsonModel {
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
-  /// Required array value serialized in the `values` wire field.
   final List<UserEventPayloadWithAfterBeforeClaimsItemValuesItem> values;
 
   const UserEventPayloadWithAfterBeforeClaimsItem({required this.name, required this.values});
@@ -52,21 +49,17 @@ class UserEventPayloadWithAfterBeforeClaimsItem implements SdkJsonModel {
 class UserEventPayloadWithAfterBefore implements SdkJsonModel {
   /// Claim matchers an OIDC token must satisfy to use the policy.
   final List<UserEventPayloadWithAfterBeforeClaimsItem> claims;
-  /// Required `string` value serialized in the `clientId` wire field.
   final String clientId;
   /// Creation time (epoch ms).
   final double createdAt;
-  /// Required `string` value serialized in the `issuerUrl` wire field.
   final String issuerUrl;
   /// Human-readable policy name, or `null` when unnamed.
   final String? name;
   /// Permission boundary (`['*']` = the app's full declared permissions).
   final List<String> permissions;
-  /// Required `string` value serialized in the `policyId` wire field.
   final String policyId;
   /// Resource boundary, or `null` when the policy has none.
   final UserEventPayloadWithAfterBeforeResources? resources;
-  /// Required `string` value serialized in the `teamId` wire field.
   final String teamId;
   /// Last-update time (epoch ms).
   final double updatedAt;
@@ -174,7 +167,6 @@ class UserEventPayloadWithAfter implements SdkJsonModel {
   /// A full point-in-time snapshot of an OIDC exchange policy, captured on every lifecycle event so the audit trail
   /// records exactly what the policy looked like. Mirrors the management endpoints' public response shape.
   final UserEventPayloadWithAfterBefore before;
-  /// Optional `string` value serialized in the `appName` wire field.
   final String? appName;
 
   const UserEventPayloadWithAfter({required this.after, required this.before, this.appName});
@@ -215,9 +207,7 @@ class UserEventPayloadWithAfter implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `names` wire field.
 class UserEventPayloadV0GeolocationCityNames implements SdkJsonModel {
-  /// Required `string` value serialized in the `en` wire field.
   final String en;
 
   const UserEventPayloadV0GeolocationCityNames({required this.en});
@@ -241,9 +231,7 @@ class UserEventPayloadV0GeolocationCityNames implements SdkJsonModel {
   };
 }
 
-/// Optional object value serialized in the `city` wire field.
 class UserEventPayloadV0GeolocationCity implements SdkJsonModel {
-  /// Required object value serialized in the `names` wire field.
   final UserEventPayloadV0GeolocationCityNames names;
 
   const UserEventPayloadV0GeolocationCity({required this.names});
@@ -270,9 +258,7 @@ class UserEventPayloadV0GeolocationCity implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `names` wire field.
 class UserEventPayloadV0GeolocationCountryNames implements SdkJsonModel {
-  /// Required `string` value serialized in the `en` wire field.
   final String en;
 
   const UserEventPayloadV0GeolocationCountryNames({required this.en});
@@ -296,9 +282,7 @@ class UserEventPayloadV0GeolocationCountryNames implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `country` wire field.
 class UserEventPayloadV0GeolocationCountry implements SdkJsonModel {
-  /// Required object value serialized in the `names` wire field.
   final UserEventPayloadV0GeolocationCountryNames names;
 
   const UserEventPayloadV0GeolocationCountry({required this.names});
@@ -329,9 +313,7 @@ class UserEventPayloadV0GeolocationCountry implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `names` wire field.
 class UserEventPayloadV0GeolocationMostSpecificSubdivisionNames implements SdkJsonModel {
-  /// Required `string` value serialized in the `en` wire field.
   final String en;
 
   const UserEventPayloadV0GeolocationMostSpecificSubdivisionNames({required this.en});
@@ -355,9 +337,7 @@ class UserEventPayloadV0GeolocationMostSpecificSubdivisionNames implements SdkJs
   };
 }
 
-/// Optional object value serialized in the `most_specific_subdivision` wire field.
 class UserEventPayloadV0GeolocationMostSpecificSubdivision implements SdkJsonModel {
-  /// Required object value serialized in the `names` wire field.
   final UserEventPayloadV0GeolocationMostSpecificSubdivisionNames names;
 
   const UserEventPayloadV0GeolocationMostSpecificSubdivision({required this.names});
@@ -388,5 +368,67 @@ class UserEventPayloadV0GeolocationMostSpecificSubdivision implements SdkJsonMod
   @override
   Map<String, dynamic> toJson() => {
     'names': names.toJson(),
+  };
+}
+
+class UserEventPayloadV0Geolocation implements SdkJsonModel {
+  final UserEventPayloadV0GeolocationCity? city;
+  final UserEventPayloadV0GeolocationCountry country;
+  final UserEventPayloadV0GeolocationMostSpecificSubdivision? mostSpecificSubdivision;
+  final String? regionName;
+
+  const UserEventPayloadV0Geolocation({
+    this.city,
+    required this.country,
+    this.mostSpecificSubdivision,
+    this.regionName,
+  });
+
+  UserEventPayloadV0Geolocation Function({
+    UserEventPayloadV0GeolocationCity? city,
+    UserEventPayloadV0GeolocationCountry country,
+    UserEventPayloadV0GeolocationMostSpecificSubdivision? mostSpecificSubdivision,
+    String? regionName,
+  }) get copyWith => _copyWith;
+
+  UserEventPayloadV0Geolocation _copyWith({
+    Object? city = sdkOmittedValue,
+    Object? country = sdkOmittedValue,
+    Object? mostSpecificSubdivision = sdkOmittedValue,
+    Object? regionName = sdkOmittedValue,
+  }) => UserEventPayloadV0Geolocation(
+    city: identical(city, sdkOmittedValue) ? this.city : city as UserEventPayloadV0GeolocationCity?,
+    country: identical(country, sdkOmittedValue) ? this.country : country as UserEventPayloadV0GeolocationCountry,
+    mostSpecificSubdivision: identical(
+      mostSpecificSubdivision,
+      sdkOmittedValue,
+    ) ? this.mostSpecificSubdivision : mostSpecificSubdivision as UserEventPayloadV0GeolocationMostSpecificSubdivision?,
+    regionName: identical(regionName, sdkOmittedValue) ? this.regionName : regionName as String?,
+  );
+
+  factory UserEventPayloadV0Geolocation.fromJson(Map<String, dynamic> json) =>
+    sdkKeepRawJson(UserEventPayloadV0Geolocation(
+    city: json['city'] != null
+      ? UserEventPayloadV0GeolocationCity.fromJson(json['city'] as Map<String, dynamic>)
+      : null,
+    country: sdkRequired<UserEventPayloadV0GeolocationCountry>(
+      json['country'] != null
+        ? UserEventPayloadV0GeolocationCountry.fromJson(json['country'] as Map<String, dynamic>)
+        : null,
+      'country',
+    ),
+    mostSpecificSubdivision: json['most_specific_subdivision'] != null
+      ? UserEventPayloadV0GeolocationMostSpecificSubdivision.fromJson(
+      json['most_specific_subdivision'] as Map<String, dynamic>
+    ) : null,
+    regionName: json['regionName'] as String?,
+  ), json);
+
+  @override
+  Map<String, dynamic> toJson() => {
+    if (city case final value?) 'city': value.toJson(),
+    'country': country.toJson(),
+    if (mostSpecificSubdivision case final value?) 'most_specific_subdivision': value.toJson(),
+    if (regionName case final value?) 'regionName': value,
   };
 }

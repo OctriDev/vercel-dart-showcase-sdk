@@ -3,10 +3,7 @@
 
 part of 'ai_gateway.dart';
 
-// ai_gateway domain models
-/// Typed representation of the `AiGatewayBudgetDefaultList` API schema.
 class AiGatewayBudgetDefaultList implements SdkJsonModel {
-  /// Required array value serialized in the `defaults` wire field.
   final List<AiGatewayBudgetDefault> defaults;
 
   const AiGatewayBudgetDefaultList({required this.defaults});

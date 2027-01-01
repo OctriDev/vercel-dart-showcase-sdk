@@ -3,7 +3,6 @@
 
 part of 'feature_flags_list.dart';
 
-// feature_flags_list domain models
 sealed class ListFlagVersionsResponseVersionsItemDataVariantsItemValue extends SdkUnion {
   const ListFlagVersionsResponseVersionsItemDataVariantsItemValue();
   factory ListFlagVersionsResponseVersionsItemDataVariantsItemValue.fromJson(Object? json) {

@@ -3,7 +3,6 @@
 
 part of 'teams.dart';
 
-// teams domain models
 /// When "Directory Sync" is configured, this object contains a mapping of which Directory Group (by ID) should be
 /// assigned to which Vercel Team roles and permissions, or an access group. Bare team roles are deprecated in favor of
 /// DirectorySyncRolesMapping.
@@ -83,23 +82,12 @@ sealed class TeamSamlRolesValue extends SdkUnion {
   const TeamSamlRolesValue();
   factory TeamSamlRolesValue.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = TeamSamlRolesValueWithAccessGroupId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return TeamSamlRolesValueWithAccessGroupIdModel(value); }
-      } catch (_) {}
-      try {
-        final value = TeamSamlRolesValueWithTeamRoles.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return TeamSamlRolesValueWith(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<TeamSamlRolesValue>(json, [
+        () => TeamSamlRolesValueWithAccessGroupIdModel(TeamSamlRolesValueWithAccessGroupId.fromJson(json)),
+        () => TeamSamlRolesValueWith(TeamSamlRolesValueWithTeamRoles.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return TeamSamlRolesValueWithAccessGroupIdModel(
-        TeamSamlRolesValueWithAccessGroupId.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return TeamSamlRolesValueWith(TeamSamlRolesValueWithTeamRoles.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
     try { return TeamSamlRolesValuePresetModel(TeamSamlRolesValuePreset.fromJson(json as String)); } catch (_) {}
     throw FormatException("No variant matched for TeamSamlRolesValue");
   }

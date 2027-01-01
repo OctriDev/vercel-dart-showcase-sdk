@@ -193,7 +193,6 @@ class DeleteProjectAvatarResponseDismissedToastsItem implements SdkJsonModel {
   final DeleteProjectAvatarResponseDismissedToastsItemAction action;
   final double dismissedAt;
   final String key;
-  /// Typed representation of the `DeleteProjectAvatarResponseDismissedToastsItemValue` API schema.
   final DeleteProjectAvatarResponseDismissedToastsItemValue? value;
 
   const DeleteProjectAvatarResponseDismissedToastsItem({
@@ -296,7 +295,6 @@ class DeleteProjectAvatarResponseEnvItemInternalContentHint implements SdkJsonMo
 class DeleteProjectAvatarResponseEnvItem implements SdkJsonModel {
   final String? comment;
   final String? configurationId;
-  /// Typed representation of the `DeleteProjectAvatarResponseEnvItemContentHint` API schema.
   final DeleteProjectAvatarResponseEnvItemContentHint? contentHint;
   final double? createdAt;
   final String? createdBy;

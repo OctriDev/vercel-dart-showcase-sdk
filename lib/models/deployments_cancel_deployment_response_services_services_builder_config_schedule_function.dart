@@ -3,7 +3,6 @@
 
 part of 'deployments_cancel_deployment_response.dart';
 
-// deployments_cancel_deployment_response domain models
 /// Set when this build produces a function for schedule entrypoints.
 class CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunction implements SdkJsonModel {
   final List<CancelDeploymentResponseServicesItemExperimentalServicesBuilderConfigScheduleFunctionEntrypointsItem> entrypoints;

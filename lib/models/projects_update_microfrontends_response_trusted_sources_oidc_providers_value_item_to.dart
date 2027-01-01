@@ -3,7 +3,6 @@
 
 part of 'projects_update_microfrontends.dart';
 
-// projects_update_microfrontends domain models
 /// The target envs on the current project that may be accessed.
 class UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugs implements SdkJsonModel {
   final UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset? preset;
@@ -94,29 +93,16 @@ sealed class UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemTo 
   const UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemTo();
   factory UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemTo.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugs.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPreset.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPresetModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemTo>(json, [
+        () => UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsModel(
+          UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugs.fromJson(json)
+        ),
+        () => UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPresetModel(
+          UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPreset.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugsModel(
-        UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithSlugs.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPresetModel(
-        UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemToWithPreset.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateMicrofrontendsResponseTrustedSourcesOidcProvidersValueItemTo");
   }
 }

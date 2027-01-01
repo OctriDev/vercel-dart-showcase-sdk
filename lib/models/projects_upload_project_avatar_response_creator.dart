@@ -3,7 +3,6 @@
 
 part of 'projects_upload.dart';
 
-// projects_upload domain models
 class UploadProjectAvatarResponseCreatorUserUser implements SdkJsonModel {
   final String id;
 
@@ -257,45 +256,16 @@ sealed class UploadProjectAvatarResponseCreator extends SdkUnion {
   const UploadProjectAvatarResponseCreator();
   factory UploadProjectAvatarResponseCreator.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UploadProjectAvatarResponseCreatorUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UploadProjectAvatarResponseCreatorUserModel(value); }
-      } catch (_) {}
-      try {
-        final value = UploadProjectAvatarResponseCreatorApp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UploadProjectAvatarResponseCreatorAppModel(value); }
-      } catch (_) {}
-      try {
-        final value = UploadProjectAvatarResponseCreatorIntegration.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UploadProjectAvatarResponseCreatorIntegrationModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UploadProjectAvatarResponseCreatorSystem.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UploadProjectAvatarResponseCreatorSystemModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<UploadProjectAvatarResponseCreator>(json, [
+        () => UploadProjectAvatarResponseCreatorUserModel(UploadProjectAvatarResponseCreatorUser.fromJson(json)),
+        () => UploadProjectAvatarResponseCreatorAppModel(UploadProjectAvatarResponseCreatorApp.fromJson(json)),
+        () => UploadProjectAvatarResponseCreatorIntegrationModel(
+          UploadProjectAvatarResponseCreatorIntegration.fromJson(json)
+        ),
+        () => UploadProjectAvatarResponseCreatorSystemModel(UploadProjectAvatarResponseCreatorSystem.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UploadProjectAvatarResponseCreatorUserModel(
-        UploadProjectAvatarResponseCreatorUser.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UploadProjectAvatarResponseCreatorAppModel(
-        UploadProjectAvatarResponseCreatorApp.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UploadProjectAvatarResponseCreatorIntegrationModel(
-        UploadProjectAvatarResponseCreatorIntegration.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UploadProjectAvatarResponseCreatorSystemModel(
-        UploadProjectAvatarResponseCreatorSystem.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UploadProjectAvatarResponseCreator");
   }
 }

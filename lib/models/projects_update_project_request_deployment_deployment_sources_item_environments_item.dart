@@ -3,7 +3,6 @@
 
 part of 'projects_update_project.dart';
 
-// projects_update_project domain models
 class UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystem implements SdkJsonModel {
   final UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemType type;
   final UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemTarget target;
@@ -104,29 +103,18 @@ sealed class UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvi
   const UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItem();
   factory UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystem.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustom.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustomModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItem>(
+        json,
+        [
+          () => UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemModel(
+            UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystem.fromJson(json)
+          ),
+          () => UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustomModel(
+            UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustom.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystemModel(
-        UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemSystem.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustomModel(
-        UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItemCustom.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for UpdateProjectRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItem"
     );

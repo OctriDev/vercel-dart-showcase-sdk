@@ -3,7 +3,6 @@
 
 part of 'projects_create.dart';
 
-// projects_create domain models
 sealed class CreateProjectResponseAliasItemDeploymentAliasAssigned extends SdkUnion {
   const CreateProjectResponseAliasItemDeploymentAliasAssigned();
   factory CreateProjectResponseAliasItemDeploymentAliasAssigned.fromJson(Object? json) {

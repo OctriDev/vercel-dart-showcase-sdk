@@ -3,7 +3,6 @@
 
 part of 'log_drains.dart';
 
-// log_drains domain models
 class CreateLogDrainResponseSourceSelfServed implements SdkJsonModel {
   /// Informational marker for a system-owned default drain.
   final CreateLogDrainResponseSourceSelfServedDefaultFor? defaultFor;
@@ -117,25 +116,12 @@ sealed class CreateLogDrainResponseSource extends SdkUnion {
   const CreateLogDrainResponseSource();
   factory CreateLogDrainResponseSource.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateLogDrainResponseSourceSelfServed.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateLogDrainResponseSourceSelfServedModel(value); }
-      } catch (_) {}
-      try {
-        final value = CreateLogDrainResponseSourceIntegration.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateLogDrainResponseSourceIntegrationModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateLogDrainResponseSource>(json, [
+        () => CreateLogDrainResponseSourceSelfServedModel(CreateLogDrainResponseSourceSelfServed.fromJson(json)),
+        () => CreateLogDrainResponseSourceIntegrationModel(CreateLogDrainResponseSourceIntegration.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateLogDrainResponseSourceSelfServedModel(
-        CreateLogDrainResponseSourceSelfServed.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateLogDrainResponseSourceIntegrationModel(
-        CreateLogDrainResponseSourceIntegration.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateLogDrainResponseSource");
   }
 }

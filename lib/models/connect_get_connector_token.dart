@@ -3,7 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
 class GetConnectorTokenRequestSubjectTypeApp implements SdkJsonModel {
   final GetConnectorTokenRequestSubjectTypeAppType type;
   final Map<String, dynamic> additionalProperties;
@@ -235,52 +234,23 @@ sealed class GetConnectorTokenRequestSubject extends SdkUnion {
   const GetConnectorTokenRequestSubject();
   factory GetConnectorTokenRequestSubject.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetConnectorTokenRequestSubjectTypeApp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetConnectorTokenRequestSubjectTypeAppModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetConnectorTokenRequestSubjectTypeUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetConnectorTokenRequestSubjectTypeUserModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetConnectorTokenRequestSubjectTypeJwtBearer.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetConnectorTokenRequestSubjectTypeJwtBearerModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetConnectorTokenRequestSubjectTypeToken.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetConnectorTokenRequestSubjectType(value); }
-      } catch (_) {}
-      try {
-        final value = GetConnectorTokenRequestSubjectTypeOther.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetConnectorTokenRequestSubjectTypeOtherModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetConnectorTokenRequestSubject>(json, [
+        () => GetConnectorTokenRequestSubjectTypeAppModel(GetConnectorTokenRequestSubjectTypeApp.fromJson(json)),
+        () => GetConnectorTokenRequestSubjectTypeUserModel(GetConnectorTokenRequestSubjectTypeUser.fromJson(json)),
+        () => GetConnectorTokenRequestSubjectTypeJwtBearerModel(
+          GetConnectorTokenRequestSubjectTypeJwtBearer.fromJson(json)
+        ),
+        () => GetConnectorTokenRequestSubjectType(GetConnectorTokenRequestSubjectTypeToken.fromJson(json)),
+        () => GetConnectorTokenRequestSubjectTypeOtherModel(GetConnectorTokenRequestSubjectTypeOther.fromJson(json)),
+      ], undeclared: (member) => switch (member) {
+        GetConnectorTokenRequestSubjectTypeAppModel(:final value) => value.additionalProperties,
+        GetConnectorTokenRequestSubjectTypeUserModel(:final value) => value.additionalProperties,
+        GetConnectorTokenRequestSubjectTypeJwtBearerModel(:final value) => value.additionalProperties,
+        GetConnectorTokenRequestSubjectTypeOtherModel(:final value) => value.additionalProperties,
+        _ => null,
+      });
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetConnectorTokenRequestSubjectTypeAppModel(
-        GetConnectorTokenRequestSubjectTypeApp.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetConnectorTokenRequestSubjectTypeUserModel(
-        GetConnectorTokenRequestSubjectTypeUser.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetConnectorTokenRequestSubjectTypeJwtBearerModel(
-        GetConnectorTokenRequestSubjectTypeJwtBearer.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetConnectorTokenRequestSubjectType(
-        GetConnectorTokenRequestSubjectTypeToken.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetConnectorTokenRequestSubjectTypeOtherModel(
-        GetConnectorTokenRequestSubjectTypeOther.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetConnectorTokenRequestSubject");
   }
 }

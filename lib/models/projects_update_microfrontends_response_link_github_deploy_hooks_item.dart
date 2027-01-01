@@ -3,7 +3,6 @@
 
 part of 'projects_update_microfrontends.dart';
 
-// projects_update_microfrontends domain models
 class UpdateMicrofrontendsResponseLinkGithubDeployHooksItem implements SdkJsonModel {
   final double? createdAt;
   final String id;

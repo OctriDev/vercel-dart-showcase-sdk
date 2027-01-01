@@ -3,7 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
 /// Cursor for the next page.
 class ConnectPagination implements SdkJsonModel {
   /// Opaque value to pass as `cursor` on the next request.

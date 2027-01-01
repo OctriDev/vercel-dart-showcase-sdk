@@ -3,7 +3,6 @@
 
 part of 'deployments_get_deployment_events.dart';
 
-// deployments_get_deployment_events domain models
 class GetDeploymentEventsResponseItemWithPayloadPayloadInfo implements SdkJsonModel {
   final String? entrypoint;
   final String name;

@@ -3,7 +3,6 @@
 
 part of 'project_routes_get_routes_response.dart';
 
-// project_routes_get_routes_response domain models
 class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemHost implements SdkJsonModel {
   final GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemHostType type;
   final GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemHostValue value;
@@ -111,29 +110,16 @@ sealed class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItem ext
   const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItem();
   factory GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemHostModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemWithKey.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemKey(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItem>(json, [
+        () => GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemHostModel(
+          GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemHost.fromJson(json)
+        ),
+        () => GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemKey(
+          GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemWithKey.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemHostModel(
-        GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemKey(
-        GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemWithKey.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItem");
   }
 }

@@ -3,7 +3,6 @@
 
 part of 'bulk_redirects.dart';
 
-// bulk_redirects domain models
 sealed class GetRedirectsDiff extends SdkUnion {
   const GetRedirectsDiff();
   factory GetRedirectsDiff.fromJson(Object? json) {

@@ -3,7 +3,6 @@
 
 part of 'environment.dart';
 
-// environment domain models
 /// The principal that last edited this env var, when the editor id resolves to a known user or app. Lets clients render
 /// the right avatar instead of assuming every editor is a user.
 class GetSharedEnvVarResponseLastEditedByPrincipalUser implements SdkJsonModel {
@@ -127,29 +126,16 @@ sealed class GetSharedEnvVarResponseLastEditedByPrincipal extends SdkUnion {
   const GetSharedEnvVarResponseLastEditedByPrincipal();
   factory GetSharedEnvVarResponseLastEditedByPrincipal.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetSharedEnvVarResponseLastEditedByPrincipalUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetSharedEnvVarResponseLastEditedByPrincipalUserModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetSharedEnvVarResponseLastEditedByPrincipalApp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetSharedEnvVarResponseLastEditedByPrincipalAppModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetSharedEnvVarResponseLastEditedByPrincipal>(json, [
+        () => GetSharedEnvVarResponseLastEditedByPrincipalUserModel(
+          GetSharedEnvVarResponseLastEditedByPrincipalUser.fromJson(json)
+        ),
+        () => GetSharedEnvVarResponseLastEditedByPrincipalAppModel(
+          GetSharedEnvVarResponseLastEditedByPrincipalApp.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetSharedEnvVarResponseLastEditedByPrincipalUserModel(
-        GetSharedEnvVarResponseLastEditedByPrincipalUser.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetSharedEnvVarResponseLastEditedByPrincipalAppModel(
-        GetSharedEnvVarResponseLastEditedByPrincipalApp.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetSharedEnvVarResponseLastEditedByPrincipal");
   }
 }

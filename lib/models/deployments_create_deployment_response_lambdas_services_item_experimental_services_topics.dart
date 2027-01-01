@@ -3,7 +3,6 @@
 
 part of 'deployments_create_deployment_response.dart';
 
-// deployments_create_deployment_response domain models
 class CreateDeploymentResponseLambdasServicesItemExperimentalServicesTopicsObjectListItem implements SdkJsonModel {
   final double? initialDelaySeconds;
   final double? retryAfterSeconds;

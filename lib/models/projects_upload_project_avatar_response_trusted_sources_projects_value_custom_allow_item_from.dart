@@ -3,7 +3,6 @@
 
 part of 'projects_upload.dart';
 
-// projects_upload domain models
 /// The source envs on the trusted project that are allowed to access `to`.
 class UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs implements SdkJsonModel {
   final UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsPreset? preset;
@@ -101,29 +100,18 @@ sealed class UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowIt
   const UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFrom();
   factory UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFrom.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFrom>(
+        json,
+        [
+          () => UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsModel(
+            UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs.fromJson(json)
+          ),
+          () => UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetModel(
+            UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugsModel(
-        UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithSlugs.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPresetModel(
-        UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFromWithPreset.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for UploadProjectAvatarResponseTrustedSourcesProjectsValueCustomAllowItemFrom"
     );

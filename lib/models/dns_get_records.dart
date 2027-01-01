@@ -3,7 +3,6 @@
 
 part of 'dns.dart';
 
-// dns domain models
 class GetRecordsResponseWithOnlyRecordsRecordsItem implements SdkJsonModel {
   final String? comment;
   final double? created;
@@ -331,23 +330,12 @@ sealed class GetRecordsResponse extends SdkUnion {
   factory GetRecordsResponse.fromJson(Object? json) {
     if (json is String) { return GetRecordsResponseString(json); }
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetRecordsResponseWithOnlyRecords.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetRecordsResponseWithOnly(value); }
-      } catch (_) {}
-      try {
-        final value = GetRecordsResponseWithPagination.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetRecordsResponseWithPaginationModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetRecordsResponse>(json, [
+        () => GetRecordsResponseWithOnly(GetRecordsResponseWithOnlyRecords.fromJson(json)),
+        () => GetRecordsResponseWithPaginationModel(GetRecordsResponseWithPagination.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetRecordsResponseWithOnly(GetRecordsResponseWithOnlyRecords.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return GetRecordsResponseWithPaginationModel(
-        GetRecordsResponseWithPagination.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetRecordsResponse");
   }
 }

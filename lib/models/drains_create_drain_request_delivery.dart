@@ -3,7 +3,6 @@
 
 part of 'drains_create.dart';
 
-// drains_create domain models
 class CreateDrainRequestDeliveryWithCompressionGzip implements SdkJsonModel {
   final String type;
   final String endpoint;
@@ -303,34 +302,17 @@ sealed class CreateDrainRequestDelivery extends SdkUnion {
   const CreateDrainRequestDelivery();
   factory CreateDrainRequestDelivery.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateDrainRequestDeliveryWithCompressionGzip.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDrainRequestDeliveryWithCompressionGzipModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateDrainRequestDeliveryWithEncodingProto.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateDrainRequestDeliveryWithEncodingProtoModel(value); }
-      } catch (_) {}
-      try {
-        final value = CreateDrainRequestDeliveryNone.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateDrainRequestDeliveryNoneModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateDrainRequestDelivery>(json, [
+        () => CreateDrainRequestDeliveryWithCompressionGzipModel(
+          CreateDrainRequestDeliveryWithCompressionGzip.fromJson(json)
+        ),
+        () => CreateDrainRequestDeliveryWithEncodingProtoModel(
+          CreateDrainRequestDeliveryWithEncodingProto.fromJson(json)
+        ),
+        () => CreateDrainRequestDeliveryNoneModel(CreateDrainRequestDeliveryNone.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateDrainRequestDeliveryWithCompressionGzipModel(
-        CreateDrainRequestDeliveryWithCompressionGzip.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDrainRequestDeliveryWithEncodingProtoModel(
-        CreateDrainRequestDeliveryWithEncodingProto.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDrainRequestDeliveryNoneModel(CreateDrainRequestDeliveryNone.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
     throw FormatException("No variant matched for CreateDrainRequestDelivery");
   }
 }

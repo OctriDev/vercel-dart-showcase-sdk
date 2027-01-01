@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 class ListProjectsResponseItemInternalRoutesItemWithHasHasItemHeaderValue implements SdkJsonModel {
   final String eq;
 
@@ -170,29 +169,16 @@ sealed class ListProjectsResponseItemInternalRoutesItemWithHasHasItem extends Sd
   const ListProjectsResponseItemInternalRoutesItemWithHasHasItem();
   factory ListProjectsResponseItemInternalRoutesItemWithHasHasItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListProjectsResponseItemInternalRoutesItemWithHasHasItemHeader.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseItemInternalRoutesItemWithHasHasItemHeaderModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseItemInternalRoutesItemWithHasHasItemHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseItemInternalRoutesItemWithHasHasItemHostModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListProjectsResponseItemInternalRoutesItemWithHasHasItem>(json, [
+        () => ListProjectsResponseItemInternalRoutesItemWithHasHasItemHeaderModel(
+          ListProjectsResponseItemInternalRoutesItemWithHasHasItemHeader.fromJson(json)
+        ),
+        () => ListProjectsResponseItemInternalRoutesItemWithHasHasItemHostModel(
+          ListProjectsResponseItemInternalRoutesItemWithHasHasItemHost.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListProjectsResponseItemInternalRoutesItemWithHasHasItemHeaderModel(
-        ListProjectsResponseItemInternalRoutesItemWithHasHasItemHeader.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseItemInternalRoutesItemWithHasHasItemHostModel(
-        ListProjectsResponseItemInternalRoutesItemWithHasHasItemHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for ListProjectsResponseItemInternalRoutesItemWithHasHasItem");
   }
 }

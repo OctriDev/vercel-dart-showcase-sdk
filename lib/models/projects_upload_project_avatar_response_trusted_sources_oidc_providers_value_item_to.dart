@@ -3,7 +3,6 @@
 
 part of 'projects_upload.dart';
 
-// projects_upload domain models
 /// The target envs on the current project that may be accessed.
 class UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugs implements SdkJsonModel {
   final UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset? preset;
@@ -91,29 +90,16 @@ sealed class UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemTo e
   const UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemTo();
   factory UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemTo.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugs.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugsModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPreset.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemTo>(json, [
+        () => UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugsModel(
+          UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugs.fromJson(json)
+        ),
+        () => UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetModel(
+          UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPreset.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugsModel(
-        UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugs.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetModel(
-        UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPreset.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UploadProjectAvatarResponseTrustedSourcesOidcProvidersValueItemTo");
   }
 }

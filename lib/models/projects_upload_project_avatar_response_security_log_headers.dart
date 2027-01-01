@@ -3,7 +3,6 @@
 
 part of 'projects_upload.dart';
 
-// projects_upload domain models
 sealed class UploadProjectAvatarResponseSecurityLogHeaders extends SdkUnion {
   const UploadProjectAvatarResponseSecurityLogHeaders();
   factory UploadProjectAvatarResponseSecurityLogHeaders.fromJson(Object? json) {

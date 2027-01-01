@@ -3,7 +3,6 @@
 
 part of 'drains_create.dart';
 
-// drains_create domain models
 class CreateDrainRequestFilterFilterWithProjectProject implements SdkJsonModel {
   final List<String>? ids;
 
@@ -179,25 +178,12 @@ sealed class CreateDrainRequestFilterFilter extends SdkUnion {
   const CreateDrainRequestFilterFilter();
   factory CreateDrainRequestFilterFilter.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateDrainRequestFilterFilterWithProject.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateDrainRequestFilterFilterWithProjectModel(value); }
-      } catch (_) {}
-      try {
-        final value = CreateDrainRequestFilterFilterWithText.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateDrainRequestFilterFilterWithTextModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateDrainRequestFilterFilter>(json, [
+        () => CreateDrainRequestFilterFilterWithProjectModel(CreateDrainRequestFilterFilterWithProject.fromJson(json)),
+        () => CreateDrainRequestFilterFilterWithTextModel(CreateDrainRequestFilterFilterWithText.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateDrainRequestFilterFilterWithProjectModel(
-        CreateDrainRequestFilterFilterWithProject.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDrainRequestFilterFilterWithTextModel(
-        CreateDrainRequestFilterFilterWithText.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateDrainRequestFilterFilter");
   }
 }

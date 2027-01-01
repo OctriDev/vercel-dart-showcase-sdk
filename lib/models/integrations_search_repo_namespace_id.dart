@@ -3,7 +3,6 @@
 
 part of 'integrations_search.dart';
 
-// integrations_search domain models
 sealed class SearchRepoNamespaceId extends SdkUnion {
   const SearchRepoNamespaceId();
   factory SearchRepoNamespaceId.fromJson(Object? json) {

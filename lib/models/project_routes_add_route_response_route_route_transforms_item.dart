@@ -3,7 +3,6 @@
 
 part of 'project_routes_add.dart';
 
-// project_routes_add domain models
 class AddRouteResponseRouteRouteTransformsItemWithTargetTarget implements SdkJsonModel {
   final AddRouteResponseRouteRouteTransformsItemWithTargetTargetKey key;
 
@@ -175,29 +174,16 @@ sealed class AddRouteResponseRouteRouteTransformsItem extends SdkUnion {
   const AddRouteResponseRouteRouteTransformsItem();
   factory AddRouteResponseRouteRouteTransformsItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = AddRouteResponseRouteRouteTransformsItemWithTarget.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return AddRouteResponseRouteRouteTransformsItemWithTargetModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = AddRouteResponseRouteRouteTransformsItemRequestPath.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return AddRouteResponseRouteRouteTransformsItemRequestPathModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<AddRouteResponseRouteRouteTransformsItem>(json, [
+        () => AddRouteResponseRouteRouteTransformsItemWithTargetModel(
+          AddRouteResponseRouteRouteTransformsItemWithTarget.fromJson(json)
+        ),
+        () => AddRouteResponseRouteRouteTransformsItemRequestPathModel(
+          AddRouteResponseRouteRouteTransformsItemRequestPath.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return AddRouteResponseRouteRouteTransformsItemWithTargetModel(
-        AddRouteResponseRouteRouteTransformsItemWithTarget.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return AddRouteResponseRouteRouteTransformsItemRequestPathModel(
-        AddRouteResponseRouteRouteTransformsItemRequestPath.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for AddRouteResponseRouteRouteTransformsItem");
   }
 }

@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemGitProviderOptions implements SdkJsonModel {
   /// Configuration for consolidated git commit status reporting. When enabled, Vercel will post a single consolidated
   /// commit status instead of individual statuses for each deployment.

@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedIpsWithAddressesAddressesItem
   implements SdkJsonModel {
   final String? note;
@@ -156,29 +155,18 @@ sealed class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsIt
   const ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedIps();
   factory ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedIps.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedIpsWithAddresses.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedIpsAddresses(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedIpsWithOnlyDeploymentType.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedIpsOnlyDeploymentType(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedIps>(
+        json,
+        [
+          () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedIpsAddresses(
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedIpsWithAddresses.fromJson(json)
+          ),
+          () => ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedIpsOnlyDeploymentType(
+            ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedIpsWithOnlyDeploymentType.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedIpsAddresses(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedIpsWithAddresses.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedIpsOnlyDeploymentType(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedIpsWithOnlyDeploymentType.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemTrustedIps"
     );

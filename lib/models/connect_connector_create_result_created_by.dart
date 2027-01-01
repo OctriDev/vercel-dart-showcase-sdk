@@ -3,7 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
 /// Principal that originally created the connector — either a Vercel user (interactive dashboard / CLI flow) or a
 /// Vercel deployment (OIDC-authenticated project, used by runtime auto-provisioning). See {@link ConnexPrincipal}.
 /// Optional: pre-existing rows from before this shape was introduced may carry no attribution at all.
@@ -103,25 +102,14 @@ sealed class ConnectConnectorCreateResultCreatedBy extends SdkUnion {
   const ConnectConnectorCreateResultCreatedBy();
   factory ConnectConnectorCreateResultCreatedBy.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ConnectConnectorCreateResultCreatedByUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorCreateResultCreatedByUserModel(value); }
-      } catch (_) {}
-      try {
-        final value = ConnectConnectorCreateResultCreatedByProject.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorCreateResultCreatedByProjectModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<ConnectConnectorCreateResultCreatedBy>(json, [
+        () => ConnectConnectorCreateResultCreatedByUserModel(ConnectConnectorCreateResultCreatedByUser.fromJson(json)),
+        () => ConnectConnectorCreateResultCreatedByProjectModel(
+          ConnectConnectorCreateResultCreatedByProject.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ConnectConnectorCreateResultCreatedByUserModel(
-        ConnectConnectorCreateResultCreatedByUser.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ConnectConnectorCreateResultCreatedByProjectModel(
-        ConnectConnectorCreateResultCreatedByProject.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for ConnectConnectorCreateResultCreatedBy");
   }
 }

@@ -3,7 +3,6 @@
 
 part of 'projects_delete.dart';
 
-// projects_delete domain models
 sealed class DeleteProjectAvatarResponseEnvItemTarget extends SdkUnion {
   const DeleteProjectAvatarResponseEnvItemTarget();
   factory DeleteProjectAvatarResponseEnvItemTarget.fromJson(Object? json) {

@@ -3,7 +3,6 @@
 
 part of 'security_get_security.dart';
 
-// security_get_security domain models
 sealed class GetSecurityFirewallConfigResponseActiveRulesetsObjectMapValueLogHeaders extends SdkUnion {
   const GetSecurityFirewallConfigResponseActiveRulesetsObjectMapValueLogHeaders();
   factory GetSecurityFirewallConfigResponseActiveRulesetsObjectMapValueLogHeaders.fromJson(Object? json) {

@@ -3,7 +3,6 @@
 
 part of 'projects_upload.dart';
 
-// projects_upload domain models
 class UploadProjectAvatarResponseEnvItemContentHintRedisUrl implements SdkJsonModel {
   final String storeId;
   final UploadProjectAvatarResponseEnvItemContentHintRedisUrlType type;

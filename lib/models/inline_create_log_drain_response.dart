@@ -32,7 +32,6 @@ class CreateLogDrainResponse implements SdkJsonModel {
   final List<String>? projectIds;
   /// The sampling rate of log drain
   final double? samplingRate;
-  /// Typed representation of the `CreateLogDrainResponseSource` API schema.
   final CreateLogDrainResponseSource source;
   /// The sources from which logs are currently being delivered to this log drain.
   final List<CreateLogDrainResponseSourcesItem>? sources;
@@ -181,7 +180,6 @@ class CreateLogDrainResponse implements SdkJsonModel {
 
 class CreateDrainRequestBodyFilter implements SdkJsonModel {
   final String version;
-  /// Typed representation of the `CreateDrainRequestFilterFilter` API schema.
   final CreateDrainRequestFilterFilter filter;
 
   const CreateDrainRequestBodyFilter({required this.version, required this.filter});
@@ -316,11 +314,9 @@ class CreateDrainRequestBody implements SdkJsonModel {
   final List<String>? projectIds;
   final CreateDrainRequestBodyFilter? filter;
   final Map<String, CreateDrainRequestBodySchemasValue> schemas;
-  /// Typed representation of the `CreateDrainRequestDelivery` API schema.
   final CreateDrainRequestDelivery? delivery;
   final List<CreateDrainRequestBodySamplingItem>? sampling;
   final List<CreateDrainRequestBodyTransformsItem>? transforms;
-  /// Typed representation of the `CreateDrainRequestSource` API schema.
   final CreateDrainRequestSource? source;
 
   const CreateDrainRequestBody({

@@ -3,7 +3,6 @@
 
 part of 'integrations_get_configuration_response.dart';
 
-// integrations_get_configuration_response domain models
 class GetConfigurationResponseWithNotificationNotification implements SdkJsonModel {
   final String? href;
   final GetConfigurationResponseWithNotificationNotificationLevel level;

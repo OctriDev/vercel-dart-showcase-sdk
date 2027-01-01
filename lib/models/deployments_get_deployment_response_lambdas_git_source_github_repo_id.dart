@@ -3,7 +3,6 @@
 
 part of 'deployments_get_deployment_response.dart';
 
-// deployments_get_deployment_response domain models
 sealed class GetDeploymentResponseLambdasGitSourceGithubRepoId extends SdkUnion {
   const GetDeploymentResponseLambdasGitSourceGithubRepoId();
   factory GetDeploymentResponseLambdasGitSourceGithubRepoId.fromJson(Object? json) {

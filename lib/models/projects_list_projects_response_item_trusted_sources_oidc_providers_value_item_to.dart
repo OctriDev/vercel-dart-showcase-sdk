@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 /// The target envs on the current project that may be accessed.
 class ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugs implements SdkJsonModel {
   final ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugsPreset? preset;
@@ -91,29 +90,16 @@ sealed class ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemTo exte
   const ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemTo();
   factory ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemTo.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugs.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugsModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPreset.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPresetModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemTo>(json, [
+        () => ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugsModel(
+          ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugs.fromJson(json)
+        ),
+        () => ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPresetModel(
+          ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPreset.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugsModel(
-        ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithSlugs.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPresetModel(
-        ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemToWithPreset.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for ListProjectsResponseItemTrustedSourcesOidcProvidersValueItemTo");
   }
 }

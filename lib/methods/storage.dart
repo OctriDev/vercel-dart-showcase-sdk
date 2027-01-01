@@ -27,7 +27,6 @@ Future<GetStorageStoresByIdResponse> getStorageStoresById(ClientConfig config,
       .data;
 }
 
-
 /// Creates a Blob store with a name and optional region, access setting, and project association. Choose a supported
 /// region and set `access` to `public` or `private`; access defaults to public when omitted. The response includes the
 /// created store and its configuration.
@@ -57,7 +56,6 @@ Future<CreateStorageStoresBlobResponse>
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a Blob store by its identifier. Use the returned identifier to confirm which store was deleted. The store
 /// must be accessible to the authenticated user.

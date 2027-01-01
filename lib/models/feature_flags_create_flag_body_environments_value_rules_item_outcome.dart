@@ -3,7 +3,6 @@
 
 part of 'feature_flags_create.dart';
 
-// feature_flags_create domain models
 class CreateFlagBodyEnvironmentsValueRulesItemOutcomeWithVariantId implements SdkJsonModel {
   final dynamic type;
   final String variantId;
@@ -329,40 +328,19 @@ sealed class CreateFlagBodyEnvironmentsValueRulesItemOutcome extends SdkUnion {
   const CreateFlagBodyEnvironmentsValueRulesItemOutcome();
   factory CreateFlagBodyEnvironmentsValueRulesItemOutcome.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateFlagBodyEnvironmentsValueRulesItemOutcomeWithVariantId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateFlagBodyEnvironmentsValueRulesItemOutcomeWithVariantIdModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateFlagBodyEnvironmentsValueRulesItemOutcomeWithWeights.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateFlagBodyEnvironmentsValueRulesItemOutcomeWithWeightsModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateFlagBodyEnvironmentsValueRulesItemOutcomeWithStartTimestamp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateFlagBodyEnvironmentsValueRulesItemOutcomeWithStartTimestampModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateFlagBodyEnvironmentsValueRulesItemOutcome>(json, [
+        () => CreateFlagBodyEnvironmentsValueRulesItemOutcomeWithVariantIdModel(
+          CreateFlagBodyEnvironmentsValueRulesItemOutcomeWithVariantId.fromJson(json)
+        ),
+        () => CreateFlagBodyEnvironmentsValueRulesItemOutcomeWithWeightsModel(
+          CreateFlagBodyEnvironmentsValueRulesItemOutcomeWithWeights.fromJson(json)
+        ),
+        () => CreateFlagBodyEnvironmentsValueRulesItemOutcomeWithStartTimestampModel(
+          CreateFlagBodyEnvironmentsValueRulesItemOutcomeWithStartTimestamp.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateFlagBodyEnvironmentsValueRulesItemOutcomeWithVariantIdModel(
-        CreateFlagBodyEnvironmentsValueRulesItemOutcomeWithVariantId.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateFlagBodyEnvironmentsValueRulesItemOutcomeWithWeightsModel(
-        CreateFlagBodyEnvironmentsValueRulesItemOutcomeWithWeights.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateFlagBodyEnvironmentsValueRulesItemOutcomeWithStartTimestampModel(
-        CreateFlagBodyEnvironmentsValueRulesItemOutcomeWithStartTimestamp.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateFlagBodyEnvironmentsValueRulesItemOutcome");
   }
 }

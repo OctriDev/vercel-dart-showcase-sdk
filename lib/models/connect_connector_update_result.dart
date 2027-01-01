@@ -3,7 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
 /// Updated connector and any required provider follow-up actions.
 class ConnectConnectorUpdateResult implements SdkJsonModel {
   /// Updated connector.

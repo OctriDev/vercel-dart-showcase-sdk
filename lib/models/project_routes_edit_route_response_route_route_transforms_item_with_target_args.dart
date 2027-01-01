@@ -3,7 +3,6 @@
 
 part of 'project_routes_edit.dart';
 
-// project_routes_edit domain models
 sealed class EditRouteResponseRouteRouteTransformsItemWithTargetArgs extends SdkUnion {
   const EditRouteResponseRouteRouteTransformsItemWithTargetArgs();
   factory EditRouteResponseRouteRouteTransformsItemWithTargetArgs.fromJson(Object? json) {

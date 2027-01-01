@@ -3,14 +3,10 @@
 
 part of 'domains_registrar.dart';
 
-// domains_registrar domain models
 /// The expected price passed does not match the actual price.
 class ExpectedPriceMismatch implements SdkJsonModel {
-  /// Required enumerated value serialized in the `status` wire field.
   final ExpectedPriceMismatchStatus status;
-  /// Required enumerated value serialized in the `code` wire field.
   final ExpectedPriceMismatchCode code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const ExpectedPriceMismatch({required this.status, required this.code, required this.message});

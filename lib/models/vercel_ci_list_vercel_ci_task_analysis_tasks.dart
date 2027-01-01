@@ -3,12 +3,8 @@
 
 part of 'vercel_ci_list_vercel_ci.dart';
 
-// vercel_ci_list_vercel_ci domain models
-/// Required object value serialized in the `error` wire field.
 class ListVercelCiTaskAnalysisTasksInternalServerErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const ListVercelCiTaskAnalysisTasksInternalServerErrorError({required this.code, required this.message});
@@ -39,9 +35,7 @@ class ListVercelCiTaskAnalysisTasksInternalServerErrorError implements SdkJsonMo
   };
 }
 
-/// Typed representation of the `ListVercelCiTaskAnalysisTasksInternalServerError` API schema.
 class ListVercelCiTaskAnalysisTasksInternalServerError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final ListVercelCiTaskAnalysisTasksInternalServerErrorError error;
 
   const ListVercelCiTaskAnalysisTasksInternalServerError({required this.error});
@@ -75,11 +69,8 @@ class ListVercelCiTaskAnalysisTasksInternalServerError implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `error` wire field.
 class ListVercelCiTaskAnalysisTasksPermissionDeniedErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const ListVercelCiTaskAnalysisTasksPermissionDeniedErrorError({required this.code, required this.message});
@@ -110,9 +101,7 @@ class ListVercelCiTaskAnalysisTasksPermissionDeniedErrorError implements SdkJson
   };
 }
 
-/// Typed representation of the `ListVercelCiTaskAnalysisTasksPermissionDeniedError` API schema.
 class ListVercelCiTaskAnalysisTasksPermissionDeniedError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final ListVercelCiTaskAnalysisTasksPermissionDeniedErrorError error;
 
   const ListVercelCiTaskAnalysisTasksPermissionDeniedError({required this.error});
@@ -146,15 +135,10 @@ class ListVercelCiTaskAnalysisTasksPermissionDeniedError implements SdkJsonModel
   };
 }
 
-/// Required object value serialized in the `error` wire field.
 class ListVercelCiTaskAnalysisTasksRateLimitErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
-  /// Required `number` value serialized in the `limit` wire field.
   final double limit;
 
   const ListVercelCiTaskAnalysisTasksRateLimitErrorError({
@@ -200,9 +184,7 @@ class ListVercelCiTaskAnalysisTasksRateLimitErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `ListVercelCiTaskAnalysisTasksRateLimitError` API schema.
 class ListVercelCiTaskAnalysisTasksRateLimitError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final ListVercelCiTaskAnalysisTasksRateLimitErrorError error;
 
   const ListVercelCiTaskAnalysisTasksRateLimitError({required this.error});
@@ -233,11 +215,8 @@ class ListVercelCiTaskAnalysisTasksRateLimitError implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `error` wire field.
 class ListVercelCiTaskAnalysisTasksUnauthorizedErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const ListVercelCiTaskAnalysisTasksUnauthorizedErrorError({required this.code, required this.message});
@@ -265,9 +244,7 @@ class ListVercelCiTaskAnalysisTasksUnauthorizedErrorError implements SdkJsonMode
   };
 }
 
-/// Typed representation of the `ListVercelCiTaskAnalysisTasksUnauthorizedError` API schema.
 class ListVercelCiTaskAnalysisTasksUnauthorizedError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final ListVercelCiTaskAnalysisTasksUnauthorizedErrorError error;
 
   const ListVercelCiTaskAnalysisTasksUnauthorizedError({required this.error});

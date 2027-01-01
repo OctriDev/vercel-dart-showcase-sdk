@@ -3,22 +3,16 @@
 
 part of 'user.dart';
 
-// user domain models
 sealed class GetAuthUserResponseUser extends SdkUnion {
   const GetAuthUserResponseUser();
   factory GetAuthUserResponseUser.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = AuthUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetAuthUserResponseUserAuthUser(value); }
-      } catch (_) {}
-      try {
-        final value = AuthUserLimited.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetAuthUserResponseUserLimited(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetAuthUserResponseUser>(json, [
+        () => GetAuthUserResponseUserAuthUser(AuthUser.fromJson(json)),
+        () => GetAuthUserResponseUserLimited(AuthUserLimited.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try { return GetAuthUserResponseUserAuthUser(AuthUser.fromJson(json as Map<String, dynamic>)); } catch (_) {}
-    try { return GetAuthUserResponseUserLimited(AuthUserLimited.fromJson(json as Map<String, dynamic>)); } catch (_) {}
     throw FormatException("No variant matched for GetAuthUserResponseUser");
   }
 }

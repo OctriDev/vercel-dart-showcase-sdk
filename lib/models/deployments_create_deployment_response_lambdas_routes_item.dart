@@ -3,7 +3,6 @@
 
 part of 'deployments_create_deployment_response.dart';
 
-// deployments_create_deployment_response domain models
 class CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveLocale implements SdkJsonModel {
   final String? cookie;
   final Map<String, String>? redirect;
@@ -439,40 +438,19 @@ sealed class CreateDeploymentResponseLambdasRoutesItem extends SdkUnion {
   const CreateDeploymentResponseLambdasRoutesItem();
   factory CreateDeploymentResponseLambdasRoutesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateDeploymentResponseLambdasRoutesItemWithCaseSensitive.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateDeploymentResponseLambdasRoutesItemWithHandle.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDeploymentResponseLambdasRoutesItemWithHandleModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateDeploymentResponseLambdasRoutesItemWithContinue.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDeploymentResponseLambdasRoutesItemWithContinueModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateDeploymentResponseLambdasRoutesItem>(json, [
+        () => CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveModel(
+          CreateDeploymentResponseLambdasRoutesItemWithCaseSensitive.fromJson(json)
+        ),
+        () => CreateDeploymentResponseLambdasRoutesItemWithHandleModel(
+          CreateDeploymentResponseLambdasRoutesItemWithHandle.fromJson(json)
+        ),
+        () => CreateDeploymentResponseLambdasRoutesItemWithContinueModel(
+          CreateDeploymentResponseLambdasRoutesItemWithContinue.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateDeploymentResponseLambdasRoutesItemWithCaseSensitiveModel(
-        CreateDeploymentResponseLambdasRoutesItemWithCaseSensitive.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDeploymentResponseLambdasRoutesItemWithHandleModel(
-        CreateDeploymentResponseLambdasRoutesItemWithHandle.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDeploymentResponseLambdasRoutesItemWithContinueModel(
-        CreateDeploymentResponseLambdasRoutesItemWithContinue.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateDeploymentResponseLambdasRoutesItem");
   }
 }

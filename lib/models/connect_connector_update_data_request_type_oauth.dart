@@ -3,7 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
 class ConnectConnectorUpdateDataRequestTypeOauth implements SdkJsonModel {
   /// Authorization server base URL used for discovery.
   final String? serverUrl;

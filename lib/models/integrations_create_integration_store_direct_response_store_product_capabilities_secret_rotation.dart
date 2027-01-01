@@ -3,7 +3,6 @@
 
 part of 'integrations_create_integration_store.dart';
 
-// integrations_create_integration_store domain models
 class CreateIntegrationStoreDirectResponseStoreProductCapabilitiesSecretRotationObject implements SdkJsonModel {
   final String? customRotationWarning;
   final double maxDelayHours;

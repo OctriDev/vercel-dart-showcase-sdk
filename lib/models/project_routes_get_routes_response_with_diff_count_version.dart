@@ -3,7 +3,6 @@
 
 part of 'project_routes_get_routes_response.dart';
 
-// project_routes_get_routes_response domain models
 /// A version of routing rules stored in S3.
 class GetRoutesResponseWithDiffCountVersion implements SdkJsonModel {
   /// The staging alias for previewing this version.

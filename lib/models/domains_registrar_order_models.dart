@@ -3,16 +3,12 @@
 
 part of 'domains_registrar_order.dart';
 
-// domains_registrar_order domain models
 // OrderId = String
 
 /// The total price of the order is too high.
 class OrderTooExpensive implements SdkJsonModel {
-  /// Required enumerated value serialized in the `status` wire field.
   final OrderTooExpensiveStatus status;
-  /// Required enumerated value serialized in the `code` wire field.
   final OrderTooExpensiveCode code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const OrderTooExpensive({required this.status, required this.code, required this.message});

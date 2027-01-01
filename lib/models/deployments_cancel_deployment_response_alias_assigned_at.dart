@@ -3,7 +3,6 @@
 
 part of 'deployments_cancel_deployment_response.dart';
 
-// deployments_cancel_deployment_response domain models
 sealed class CancelDeploymentResponseAliasAssignedAt extends SdkUnion {
   const CancelDeploymentResponseAliasAssignedAt();
   factory CancelDeploymentResponseAliasAssignedAt.fromJson(Object? json) {

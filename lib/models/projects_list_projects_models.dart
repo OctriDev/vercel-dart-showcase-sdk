@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects.dart';
 
-// projects_list_projects domain models
 /// Filter results by build queue configuration. SKIP_NAMESPACE_QUEUE includes projects without a configuration set.
 final class ListProjectsBuildQueueConfiguration {
 

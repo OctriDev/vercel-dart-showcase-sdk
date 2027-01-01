@@ -3,7 +3,6 @@
 
 part of 'vercel_ci_get_vercel_ci.dart';
 
-// vercel_ci_get_vercel_ci domain models
 class GetVercelCiJobRunResponseJobRunCompletedConclusionSucceeded implements SdkJsonModel {
   final GetVercelCiJobRunResponseJobRunCompletedConclusionSucceededResult result;
 
@@ -122,40 +121,19 @@ sealed class GetVercelCiJobRunResponseJobRunCompletedConclusion extends SdkUnion
   const GetVercelCiJobRunResponseJobRunCompletedConclusion();
   factory GetVercelCiJobRunResponseJobRunCompletedConclusion.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetVercelCiJobRunResponseJobRunCompletedConclusionSucceeded.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetVercelCiJobRunResponseJobRunCompletedConclusionSucceededModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetVercelCiJobRunResponseJobRunCompletedConclusionFailed.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetVercelCiJobRunResponseJobRunCompletedConclusionFailedModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetVercelCiJobRunResponseJobRunCompletedConclusionSkipped.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetVercelCiJobRunResponseJobRunCompletedConclusionSkippedModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetVercelCiJobRunResponseJobRunCompletedConclusion>(json, [
+        () => GetVercelCiJobRunResponseJobRunCompletedConclusionSucceededModel(
+          GetVercelCiJobRunResponseJobRunCompletedConclusionSucceeded.fromJson(json)
+        ),
+        () => GetVercelCiJobRunResponseJobRunCompletedConclusionFailedModel(
+          GetVercelCiJobRunResponseJobRunCompletedConclusionFailed.fromJson(json)
+        ),
+        () => GetVercelCiJobRunResponseJobRunCompletedConclusionSkippedModel(
+          GetVercelCiJobRunResponseJobRunCompletedConclusionSkipped.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetVercelCiJobRunResponseJobRunCompletedConclusionSucceededModel(
-        GetVercelCiJobRunResponseJobRunCompletedConclusionSucceeded.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetVercelCiJobRunResponseJobRunCompletedConclusionFailedModel(
-        GetVercelCiJobRunResponseJobRunCompletedConclusionFailed.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetVercelCiJobRunResponseJobRunCompletedConclusionSkippedModel(
-        GetVercelCiJobRunResponseJobRunCompletedConclusionSkipped.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetVercelCiJobRunResponseJobRunCompletedConclusion");
   }
 }

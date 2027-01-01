@@ -3,7 +3,6 @@
 
 part of 'deployments_cancel_deployment_response.dart';
 
-// deployments_cancel_deployment_response domain models
 class CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItem implements SdkJsonModel {
   final CancelDeploymentResponseServicesItemExperimentalServicesV2RewritesItemDestination destination;
   final List<String>? env;
@@ -359,27 +358,16 @@ sealed class CancelDeploymentResponseServicesItem extends SdkUnion {
   const CancelDeploymentResponseServicesItem();
   factory CancelDeploymentResponseServicesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CancelDeploymentResponseServicesItemExperimentalServices.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CancelDeploymentResponseServicesItemExperimental(value); }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseServicesItemExperimentalServicesV2.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseServicesItemExperimentalV2(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CancelDeploymentResponseServicesItem>(json, [
+        () => CancelDeploymentResponseServicesItemExperimental(
+          CancelDeploymentResponseServicesItemExperimentalServices.fromJson(json)
+        ),
+        () => CancelDeploymentResponseServicesItemExperimentalV2(
+          CancelDeploymentResponseServicesItemExperimentalServicesV2.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CancelDeploymentResponseServicesItemExperimental(
-        CancelDeploymentResponseServicesItemExperimentalServices.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseServicesItemExperimentalV2(
-        CancelDeploymentResponseServicesItemExperimentalServicesV2.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CancelDeploymentResponseServicesItem");
   }
 }

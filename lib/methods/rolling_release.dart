@@ -23,7 +23,7 @@ Future<GetRollingReleaseBillingStatusResponse>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetRollingReleaseBillingStatusResponse>('GET',
           '/v1/projects/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/rolling-release/billing',
+              '/rolling-release/billing',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getRollingReleaseBillingStatus',
@@ -31,7 +31,6 @@ Future<GetRollingReleaseBillingStatusResponse>
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves the project-level rolling release configuration template. Use this configuration to inspect the settings
 /// that will apply to future rolling releases; it does not describe an active rolling release.
@@ -50,7 +49,7 @@ Future<GetRollingReleaseConfigResponse>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetRollingReleaseConfigResponse>('GET',
           '/v1/projects/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/rolling-release/config',
+              '/rolling-release/config',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getRollingReleaseConfig',
@@ -58,7 +57,6 @@ Future<GetRollingReleaseConfigResponse>
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a project's rolling release configuration and disables rolling releases for future deployments. Disabling
 /// the configuration does not change a rollout that is already in progress. To stop an active rollout as well, use the
@@ -80,7 +78,7 @@ Future<DeleteRollingReleaseConfigResponse>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<DeleteRollingReleaseConfigResponse>('DELETE',
           '/v1/projects/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/rolling-release/config',
+              '/rolling-release/config',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'deleteRollingReleaseConfig',
@@ -88,7 +86,6 @@ Future<DeleteRollingReleaseConfigResponse>
           options: requestOptions))
       .data;
 }
-
 
 /// Updates a project's rolling release configuration, including enabling or disabling rolling releases. When disabling,
 /// `disableRolloutAction` controls how an active rollout is resolved if the resolve-on-disable feature is enabled;
@@ -112,7 +109,7 @@ Future<UpdateRollingReleaseConfigResponse>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<UpdateRollingReleaseConfigResponse>('PATCH',
           '/v1/projects/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/rolling-release/config',
+              '/rolling-release/config',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'updateRollingReleaseConfig',
@@ -120,7 +117,6 @@ Future<UpdateRollingReleaseConfigResponse>
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves rolling release information for a project, whether its rollout is active, aborted, or complete. Use
 /// `state` to filter the result to ACTIVE, COMPLETE, or ABORTED. If rolling releases are enabled but no deployment has
@@ -141,7 +137,7 @@ Future<GetRollingReleaseResponse> getRollingRelease(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetRollingReleaseResponse>('GET',
           '/v1/projects/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/rolling-release',
+              '/rolling-release',
           config: config,
           query: {'state': state, 'teamId': teamId, 'slug': slug},
           operationId: 'getRollingRelease',
@@ -149,7 +145,6 @@ Future<GetRollingReleaseResponse> getRollingRelease(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Advances a project's active rolling release to a specified stage. Use this operation when the rolling release
 /// requires manual approval, and identify the canary deployment and target stage in the request body. The response
@@ -174,7 +169,7 @@ Future<ApproveRollingReleaseStageResponse>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<ApproveRollingReleaseStageResponse>('POST',
           '/v1/projects/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/rolling-release/approve-stage',
+              '/rolling-release/approve-stage',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -186,7 +181,6 @@ Future<ApproveRollingReleaseStageResponse>
           options: requestOptions))
       .data;
 }
-
 
 /// Starts a rolling release for a project's canary deployment. Supply `canaryDeploymentId` to identify the deployment
 /// to roll out; if that deployment already has an active rolling release, the endpoint returns its current state
@@ -208,7 +202,7 @@ Future<StartRollingReleaseResponse> startRollingRelease(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<StartRollingReleaseResponse>('POST',
           '/v1/projects/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/rolling-release/start',
+              '/rolling-release/start',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'canaryDeploymentId': canaryDeploymentId},
@@ -217,7 +211,6 @@ Future<StartRollingReleaseResponse> startRollingRelease(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Completes a project's rolling release and sends 100% of traffic to the canary deployment. Supply
 /// `canaryDeploymentId` to identify the deployment to promote. The response includes the updated rolling release
@@ -238,7 +231,7 @@ Future<CompleteRollingReleaseResponse>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<CompleteRollingReleaseResponse>('POST',
           '/v1/projects/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/rolling-release/complete',
+              '/rolling-release/complete',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'canaryDeploymentId': canaryDeploymentId},

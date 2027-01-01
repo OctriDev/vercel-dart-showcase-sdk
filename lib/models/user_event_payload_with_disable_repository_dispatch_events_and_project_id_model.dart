@@ -3,7 +3,6 @@
 
 part of 'user.dart';
 
-// user domain models
 final class UserEventPayloadWithDisableRepositoryDispatchEventsAndProjectIdModel extends UserEventPayload {
   final UserEventPayloadWithDisableRepositoryDispatchEventsAndProjectId value;
   const UserEventPayloadWithDisableRepositoryDispatchEventsAndProjectIdModel(this.value);

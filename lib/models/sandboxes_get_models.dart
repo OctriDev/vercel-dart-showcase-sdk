@@ -3,7 +3,6 @@
 
 part of 'sandboxes_get.dart';
 
-// sandboxes_get domain models
 class GetSessionCommandLogsResponseWithObjectDataData implements SdkJsonModel {
   final GetSessionCommandLogsResponseWithObjectDataDataCode code;
   final GetSessionCommandLogsResponseWithObjectDataDataMessage message;
@@ -119,25 +118,16 @@ sealed class GetSessionCommandLogsResponse extends SdkUnion {
   const GetSessionCommandLogsResponse();
   factory GetSessionCommandLogsResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetSessionCommandLogsResponseWithObjectData.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetSessionCommandLogsResponseWithObjectDataModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetSessionCommandLogsResponseWithStringData.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetSessionCommandLogsResponseWithStringDataModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetSessionCommandLogsResponse>(json, [
+        () => GetSessionCommandLogsResponseWithObjectDataModel(
+          GetSessionCommandLogsResponseWithObjectData.fromJson(json)
+        ),
+        () => GetSessionCommandLogsResponseWithStringDataModel(
+          GetSessionCommandLogsResponseWithStringData.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetSessionCommandLogsResponseWithObjectDataModel(
-        GetSessionCommandLogsResponseWithObjectData.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetSessionCommandLogsResponseWithStringDataModel(
-        GetSessionCommandLogsResponseWithStringData.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetSessionCommandLogsResponse");
   }
 }

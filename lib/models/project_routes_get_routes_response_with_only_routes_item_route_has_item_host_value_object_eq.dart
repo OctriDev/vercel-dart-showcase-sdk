@@ -3,7 +3,6 @@
 
 part of 'project_routes_get_routes_response.dart';
 
-// project_routes_get_routes_response domain models
 sealed class GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemHostValueObjectEq extends SdkUnion {
   const GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemHostValueObjectEq();
   factory GetRoutesResponseWithOnlyRoutesAndVersionRoutesItemRouteHasItemHostValueObjectEq.fromJson(Object? json) {

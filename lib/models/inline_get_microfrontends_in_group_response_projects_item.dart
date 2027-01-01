@@ -22,7 +22,6 @@ class GetMicrofrontendsInGroupResponseProjectsItem implements SdkJsonModel {
   final String? connectConfigurationId;
   final List<GetMicrofrontendsInGroupResponseProjectsItemConnectConfigurationsItem>? connectConfigurations;
   final double? createdAt;
-  /// Typed representation of the `GetMicrofrontendsInGroupResponseProjectsItemCreator` API schema.
   final GetMicrofrontendsInGroupResponseProjectsItemCreator? creator;
   final GetMicrofrontendsInGroupResponseProjectsItemCrons? crons;
   final List<GetMicrofrontendsInGroupResponseProjectsItemCustomEnvironmentsItem>? customEnvironments;
@@ -45,7 +44,6 @@ class GetMicrofrontendsInGroupResponseProjectsItem implements SdkJsonModel {
   final GetMicrofrontendsInGroupResponseProjectsItemEnablePreviewFeedback? enablePreviewFeedback;
   final GetMicrofrontendsInGroupResponseProjectsItemEnableProductionFeedback? enableProductionFeedback;
   final List<GetMicrofrontendsInGroupResponseProjectsItemEnvItem>? env;
-  /// Typed representation of the `GetMicrofrontendsInGroupResponseProjectsItemExpiration` API schema.
   final GetMicrofrontendsInGroupResponseProjectsItemExpiration? expiration;
   final GetMicrofrontendsInGroupResponseProjectsItemFeatures? features;
   final GetMicrofrontendsInGroupResponseProjectsItemFramework? framework;
@@ -63,10 +61,8 @@ class GetMicrofrontendsInGroupResponseProjectsItem implements SdkJsonModel {
   final GetMicrofrontendsInGroupResponseProjectsItemLastAliasRequest? lastAliasRequest;
   final Map<String, dynamic>? lastRollbackTarget;
   final List<GetMicrofrontendsInGroupResponseProjectsItemLatestDeploymentsItem>? latestDeployments;
-  /// Typed representation of the `GetMicrofrontendsInGroupResponseProjectsItemLink` API schema.
   final GetMicrofrontendsInGroupResponseProjectsItemLink? link;
   final GetMicrofrontendsInGroupResponseProjectsItemLive? live;
-  /// Typed representation of the `GetMicrofrontendsInGroupResponseProjectsItemMicrofrontends` API schema.
   final GetMicrofrontendsInGroupResponseProjectsItemMicrofrontends? microfrontends;
   final String name;
   final GetMicrofrontendsInGroupResponseProjectsItemNodeVersion nodeVersion;
@@ -111,7 +107,6 @@ class GetMicrofrontendsInGroupResponseProjectsItem implements SdkJsonModel {
   final String? transferredFromAccountId;
   final double? transferStartedAt;
   final String? transferToAccountId;
-  /// Typed representation of the `GetMicrofrontendsInGroupResponseProjectsItemTrustedIps` API schema.
   final GetMicrofrontendsInGroupResponseProjectsItemTrustedIps? trustedIps;
   final GetMicrofrontendsInGroupResponseProjectsItemTrustedSources? trustedSources;
   final double? updatedAt;

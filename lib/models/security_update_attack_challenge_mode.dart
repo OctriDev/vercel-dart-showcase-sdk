@@ -3,7 +3,6 @@
 
 part of 'security_update.dart';
 
-// security_update domain models
 class UpdateAttackChallengeModeBodyWithAttackModeActiveUntil implements SdkJsonModel {
   final String projectId;
   final bool attackModeEnabled;
@@ -97,27 +96,16 @@ sealed class UpdateAttackChallengeModeBody extends SdkUnion {
   const UpdateAttackChallengeModeBody();
   factory UpdateAttackChallengeModeBody.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateAttackChallengeModeBodyWithAttackModeActiveUntil.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateAttackChallengeModeBodyWithActiveUntil(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateAttackChallengeModeBodyWithOnlyProjectIdAndAttackModeEnabled.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateAttackChallengeModeBodyWithOnlyProjectIdAndEnabled(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateAttackChallengeModeBody>(json, [
+        () => UpdateAttackChallengeModeBodyWithActiveUntil(
+          UpdateAttackChallengeModeBodyWithAttackModeActiveUntil.fromJson(json)
+        ),
+        () => UpdateAttackChallengeModeBodyWithOnlyProjectIdAndEnabled(
+          UpdateAttackChallengeModeBodyWithOnlyProjectIdAndAttackModeEnabled.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateAttackChallengeModeBodyWithActiveUntil(
-        UpdateAttackChallengeModeBodyWithAttackModeActiveUntil.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateAttackChallengeModeBodyWithOnlyProjectIdAndEnabled(
-        UpdateAttackChallengeModeBodyWithOnlyProjectIdAndAttackModeEnabled.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateAttackChallengeModeBody");
   }
 }

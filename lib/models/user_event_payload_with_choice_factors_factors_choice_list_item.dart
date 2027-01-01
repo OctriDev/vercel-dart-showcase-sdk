@@ -3,18 +3,11 @@
 
 part of 'user.dart';
 
-// user domain models
-/// Required object value serialized in the `factors[]` wire field.
 class UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacy implements SdkJsonModel {
-  /// Optional enumerated value serialized in the `legacy` wire field.
   final UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyLegacy? legacy;
-  /// Required enumerated value serialized in the `origin` wire field.
   final UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacyOrigin origin;
-  /// Optional `string` value serialized in the `ssoType` wire field.
   final String? ssoType;
-  /// Optional `string` value serialized in the `teamId` wire field.
   final String? teamId;
-  /// Optional `string` value serialized in the `username` wire field.
   final String? username;
 
   const UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacy({
@@ -79,9 +72,7 @@ class UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacy implement
   };
 }
 
-/// Required object value serialized in the `factors[]` wire field.
 class UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCode implements SdkJsonModel {
-  /// Required enumerated value serialized in the `origin` wire field.
   final UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCodeOrigin origin;
 
   const UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCode({required this.origin});
@@ -119,29 +110,16 @@ sealed class UserEventPayloadWithChoiceFactorsFactorsChoiceListItem extends SdkU
   const UserEventPayloadWithChoiceFactorsFactorsChoiceListItem();
   factory UserEventPayloadWithChoiceFactorsFactorsChoiceListItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacy.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithChoiceFactorsFactorsChoiceListItemLegacy(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCode.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithChoiceFactorsFactorsChoiceListItemOriginRecoveryCode(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UserEventPayloadWithChoiceFactorsFactorsChoiceListItem>(json, [
+        () => UserEventPayloadWithChoiceFactorsFactorsChoiceListItemLegacy(
+          UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacy.fromJson(json)
+        ),
+        () => UserEventPayloadWithChoiceFactorsFactorsChoiceListItemOriginRecoveryCode(
+          UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCode.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UserEventPayloadWithChoiceFactorsFactorsChoiceListItemLegacy(
-        UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithLegacy.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UserEventPayloadWithChoiceFactorsFactorsChoiceListItemOriginRecoveryCode(
-        UserEventPayloadWithChoiceFactorsFactorsChoiceListItemWithOriginRecoveryCode.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UserEventPayloadWithChoiceFactorsFactorsChoiceListItem");
   }
 }

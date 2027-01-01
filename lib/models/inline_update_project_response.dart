@@ -22,7 +22,6 @@ class UpdateProjectResponse implements SdkJsonModel {
   final String? connectConfigurationId;
   final List<UpdateProjectResponseConnectConfigurationsItem>? connectConfigurations;
   final double? createdAt;
-  /// Typed representation of the `UpdateProjectResponseCreator` API schema.
   final UpdateProjectResponseCreator? creator;
   final UpdateProjectResponseCrons? crons;
   final List<UpdateProjectResponseCustomEnvironmentsItem>? customEnvironments;
@@ -45,7 +44,6 @@ class UpdateProjectResponse implements SdkJsonModel {
   final UpdateProjectResponseEnablePreviewFeedback? enablePreviewFeedback;
   final UpdateProjectResponseEnableProductionFeedback? enableProductionFeedback;
   final List<UpdateProjectResponseEnvItem>? env;
-  /// Typed representation of the `UpdateProjectResponseExpiration` API schema.
   final UpdateProjectResponseExpiration? expiration;
   final UpdateProjectResponseFeatures? features;
   final UpdateProjectResponseFramework? framework;
@@ -63,10 +61,8 @@ class UpdateProjectResponse implements SdkJsonModel {
   final UpdateProjectResponseLastAliasRequest? lastAliasRequest;
   final Map<String, dynamic>? lastRollbackTarget;
   final List<UpdateProjectResponseLatestDeploymentsItem>? latestDeployments;
-  /// Typed representation of the `UpdateProjectResponseLink` API schema.
   final UpdateProjectResponseLink? link;
   final UpdateProjectResponseLive? live;
-  /// Typed representation of the `UpdateProjectResponseMicrofrontends` API schema.
   final UpdateProjectResponseMicrofrontends? microfrontends;
   final String name;
   final UpdateProjectResponseNodeVersion nodeVersion;
@@ -111,7 +107,6 @@ class UpdateProjectResponse implements SdkJsonModel {
   final String? transferredFromAccountId;
   final double? transferStartedAt;
   final String? transferToAccountId;
-  /// Typed representation of the `UpdateProjectResponseTrustedIps` API schema.
   final UpdateProjectResponseTrustedIps? trustedIps;
   final UpdateProjectResponseTrustedSources? trustedSources;
   final double? updatedAt;

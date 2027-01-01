@@ -3,7 +3,6 @@
 
 part of 'deployments_create_deployment_request.dart';
 
-// deployments_create_deployment_request domain models
 /// Deploys from the Cursor Origin repository linked to the target project. The repository ID must match the linked
 /// repository; Vercel resolves the owner and repository name from the project link.
 class CreateDeploymentRequestGitSourceCursorOrigin implements SdkJsonModel {
@@ -81,96 +80,29 @@ sealed class CreateDeploymentRequestGitSource extends SdkUnion {
   const CreateDeploymentRequestGitSource();
   factory CreateDeploymentRequestGitSource.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateDeploymentRequestGitSourceVercel.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateDeploymentRequestGitSourceVercelModel(value); }
-      } catch (_) {}
-      try {
-        final value = CreateDeploymentRequestGitSourceGithub.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateDeploymentRequestGitSourceGithubModel(value); }
-      } catch (_) {}
-      try {
-        final value = CreateDeploymentRequestGitSourceGithubWithOrg.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDeploymentRequestGitSourceGithubWithOrgModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateDeploymentRequestGitSourceGithubLimited.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDeploymentRequestGitSourceGithubLimitedModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateDeploymentRequestGitSourceGithubLimitedWithOrg.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDeploymentRequestGitSourceGithubLimitedWithOrgModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateDeploymentRequestGitSourceGitlab.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateDeploymentRequestGitSourceGitlabModel(value); }
-      } catch (_) {}
-      try {
-        final value = CreateDeploymentRequestGitSourceBitbucket.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateDeploymentRequestGitSourceBitbucketModel(value); }
-      } catch (_) {}
-      try {
-        final value = CreateDeploymentRequestGitSourceBitbucketWithOwner.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDeploymentRequestGitSourceBitbucketWithOwnerModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateDeploymentRequestGitSourceCursorOrigin.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateDeploymentRequestGitSourceCursorOriginModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateDeploymentRequestGitSource>(json, [
+        () => CreateDeploymentRequestGitSourceVercelModel(CreateDeploymentRequestGitSourceVercel.fromJson(json)),
+        () => CreateDeploymentRequestGitSourceGithubModel(CreateDeploymentRequestGitSourceGithub.fromJson(json)),
+        () => CreateDeploymentRequestGitSourceGithubWithOrgModel(
+          CreateDeploymentRequestGitSourceGithubWithOrg.fromJson(json)
+        ),
+        () => CreateDeploymentRequestGitSourceGithubLimitedModel(
+          CreateDeploymentRequestGitSourceGithubLimited.fromJson(json)
+        ),
+        () => CreateDeploymentRequestGitSourceGithubLimitedWithOrgModel(
+          CreateDeploymentRequestGitSourceGithubLimitedWithOrg.fromJson(json)
+        ),
+        () => CreateDeploymentRequestGitSourceGitlabModel(CreateDeploymentRequestGitSourceGitlab.fromJson(json)),
+        () => CreateDeploymentRequestGitSourceBitbucketModel(CreateDeploymentRequestGitSourceBitbucket.fromJson(json)),
+        () => CreateDeploymentRequestGitSourceBitbucketWithOwnerModel(
+          CreateDeploymentRequestGitSourceBitbucketWithOwner.fromJson(json)
+        ),
+        () => CreateDeploymentRequestGitSourceCursorOriginModel(
+          CreateDeploymentRequestGitSourceCursorOrigin.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateDeploymentRequestGitSourceVercelModel(
-        CreateDeploymentRequestGitSourceVercel.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDeploymentRequestGitSourceGithubModel(
-        CreateDeploymentRequestGitSourceGithub.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDeploymentRequestGitSourceGithubWithOrgModel(
-        CreateDeploymentRequestGitSourceGithubWithOrg.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDeploymentRequestGitSourceGithubLimitedModel(
-        CreateDeploymentRequestGitSourceGithubLimited.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDeploymentRequestGitSourceGithubLimitedWithOrgModel(
-        CreateDeploymentRequestGitSourceGithubLimitedWithOrg.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDeploymentRequestGitSourceGitlabModel(
-        CreateDeploymentRequestGitSourceGitlab.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDeploymentRequestGitSourceBitbucketModel(
-        CreateDeploymentRequestGitSourceBitbucket.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDeploymentRequestGitSourceBitbucketWithOwnerModel(
-        CreateDeploymentRequestGitSourceBitbucketWithOwner.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDeploymentRequestGitSourceCursorOriginModel(
-        CreateDeploymentRequestGitSourceCursorOrigin.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateDeploymentRequestGitSource");
   }
 }

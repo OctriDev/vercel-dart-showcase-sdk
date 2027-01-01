@@ -3,14 +3,10 @@
 
 part of 'domains_registrar.dart';
 
-// domains_registrar domain models
 /// The TLD does not support emoji domain names.
 class EmojiTldNotSupported implements SdkJsonModel {
-  /// Required enumerated value serialized in the `status` wire field.
   final EmojiTldNotSupportedStatus status;
-  /// Required enumerated value serialized in the `code` wire field.
   final EmojiTldNotSupportedCode code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const EmojiTldNotSupported({required this.status, required this.code, required this.message});

@@ -3,7 +3,6 @@
 
 part of 'projects_get.dart';
 
-// projects_get domain models
 class GetProjectEnvResponseWithInternalContentHintContentHintRedisUrl implements SdkJsonModel {
   final String storeId;
   final GetProjectEnvResponseWithInternalContentHintContentHintRedisUrlType type;

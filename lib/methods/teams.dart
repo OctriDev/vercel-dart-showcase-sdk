@@ -57,7 +57,6 @@ Future<GetTeamMembersResponse> getTeamMembers(ClientConfig config,
       .data;
 }
 
-
 /// Invites one or more users to join the specified team by email. Each invitation requires an `email`; you can also
 /// assign a team role and project-specific roles. The authenticated user must be an `OWNER` to invite members.
 ///
@@ -82,7 +81,6 @@ Future<InvitedTeamMember> inviteUserToTeam(ClientConfig config,
       .data;
 }
 
-
 /// Submits a request for the authenticated user to join the specified team. Include `joinedFrom.origin` to identify
 /// where the request originated, and provide the relevant repository or Git account details when applicable. A team
 /// owner must approve the request, and no more than 100 users can have pending access requests at the same time.
@@ -103,7 +101,6 @@ Future<RequestAccessToTeamResponse> requestAccessToTeam(ClientConfig config,
       .data;
 }
 
-
 /// Retrieves the status of a user's request to join a team. Use `userId` to identify whose request to check; the
 /// endpoint returns the authenticated user's status when that path segment is not provided. A declined request is
 /// reported as not found.
@@ -116,14 +113,13 @@ Future<GetTeamAccessRequestResponse> getTeamAccessRequest(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetTeamAccessRequestResponse>('GET',
           '/v1/teams/${SdkUtils.pathSegment('teamId', teamId)}/request'
-'/${SdkUtils.pathSegment('userId', userId)}',
+              '/${SdkUtils.pathSegment('userId', userId)}',
           config: config,
           operationId: 'getTeamAccessRequest',
           fromJsonRaw: (value) => GetTeamAccessRequestResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Joins the authenticated user to a team using the team identifier and, when applicable, an invite code. Include
 /// `inviteCode` in the request body when joining with a code. The response identifies the team the user joined and the
@@ -138,7 +134,7 @@ Future<JoinTeamResponse> joinTeam(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<JoinTeamResponse>('POST',
           '/v1/teams/${SdkUtils.pathSegment('teamId', teamId)}/members/teams'
-'/join',
+              '/join',
           config: config,
           body: {'inviteCode': SdkUtils.optional(inviteCode)},
           operationId: 'joinTeam',
@@ -146,7 +142,6 @@ Future<JoinTeamResponse> joinTeam(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Updates a member's membership on the specified team, including their team role, permissions, or project roles. You
 /// can also confirm an unconfirmed member by setting `confirmed` to `true`. The authenticated user must be a team
@@ -172,7 +167,7 @@ Future<UpdateTeamMemberResponse> updateTeamMember(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<UpdateTeamMemberResponse>('PATCH',
           '/v1/teams/${SdkUtils.pathSegment('teamId', teamId)}/members'
-'/${SdkUtils.pathSegment('uid', uid)}',
+              '/${SdkUtils.pathSegment('uid', uid)}',
           config: config,
           body: {
             'confirmed': SdkUtils.optional(confirmed),
@@ -186,7 +181,6 @@ Future<UpdateTeamMemberResponse> updateTeamMember(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Removes a member from a team, dismisses a user's access request, or lets a member leave the team. Use
 /// `newDefaultTeamId` to set a replacement default team for the user. Directory Sync members can be removed when their
@@ -206,7 +200,7 @@ Future<RemoveTeamMemberResponse> removeTeamMember(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<RemoveTeamMemberResponse>('DELETE',
           '/v1/teams/${SdkUtils.pathSegment('teamId', teamId)}/members'
-'/${SdkUtils.pathSegment('uid', uid)}',
+              '/${SdkUtils.pathSegment('uid', uid)}',
           config: config,
           query: {'newDefaultTeamId': newDefaultTeamId},
           operationId: 'removeTeamMember',
@@ -214,7 +208,6 @@ Future<RemoveTeamMemberResponse> removeTeamMember(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves information about the specified team, including its billing plan, creation details, and team
 /// configuration. Use the team identifier to select the team; you can also supply its slug as request context.
@@ -235,7 +228,6 @@ Future<Team> getTeams(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Updates the specified team's information using the fields supplied in the request body. Include only the team
 /// properties you want to change, such as its name, slug, avatar, or feedback settings. The authenticated user must be
@@ -275,8 +267,6 @@ Future<Team> getTeams(ClientConfig config,
 /// [defaultDeploymentProtection] Default deployment protection settings for new
 ///   projects.
 /// [defaultPassport] Default Passport configuration for new projects.
-/// [deploymentPolicy] Typed representation of the
-///   `UpdateTeamRequestDeploymentPolicy` API schema.
 /// [strictDeploymentProtectionSettings] When enabled, deployment protection
 ///   settings require stricter permissions (owner-only).
 /// [strictShareableLinks] When enabled, creating shareable links requires Owner
@@ -285,10 +275,6 @@ Future<Team> getTeams(ClientConfig config,
 ///   removing project password protection requires Owner role.
 /// [strictConnectors] When enabled, creating and managing connectors requires
 ///   Owner role.
-/// [nsnbConfig] Typed representation of the `UpdateTeamRequestNsnbConfig` API
-///   schema.
-/// [defaultProjectJobs] Typed representation of the
-///   `UpdateTeamRequestDefaultProjectJobs` API schema.
 /// [resourceConfig] Resource configuration for the team.
 Future<Team> updateTeam(ClientConfig config,
     {required String teamId,
@@ -375,7 +361,6 @@ Future<Team> updateTeam(ClientConfig config,
       .data;
 }
 
-
 /// Lists teams that the authenticated user belongs to, with pagination metadata. Use `limit` to cap the number of teams
 /// and `since` or `until` to filter by creation time in milliseconds.
 ///
@@ -399,7 +384,6 @@ Future<ListTeamsResponse> listTeams(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Creates a new team under the authenticated user's account. Supply `slug` and optionally `name`; the team name is
 /// generated from the slug when you omit `name`. A successful response includes the created team's identifier and slug.
@@ -434,7 +418,6 @@ Future<CreateTeamResponse> createTeam(ClientConfig config,
       .data;
 }
 
-
 /// Updates Directory Sync role mappings for a team, associating directory groups with team roles or access groups.
 /// Identify the team with `teamId` or `slug` and provide the mappings in `roles`.
 ///
@@ -459,7 +442,6 @@ Future<PostTeamDsyncRolesResponse> postTeamDsyncRoles(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a team under the authenticated user's account. Identify the team with `teamId` and optionally provide
 /// `newDefaultTeamId` to select a replacement default team. Enterprise teams can be deleted only in test billing mode
@@ -491,7 +473,6 @@ Future<DeleteTeamResponse> deleteTeam(ClientConfig config,
       .data;
 }
 
-
 /// Deletes an active team invite code. Use `teamId` and `inviteId` to identify the team and invite code to remove.
 ///
 /// Delete an active Team invite code.
@@ -504,14 +485,13 @@ Future<DeleteTeamInviteCodeResponse> deleteTeamInviteCode(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<DeleteTeamInviteCodeResponse>('DELETE',
           '/v1/teams/${SdkUtils.pathSegment('teamId', teamId)}/invites'
-'/${SdkUtils.pathSegment('inviteId', inviteId)}',
+              '/${SdkUtils.pathSegment('inviteId', inviteId)}',
           config: config,
           operationId: 'deleteTeamInviteCode',
           fromJsonRaw: (value) => DeleteTeamInviteCodeResponse.fromJson(value as Map<String, dynamic>),
           options: requestOptions))
       .data;
 }
-
 
 /// Updates the settings of a microfrontends group in a team. Supply any of `name`, `fallbackEnvironment`, or
 /// `enablePolyrepoBranchRouting` to change that setting; fields you omit are not specified for update.
@@ -537,7 +517,7 @@ Future<UpdateMicrofrontendsGroupResponse>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<UpdateMicrofrontendsGroupResponse>('PATCH',
           '/v1/teams/${SdkUtils.pathSegment('teamId', teamId)}/microfrontends'
-'/${SdkUtils.pathSegment('groupId', groupId)}',
+              '/${SdkUtils.pathSegment('groupId', groupId)}',
           config: config,
           query: {'slug': slug},
           body: {
@@ -550,7 +530,6 @@ Future<UpdateMicrofrontendsGroupResponse>
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a microfrontends group from the team associated with its group identifier. Use `groupId` and `teamId` to
 /// identify the group and team.
@@ -567,7 +546,7 @@ Future<Map<String, dynamic>> deleteMicrofrontendsGroup(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<Map<String, dynamic>>('DELETE',
           '/v1/teams/${SdkUtils.pathSegment('teamId', teamId)}/microfrontends'
-'/${SdkUtils.pathSegment('groupId', groupId)}',
+              '/${SdkUtils.pathSegment('groupId', groupId)}',
           config: config,
           query: {'slug': slug},
           operationId: 'deleteMicrofrontendsGroup',

@@ -3,7 +3,6 @@
 
 part of 'checks_v2.dart';
 
-// checks_v2 domain models
 class CreateProjectCheckRequestSourceWithIntegrationId implements SdkJsonModel {
   final String? kind;
   final String? integrationId;
@@ -152,36 +151,17 @@ sealed class CreateProjectCheckRequestSource extends SdkUnion {
   const CreateProjectCheckRequestSource();
   factory CreateProjectCheckRequestSource.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateProjectCheckRequestSourceWithIntegrationId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateProjectCheckRequestSourceWithIntegrationIdModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateProjectCheckRequestSourceWithWebhookId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateProjectCheckRequestSourceWithWebhookIdModel(value); }
-      } catch (_) {}
-      try {
-        final value = CreateProjectCheckRequestSourceGithub.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateProjectCheckRequestSourceGithubModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateProjectCheckRequestSource>(json, [
+        () => CreateProjectCheckRequestSourceWithIntegrationIdModel(
+          CreateProjectCheckRequestSourceWithIntegrationId.fromJson(json)
+        ),
+        () => CreateProjectCheckRequestSourceWithWebhookIdModel(
+          CreateProjectCheckRequestSourceWithWebhookId.fromJson(json)
+        ),
+        () => CreateProjectCheckRequestSourceGithubModel(CreateProjectCheckRequestSourceGithub.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateProjectCheckRequestSourceWithIntegrationIdModel(
-        CreateProjectCheckRequestSourceWithIntegrationId.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateProjectCheckRequestSourceWithWebhookIdModel(
-        CreateProjectCheckRequestSourceWithWebhookId.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateProjectCheckRequestSourceGithubModel(
-        CreateProjectCheckRequestSourceGithub.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateProjectCheckRequestSource");
   }
 }
@@ -367,34 +347,17 @@ sealed class CreateProjectCheckResponseSource extends SdkUnion {
   const CreateProjectCheckResponseSource();
   factory CreateProjectCheckResponseSource.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateProjectCheckResponseSourceIntegration.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateProjectCheckResponseSourceIntegrationModel(value); }
-      } catch (_) {}
-      try {
-        final value = CreateProjectCheckResponseSourceWebhook.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateProjectCheckResponseSourceWebhookModel(value); }
-      } catch (_) {}
-      try {
-        final value = CreateProjectCheckResponseSourceGitProvider.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateProjectCheckResponseSourceGitProviderModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateProjectCheckResponseSource>(json, [
+        () => CreateProjectCheckResponseSourceIntegrationModel(
+          CreateProjectCheckResponseSourceIntegration.fromJson(json)
+        ),
+        () => CreateProjectCheckResponseSourceWebhookModel(CreateProjectCheckResponseSourceWebhook.fromJson(json)),
+        () => CreateProjectCheckResponseSourceGitProviderModel(
+          CreateProjectCheckResponseSourceGitProvider.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateProjectCheckResponseSourceIntegrationModel(
-        CreateProjectCheckResponseSourceIntegration.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateProjectCheckResponseSourceWebhookModel(
-        CreateProjectCheckResponseSourceWebhook.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateProjectCheckResponseSourceGitProviderModel(
-        CreateProjectCheckResponseSourceGitProvider.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateProjectCheckResponseSource");
   }
 }

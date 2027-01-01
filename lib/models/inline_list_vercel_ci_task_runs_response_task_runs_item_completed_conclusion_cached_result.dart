@@ -70,7 +70,6 @@ enum ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusionSkippedResult {
   String toString() => toJson();
 }
 
-/// Optional enumerated value serialized in the `category` wire field.
 final class MarketplaceFlagCategory {
 
   final String value;
@@ -92,7 +91,6 @@ final class MarketplaceFlagCategory {
 
 }
 
-/// Required enumerated value serialized in the `state` wire field.
 final class MarketplaceFlagState {
 
   final String value;
@@ -114,7 +112,6 @@ final class MarketplaceFlagState {
 
 }
 
-/// Required enumerated value serialized in the `typeName` wire field.
 enum MarketplaceFlagTypeName {
   marketplaceflag;
 
@@ -242,7 +239,6 @@ final class NamedSandboxMountsValueMode {
 
 }
 
-/// Required enumerated value serialized in the `mode` wire field.
 final class NamedSandboxNetworkPolicyMode {
 
   final String value;

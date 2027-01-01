@@ -3,7 +3,6 @@
 
 part of 'ai_gateway.dart';
 
-// ai_gateway domain models
 /// For kind=router: option slices keyed by selector name; each selector owns its slice's shape.
 class AiGatewayRouterSelectorOptionBag {
   final Map<String, dynamic> value;

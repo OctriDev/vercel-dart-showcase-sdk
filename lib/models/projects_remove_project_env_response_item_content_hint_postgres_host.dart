@@ -3,7 +3,6 @@
 
 part of 'projects_remove.dart';
 
-// projects_remove domain models
 class RemoveProjectEnvResponseItemContentHintPostgresHost implements SdkJsonModel {
   final String storeId;
   final RemoveProjectEnvResponseItemContentHintPostgresHostType type;
@@ -281,194 +280,61 @@ sealed class RemoveProjectEnvResponseItemContentHint extends SdkUnion {
   const RemoveProjectEnvResponseItemContentHint();
   factory RemoveProjectEnvResponseItemContentHint.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = RemoveProjectEnvResponseItemContentHintRedisUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseItemContentHintRedisUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = RemoveProjectEnvResponseItemContentHintRedisRestApiUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseItemContentHintRedisRestApiUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = RemoveProjectEnvResponseItemContentHintRedisRestApiToken.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseItemContentHintRedisRestApiTokenModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = RemoveProjectEnvResponseItemContentHintRedisRestApiReadOnlyToken.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseItemContentHintRedisRestApiReadOnlyTokenModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = RemoveProjectEnvResponseItemContentHintBlobReadWriteToken.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseItemContentHintBlobReadWriteTokenModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = RemoveProjectEnvResponseItemContentHintBlobStoreId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseItemContentHintBlobStoreIdModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = RemoveProjectEnvResponseItemContentHintBlobWebhookPublicKey.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseItemContentHintBlobWebhookPublicKeyModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = RemoveProjectEnvResponseItemContentHintPostgresUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseItemContentHintPostgresUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = RemoveProjectEnvResponseItemContentHintPostgresUrlNonPooling.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseItemContentHintPostgresUrlNonPoolingModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = RemoveProjectEnvResponseItemContentHintPostgresPrismaUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseItemContentHintPostgresPrismaUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = RemoveProjectEnvResponseItemContentHintPostgresUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseItemContentHintPostgresUserModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = RemoveProjectEnvResponseItemContentHintPostgresHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseItemContentHintPostgresHostModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = RemoveProjectEnvResponseItemContentHintPostgresPassword.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseItemContentHintPostgresPasswordModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = RemoveProjectEnvResponseItemContentHintPostgresDatabase.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseItemContentHintPostgresDatabaseModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = RemoveProjectEnvResponseItemContentHintPostgresUrlNoSsl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseItemContentHintPostgresUrlNoSslModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = RemoveProjectEnvResponseItemContentHintIntegrationStoreSecret.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseItemContentHintIntegrationStoreSecretModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = RemoveProjectEnvResponseItemContentHintFlagsConnectionString.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RemoveProjectEnvResponseItemContentHintFlagsConnectionStringModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<RemoveProjectEnvResponseItemContentHint>(json, [
+        () => RemoveProjectEnvResponseItemContentHintRedisUrlModel(
+          RemoveProjectEnvResponseItemContentHintRedisUrl.fromJson(json)
+        ),
+        () => RemoveProjectEnvResponseItemContentHintRedisRestApiUrlModel(
+          RemoveProjectEnvResponseItemContentHintRedisRestApiUrl.fromJson(json)
+        ),
+        () => RemoveProjectEnvResponseItemContentHintRedisRestApiTokenModel(
+          RemoveProjectEnvResponseItemContentHintRedisRestApiToken.fromJson(json)
+        ),
+        () => RemoveProjectEnvResponseItemContentHintRedisRestApiReadOnlyTokenModel(
+          RemoveProjectEnvResponseItemContentHintRedisRestApiReadOnlyToken.fromJson(json)
+        ),
+        () => RemoveProjectEnvResponseItemContentHintBlobReadWriteTokenModel(
+          RemoveProjectEnvResponseItemContentHintBlobReadWriteToken.fromJson(json)
+        ),
+        () => RemoveProjectEnvResponseItemContentHintBlobStoreIdModel(
+          RemoveProjectEnvResponseItemContentHintBlobStoreId.fromJson(json)
+        ),
+        () => RemoveProjectEnvResponseItemContentHintBlobWebhookPublicKeyModel(
+          RemoveProjectEnvResponseItemContentHintBlobWebhookPublicKey.fromJson(json)
+        ),
+        () => RemoveProjectEnvResponseItemContentHintPostgresUrlModel(
+          RemoveProjectEnvResponseItemContentHintPostgresUrl.fromJson(json)
+        ),
+        () => RemoveProjectEnvResponseItemContentHintPostgresUrlNonPoolingModel(
+          RemoveProjectEnvResponseItemContentHintPostgresUrlNonPooling.fromJson(json)
+        ),
+        () => RemoveProjectEnvResponseItemContentHintPostgresPrismaUrlModel(
+          RemoveProjectEnvResponseItemContentHintPostgresPrismaUrl.fromJson(json)
+        ),
+        () => RemoveProjectEnvResponseItemContentHintPostgresUserModel(
+          RemoveProjectEnvResponseItemContentHintPostgresUser.fromJson(json)
+        ),
+        () => RemoveProjectEnvResponseItemContentHintPostgresHostModel(
+          RemoveProjectEnvResponseItemContentHintPostgresHost.fromJson(json)
+        ),
+        () => RemoveProjectEnvResponseItemContentHintPostgresPasswordModel(
+          RemoveProjectEnvResponseItemContentHintPostgresPassword.fromJson(json)
+        ),
+        () => RemoveProjectEnvResponseItemContentHintPostgresDatabaseModel(
+          RemoveProjectEnvResponseItemContentHintPostgresDatabase.fromJson(json)
+        ),
+        () => RemoveProjectEnvResponseItemContentHintPostgresUrlNoSslModel(
+          RemoveProjectEnvResponseItemContentHintPostgresUrlNoSsl.fromJson(json)
+        ),
+        () => RemoveProjectEnvResponseItemContentHintIntegrationStoreSecretModel(
+          RemoveProjectEnvResponseItemContentHintIntegrationStoreSecret.fromJson(json)
+        ),
+        () => RemoveProjectEnvResponseItemContentHintFlagsConnectionStringModel(
+          RemoveProjectEnvResponseItemContentHintFlagsConnectionString.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return RemoveProjectEnvResponseItemContentHintRedisUrlModel(
-        RemoveProjectEnvResponseItemContentHintRedisUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RemoveProjectEnvResponseItemContentHintRedisRestApiUrlModel(
-        RemoveProjectEnvResponseItemContentHintRedisRestApiUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RemoveProjectEnvResponseItemContentHintRedisRestApiTokenModel(
-        RemoveProjectEnvResponseItemContentHintRedisRestApiToken.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RemoveProjectEnvResponseItemContentHintRedisRestApiReadOnlyTokenModel(
-        RemoveProjectEnvResponseItemContentHintRedisRestApiReadOnlyToken.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RemoveProjectEnvResponseItemContentHintBlobReadWriteTokenModel(
-        RemoveProjectEnvResponseItemContentHintBlobReadWriteToken.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RemoveProjectEnvResponseItemContentHintBlobStoreIdModel(
-        RemoveProjectEnvResponseItemContentHintBlobStoreId.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RemoveProjectEnvResponseItemContentHintBlobWebhookPublicKeyModel(
-        RemoveProjectEnvResponseItemContentHintBlobWebhookPublicKey.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RemoveProjectEnvResponseItemContentHintPostgresUrlModel(
-        RemoveProjectEnvResponseItemContentHintPostgresUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RemoveProjectEnvResponseItemContentHintPostgresUrlNonPoolingModel(
-        RemoveProjectEnvResponseItemContentHintPostgresUrlNonPooling.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RemoveProjectEnvResponseItemContentHintPostgresPrismaUrlModel(
-        RemoveProjectEnvResponseItemContentHintPostgresPrismaUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RemoveProjectEnvResponseItemContentHintPostgresUserModel(
-        RemoveProjectEnvResponseItemContentHintPostgresUser.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RemoveProjectEnvResponseItemContentHintPostgresHostModel(
-        RemoveProjectEnvResponseItemContentHintPostgresHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RemoveProjectEnvResponseItemContentHintPostgresPasswordModel(
-        RemoveProjectEnvResponseItemContentHintPostgresPassword.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RemoveProjectEnvResponseItemContentHintPostgresDatabaseModel(
-        RemoveProjectEnvResponseItemContentHintPostgresDatabase.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RemoveProjectEnvResponseItemContentHintPostgresUrlNoSslModel(
-        RemoveProjectEnvResponseItemContentHintPostgresUrlNoSsl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RemoveProjectEnvResponseItemContentHintIntegrationStoreSecretModel(
-        RemoveProjectEnvResponseItemContentHintIntegrationStoreSecret.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RemoveProjectEnvResponseItemContentHintFlagsConnectionStringModel(
-        RemoveProjectEnvResponseItemContentHintFlagsConnectionString.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for RemoveProjectEnvResponseItemContentHint");
   }
 }
@@ -549,5 +415,19 @@ final class RemoveProjectEnvResponseItemContentHintPostgresUserModel extends Rem
 final class RemoveProjectEnvResponseItemContentHintPostgresHostModel extends RemoveProjectEnvResponseItemContentHint {
   final RemoveProjectEnvResponseItemContentHintPostgresHost value;
   const RemoveProjectEnvResponseItemContentHintPostgresHostModel(this.value);
+  @override Object? toJson() => value.toJson();
+}
+
+final class RemoveProjectEnvResponseItemContentHintPostgresPasswordModel
+  extends RemoveProjectEnvResponseItemContentHint {
+  final RemoveProjectEnvResponseItemContentHintPostgresPassword value;
+  const RemoveProjectEnvResponseItemContentHintPostgresPasswordModel(this.value);
+  @override Object? toJson() => value.toJson();
+}
+
+final class RemoveProjectEnvResponseItemContentHintPostgresDatabaseModel
+  extends RemoveProjectEnvResponseItemContentHint {
+  final RemoveProjectEnvResponseItemContentHintPostgresDatabase value;
+  const RemoveProjectEnvResponseItemContentHintPostgresDatabaseModel(this.value);
   @override Object? toJson() => value.toJson();
 }

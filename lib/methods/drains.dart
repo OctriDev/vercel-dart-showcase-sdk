@@ -15,9 +15,6 @@ import '../types.dart';
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-/// [delivery] Typed representation of the `CreateDrainRequestDelivery` API
-///   schema.
-/// [source] Typed representation of the `CreateDrainRequestSource` API schema.
 Future<CreateDrainResponse> createDrain(ClientConfig config,
     {required String name,
     required CreateDrainRequestBodyProjects projects,
@@ -55,7 +52,6 @@ Future<CreateDrainResponse> createDrain(ClientConfig config,
       .data;
 }
 
-
 /// Lists drains owned by the authenticated team. Use `projectId` to filter the results and `includeMetadata` to control
 /// whether metadata is included; metadata is excluded by default.
 ///
@@ -83,7 +79,6 @@ Future<GetDrainsResponse> getDrains(ClientConfig config,
       .data;
 }
 
-
 /// Deletes a specific Drain identified by its path parameter. Use `teamId` or `slug` to perform the request on behalf
 /// of a team. The successful response has no content.
 ///
@@ -105,7 +100,6 @@ Future<void> deleteDrain(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves a Drain by its identifier. Use `id` in the path to select the Drain, and use `teamId` or `slug` to make
 /// the request on behalf of a team.
@@ -129,7 +123,6 @@ Future<GetDrainResponse> getDrain(ClientConfig config,
       .data;
 }
 
-
 /// Updates the configuration of an existing Drain. Send only the fields you want to change, such as `name`, `delivery`,
 /// or `status`; `status` can be `enabled` or `disabled`. You can also update its project scope, schemas, sampling
 /// rules, transforms, filter, or source.
@@ -138,10 +131,6 @@ Future<GetDrainResponse> getDrain(ClientConfig config,
 ///
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
-/// [filter] Typed representation of the `UpdateDrainRequestFilter` API schema.
-/// [delivery] Typed representation of the `UpdateDrainRequestDelivery` API
-///   schema.
-/// [source] Typed representation of the `UpdateDrainRequestSource` API schema.
 Future<UpdateDrainResponse> updateDrain(ClientConfig config,
     {required String id,
     String? teamId,
@@ -183,14 +172,11 @@ Future<UpdateDrainResponse> updateDrain(ClientConfig config,
       .data;
 }
 
-
 /// Validates a Drain delivery configuration by sending sample events. Provide `schemas` and `delivery` to check the
 /// configuration without creating or updating a Drain. The response reports the validation result.
 ///
 /// Validate the delivery configuration of a Drain using sample events.
 ///
-/// [delivery] Typed representation of the `TestDrainRequestDelivery` API
-///   schema.
 /// [teamId] The Team identifier to perform the request on behalf of.
 /// [slug] The Team slug to perform the request on behalf of.
 Future<TestDrainResponse> testDrain(ClientConfig config,

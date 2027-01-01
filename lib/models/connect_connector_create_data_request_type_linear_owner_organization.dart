@@ -3,7 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
 /// Linear organization that owns the OAuth application.
 class ConnectConnectorCreateDataRequestTypeLinearOwnerOrganization implements SdkJsonModel {
   /// Linear organization ID.

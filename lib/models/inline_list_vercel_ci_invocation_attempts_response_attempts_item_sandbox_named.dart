@@ -206,7 +206,6 @@ class ListVercelCiInvocationAttemptsResponseAttemptsItem implements SdkJsonModel
   final String invocationId;
   final double attempt;
   final String teamId;
-  /// Typed representation of the `ListVercelCiInvocationAttemptsResponseAttemptsItemSource` API schema.
   final ListVercelCiInvocationAttemptsResponseAttemptsItemSource source;
   final double createdAt;
   final String repositoryKey;

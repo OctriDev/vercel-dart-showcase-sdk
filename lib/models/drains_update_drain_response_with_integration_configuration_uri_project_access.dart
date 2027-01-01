@@ -3,7 +3,6 @@
 
 part of 'drains_update.dart';
 
-// drains_update domain models
 class UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessAll implements SdkJsonModel {
   final UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessAllAccess access;
   final UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessAllManagedBy managedBy;
@@ -120,29 +119,16 @@ sealed class UpdateDrainResponseWithIntegrationConfigurationUriProjectAccess ext
   const UpdateDrainResponseWithIntegrationConfigurationUriProjectAccess();
   factory UpdateDrainResponseWithIntegrationConfigurationUriProjectAccess.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessAll.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessAllModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessSome.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessSomeModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateDrainResponseWithIntegrationConfigurationUriProjectAccess>(json, [
+        () => UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessAllModel(
+          UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessAll.fromJson(json)
+        ),
+        () => UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessSomeModel(
+          UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessSome.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessAllModel(
-        UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessAll.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessSomeModel(
-        UpdateDrainResponseWithIntegrationConfigurationUriProjectAccessSome.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateDrainResponseWithIntegrationConfigurationUriProjectAccess");
   }
 }

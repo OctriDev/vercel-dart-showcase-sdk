@@ -3,7 +3,6 @@
 
 part of 'marketplace.dart';
 
-// marketplace domain models
 sealed class GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValue extends SdkUnion {
   const GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValue();
   factory GetIntegrationResourceResponseCustomClaimsClaimRulesItemClaimsValue.fromJson(Object? json) {

@@ -3,7 +3,6 @@
 
 part of 'feature_flags_flag.dart';
 
-// feature_flags_flag domain models
 class FlagEnvironmentsValueRulesItemConditionsItemRhsWithItems implements SdkJsonModel {
   final List<FlagEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItem> items;
   final FlagEnvironmentsValueRulesItemConditionsItemRhsWithItemsType type;
@@ -108,29 +107,16 @@ sealed class FlagEnvironmentsValueRulesItemConditionsItemRhs extends SdkUnion {
     if (json is String) { return FlagEnvironmentsValueRulesItemConditionsItemRhsString(json); }
     if (json is num) { return FlagEnvironmentsValueRulesItemConditionsItemRhsDouble(json.toDouble()); }
     if (json is Map<String, dynamic>) {
-      try {
-        final value = FlagEnvironmentsValueRulesItemConditionsItemRhsWithItems.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return FlagEnvironmentsValueRulesItemConditionsItemRhsWithItemsModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = FlagEnvironmentsValueRulesItemConditionsItemRhsRegex.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return FlagEnvironmentsValueRulesItemConditionsItemRhsRegexModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<FlagEnvironmentsValueRulesItemConditionsItemRhs>(json, [
+        () => FlagEnvironmentsValueRulesItemConditionsItemRhsWithItemsModel(
+          FlagEnvironmentsValueRulesItemConditionsItemRhsWithItems.fromJson(json)
+        ),
+        () => FlagEnvironmentsValueRulesItemConditionsItemRhsRegexModel(
+          FlagEnvironmentsValueRulesItemConditionsItemRhsRegex.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return FlagEnvironmentsValueRulesItemConditionsItemRhsWithItemsModel(
-        FlagEnvironmentsValueRulesItemConditionsItemRhsWithItems.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return FlagEnvironmentsValueRulesItemConditionsItemRhsRegexModel(
-        FlagEnvironmentsValueRulesItemConditionsItemRhsRegex.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     try {
       return FlagEnvironmentsValueRulesItemConditionsItemRhsPresetModel(
         FlagEnvironmentsValueRulesItemConditionsItemRhsPreset.fromJson(json as bool)

@@ -3,7 +3,6 @@
 
 part of 'marketplace.dart';
 
-// marketplace domain models
 class SubmitBillingDataBodyBillingItem implements SdkJsonModel {
   /// Partner's billing plan ID.
   final String billingPlanId;

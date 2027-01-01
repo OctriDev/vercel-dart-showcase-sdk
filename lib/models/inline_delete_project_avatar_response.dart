@@ -22,7 +22,6 @@ class DeleteProjectAvatarResponse implements SdkJsonModel {
   final String? connectConfigurationId;
   final List<DeleteProjectAvatarResponseConnectConfigurationsItem>? connectConfigurations;
   final double? createdAt;
-  /// Typed representation of the `DeleteProjectAvatarResponseCreator` API schema.
   final DeleteProjectAvatarResponseCreator? creator;
   final DeleteProjectAvatarResponseCrons? crons;
   final List<DeleteProjectAvatarResponseCustomEnvironmentsItem>? customEnvironments;
@@ -45,7 +44,6 @@ class DeleteProjectAvatarResponse implements SdkJsonModel {
   final DeleteProjectAvatarResponseEnablePreviewFeedback? enablePreviewFeedback;
   final DeleteProjectAvatarResponseEnableProductionFeedback? enableProductionFeedback;
   final List<DeleteProjectAvatarResponseEnvItem>? env;
-  /// Typed representation of the `DeleteProjectAvatarResponseExpiration` API schema.
   final DeleteProjectAvatarResponseExpiration? expiration;
   final DeleteProjectAvatarResponseFeatures? features;
   final DeleteProjectAvatarResponseFramework? framework;
@@ -63,10 +61,8 @@ class DeleteProjectAvatarResponse implements SdkJsonModel {
   final DeleteProjectAvatarResponseLastAliasRequest? lastAliasRequest;
   final Map<String, dynamic>? lastRollbackTarget;
   final List<DeleteProjectAvatarResponseLatestDeploymentsItem>? latestDeployments;
-  /// Typed representation of the `DeleteProjectAvatarResponseLink` API schema.
   final DeleteProjectAvatarResponseLink? link;
   final DeleteProjectAvatarResponseLive? live;
-  /// Typed representation of the `DeleteProjectAvatarResponseMicrofrontends` API schema.
   final DeleteProjectAvatarResponseMicrofrontends? microfrontends;
   final String name;
   final DeleteProjectAvatarResponseNodeVersion nodeVersion;
@@ -111,7 +107,6 @@ class DeleteProjectAvatarResponse implements SdkJsonModel {
   final String? transferredFromAccountId;
   final double? transferStartedAt;
   final String? transferToAccountId;
-  /// Typed representation of the `DeleteProjectAvatarResponseTrustedIps` API schema.
   final DeleteProjectAvatarResponseTrustedIps? trustedIps;
   final DeleteProjectAvatarResponseTrustedSources? trustedSources;
   final double? updatedAt;

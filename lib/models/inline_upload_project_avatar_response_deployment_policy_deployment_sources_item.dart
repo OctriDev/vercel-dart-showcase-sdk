@@ -193,7 +193,6 @@ class UploadProjectAvatarResponseDismissedToastsItem implements SdkJsonModel {
   final UploadProjectAvatarResponseDismissedToastsItemAction action;
   final double dismissedAt;
   final String key;
-  /// Typed representation of the `UploadProjectAvatarResponseDismissedToastsItemValue` API schema.
   final UploadProjectAvatarResponseDismissedToastsItemValue? value;
 
   const UploadProjectAvatarResponseDismissedToastsItem({
@@ -296,7 +295,6 @@ class UploadProjectAvatarResponseEnvItemInternalContentHint implements SdkJsonMo
 class UploadProjectAvatarResponseEnvItem implements SdkJsonModel {
   final String? comment;
   final String? configurationId;
-  /// Typed representation of the `UploadProjectAvatarResponseEnvItemContentHint` API schema.
   final UploadProjectAvatarResponseEnvItemContentHint? contentHint;
   final double? createdAt;
   final String? createdBy;

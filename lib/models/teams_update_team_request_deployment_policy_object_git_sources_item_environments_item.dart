@@ -3,7 +3,6 @@
 
 part of 'teams.dart';
 
-// teams domain models
 class UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemSystem implements SdkJsonModel {
   final UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemSystemType type;
   final UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemSystemTarget target;
@@ -102,29 +101,16 @@ sealed class UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsIt
   const UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItem();
   factory UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemSystem.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemSystemModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemCustom.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemCustomModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItem>(json, [
+        () => UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemSystemModel(
+          UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemSystem.fromJson(json)
+        ),
+        () => UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemCustomModel(
+          UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemCustom.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemSystemModel(
-        UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemSystem.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemCustomModel(
-        UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItemCustom.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for UpdateTeamRequestDeploymentPolicyObjectGitSourcesItemEnvironmentsItem"
     );

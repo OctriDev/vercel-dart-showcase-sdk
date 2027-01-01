@@ -12,7 +12,6 @@ class ListVercelCiTaskDefinitionsResponseTaskDefinitionsItem implements SdkJsonM
   final String taskDefinitionId;
   final String name;
   final String? packageDirectory;
-  /// Typed representation of the `ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperation` API schema.
   final ListVercelCiTaskDefinitionsResponseTaskDefinitionsItemOperation operation;
   final List<String> dependencyTaskDefinitionIds;
   final double createdAt;
@@ -173,7 +172,6 @@ class ListVercelCiTaskRunsResponseTaskRunsItemStarted implements SdkJsonModel {
 
 class ListVercelCiTaskRunsResponseTaskRunsItemCompleted implements SdkJsonModel {
   final double completedAt;
-  /// Typed representation of the `ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusion` API schema.
   final ListVercelCiTaskRunsResponseTaskRunsItemCompletedConclusion conclusion;
 
   const ListVercelCiTaskRunsResponseTaskRunsItemCompleted({required this.completedAt, required this.conclusion});

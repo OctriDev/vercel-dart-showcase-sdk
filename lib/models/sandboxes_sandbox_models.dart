@@ -3,7 +3,6 @@
 
 part of 'sandboxes_sandbox.dart';
 
-// sandboxes_sandbox domain models
 /// HTTP header injection rules for outgoing requests matching specific domains.
 class SandboxInjectionRule implements SdkJsonModel {
   /// The domain (or pattern) that this injection rule applies to. Supports wildcards like *.vercel.com.

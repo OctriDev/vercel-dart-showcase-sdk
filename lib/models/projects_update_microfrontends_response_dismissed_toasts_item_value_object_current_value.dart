@@ -3,7 +3,6 @@
 
 part of 'projects_update_microfrontends.dart';
 
-// projects_update_microfrontends domain models
 sealed class UpdateMicrofrontendsResponseDismissedToastsItemValueObjectCurrentValue extends SdkUnion {
   const UpdateMicrofrontendsResponseDismissedToastsItemValueObjectCurrentValue();
   factory UpdateMicrofrontendsResponseDismissedToastsItemValueObjectCurrentValue.fromJson(Object? json) {

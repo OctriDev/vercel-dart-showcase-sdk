@@ -3,7 +3,6 @@
 
 part of 'marketplace.dart';
 
-// marketplace domain models
 class UpdateInstallationRequestNotificationObject implements SdkJsonModel {
   final UpdateInstallationRequestNotificationObjectLevel level;
   final String title;

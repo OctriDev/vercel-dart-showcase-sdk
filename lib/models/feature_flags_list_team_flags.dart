@@ -3,7 +3,6 @@
 
 part of 'feature_flags_list.dart';
 
-// feature_flags_list domain models
 /// The kind of flags to retrieve.
 final class ListTeamFlagsKind {
 

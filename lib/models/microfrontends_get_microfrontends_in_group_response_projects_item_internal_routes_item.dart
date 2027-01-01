@@ -3,7 +3,6 @@
 
 part of 'microfrontends.dart';
 
-// microfrontends domain models
 class GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithStatus implements SdkJsonModel {
   final double? expiry;
   final String src;
@@ -142,29 +141,16 @@ sealed class GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItem exte
   const GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItem();
   factory GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithStatus.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithStatusModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHas.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItem>(json, [
+        () => GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithStatusModel(
+          GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithStatus.fromJson(json)
+        ),
+        () => GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasModel(
+          GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHas.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithStatusModel(
-        GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithStatus.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHasModel(
-        GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItemWithHas.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetMicrofrontendsInGroupResponseProjectsItemInternalRoutesItem");
   }
 }

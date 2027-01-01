@@ -3,7 +3,6 @@
 
 part of 'feature_flags_list.dart';
 
-// feature_flags_list domain models
 class ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsWithItems
   implements SdkJsonModel {
   final List<ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItem> items;
@@ -122,29 +121,18 @@ sealed class ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemC
       return ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsDouble(json.toDouble());
     }
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsWithItems.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsWithItemsModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsRegex.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsRegexModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhs>(
+        json,
+        [
+          () => ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsWithItemsModel(
+            ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsWithItems.fromJson(json)
+          ),
+          () => ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsRegexModel(
+            ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsRegex.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsWithItemsModel(
-        ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsWithItems.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsRegexModel(
-        ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsRegex.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     try {
       return ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsPresetModel(
         ListFlagVersionsResponseVersionsItemDataEnvironmentsValueRulesItemConditionsItemRhsPreset.fromJson(json as bool)

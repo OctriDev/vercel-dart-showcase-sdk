@@ -3,7 +3,6 @@
 
 part of 'authentication.dart';
 
-// authentication domain models
 /// Authentication token metadata.
 class AuthToken implements SdkJsonModel {
   /// Timestamp (in milliseconds) of when the token was most recently used.
@@ -129,13 +128,10 @@ class AuthToken implements SdkJsonModel {
   };
 }
 
-/// Optional object value serialized in the `sudo` wire field.
 class AuthTokenScopesItemUserSudo implements SdkJsonModel {
-  /// Required `number` value serialized in the `expiresAt` wire field.
   final double expiresAt;
   /// Possible step-up auth origins
   final AuthTokenScopesItemUserSudoOrigin origin;
-  /// Optional `number` value serialized in the `verifiedAt` wire field.
   final double? verifiedAt;
 
   const AuthTokenScopesItemUserSudo({required this.expiresAt, required this.origin, this.verifiedAt});
@@ -175,15 +171,10 @@ class AuthTokenScopesItemUserSudo implements SdkJsonModel {
 
 /// The access scopes granted to the token.
 class AuthTokenScopesItemUser implements SdkJsonModel {
-  /// Required `number` value serialized in the `createdAt` wire field.
   final double createdAt;
-  /// Optional `number` value serialized in the `expiresAt` wire field.
   final double? expiresAt;
-  /// Optional enumerated value serialized in the `origin` wire field.
   final AuthTokenScopesItemUserOrigin? origin;
-  /// Optional object value serialized in the `sudo` wire field.
   final AuthTokenScopesItemUserSudo? sudo;
-  /// Required enumerated value serialized in the `type` wire field.
   final AuthTokenScopesItemUserType type;
 
   const AuthTokenScopesItemUser({required this.createdAt, this.expiresAt, this.origin, this.sudo, required this.type});
@@ -233,15 +224,10 @@ class AuthTokenScopesItemUser implements SdkJsonModel {
 
 /// The access scopes granted to the token.
 class AuthTokenScopesItemTeam implements SdkJsonModel {
-  /// Required `number` value serialized in the `createdAt` wire field.
   final double createdAt;
-  /// Optional `number` value serialized in the `expiresAt` wire field.
   final double? expiresAt;
-  /// Optional enumerated value serialized in the `origin` wire field.
   final AuthTokenScopesItemTeamOrigin? origin;
-  /// Required `string` value serialized in the `teamId` wire field.
   final String teamId;
-  /// Required enumerated value serialized in the `type` wire field.
   final AuthTokenScopesItemTeamType type;
 
   const AuthTokenScopesItemTeam({
@@ -299,21 +285,12 @@ sealed class AuthTokenScopesItem extends SdkUnion {
   const AuthTokenScopesItem();
   factory AuthTokenScopesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = AuthTokenScopesItemUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return AuthTokenScopesItemUserModel(value); }
-      } catch (_) {}
-      try {
-        final value = AuthTokenScopesItemTeam.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return AuthTokenScopesItemTeamModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<AuthTokenScopesItem>(json, [
+        () => AuthTokenScopesItemUserModel(AuthTokenScopesItemUser.fromJson(json)),
+        () => AuthTokenScopesItemTeamModel(AuthTokenScopesItemTeam.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return AuthTokenScopesItemUserModel(AuthTokenScopesItemUser.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return AuthTokenScopesItemTeamModel(AuthTokenScopesItemTeam.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
     throw FormatException("No variant matched for AuthTokenScopesItem");
   }
 }

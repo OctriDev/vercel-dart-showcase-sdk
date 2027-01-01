@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_domains.dart';
 
-// projects_list_projects_domains domain models
 /// Domains sort order by createdAt
 final class ListProjectsDomainsOrder {
 

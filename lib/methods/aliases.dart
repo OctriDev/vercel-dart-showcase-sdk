@@ -30,7 +30,6 @@ Future<ListAliasesForDeploymentResponse>
       .data;
 }
 
-
 /// Creates an alias for the deployment identified by a deployment or alias ID or URL. Provide the alias name in
 /// `alias`, and optionally set `redirect` to route the alias to another hostname with a 307 status code. If the alias
 /// is already assigned to another deployment, it is removed from that deployment and assigned to this one.
@@ -66,7 +65,6 @@ Future<AssignAliasResponse> assignAlias(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists aliases for the authenticated user or team, with optional filters for domain, project, creation time, or
 /// rollback deployment. Use `limit` to control the number of aliases returned, and inspect `pagination` for the
@@ -115,7 +113,6 @@ Future<ListAliasesResponse> listAliases(ClientConfig config,
       .data;
 }
 
-
 /// Retrieves an alias by its hostname or alias ID. Use `projectId` to restrict the result to an alias assigned to a
 /// specific project, or use `since` and `until` to filter by creation time.
 ///
@@ -155,7 +152,6 @@ Future<GetAliasResponse> getAlias(ClientConfig config,
       .data;
 }
 
-
 /// Deletes an alias by its ID or alias name. Use `teamId` or `slug` to specify the team context for the request. A
 /// successful response confirms that the alias was removed.
 ///
@@ -178,7 +174,6 @@ Future<DeleteAliasResponse> deleteAlias(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Updates protection-bypass settings for an alias or deployment URL. Use the request body to configure a shareable
 /// link, user-scoped access, or an override for access behavior. The `ttl` value for a shareable link cannot exceed

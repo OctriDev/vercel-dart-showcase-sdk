@@ -140,7 +140,6 @@ class ListVercelCiJobRunsResponseJobRunsItemStarted implements SdkJsonModel {
 
 class ListVercelCiJobRunsResponseJobRunsItemCompleted implements SdkJsonModel {
   final double completedAt;
-  /// Typed representation of the `ListVercelCiJobRunsResponseJobRunsItemCompletedConclusion` API schema.
   final ListVercelCiJobRunsResponseJobRunsItemCompletedConclusion conclusion;
 
   const ListVercelCiJobRunsResponseJobRunsItemCompleted({required this.completedAt, required this.conclusion});
@@ -319,7 +318,6 @@ class GetVercelCiJobRunResponseJobRunStarted implements SdkJsonModel {
 
 class GetVercelCiJobRunResponseJobRunCompleted implements SdkJsonModel {
   final double completedAt;
-  /// Typed representation of the `GetVercelCiJobRunResponseJobRunCompletedConclusion` API schema.
   final GetVercelCiJobRunResponseJobRunCompletedConclusion conclusion;
 
   const GetVercelCiJobRunResponseJobRunCompleted({required this.completedAt, required this.conclusion});

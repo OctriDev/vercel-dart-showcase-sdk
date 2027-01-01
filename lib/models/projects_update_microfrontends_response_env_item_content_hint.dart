@@ -3,7 +3,6 @@
 
 part of 'projects_update_microfrontends.dart';
 
-// projects_update_microfrontends domain models
 class UpdateMicrofrontendsResponseEnvItemContentHintRedisUrl implements SdkJsonModel {
   final String storeId;
   final UpdateMicrofrontendsResponseEnvItemContentHintRedisUrlType type;

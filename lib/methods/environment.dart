@@ -42,7 +42,6 @@ Future<CreateSharedEnvVariableResponse>
       .data;
 }
 
-
 /// Lists shared environment variables for a team, with optional filters for search terms, projects, and variable IDs.
 /// Use the exclusion filters to omit specified IDs or project associations from the results. The response includes
 /// variable records and pagination information.
@@ -87,7 +86,6 @@ Future<ListSharedEnvVariableResponse> listSharedEnvVariable(ClientConfig config,
       .data;
 }
 
-
 /// Updates one or more shared environment variables for a team. Provide an `updates` object keyed by environment
 /// variable IDs, with each value containing the changes to apply. The response separates updated variables from entries
 /// that failed.
@@ -114,7 +112,6 @@ Future<UpdateSharedEnvVariableResponse>
       .data;
 }
 
-
 /// Deletes one or more shared environment variables for a team. Supply their identifiers in the `ids` array and use
 /// `teamId` or `slug` to select the team context. The response reports which identifiers were deleted and which failed.
 ///
@@ -138,7 +135,6 @@ Future<DeleteSharedEnvVariableResponse>
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves the decrypted value and metadata for a shared environment variable. Supply its `id` and, when needed,
 /// `teamId` or `slug` to select the team context. The response includes whether the value is decrypted and the projects
@@ -165,7 +161,6 @@ Future<GetSharedEnvVarResponse> getSharedEnvVar(ClientConfig config,
       .data;
 }
 
-
 /// Disconnects a shared environment variable from a project without deleting the variable. Supply the variable's `id`
 /// and the target `projectId`, and use `teamId` or `slug` to select the team context. The response identifies the
 /// shared environment variable that was unlinked.
@@ -185,7 +180,7 @@ Future<UnlinkSharedEnvVariableResponse>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<UnlinkSharedEnvVariableResponse>('PATCH',
           '/v1/env/${SdkUtils.pathSegment('id', id)}/unlink'
-'/${SdkUtils.pathSegment('projectId', projectId)}',
+              '/${SdkUtils.pathSegment('projectId', projectId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'unlinkSharedEnvVariable',
@@ -193,7 +188,6 @@ Future<UnlinkSharedEnvVariableResponse>
           options: requestOptions))
       .data;
 }
-
 
 /// Creates a custom environment for a project. Provide a `slug` and, if needed, a `description`, branch-matching
 /// configuration, or source for copied environment variables. The environment cannot be named Production or Preview.
@@ -228,7 +222,7 @@ Future<CreateCustomEnvironmentResponse>
 
   return (await sdkRequest<CreateCustomEnvironmentResponse>('POST',
           '/v9/projects/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/custom-environments',
+              '/custom-environments',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -242,7 +236,6 @@ Future<CreateCustomEnvironmentResponse>
           options: requestOptions))
       .data;
 }
-
 
 /// Lists custom environments configured for a project. Use `gitBranch` to filter the results to environments associated
 /// with a specific Git branch.
@@ -261,7 +254,7 @@ Future<ListEnvironmentCustomResponse> listEnvironmentCustom(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<ListEnvironmentCustomResponse>('GET',
           '/v9/projects/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/custom-environments',
+              '/custom-environments',
           config: config,
           query: {'gitBranch': gitBranch, 'teamId': teamId, 'slug': slug},
           operationId: 'listEnvironmentCustom',
@@ -269,7 +262,6 @@ Future<ListEnvironmentCustomResponse> listEnvironmentCustom(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves a custom environment from a project by its identifier or slug. Use the project identifier or name together
 /// with `environmentSlugOrId` to select the environment.
@@ -289,8 +281,8 @@ Future<GetCustomEnvironmentResponse> getCustomEnvironment(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetCustomEnvironmentResponse>('GET',
           '/v9/projects/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/custom-environments'
-'/${SdkUtils.pathSegment('environmentSlugOrId', environmentSlugOrId)}',
+              '/custom-environments'
+              '/${SdkUtils.pathSegment('environmentSlugOrId', environmentSlugOrId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getCustomEnvironment',
@@ -298,7 +290,6 @@ Future<GetCustomEnvironmentResponse> getCustomEnvironment(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Updates a custom environment’s slug, description, or branch-matching configuration. Supply only the properties you
 /// want to change; the environment cannot be named Production or Preview.
@@ -333,8 +324,8 @@ Future<UpdateCustomEnvironmentResponse>
 
   return (await sdkRequest<UpdateCustomEnvironmentResponse>('PATCH',
           '/v9/projects/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/custom-environments'
-'/${SdkUtils.pathSegment('environmentSlugOrId', environmentSlugOrId)}',
+              '/custom-environments'
+              '/${SdkUtils.pathSegment('environmentSlugOrId', environmentSlugOrId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -347,7 +338,6 @@ Future<UpdateCustomEnvironmentResponse>
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a custom environment from a project. You can set `deleteUnassignedEnvironmentVariables` in the request body
 /// to also delete environment variables that are not assigned to any environments.
@@ -371,8 +361,8 @@ Future<RemoveCustomEnvironmentResponse>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<RemoveCustomEnvironmentResponse>('DELETE',
           '/v9/projects/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/custom-environments'
-'/${SdkUtils.pathSegment('environmentSlugOrId', environmentSlugOrId)}',
+              '/custom-environments'
+              '/${SdkUtils.pathSegment('environmentSlugOrId', environmentSlugOrId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {

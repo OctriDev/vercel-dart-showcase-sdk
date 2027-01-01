@@ -3,8 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
-/// Required object value serialized in the `slashCommands[]` wire field.
 class ConnectConnectorUpdateDataTypeSlackSlashCommandsItem implements SdkJsonModel {
   /// Slash command including its leading slash.
   final String command;
@@ -58,7 +56,6 @@ class ConnectConnectorUpdateDataTypeSlackSlashCommandsItem implements SdkJsonMod
   };
 }
 
-/// Required object value serialized in the `shortcuts[]` wire field.
 class ConnectConnectorUpdateDataTypeSlackShortcutsItem implements SdkJsonModel {
   /// Where Slack exposes the shortcut.
   final ConnectConnectorUpdateDataTypeSlackShortcutsItemType type;
@@ -117,7 +114,6 @@ class ConnectConnectorUpdateDataTypeSlackShortcutsItem implements SdkJsonModel {
   };
 }
 
-/// Optional object value serialized in the `data` wire field.
 class ConnectConnectorUpdateDataTypeSlack implements SdkJsonModel {
   /// Slack app ID.
   final String? appId;
@@ -226,7 +222,6 @@ class ConnectConnectorUpdateDataTypeSlack implements SdkJsonModel {
   };
 }
 
-/// Optional object value serialized in the `data` wire field.
 class ConnectConnectorUpdateDataTypeSnowflake implements SdkJsonModel {
   /// Snowflake account identifier.
   final String? accountIdentifier;
@@ -267,7 +262,6 @@ class ConnectConnectorUpdateDataTypeSnowflake implements SdkJsonModel {
   };
 }
 
-/// Optional object value serialized in the `data` wire field.
 class ConnectConnectorUpdateDataTypeSnowflakeWif implements SdkJsonModel {
   /// Snowflake account identifier.
   final String? accountIdentifier;
@@ -296,9 +290,7 @@ class ConnectConnectorUpdateDataTypeSnowflakeWif implements SdkJsonModel {
   };
 }
 
-/// Optional object value serialized in the `data` wire field.
 class ConnectConnectorUpdateDataTypeLinq implements SdkJsonModel {
-  /// Optional array value serialized in the `phoneNumbers` wire field.
   final List<String>? phoneNumbers;
 
   const ConnectConnectorUpdateDataTypeLinq({this.phoneNumbers});
@@ -322,7 +314,6 @@ class ConnectConnectorUpdateDataTypeLinq implements SdkJsonModel {
   };
 }
 
-/// Optional object value serialized in the `data` wire field.
 class ConnectConnectorUpdateDataTypeSendblue implements SdkJsonModel {
   /// Sendblue API key id (`sb-api-key-id`).
   final String? apiKeyId;
@@ -358,7 +349,6 @@ class ConnectConnectorUpdateDataTypeSendblue implements SdkJsonModel {
   };
 }
 
-/// Optional object value serialized in the `data` wire field.
 class ConnectConnectorUpdateDataTypePhoton implements SdkJsonModel {
   /// Whether Connect should recreate the Photon webhook.
   final bool? repairWebhook;
@@ -382,4 +372,113 @@ class ConnectConnectorUpdateDataTypePhoton implements SdkJsonModel {
   Map<String, dynamic> toJson() => {
     if (repairWebhook case final value?) 'repairWebhook': value,
   };
+}
+
+sealed class ConnectConnectorUpdateData extends SdkUnion {
+  const ConnectConnectorUpdateData();
+  factory ConnectConnectorUpdateData.fromJson(Object? json) {
+    if (json is Map<String, dynamic>) {
+      try {
+        final value = ConnectConnectorUpdateDataTypeOauth.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorUpdateDataTypeOauthModel(value); }
+      } catch (_) {}
+      try {
+        final value = ConnectConnectorUpdateDataTypeApiKey.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorUpdateDataTypeApiKeyModel(value); }
+      } catch (_) {}
+      try {
+        final value = ConnectConnectorUpdateDataTypeGithub.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorUpdateDataTypeGithubModel(value); }
+      } catch (_) {}
+      try {
+        final value = ConnectConnectorUpdateDataTypeLinear.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorUpdateDataTypeLinearModel(value); }
+      } catch (_) {}
+      try {
+        final value = ConnectConnectorUpdateDataTypeSalesforce.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorUpdateDataTypeSalesforceModel(value); }
+      } catch (_) {}
+      try {
+        final value = ConnectConnectorUpdateDataTypeSlack.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorUpdateDataTypeSlackModel(value); }
+      } catch (_) {}
+      try {
+        final value = ConnectConnectorUpdateDataTypeSnowflake.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorUpdateDataTypeSnowflakeModel(value); }
+      } catch (_) {}
+      try {
+        final value = ConnectConnectorUpdateDataTypeSnowflakeWif.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorUpdateDataTypeSnowflakeWifModel(value); }
+      } catch (_) {}
+      try {
+        final value = ConnectConnectorUpdateDataTypeLinq.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorUpdateDataTypeLinqModel(value); }
+      } catch (_) {}
+      try {
+        final value = ConnectConnectorUpdateDataTypeSendblue.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorUpdateDataTypeSendblueModel(value); }
+      } catch (_) {}
+      try {
+        final value = ConnectConnectorUpdateDataTypePhoton.fromJson(json);
+        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorUpdateDataTypePhotonModel(value); }
+      } catch (_) {}
+    }
+    if (json is Map) { return ConnectConnectorUpdateDataMap(Map<String, Object?>.from(json)); }
+    try {
+      return ConnectConnectorUpdateDataTypeOauthModel(
+        ConnectConnectorUpdateDataTypeOauth.fromJson(json as Map<String, dynamic>)
+      );
+    } catch (_) {}
+    try {
+      return ConnectConnectorUpdateDataTypeApiKeyModel(
+        ConnectConnectorUpdateDataTypeApiKey.fromJson(json as Map<String, dynamic>)
+      );
+    } catch (_) {}
+    try {
+      return ConnectConnectorUpdateDataTypeGithubModel(
+        ConnectConnectorUpdateDataTypeGithub.fromJson(json as Map<String, dynamic>)
+      );
+    } catch (_) {}
+    try {
+      return ConnectConnectorUpdateDataTypeLinearModel(
+        ConnectConnectorUpdateDataTypeLinear.fromJson(json as Map<String, dynamic>)
+      );
+    } catch (_) {}
+    try {
+      return ConnectConnectorUpdateDataTypeSalesforceModel(
+        ConnectConnectorUpdateDataTypeSalesforce.fromJson(json as Map<String, dynamic>)
+      );
+    } catch (_) {}
+    try {
+      return ConnectConnectorUpdateDataTypeSlackModel(
+        ConnectConnectorUpdateDataTypeSlack.fromJson(json as Map<String, dynamic>)
+      );
+    } catch (_) {}
+    try {
+      return ConnectConnectorUpdateDataTypeSnowflakeModel(
+        ConnectConnectorUpdateDataTypeSnowflake.fromJson(json as Map<String, dynamic>)
+      );
+    } catch (_) {}
+    try {
+      return ConnectConnectorUpdateDataTypeSnowflakeWifModel(
+        ConnectConnectorUpdateDataTypeSnowflakeWif.fromJson(json as Map<String, dynamic>)
+      );
+    } catch (_) {}
+    try {
+      return ConnectConnectorUpdateDataTypeLinqModel(
+        ConnectConnectorUpdateDataTypeLinq.fromJson(json as Map<String, dynamic>)
+      );
+    } catch (_) {}
+    try {
+      return ConnectConnectorUpdateDataTypeSendblueModel(
+        ConnectConnectorUpdateDataTypeSendblue.fromJson(json as Map<String, dynamic>)
+      );
+    } catch (_) {}
+    try {
+      return ConnectConnectorUpdateDataTypePhotonModel(
+        ConnectConnectorUpdateDataTypePhoton.fromJson(json as Map<String, dynamic>)
+      );
+    } catch (_) {}
+    throw FormatException("No variant matched for ConnectConnectorUpdateData");
+  }
 }

@@ -3,7 +3,6 @@
 
 part of 'deployments_get_deployment_response.dart';
 
-// deployments_get_deployment_response domain models
 class GetDeploymentResponseLambdasResourceConfig implements SdkJsonModel {
   /// Build machine configuration recorded for this deployment's build. See {@link DeploymentBuildMachine}. Distinct
   /// from the team/user `resourceConfig.buildMachine`, which only carries `default`.

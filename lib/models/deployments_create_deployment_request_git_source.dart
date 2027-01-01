@@ -3,7 +3,6 @@
 
 part of 'deployments_create_deployment_request.dart';
 
-// deployments_create_deployment_request domain models
 class CreateDeploymentRequestGitSourceVercel implements SdkJsonModel {
   final CreateDeploymentRequestGitSourceVercelType type;
   /// The stable Vercel Git repository ID.

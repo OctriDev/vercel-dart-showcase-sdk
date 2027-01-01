@@ -3,7 +3,6 @@
 
 part of 'rolling_release.dart';
 
-// rolling_release domain models
 class GetRollingReleaseBillingStatusResponsePlanNotSupported implements SdkJsonModel {
   final GetRollingReleaseBillingStatusResponsePlanNotSupportedAvailableSlots availableSlots;
   final String message;
@@ -245,51 +244,22 @@ sealed class GetRollingReleaseBillingStatusResponse extends SdkUnion {
   const GetRollingReleaseBillingStatusResponse();
   factory GetRollingReleaseBillingStatusResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetRollingReleaseBillingStatusResponsePlanNotSupported.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetRollingReleaseBillingStatusResponsePlanNotSupportedModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetRollingReleaseBillingStatusResponseUnlimited.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetRollingReleaseBillingStatusResponseUnlimitedModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetRollingReleaseBillingStatusResponseNoAvailableSlots.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetRollingReleaseBillingStatusResponseNoAvailableSlotsModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetRollingReleaseBillingStatusResponseAvailableSlots.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetRollingReleaseBillingStatusResponseAvailableSlotsModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetRollingReleaseBillingStatusResponse>(json, [
+        () => GetRollingReleaseBillingStatusResponsePlanNotSupportedModel(
+          GetRollingReleaseBillingStatusResponsePlanNotSupported.fromJson(json)
+        ),
+        () => GetRollingReleaseBillingStatusResponseUnlimitedModel(
+          GetRollingReleaseBillingStatusResponseUnlimited.fromJson(json)
+        ),
+        () => GetRollingReleaseBillingStatusResponseNoAvailableSlotsModel(
+          GetRollingReleaseBillingStatusResponseNoAvailableSlots.fromJson(json)
+        ),
+        () => GetRollingReleaseBillingStatusResponseAvailableSlotsModel(
+          GetRollingReleaseBillingStatusResponseAvailableSlots.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetRollingReleaseBillingStatusResponsePlanNotSupportedModel(
-        GetRollingReleaseBillingStatusResponsePlanNotSupported.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetRollingReleaseBillingStatusResponseUnlimitedModel(
-        GetRollingReleaseBillingStatusResponseUnlimited.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetRollingReleaseBillingStatusResponseNoAvailableSlotsModel(
-        GetRollingReleaseBillingStatusResponseNoAvailableSlots.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetRollingReleaseBillingStatusResponseAvailableSlotsModel(
-        GetRollingReleaseBillingStatusResponseAvailableSlots.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetRollingReleaseBillingStatusResponse");
   }
 }

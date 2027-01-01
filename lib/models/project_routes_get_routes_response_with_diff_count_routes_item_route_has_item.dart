@@ -3,7 +3,6 @@
 
 part of 'project_routes_get_routes_response.dart';
 
-// project_routes_get_routes_response domain models
 class GetRoutesResponseWithDiffCountRoutesItemRouteHasItemHost implements SdkJsonModel {
   final GetRoutesResponseWithDiffCountRoutesItemRouteHasItemHostType type;
   final GetRoutesResponseWithDiffCountRoutesItemRouteHasItemHostValue value;
@@ -111,29 +110,16 @@ sealed class GetRoutesResponseWithDiffCountRoutesItemRouteHasItem extends SdkUni
   const GetRoutesResponseWithDiffCountRoutesItemRouteHasItem();
   factory GetRoutesResponseWithDiffCountRoutesItemRouteHasItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetRoutesResponseWithDiffCountRoutesItemRouteHasItemHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetRoutesResponseWithDiffCountRoutesItemRouteHasItemHostModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetRoutesResponseWithDiffCountRoutesItemRouteHasItemWithKey.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetRoutesResponseWithDiffCountRoutesItemRouteHasItemKey(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetRoutesResponseWithDiffCountRoutesItemRouteHasItem>(json, [
+        () => GetRoutesResponseWithDiffCountRoutesItemRouteHasItemHostModel(
+          GetRoutesResponseWithDiffCountRoutesItemRouteHasItemHost.fromJson(json)
+        ),
+        () => GetRoutesResponseWithDiffCountRoutesItemRouteHasItemKey(
+          GetRoutesResponseWithDiffCountRoutesItemRouteHasItemWithKey.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetRoutesResponseWithDiffCountRoutesItemRouteHasItemHostModel(
-        GetRoutesResponseWithDiffCountRoutesItemRouteHasItemHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetRoutesResponseWithDiffCountRoutesItemRouteHasItemKey(
-        GetRoutesResponseWithDiffCountRoutesItemRouteHasItemWithKey.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetRoutesResponseWithDiffCountRoutesItemRouteHasItem");
   }
 }

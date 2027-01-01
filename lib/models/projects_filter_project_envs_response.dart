@@ -3,7 +3,6 @@
 
 part of 'projects_filter.dart';
 
-// projects_filter domain models
 class FilterProjectEnvsResponseWithKey implements SdkJsonModel {
   final String? comment;
   final String? configurationId;

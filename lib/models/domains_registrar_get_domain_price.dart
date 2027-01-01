@@ -3,40 +3,18 @@
 
 part of 'domains_registrar_get.dart';
 
-// domains_registrar_get domain models
 sealed class GetDomainPriceBadRequestError extends SdkUnion {
   const GetDomainPriceBadRequestError();
   factory GetDomainPriceBadRequestError.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = BadRequest.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDomainPriceBadRequestErrorBadRequest(value); }
-      } catch (_) {}
-      try {
-        final value = DomainTooShort.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDomainPriceBadRequestErrorTooShort(value); }
-      } catch (_) {}
-      try {
-        final value = TldNotSupported.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDomainPriceBadRequestErrorTldNotSupported(value); }
-      } catch (_) {}
-      try {
-        final value = HttpApiDecodeError.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDomainPriceBadRequestErrorHttpApiDecode(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetDomainPriceBadRequestError>(json, [
+        () => GetDomainPriceBadRequestErrorBadRequest(BadRequest.fromJson(json)),
+        () => GetDomainPriceBadRequestErrorTooShort(DomainTooShort.fromJson(json)),
+        () => GetDomainPriceBadRequestErrorTldNotSupported(TldNotSupported.fromJson(json)),
+        () => GetDomainPriceBadRequestErrorHttpApiDecode(HttpApiDecodeError.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetDomainPriceBadRequestErrorBadRequest(BadRequest.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return GetDomainPriceBadRequestErrorTooShort(DomainTooShort.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return GetDomainPriceBadRequestErrorTldNotSupported(TldNotSupported.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return GetDomainPriceBadRequestErrorHttpApiDecode(HttpApiDecodeError.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
     throw FormatException("No variant matched for GetDomainPriceBadRequestError");
   }
 }

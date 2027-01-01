@@ -3,7 +3,6 @@
 
 part of 'security_put.dart';
 
-// security_put domain models
 sealed class PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectAction extends SdkUnion {
   const PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectAction();
   factory PutFirewallConfigBodyRulesItemActionMitigateRateLimitObjectAction.fromJson(Object? json) {

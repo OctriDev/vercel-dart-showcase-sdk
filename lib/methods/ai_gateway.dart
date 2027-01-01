@@ -26,7 +26,6 @@ Future<AiGatewayVirtualModelConfig> createAiGatewayVirtualModelConfig(ClientConf
       .data;
 }
 
-
 /// Retrieves a virtual model configuration or a page of configurations for a team. Use `ownerId` or `virtualModelSlug`
 /// to identify configurations, and `limit` and `cursor` to request a page. The response contains either a configuration
 /// or a paginated result.
@@ -65,7 +64,6 @@ Future<GetAiGatewayVirtualModelConfigResponse>
       .data;
 }
 
-
 /// Updates a virtual model configuration. Use `teamId` or `slug` to select the team on whose behalf to make the
 /// request. A 200 response returns the configuration after the update.
 ///
@@ -84,7 +82,6 @@ Future<AiGatewayVirtualModelConfig> updateAiGatewayVirtualModelConfig(ClientConf
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a virtual model configuration by its slug using a soft delete. Specify `virtualModelSlug` to identify the
 /// configuration and optionally use `ownerId`, `teamId`, or `slug` to select the owner context.
@@ -118,7 +115,6 @@ Future<void> deleteAiGatewayVirtualModelConfig(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists virtual model configurations for a team or across teams. Use `limit` and `cursor` to retrieve a page; team
 /// results are ordered by `virtualModelSlug`, while cross-team results are ordered newest first. Set `includeArchived`
@@ -158,8 +154,6 @@ Future<AiGatewayVirtualModelConfigList>
           options: requestOptions))
       .data;
 }
-
-
 
 /// Lists virtual model configurations for a team or across teams. Use `limit` and `cursor` to retrieve a page; team
 /// results are ordered by `virtualModelSlug`, while cross-team results are ordered newest first. Set `includeArchived`
@@ -233,7 +227,6 @@ Stream<SdkPage<AiGatewayVirtualModelConfigList, AiGatewayVirtualModelConfig>> li
   }
 }
 
-
 /// Retrieves a virtual model configuration by its path slug. Use `ownerId` to scope the lookup to an owner, and
 /// `teamId` or `slug` to select the team on whose behalf to make the request. The response contains the matching VMC.
 ///
@@ -250,7 +243,7 @@ Future<AiGatewayVirtualModelConfig>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<AiGatewayVirtualModelConfig>('GET',
           '/ai-gateway/virtual-model-configs'
-'/${SdkUtils.pathSegment('vmcSlug', vmcSlug)}',
+              '/${SdkUtils.pathSegment('vmcSlug', vmcSlug)}',
           config: config,
           query: {'ownerId': ownerId, 'teamId': teamId, 'slug': slug},
           operationId: 'getAiGatewayVirtualModelConfigBySlug',
@@ -258,7 +251,6 @@ Future<AiGatewayVirtualModelConfig>
           options: requestOptions))
       .data;
 }
-
 
 /// Updates a virtual model configuration identified by its path slug. Use `teamId` or `slug` to select the team on
 /// whose behalf to make the request. A 200 response returns the updated VMC.
@@ -275,7 +267,7 @@ Future<AiGatewayVirtualModelConfig>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<AiGatewayVirtualModelConfig>('PATCH',
           '/ai-gateway/virtual-model-configs'
-'/${SdkUtils.pathSegment('vmcSlug', vmcSlug)}',
+              '/${SdkUtils.pathSegment('vmcSlug', vmcSlug)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'updateAiGatewayVirtualModelConfigBySlug',
@@ -283,7 +275,6 @@ Future<AiGatewayVirtualModelConfig>
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a virtual model configuration identified by its path slug using a soft delete. Specify `vmcSlug` to select
 /// the configuration, and optionally use `ownerId`, `teamId`, or `slug` to scope the operation.
@@ -303,7 +294,7 @@ Future<void> deleteAiGatewayVirtualModelConfigBySlug(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<void>('DELETE',
           '/ai-gateway/virtual-model-configs'
-'/${SdkUtils.pathSegment('vmcSlug', vmcSlug)}',
+              '/${SdkUtils.pathSegment('vmcSlug', vmcSlug)}',
           config: config,
           query: {
             'ownerId': ownerId,
@@ -318,7 +309,6 @@ Future<void> deleteAiGatewayVirtualModelConfigBySlug(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists the authenticated team's active and archived AI Gateway routers. Use `ownerId` only for trusted-origin
 /// requests; public callers select their team with `teamId` or `slug`. The response contains the team's router
@@ -345,7 +335,6 @@ Future<AiGatewayRouterList> listAiGatewayRouters(ClientConfig config,
       .data;
 }
 
-
 /// Creates a routing rule for the authenticated team. Use `teamId` or `slug` to select the team context when needed. A
 /// 201 response returns the created rule, including its identifier and configuration.
 ///
@@ -363,7 +352,6 @@ Future<AiGatewayRule> createAiGatewayRule(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists the authenticated team's AI Gateway routing rules, ordered from oldest to newest. Use `includeDisabled` to
 /// control whether disabled rules are included, and use `limit` and `cursor` to retrieve a page of results. Paged
@@ -403,8 +391,6 @@ Future<AiGatewayRuleList> listAiGatewayRules(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
-
 
 /// Lists the authenticated team's AI Gateway routing rules, ordered from oldest to newest. Use `includeDisabled` to
 /// control whether disabled rules are included, and use `limit` and `cursor` to retrieve a page of results. Paged
@@ -478,7 +464,6 @@ Stream<SdkPage<AiGatewayRuleList, AiGatewayRule>> listAiGatewayRulesPages(
   }
 }
 
-
 /// Updates a routing rule's enabled state, action, or description for the authenticated team. Use `teamId` or `slug` to
 /// select the team context when needed. A 200 response returns the updated rule and its current configuration.
 ///
@@ -496,7 +481,6 @@ Future<AiGatewayRule> updateAiGatewayRule(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a routing rule from the authenticated team's active rules; deletion is soft, so the rule is not necessarily
 /// permanently removed. Supply the rule's `ruleId` and use `teamId` or `slug` to select the team context when needed.
@@ -518,7 +502,6 @@ Future<void> deleteAiGatewayRule(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists the authenticated team's AI Gateway budgets as a flat list, with optional filtering by scope. Use `scopeType`
 /// to filter by team, project, user, or API key, and use `limit` and `cursor` to paginate results. Paged responses
@@ -565,8 +548,6 @@ Future<AiGatewayBudgetList> listAiGatewayBudgets(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
-
 
 /// Lists the authenticated team's AI Gateway budgets as a flat list, with optional filtering by scope. Use `scopeType`
 /// to filter by team, project, user, or API key, and use `limit` and `cursor` to paginate results. Paged responses
@@ -648,7 +629,6 @@ Stream<SdkPage<AiGatewayBudgetList, AiGatewayBudget>> listAiGatewayBudgetsPages(
   }
 }
 
-
 /// Creates or updates an AI Gateway budget for a team, project, or user scope. Supply `scopeType` and `limitAmount`,
 /// and include `projectId` or `userId` when the selected scope requires it. The response contains the saved budget and
 /// its current spend and configuration.
@@ -692,7 +672,6 @@ Future<AiGatewayBudget> upsertAiGatewayBudget(ClientConfig config,
       .data;
 }
 
-
 /// Archives an AI Gateway budget for a team, project, or user scope. Set `scopeType` and include `projectId` or
 /// `userId` when the selected scope requires it. The response returns the archived budget and its current
 /// configuration.
@@ -726,7 +705,6 @@ Future<AiGatewayBudget> archiveAiGatewayBudget(ClientConfig config,
       .data;
 }
 
-
 /// Lists the authenticated team's AI Gateway budget defaults as a flat list, with one entry for each scope that has a
 /// default. An empty `defaults` array is a normal result when no defaults are configured. Use `teamId` or `slug` to
 /// select the team context when needed.
@@ -747,7 +725,6 @@ Future<AiGatewayBudgetDefaultList> listAiGatewayBudgetDefaults(ClientConfig conf
           options: requestOptions))
       .data;
 }
-
 
 /// Creates or updates an AI Gateway budget default for one scope. Supply `scopeType` and `limitAmount`; only team
 /// owners and admins have authority to manage these defaults. The response returns the saved default configuration.
@@ -782,7 +759,6 @@ Future<AiGatewayBudgetDefault> upsertAiGatewayBudgetDefault(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes an AI Gateway budget default for one scope by archiving it. Set `scopeType` to identify the scope; only team
 /// owners and admins have authority to manage budget defaults. A 204 response confirms the default was archived.

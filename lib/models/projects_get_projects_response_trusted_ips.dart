@@ -3,7 +3,6 @@
 
 part of 'projects_get.dart';
 
-// projects_get domain models
 class GetProjectsResponseTrustedIpsWithAddressesAddressesItem implements SdkJsonModel {
   final String? note;
   final String value;
@@ -140,27 +139,16 @@ sealed class GetProjectsResponseTrustedIps extends SdkUnion {
   const GetProjectsResponseTrustedIps();
   factory GetProjectsResponseTrustedIps.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetProjectsResponseTrustedIpsWithAddresses.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetProjectsResponseTrustedIpsWithAddressesModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetProjectsResponseTrustedIpsWithOnlyDeploymentType.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetProjectsResponseTrustedIps>(json, [
+        () => GetProjectsResponseTrustedIpsWithAddressesModel(
+          GetProjectsResponseTrustedIpsWithAddresses.fromJson(json)
+        ),
+        () => GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeModel(
+          GetProjectsResponseTrustedIpsWithOnlyDeploymentType.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetProjectsResponseTrustedIpsWithAddressesModel(
-        GetProjectsResponseTrustedIpsWithAddresses.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetProjectsResponseTrustedIpsWithOnlyDeploymentTypeModel(
-        GetProjectsResponseTrustedIpsWithOnlyDeploymentType.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetProjectsResponseTrustedIps");
   }
 }

@@ -3,7 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
 sealed class ConnectEnvironment extends SdkUnion {
   const ConnectEnvironment();
   factory ConnectEnvironment.fromJson(Object? json) {

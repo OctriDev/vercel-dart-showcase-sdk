@@ -3,7 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
 sealed class ConnectConnectorCreateResultSupportsIcon extends SdkUnion {
   const ConnectConnectorCreateResultSupportsIcon();
   factory ConnectConnectorCreateResultSupportsIcon.fromJson(Object? json) {

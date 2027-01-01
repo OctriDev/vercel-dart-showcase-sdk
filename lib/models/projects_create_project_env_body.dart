@@ -3,7 +3,6 @@
 
 part of 'projects_create.dart';
 
-// projects_create domain models
 class CreateProjectEnvBodyObject implements SdkJsonModel {
   /// The name of the environment variable
   final String key;

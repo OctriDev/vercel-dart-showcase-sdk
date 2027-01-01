@@ -3,7 +3,6 @@
 
 part of 'deployments_cancel_deployment_response.dart';
 
-// deployments_cancel_deployment_response domain models
 /// Queue trigger input event for v1beta (from vercel.json config). Requires explicit consumer name.
 class CancelDeploymentResponseFunctionsValueExperimentalTriggersItemQueueV1beta implements SdkJsonModel {
   /// Name of the consumer group for this trigger (REQUIRED)
@@ -230,40 +229,19 @@ sealed class CancelDeploymentResponseFunctionsValueExperimentalTriggersItem exte
   const CancelDeploymentResponseFunctionsValueExperimentalTriggersItem();
   factory CancelDeploymentResponseFunctionsValueExperimentalTriggersItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CancelDeploymentResponseFunctionsValueExperimentalTriggersItemQueueV1beta.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseFunctionsValueExperimentalTriggersItemQueueV1betaModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseFunctionsValueExperimentalTriggersItemQueueV2beta.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseFunctionsValueExperimentalTriggersItemQueueV2betaModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseFunctionsValueExperimentalTriggersItemScheduleV1beta.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CancelDeploymentResponseFunctionsValueExperimentalTriggersItemScheduleV1betaModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CancelDeploymentResponseFunctionsValueExperimentalTriggersItem>(json, [
+        () => CancelDeploymentResponseFunctionsValueExperimentalTriggersItemQueueV1betaModel(
+          CancelDeploymentResponseFunctionsValueExperimentalTriggersItemQueueV1beta.fromJson(json)
+        ),
+        () => CancelDeploymentResponseFunctionsValueExperimentalTriggersItemQueueV2betaModel(
+          CancelDeploymentResponseFunctionsValueExperimentalTriggersItemQueueV2beta.fromJson(json)
+        ),
+        () => CancelDeploymentResponseFunctionsValueExperimentalTriggersItemScheduleV1betaModel(
+          CancelDeploymentResponseFunctionsValueExperimentalTriggersItemScheduleV1beta.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CancelDeploymentResponseFunctionsValueExperimentalTriggersItemQueueV1betaModel(
-        CancelDeploymentResponseFunctionsValueExperimentalTriggersItemQueueV1beta.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseFunctionsValueExperimentalTriggersItemQueueV2betaModel(
-        CancelDeploymentResponseFunctionsValueExperimentalTriggersItemQueueV2beta.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseFunctionsValueExperimentalTriggersItemScheduleV1betaModel(
-        CancelDeploymentResponseFunctionsValueExperimentalTriggersItemScheduleV1beta.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CancelDeploymentResponseFunctionsValueExperimentalTriggersItem");
   }
 }

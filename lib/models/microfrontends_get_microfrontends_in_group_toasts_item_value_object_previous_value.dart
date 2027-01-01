@@ -3,7 +3,6 @@
 
 part of 'microfrontends.dart';
 
-// microfrontends domain models
 sealed class GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectPreviousValue extends SdkUnion {
   const GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectPreviousValue();
   factory GetMicrofrontendsInGroupResponseProjectsItemDismissedToastsItemValueObjectPreviousValue.fromJson(Object? json) {

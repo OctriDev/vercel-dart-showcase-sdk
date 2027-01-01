@@ -3,7 +3,6 @@
 
 part of 'user.dart';
 
-// user domain models
 /// A limited form of data for the currently authenticated User, due to the authentication token missing privileges to
 /// read the full User data.
 class AuthUserLimited implements SdkJsonModel {

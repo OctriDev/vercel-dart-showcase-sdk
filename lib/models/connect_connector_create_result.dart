@@ -3,7 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
 /// Connector created by the request.
 class ConnectConnectorCreateResult implements SdkJsonModel {
   /// Hex accent color (e.g., `#000000`) for branding.

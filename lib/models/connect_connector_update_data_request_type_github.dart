@@ -3,7 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
 class ConnectConnectorUpdateDataRequestTypeGithub implements SdkJsonModel {
   /// GitHub App numeric ID.
   final int? appId;

@@ -3,12 +3,8 @@
 
 part of 'vercel.dart';
 
-// vercel domain models
-/// Required object value serialized in the `error` wire field.
 class VercelBadRequestErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const VercelBadRequestErrorError({required this.code, required this.message});
@@ -35,9 +31,7 @@ class VercelBadRequestErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `VercelBadRequestError` API schema.
 class VercelBadRequestError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final VercelBadRequestErrorError error;
 
   const VercelBadRequestError({required this.error});
@@ -61,11 +55,8 @@ class VercelBadRequestError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `VercelBaseError` API schema.
 class VercelBaseError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const VercelBaseError({required this.code, required this.message});
@@ -89,11 +80,8 @@ class VercelBaseError implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `error` wire field.
 class VercelForbiddenErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const VercelForbiddenErrorError({required this.code, required this.message});
@@ -120,9 +108,7 @@ class VercelForbiddenErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `VercelForbiddenError` API schema.
 class VercelForbiddenError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final VercelForbiddenErrorError error;
 
   const VercelForbiddenError({required this.error});
@@ -146,11 +132,8 @@ class VercelForbiddenError implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `error` wire field.
 class VercelNotFoundErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const VercelNotFoundErrorError({required this.code, required this.message});
@@ -177,9 +160,7 @@ class VercelNotFoundErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `VercelNotFoundError` API schema.
 class VercelNotFoundError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final VercelNotFoundErrorError error;
 
   const VercelNotFoundError({required this.error});
@@ -203,13 +184,9 @@ class VercelNotFoundError implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `error` wire field.
 class VercelRateLimitErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
-  /// Optional object value serialized in the `limit` wire field.
   final RateLimitNotice? limit;
 
   const VercelRateLimitErrorError({required this.code, required this.message, this.limit});
@@ -240,9 +217,7 @@ class VercelRateLimitErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `VercelRateLimitError` API schema.
 class VercelRateLimitError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final VercelRateLimitErrorError error;
 
   const VercelRateLimitError({required this.error});

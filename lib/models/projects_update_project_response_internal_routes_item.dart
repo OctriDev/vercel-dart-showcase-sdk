@@ -3,7 +3,6 @@
 
 part of 'projects_update_project.dart';
 
-// projects_update_project domain models
 class UpdateProjectResponseInternalRoutesItemWithStatus implements SdkJsonModel {
   final double? expiry;
   final String src;
@@ -132,29 +131,16 @@ sealed class UpdateProjectResponseInternalRoutesItem extends SdkUnion {
   const UpdateProjectResponseInternalRoutesItem();
   factory UpdateProjectResponseInternalRoutesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateProjectResponseInternalRoutesItemWithStatus.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateProjectResponseInternalRoutesItemWithStatusModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateProjectResponseInternalRoutesItemWithHas.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateProjectResponseInternalRoutesItemWithHasModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateProjectResponseInternalRoutesItem>(json, [
+        () => UpdateProjectResponseInternalRoutesItemWithStatusModel(
+          UpdateProjectResponseInternalRoutesItemWithStatus.fromJson(json)
+        ),
+        () => UpdateProjectResponseInternalRoutesItemWithHasModel(
+          UpdateProjectResponseInternalRoutesItemWithHas.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateProjectResponseInternalRoutesItemWithStatusModel(
-        UpdateProjectResponseInternalRoutesItemWithStatus.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateProjectResponseInternalRoutesItemWithHasModel(
-        UpdateProjectResponseInternalRoutesItemWithHas.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateProjectResponseInternalRoutesItem");
   }
 }

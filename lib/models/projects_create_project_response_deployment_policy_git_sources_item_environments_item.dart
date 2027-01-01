@@ -3,7 +3,6 @@
 
 part of 'projects_create.dart';
 
-// projects_create domain models
 class CreateProjectResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystem implements SdkJsonModel {
   final CreateProjectResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget target;
   final CreateProjectResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType type;
@@ -102,29 +101,16 @@ sealed class CreateProjectResponseDeploymentPolicyGitSourcesItemEnvironmentsItem
   const CreateProjectResponseDeploymentPolicyGitSourcesItemEnvironmentsItem();
   factory CreateProjectResponseDeploymentPolicyGitSourcesItemEnvironmentsItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateProjectResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystem.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateProjectResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateProjectResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustom.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateProjectResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateProjectResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>(json, [
+        () => CreateProjectResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemModel(
+          CreateProjectResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystem.fromJson(json)
+        ),
+        () => CreateProjectResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomModel(
+          CreateProjectResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustom.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateProjectResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemModel(
-        CreateProjectResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystem.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateProjectResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomModel(
-        CreateProjectResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustom.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateProjectResponseDeploymentPolicyGitSourcesItemEnvironmentsItem");
   }
 }

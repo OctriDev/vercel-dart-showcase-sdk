@@ -3,7 +3,6 @@
 
 part of 'vcr.dart';
 
-// vcr domain models
 /// Field to sort the non-pinned tags by.
 final class ListRepositoryTagsSortBy {
 

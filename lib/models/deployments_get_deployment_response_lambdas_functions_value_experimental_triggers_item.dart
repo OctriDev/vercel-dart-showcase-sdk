@@ -3,7 +3,6 @@
 
 part of 'deployments_get_deployment_response.dart';
 
-// deployments_get_deployment_response domain models
 /// Queue trigger input event for v1beta (from vercel.json config). Requires explicit consumer name.
 class GetDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1beta implements SdkJsonModel {
   /// Name of the consumer group for this trigger (REQUIRED)
@@ -230,40 +229,19 @@ sealed class GetDeploymentResponseLambdasFunctionsValueExperimentalTriggersItem 
   const GetDeploymentResponseLambdasFunctionsValueExperimentalTriggersItem();
   factory GetDeploymentResponseLambdasFunctionsValueExperimentalTriggersItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1beta.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1betaModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2beta.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2betaModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1beta.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1betaModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetDeploymentResponseLambdasFunctionsValueExperimentalTriggersItem>(json, [
+        () => GetDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1betaModel(
+          GetDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1beta.fromJson(json)
+        ),
+        () => GetDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2betaModel(
+          GetDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2beta.fromJson(json)
+        ),
+        () => GetDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1betaModel(
+          GetDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1beta.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1betaModel(
-        GetDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV1beta.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2betaModel(
-        GetDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemQueueV2beta.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1betaModel(
-        GetDeploymentResponseLambdasFunctionsValueExperimentalTriggersItemScheduleV1beta.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetDeploymentResponseLambdasFunctionsValueExperimentalTriggersItem");
   }
 }

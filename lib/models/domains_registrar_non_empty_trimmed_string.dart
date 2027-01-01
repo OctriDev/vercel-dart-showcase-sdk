@@ -3,5 +3,4 @@
 
 part of 'domains_registrar.dart';
 
-// domains_registrar domain models
 // NonEmptyTrimmedString = String

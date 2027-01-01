@@ -3,7 +3,6 @@
 
 part of 'vercel_ci_list_vercel_ci.dart';
 
-// vercel_ci_list_vercel_ci domain models
 final class ListVercelCiInvocationsStatu {
 
   final String value;

@@ -53,7 +53,6 @@ class GetVercelCiTaskLogsResponseTasksItem implements SdkJsonModel {
   final String taskDefinitionId;
   final String taskName;
   final double? taskRunAttempt;
-  /// Typed representation of the `GetVercelCiTaskLogsResponseTasksItemConclusion` API schema.
   final GetVercelCiTaskLogsResponseTasksItemConclusion? conclusion;
   final List<GetVercelCiTaskLogsResponseTasksItemLinesItem> lines;
 
@@ -223,7 +222,6 @@ class SearchVercelCiLogsResponseInvocationsItemTasksItem implements SdkJsonModel
   final String taskDefinitionId;
   final String taskName;
   final double? taskRunAttempt;
-  /// Typed representation of the `SearchVercelCiLogsResponseInvocationsItemTasksItemConclusion` API schema.
   final SearchVercelCiLogsResponseInvocationsItemTasksItemConclusion? conclusion;
   final List<SearchVercelCiLogsResponseInvocationsItemTasksItemLinesItem> lines;
 

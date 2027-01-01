@@ -3,7 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
 class ConnectConnectorCreateDataRequestTypeOauthServerConfigJwksKeysItem implements SdkJsonModel {
   /// JSON Web Key type.
   final String kty;

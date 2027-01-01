@@ -3,7 +3,6 @@
 
 part of 'bulk_redirects.dart';
 
-// bulk_redirects domain models
 class GetRedirectsResponseWithVersionRedirectsItem implements SdkJsonModel {
   final GetRedirectsResponseWithVersionRedirectsItemCaseSensitive? caseSensitive;
   final String destination;

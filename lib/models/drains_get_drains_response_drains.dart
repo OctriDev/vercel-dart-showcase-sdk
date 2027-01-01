@@ -3,7 +3,6 @@
 
 part of 'drains_get.dart';
 
-// drains_get domain models
 class GetDrainsResponseDrainsObjectListWithoutItemIntegrationConfigurationUriItemSchemas implements SdkJsonModel {
   final Map<String, dynamic>? aiGateway;
   final Map<String, dynamic>? analytics;
@@ -78,7 +77,6 @@ class GetDrainsResponseDrainsObjectListWithoutItemIntegrationConfigurationUriIte
 }
 
 class GetDrainsResponseDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2 implements SdkJsonModel {
-  /// Typed representation of the `GetDrainsResponseDrainsItemFilterV2Filter` API schema.
   final GetDrainsResponseDrainsItemFilterV2Filter filter;
   final GetDrainsResponseDrainsObjectListWithoutItemIntegrationConfigurationUriItemFilterV2Version version;
 
@@ -190,7 +188,6 @@ class GetDrainsResponseDrainsObjectListWithoutItemIntegrationConfigurationUriIte
 
 class GetDrainsResponseDrainsObjectListWithoutItemIntegrationConfigurationUriItem implements SdkJsonModel {
   final double createdAt;
-  /// Typed representation of the `GetDrainsResponseDrainsItemDelivery` API schema.
   final GetDrainsResponseDrainsItemDelivery delivery;
   final double? disabledAt;
   final String? disabledBy;
@@ -202,7 +199,6 @@ class GetDrainsResponseDrainsObjectListWithoutItemIntegrationConfigurationUriIte
   final List<String>? projectIds;
   final List<GetDrainsResponseDrainsObjectListWithoutItemIntegrationConfigurationUriItemSamplingItem>? sampling;
   final GetDrainsResponseDrainsObjectListWithoutItemIntegrationConfigurationUriItemSchemas schemas;
-  /// Typed representation of the `GetDrainsResponseDrainsItemSource` API schema.
   final GetDrainsResponseDrainsItemSource source;
   final GetDrainsResponseDrainsObjectListWithoutItemIntegrationConfigurationUriItemStatus? status;
   final String? teamId;
@@ -448,7 +444,6 @@ class GetDrainsResponseDrainsObjectListWithItemIntegrationConfigurationUriItemSc
 }
 
 class GetDrainsResponseDrainsObjectListWithItemIntegrationConfigurationUriItemFilterV2 implements SdkJsonModel {
-  /// Typed representation of the `GetDrainsResponseDrainsItemFilterV2FilterValue` API schema.
   final GetDrainsResponseDrainsItemFilterV2FilterValue filter;
   final GetDrainsResponseDrainsObjectListWithItemIntegrationConfigurationUriItemFilterV2Version version;
 

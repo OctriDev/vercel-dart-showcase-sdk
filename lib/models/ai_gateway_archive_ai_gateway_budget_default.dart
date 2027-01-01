@@ -3,7 +3,6 @@
 
 part of 'ai_gateway.dart';
 
-// ai_gateway domain models
 /// The budget default scope to delete.
 final class ArchiveAiGatewayBudgetDefaultScopeType {
 

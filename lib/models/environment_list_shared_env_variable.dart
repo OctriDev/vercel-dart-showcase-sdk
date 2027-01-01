@@ -3,7 +3,6 @@
 
 part of 'environment.dart';
 
-// environment domain models
 /// The principal that last edited this env var, when the editor id resolves to a known user or app. Lets clients render
 /// the right avatar instead of assuming every editor is a user.
 class ListSharedEnvVariableResponseDataItemLastEditedByPrincipalUser implements SdkJsonModel {
@@ -133,29 +132,16 @@ sealed class ListSharedEnvVariableResponseDataItemLastEditedByPrincipal extends 
   const ListSharedEnvVariableResponseDataItemLastEditedByPrincipal();
   factory ListSharedEnvVariableResponseDataItemLastEditedByPrincipal.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListSharedEnvVariableResponseDataItemLastEditedByPrincipalUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListSharedEnvVariableResponseDataItemLastEditedByPrincipalUserModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListSharedEnvVariableResponseDataItemLastEditedByPrincipalApp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListSharedEnvVariableResponseDataItemLastEditedByPrincipalAppModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListSharedEnvVariableResponseDataItemLastEditedByPrincipal>(json, [
+        () => ListSharedEnvVariableResponseDataItemLastEditedByPrincipalUserModel(
+          ListSharedEnvVariableResponseDataItemLastEditedByPrincipalUser.fromJson(json)
+        ),
+        () => ListSharedEnvVariableResponseDataItemLastEditedByPrincipalAppModel(
+          ListSharedEnvVariableResponseDataItemLastEditedByPrincipalApp.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListSharedEnvVariableResponseDataItemLastEditedByPrincipalUserModel(
-        ListSharedEnvVariableResponseDataItemLastEditedByPrincipalUser.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListSharedEnvVariableResponseDataItemLastEditedByPrincipalAppModel(
-        ListSharedEnvVariableResponseDataItemLastEditedByPrincipalApp.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for ListSharedEnvVariableResponseDataItemLastEditedByPrincipal");
   }
 }

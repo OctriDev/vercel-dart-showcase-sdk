@@ -166,7 +166,6 @@ class UpdateSharedEnvVariableResponseUpdatedItem implements SdkJsonModel {
   final String? key;
   /// The last editor full name or username.
   final String? lastEditedByDisplayName;
-  /// Typed representation of the `UpdateSharedEnvVariableResponseUpdatedItemLastEditedByPrincipal` API schema.
   final UpdateSharedEnvVariableResponseUpdatedItemLastEditedByPrincipal? lastEditedByPrincipal;
   /// The unique identifier of the owner (team) the Shared Env Var was created for.
   final String? ownerId;

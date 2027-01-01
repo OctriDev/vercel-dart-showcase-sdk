@@ -3,12 +3,8 @@
 
 part of 'vercel_ci_get_vercel_ci.dart';
 
-// vercel_ci_get_vercel_ci domain models
-/// Required object value serialized in the `error` wire field.
 class GetVercelCiJobRunPermissionDeniedErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const GetVercelCiJobRunPermissionDeniedErrorError({required this.code, required this.message});
@@ -36,9 +32,7 @@ class GetVercelCiJobRunPermissionDeniedErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `GetVercelCiJobRunPermissionDeniedError` API schema.
 class GetVercelCiJobRunPermissionDeniedError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final GetVercelCiJobRunPermissionDeniedErrorError error;
 
   const GetVercelCiJobRunPermissionDeniedError({required this.error});

@@ -3,7 +3,6 @@
 
 part of 'deployments_get_deployment_response.dart';
 
-// deployments_get_deployment_response domain models
 class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveLocale
   implements SdkJsonModel {
   final String? cookie;
@@ -419,29 +418,16 @@ sealed class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2Route
   const GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItem();
   factory GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandle.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandleModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItem>(json, [
+        () => GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveModel(
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive.fromJson(json)
+        ),
+        () => GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandleModel(
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandle.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitiveModel(
-        GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithCaseSensitive.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandleModel(
-        GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItemWithHandle.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RoutesItem"
     );

@@ -3,7 +3,6 @@
 
 part of 'deployments_get_deployment_response.dart';
 
-// deployments_get_deployment_response domain models
 class GetDeploymentResponseLambdasGitSourceVercelWithOrgCommitMetadataCommitter implements SdkJsonModel {
   final String date;
   final String email;
@@ -267,208 +266,67 @@ sealed class GetDeploymentResponseLambdasGitSource extends SdkUnion {
   const GetDeploymentResponseLambdasGitSource();
   factory GetDeploymentResponseLambdasGitSource.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetDeploymentResponseLambdasGitSourceGithub.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDeploymentResponseLambdasGitSourceGithubModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentResponseLambdasGitSourceGithubWithOrg.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasGitSourceGithubWithOrgModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentResponseLambdasGitSourceGithubCustomHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasGitSourceGithubCustomHostModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentResponseLambdasGitSourceGithubCustomHostWithOrg.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasGitSourceGithubCustomHostWithOrgModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentResponseLambdasGitSourceGithubLimited.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasGitSourceGithubLimitedModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentResponseLambdasGitSourceGithubLimitedWithOrg.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasGitSourceGithubLimitedWithOrgModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentResponseLambdasGitSourceGitlab.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDeploymentResponseLambdasGitSourceGitlabModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentResponseLambdasGitSourceBitbucket.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasGitSourceBitbucketModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentResponseLambdasGitSourceBitbucketWithOwner.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasGitSourceBitbucketWithOwnerModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentResponseLambdasGitSourceVercel.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDeploymentResponseLambdasGitSourceVercelModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentResponseLambdasGitSourceCursorOrigin.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasGitSourceCursorOriginModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentResponseLambdasGitSourceCustom.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDeploymentResponseLambdasGitSourceCustomModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentResponseLambdasGitSourceGithubWithRef.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasGitSourceGithubWithRefModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentResponseLambdasGitSourceGithubCustomHostWithRef.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasGitSourceGithubCustomHostWithRefModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentResponseLambdasGitSourceGithubLimitedWithRef.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasGitSourceGithubLimitedWithRefModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentResponseLambdasGitSourceGitlabWithRef.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasGitSourceGitlabWithRefModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentResponseLambdasGitSourceBitbucketWithRef.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasGitSourceBitbucketWithRefModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentResponseLambdasGitSourceVercelWithOrg.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasGitSourceVercelWithOrgModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentResponseLambdasGitSourceCursorOriginWithOwner.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasGitSourceCursorOriginWithOwnerModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetDeploymentResponseLambdasGitSource>(json, [
+        () => GetDeploymentResponseLambdasGitSourceGithubModel(
+          GetDeploymentResponseLambdasGitSourceGithub.fromJson(json)
+        ),
+        () => GetDeploymentResponseLambdasGitSourceGithubWithOrgModel(
+          GetDeploymentResponseLambdasGitSourceGithubWithOrg.fromJson(json)
+        ),
+        () => GetDeploymentResponseLambdasGitSourceGithubCustomHostModel(
+          GetDeploymentResponseLambdasGitSourceGithubCustomHost.fromJson(json)
+        ),
+        () => GetDeploymentResponseLambdasGitSourceGithubCustomHostWithOrgModel(
+          GetDeploymentResponseLambdasGitSourceGithubCustomHostWithOrg.fromJson(json)
+        ),
+        () => GetDeploymentResponseLambdasGitSourceGithubLimitedModel(
+          GetDeploymentResponseLambdasGitSourceGithubLimited.fromJson(json)
+        ),
+        () => GetDeploymentResponseLambdasGitSourceGithubLimitedWithOrgModel(
+          GetDeploymentResponseLambdasGitSourceGithubLimitedWithOrg.fromJson(json)
+        ),
+        () => GetDeploymentResponseLambdasGitSourceGitlabModel(
+          GetDeploymentResponseLambdasGitSourceGitlab.fromJson(json)
+        ),
+        () => GetDeploymentResponseLambdasGitSourceBitbucketModel(
+          GetDeploymentResponseLambdasGitSourceBitbucket.fromJson(json)
+        ),
+        () => GetDeploymentResponseLambdasGitSourceBitbucketWithOwnerModel(
+          GetDeploymentResponseLambdasGitSourceBitbucketWithOwner.fromJson(json)
+        ),
+        () => GetDeploymentResponseLambdasGitSourceVercelModel(
+          GetDeploymentResponseLambdasGitSourceVercel.fromJson(json)
+        ),
+        () => GetDeploymentResponseLambdasGitSourceCursorOriginModel(
+          GetDeploymentResponseLambdasGitSourceCursorOrigin.fromJson(json)
+        ),
+        () => GetDeploymentResponseLambdasGitSourceCustomModel(
+          GetDeploymentResponseLambdasGitSourceCustom.fromJson(json)
+        ),
+        () => GetDeploymentResponseLambdasGitSourceGithubWithRefModel(
+          GetDeploymentResponseLambdasGitSourceGithubWithRef.fromJson(json)
+        ),
+        () => GetDeploymentResponseLambdasGitSourceGithubCustomHostWithRefModel(
+          GetDeploymentResponseLambdasGitSourceGithubCustomHostWithRef.fromJson(json)
+        ),
+        () => GetDeploymentResponseLambdasGitSourceGithubLimitedWithRefModel(
+          GetDeploymentResponseLambdasGitSourceGithubLimitedWithRef.fromJson(json)
+        ),
+        () => GetDeploymentResponseLambdasGitSourceGitlabWithRefModel(
+          GetDeploymentResponseLambdasGitSourceGitlabWithRef.fromJson(json)
+        ),
+        () => GetDeploymentResponseLambdasGitSourceBitbucketWithRefModel(
+          GetDeploymentResponseLambdasGitSourceBitbucketWithRef.fromJson(json)
+        ),
+        () => GetDeploymentResponseLambdasGitSourceVercelWithOrgModel(
+          GetDeploymentResponseLambdasGitSourceVercelWithOrg.fromJson(json)
+        ),
+        () => GetDeploymentResponseLambdasGitSourceCursorOriginWithOwnerModel(
+          GetDeploymentResponseLambdasGitSourceCursorOriginWithOwner.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetDeploymentResponseLambdasGitSourceGithubModel(
-        GetDeploymentResponseLambdasGitSourceGithub.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentResponseLambdasGitSourceGithubWithOrgModel(
-        GetDeploymentResponseLambdasGitSourceGithubWithOrg.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentResponseLambdasGitSourceGithubCustomHostModel(
-        GetDeploymentResponseLambdasGitSourceGithubCustomHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentResponseLambdasGitSourceGithubCustomHostWithOrgModel(
-        GetDeploymentResponseLambdasGitSourceGithubCustomHostWithOrg.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentResponseLambdasGitSourceGithubLimitedModel(
-        GetDeploymentResponseLambdasGitSourceGithubLimited.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentResponseLambdasGitSourceGithubLimitedWithOrgModel(
-        GetDeploymentResponseLambdasGitSourceGithubLimitedWithOrg.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentResponseLambdasGitSourceGitlabModel(
-        GetDeploymentResponseLambdasGitSourceGitlab.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentResponseLambdasGitSourceBitbucketModel(
-        GetDeploymentResponseLambdasGitSourceBitbucket.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentResponseLambdasGitSourceBitbucketWithOwnerModel(
-        GetDeploymentResponseLambdasGitSourceBitbucketWithOwner.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentResponseLambdasGitSourceVercelModel(
-        GetDeploymentResponseLambdasGitSourceVercel.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentResponseLambdasGitSourceCursorOriginModel(
-        GetDeploymentResponseLambdasGitSourceCursorOrigin.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentResponseLambdasGitSourceCustomModel(
-        GetDeploymentResponseLambdasGitSourceCustom.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentResponseLambdasGitSourceGithubWithRefModel(
-        GetDeploymentResponseLambdasGitSourceGithubWithRef.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentResponseLambdasGitSourceGithubCustomHostWithRefModel(
-        GetDeploymentResponseLambdasGitSourceGithubCustomHostWithRef.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentResponseLambdasGitSourceGithubLimitedWithRefModel(
-        GetDeploymentResponseLambdasGitSourceGithubLimitedWithRef.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentResponseLambdasGitSourceGitlabWithRefModel(
-        GetDeploymentResponseLambdasGitSourceGitlabWithRef.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentResponseLambdasGitSourceBitbucketWithRefModel(
-        GetDeploymentResponseLambdasGitSourceBitbucketWithRef.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentResponseLambdasGitSourceVercelWithOrgModel(
-        GetDeploymentResponseLambdasGitSourceVercelWithOrg.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentResponseLambdasGitSourceCursorOriginWithOwnerModel(
-        GetDeploymentResponseLambdasGitSourceCursorOriginWithOwner.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetDeploymentResponseLambdasGitSource");
   }
 }
@@ -557,5 +415,18 @@ final class GetDeploymentResponseLambdasGitSourceGithubCustomHostWithRefModel
   extends GetDeploymentResponseLambdasGitSource {
   final GetDeploymentResponseLambdasGitSourceGithubCustomHostWithRef value;
   const GetDeploymentResponseLambdasGitSourceGithubCustomHostWithRefModel(this.value);
+  @override Object? toJson() => value.toJson();
+}
+
+final class GetDeploymentResponseLambdasGitSourceGithubLimitedWithRefModel
+  extends GetDeploymentResponseLambdasGitSource {
+  final GetDeploymentResponseLambdasGitSourceGithubLimitedWithRef value;
+  const GetDeploymentResponseLambdasGitSourceGithubLimitedWithRefModel(this.value);
+  @override Object? toJson() => value.toJson();
+}
+
+final class GetDeploymentResponseLambdasGitSourceGitlabWithRefModel extends GetDeploymentResponseLambdasGitSource {
+  final GetDeploymentResponseLambdasGitSourceGitlabWithRef value;
+  const GetDeploymentResponseLambdasGitSourceGitlabWithRefModel(this.value);
   @override Object? toJson() => value.toJson();
 }

@@ -3,7 +3,6 @@
 
 part of 'projects_edit.dart';
 
-// projects_edit domain models
 sealed class EditProjectEnvResponseTarget extends SdkUnion {
   const EditProjectEnvResponseTarget();
   factory EditProjectEnvResponseTarget.fromJson(Object? json) {

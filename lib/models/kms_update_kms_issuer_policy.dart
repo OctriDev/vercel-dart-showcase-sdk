@@ -3,7 +3,6 @@
 
 part of 'kms.dart';
 
-// kms domain models
 /// The issuer policy kind.
 final class UpdateKmsIssuerPolicyKind {
 
@@ -172,25 +171,12 @@ sealed class UpdateKmsIssuerPolicyResponse extends SdkUnion {
   const UpdateKmsIssuerPolicyResponse();
   factory UpdateKmsIssuerPolicyResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateKmsIssuerPolicyResponseProjectGrant.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateKmsIssuerPolicyResponseProjectGrantModel(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateKmsIssuerPolicyResponseConnexGrant.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateKmsIssuerPolicyResponseConnexGrantModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateKmsIssuerPolicyResponse>(json, [
+        () => UpdateKmsIssuerPolicyResponseProjectGrantModel(UpdateKmsIssuerPolicyResponseProjectGrant.fromJson(json)),
+        () => UpdateKmsIssuerPolicyResponseConnexGrantModel(UpdateKmsIssuerPolicyResponseConnexGrant.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateKmsIssuerPolicyResponseProjectGrantModel(
-        UpdateKmsIssuerPolicyResponseProjectGrant.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateKmsIssuerPolicyResponseConnexGrantModel(
-        UpdateKmsIssuerPolicyResponseConnexGrant.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateKmsIssuerPolicyResponse");
   }
 }

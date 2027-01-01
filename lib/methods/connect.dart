@@ -78,7 +78,6 @@ Future<ConnectConnectorList> listConnectors(ClientConfig config,
       .data;
 }
 
-
 /// Retrieves a connector by its stable ID or team-scoped UID. Use a dashboard or team requester, or a deployment's
 /// project OIDC token; project requesters can read only connectors linked to their project and environment.
 ///
@@ -102,7 +101,7 @@ Future<ConnectConnector> getConnector(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<ConnectConnector>('GET',
           '/v1/connect/connectors'
-'/${SdkUtils.pathSegment('connector', connector)}',
+              '/${SdkUtils.pathSegment('connector', connector)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getConnector',
@@ -119,7 +118,6 @@ Future<ConnectConnector> getConnector(ClientConfig config,
           }))
       .data;
 }
-
 
 /// Deletes a connector and its project connections and installation records. Use this operation when you want to remove
 /// the connector and its associated connections and installations from the team.
@@ -143,7 +141,7 @@ Future<void> deleteConnector(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<void>('DELETE',
           '/v1/connect/connectors'
-'/${SdkUtils.pathSegment('connector', connector)}',
+              '/${SdkUtils.pathSegment('connector', connector)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           decoder: SdkResponseDecoder.empty,
@@ -161,7 +159,6 @@ Future<void> deleteConnector(ClientConfig config,
           }))
       .data;
 }
-
 
 /// Creates a connector with provider configuration or a service connection method, and can optionally link it to a
 /// project. Choose either full configuration with `type` or preset configuration with `service` and `connectionMethod`;
@@ -183,10 +180,10 @@ Future<void> deleteConnector(ClientConfig config,
 /// [icon] SHA-1 digest of a PNG or JPEG icon that is at least 640 by 640
 ///   pixels. This field does not accept a URL or image bytes. First compute the
 ///   digest and upload the raw image with [POST
-///   /v2/files](https://vercel.com/docs/rest-api/deployments/upload-deployment-fi
-///   les). Send `Content-Length` and the same 40-character digest in
-///   `x-vercel-digest`. Then set `icon` to that digest. ```js import { createHash
-///   } from 'node:crypto'; import { readFile } from 'node:fs/promises'; const
+///   /v2/files](https://vercel.com/docs/rest-api/deployments/upload-deployment-files).
+///   Send `Content-Length` and the same 40-character digest in `x-vercel-digest`.
+///   Then set `icon` to that digest. ```js import { createHash } from
+///   'node:crypto'; import { readFile } from 'node:fs/promises'; const
 ///   VERCEL_TOKEN = process.env.VERCEL_TOKEN; const connectorId = 'scl_...';
 ///   const bytes = await readFile('icon.png'); const digest =
 ///   createHash('sha1').update(bytes).digest('hex'); await
@@ -321,7 +318,6 @@ Future<ConnectConnectorCreateResult> createConnector(ClientConfig config,
       .data;
 }
 
-
 /// Updates a connector and returns the connector with any service-side update signals you must handle. Supply at least
 /// one connector field to change; `teamId` and `slug` scope the request and cannot be sent together. Check the response
 /// for reconsent, reinstall, or external-service follow-up requirements.
@@ -350,10 +346,10 @@ Future<ConnectConnectorCreateResult> createConnector(ClientConfig config,
 /// [icon] SHA-1 digest of a PNG or JPEG icon that is at least 640 by 640
 ///   pixels. This field does not accept a URL or image bytes. First compute the
 ///   digest and upload the raw image with [POST
-///   /v2/files](https://vercel.com/docs/rest-api/deployments/upload-deployment-fi
-///   les). Send `Content-Length` and the same 40-character digest in
-///   `x-vercel-digest`. Then set `icon` to that digest. ```js import { createHash
-///   } from 'node:crypto'; import { readFile } from 'node:fs/promises'; const
+///   /v2/files](https://vercel.com/docs/rest-api/deployments/upload-deployment-files).
+///   Send `Content-Length` and the same 40-character digest in `x-vercel-digest`.
+///   Then set `icon` to that digest. ```js import { createHash } from
+///   'node:crypto'; import { readFile } from 'node:fs/promises'; const
 ///   VERCEL_TOKEN = process.env.VERCEL_TOKEN; const connectorId = 'scl_...';
 ///   const bytes = await readFile('icon.png'); const digest =
 ///   createHash('sha1').update(bytes).digest('hex'); await
@@ -392,7 +388,7 @@ Future<ConnectConnectorUpdateResult> updateConnector(ClientConfig config,
 
   return (await sdkRequest<ConnectConnectorUpdateResult>('PATCH',
           '/v2/connect/connectors'
-'/${SdkUtils.pathSegment('connector', connector)}',
+              '/${SdkUtils.pathSegment('connector', connector)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -424,7 +420,6 @@ Future<ConnectConnectorUpdateResult> updateConnector(ClientConfig config,
       .data;
 }
 
-
 /// Replaces the complete set of trigger destinations for a connector. Submit all destinations you want to retain in
 /// `destinations`; an empty array removes every destination, and the replacement can contain at most three entries.
 ///
@@ -454,8 +449,8 @@ Future<ConnectConnector>
 
   return (await sdkRequest<ConnectConnector>('PATCH',
           '/v1/connect/connectors'
-'/${SdkUtils.pathSegment('connector', connector)}'
-'/trigger-destinations',
+              '/${SdkUtils.pathSegment('connector', connector)}'
+              '/trigger-destinations',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'destinations': destinations},
@@ -474,7 +469,6 @@ Future<ConnectConnector>
       .data;
 }
 
-
 /// Disconnects a managed connector from its provider-side manager. Use this operation when you want the connector to
 /// stop being managed by that provider.
 ///
@@ -487,7 +481,7 @@ Future<ConnectConnector> ejectManagedConnector(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<ConnectConnector>('POST',
           '/v1/connect/connectors'
-'/${SdkUtils.pathSegment('connector', connector)}/managed/eject',
+              '/${SdkUtils.pathSegment('connector', connector)}/managed/eject',
           config: config,
           query: {'slug': slug},
           operationId: 'ejectManagedConnector',
@@ -495,7 +489,6 @@ Future<ConnectConnector> ejectManagedConnector(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// List the projects connected to a connector and the environments where each connection is available.
 ///
@@ -525,7 +518,7 @@ Future<ConnectConnectorProjectConnectionList>
 
   return (await sdkRequest<ConnectConnectorProjectConnectionList>('GET',
           '/v2/connect/connectors'
-'/${SdkUtils.pathSegment('connector', connector)}/projects',
+              '/${SdkUtils.pathSegment('connector', connector)}/projects',
           config: config,
           query: {
             'limit': limit,
@@ -546,7 +539,6 @@ Future<ConnectConnectorProjectConnectionList>
           }))
       .data;
 }
-
 
 /// Get the configuration that connects a connector to a project.
 ///
@@ -570,8 +562,8 @@ Future<ConnectProjectConnection>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<ConnectProjectConnection>('GET',
           '/v1/connect/connectors'
-'/${SdkUtils.pathSegment('connector', connector)}/projects'
-'/${SdkUtils.pathSegment('projectId', projectId)}',
+              '/${SdkUtils.pathSegment('connector', connector)}/projects'
+              '/${SdkUtils.pathSegment('projectId', projectId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getConnectorProjectConnection',
@@ -587,7 +579,6 @@ Future<ConnectProjectConnection>
           }))
       .data;
 }
-
 
 /// Connect a connector to a project, or replace the environments on an existing project connection.
 ///
@@ -617,8 +608,8 @@ Future<ConnectProjectConnection>
 
   return (await sdkRequest<ConnectProjectConnection>('POST',
           '/v1/connect/connectors'
-'/${SdkUtils.pathSegment('connector', connector)}/projects'
-'/${SdkUtils.pathSegment('projectId', projectId)}',
+              '/${SdkUtils.pathSegment('connector', connector)}/projects'
+              '/${SdkUtils.pathSegment('projectId', projectId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'environments': environments},
@@ -635,7 +626,6 @@ Future<ConnectProjectConnection>
           }))
       .data;
 }
-
 
 /// Deletes the connection between a connector and a project. Supply the connector identifier or URL-encoded team-scoped
 /// UID in `connector` and the Vercel project ID in `projectId`. Use `teamId` or `slug` to select a team when the token
@@ -662,8 +652,8 @@ Future<void> deleteConnectorProjectConnection(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<void>('DELETE',
           '/v1/connect/connectors'
-'/${SdkUtils.pathSegment('connector', connector)}/projects'
-'/${SdkUtils.pathSegment('projectId', projectId)}',
+              '/${SdkUtils.pathSegment('connector', connector)}/projects'
+              '/${SdkUtils.pathSegment('projectId', projectId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           decoder: SdkResponseDecoder.empty,
@@ -679,7 +669,6 @@ Future<void> deleteConnectorProjectConnection(ClientConfig config,
           }))
       .data;
 }
-
 
 /// List the connectors connected to a project and the environments where each connection is available.
 ///
@@ -708,7 +697,7 @@ Future<ConnectProjectConnectorConnectionList>
 
   return (await sdkRequest<ConnectProjectConnectorConnectionList>('GET',
           '/v2/connect/projects/${SdkUtils.pathSegment('projectId', projectId)}'
-'/connectors',
+              '/connectors',
           config: config,
           query: {
             'limit': limit,
@@ -729,15 +718,11 @@ Future<ConnectProjectConnectorConnectionList>
       .data;
 }
 
-
 /// Retrieves an access token for a connector, scoped to the authenticated user or another subject specified in the
 /// request body. Supply the connector identifier in the path and optionally provide token settings such as `scopes`,
 /// `resources`, or `audience`. Use the returned token and expiration details to access the connector.
 ///
 /// Get an access token for a connector identified by the path parameter and scoped to the requester.
-///
-/// [subject] Typed representation of the `GetConnectorTokenRequestSubject` API
-///   schema.
 Future<GetConnectorTokenResponse> getConnectorToken(ClientConfig config,
     {required String connector,
     GetConnectorTokenRequestSubject? subject,
@@ -766,15 +751,11 @@ Future<GetConnectorTokenResponse> getConnectorToken(ClientConfig config,
       .data;
 }
 
-
 /// Creates an authorization request for a connector and returns the URL and verifier details needed to complete the
 /// authorization flow. Supply the connector identifier and, if needed, settings such as `subject`, `scopes`,
 /// `returnUrl`, or `deviceCode`. Use the returned `url` and `verifier` to continue the connector authorization flow.
 ///
 /// Create an authorization request for a connector and return the URL and verifier details needed to complete the flow.
-///
-/// [subject] Typed representation of the
-///   `CreateConnectorAuthorizationRequestRequestSubject` API schema.
 Future<CreateConnectorAuthorizationRequestResponse>
     createConnectorAuthorizationRequest(ClientConfig config,
         {required String connector,
@@ -794,7 +775,7 @@ Future<CreateConnectorAuthorizationRequestResponse>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<CreateConnectorAuthorizationRequestResponse>('POST',
           '/v1/connect/authorize'
-'/${SdkUtils.pathSegment('connector', connector)}',
+              '/${SdkUtils.pathSegment('connector', connector)}',
           config: config,
           body: {
             'subject': SdkUtils.optional(subject),

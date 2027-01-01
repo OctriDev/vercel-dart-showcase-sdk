@@ -3,7 +3,6 @@
 
 part of 'deployments_cancel_deployment_response.dart';
 
-// deployments_cancel_deployment_response domain models
 class CancelDeploymentResponseGitRepoGitlab implements SdkJsonModel {
   final String defaultBranch;
   final String name;
@@ -526,52 +525,23 @@ sealed class CancelDeploymentResponseGitRepo extends SdkUnion {
   const CancelDeploymentResponseGitRepo();
   factory CancelDeploymentResponseGitRepo.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CancelDeploymentResponseGitRepoGitlab.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CancelDeploymentResponseGitRepoGitlabModel(value); }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseGitRepoGithub.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CancelDeploymentResponseGitRepoGithubModel(value); }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseGitRepoBitbucket.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CancelDeploymentResponseGitRepoBitbucketModel(value); }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseGitRepoVercel.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CancelDeploymentResponseGitRepoVercelModel(value); }
-      } catch (_) {}
-      try {
-        final value = CancelDeploymentResponseGitRepoCursorOrigin.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CancelDeploymentResponseGitRepoCursorOriginModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<CancelDeploymentResponseGitRepo>(json, [
+        () => CancelDeploymentResponseGitRepoGitlabModel(CancelDeploymentResponseGitRepoGitlab.fromJson(json)),
+        () => CancelDeploymentResponseGitRepoGithubModel(CancelDeploymentResponseGitRepoGithub.fromJson(json)),
+        () => CancelDeploymentResponseGitRepoBitbucketModel(CancelDeploymentResponseGitRepoBitbucket.fromJson(json)),
+        () => CancelDeploymentResponseGitRepoVercelModel(CancelDeploymentResponseGitRepoVercel.fromJson(json)),
+        () => CancelDeploymentResponseGitRepoCursorOriginModel(
+          CancelDeploymentResponseGitRepoCursorOrigin.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CancelDeploymentResponseGitRepoGitlabModel(
-        CancelDeploymentResponseGitRepoGitlab.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseGitRepoGithubModel(
-        CancelDeploymentResponseGitRepoGithub.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseGitRepoBitbucketModel(
-        CancelDeploymentResponseGitRepoBitbucket.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseGitRepoVercelModel(
-        CancelDeploymentResponseGitRepoVercel.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CancelDeploymentResponseGitRepoCursorOriginModel(
-        CancelDeploymentResponseGitRepoCursorOrigin.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CancelDeploymentResponseGitRepo");
   }
+}
+
+final class CancelDeploymentResponseGitRepoGitlabModel extends CancelDeploymentResponseGitRepo {
+  final CancelDeploymentResponseGitRepoGitlab value;
+  const CancelDeploymentResponseGitRepoGitlabModel(this.value);
+  @override Object? toJson() => value.toJson();
 }

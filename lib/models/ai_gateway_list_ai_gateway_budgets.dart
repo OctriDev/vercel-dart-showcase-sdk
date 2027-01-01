@@ -3,17 +3,12 @@
 
 part of 'ai_gateway.dart';
 
-// ai_gateway domain models
 /// Paged requests only: `source: 'default'` rows per scope type across the whole `scopeType`-filtered list, independent
 /// of the page and of `includeDefaultCovered`.
 class AiGatewayBudgetListDefaultCoveredCounts implements SdkJsonModel {
-  /// Required `number` value serialized in the `api-key` wire field.
   final double apiKey;
-  /// Required `number` value serialized in the `project` wire field.
   final double project;
-  /// Required `number` value serialized in the `team` wire field.
   final double team;
-  /// Required `number` value serialized in the `user` wire field.
   final double user;
 
   const AiGatewayBudgetListDefaultCoveredCounts({
@@ -59,9 +54,7 @@ class AiGatewayBudgetListDefaultCoveredCounts implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `AiGatewayBudgetList` API schema.
 class AiGatewayBudgetList implements SdkJsonModel {
-  /// Required array value serialized in the `budgets` wire field.
   final List<AiGatewayBudget> budgets;
   /// Paged requests only: `source: 'default'` rows per scope type across the whole `scopeType`-filtered list,
   /// independent of the page and of `includeDefaultCovered`.

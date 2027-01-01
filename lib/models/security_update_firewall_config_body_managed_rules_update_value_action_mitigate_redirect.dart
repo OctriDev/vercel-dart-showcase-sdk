@@ -3,7 +3,6 @@
 
 part of 'security_update.dart';
 
-// security_update domain models
 class UpdateFirewallConfigBodyManagedRulesUpdateValueActionMitigateRedirectObject implements SdkJsonModel {
   final String location;
   final bool permanent;

@@ -3,7 +3,6 @@
 
 part of 'sandboxes_create.dart';
 
-// sandboxes_create domain models
 /// Network access policy for the sandbox.\n Controls which external hosts the sandbox can communicate with.\n Use
 /// \"allow-all\" mode to allow all traffic, \"deny-all\" to block all traffic or \"custom\" to provide specific rules.
 class CreateSandboxesByNameForkV2RequestNetworkPolicyWithMode implements SdkJsonModel {
@@ -165,29 +164,16 @@ sealed class CreateSandboxesByNameForkV2RequestNetworkPolicy extends SdkUnion {
   const CreateSandboxesByNameForkV2RequestNetworkPolicy();
   factory CreateSandboxesByNameForkV2RequestNetworkPolicy.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateSandboxesByNameForkV2RequestNetworkPolicyWithMode.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateSandboxesByNameForkV2RequestNetworkPolicyWithModeModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateSandboxesByNameForkV2RequestNetworkPolicyWithAllow.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateSandboxesByNameForkV2RequestNetworkPolicyWithAllowModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateSandboxesByNameForkV2RequestNetworkPolicy>(json, [
+        () => CreateSandboxesByNameForkV2RequestNetworkPolicyWithModeModel(
+          CreateSandboxesByNameForkV2RequestNetworkPolicyWithMode.fromJson(json)
+        ),
+        () => CreateSandboxesByNameForkV2RequestNetworkPolicyWithAllowModel(
+          CreateSandboxesByNameForkV2RequestNetworkPolicyWithAllow.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateSandboxesByNameForkV2RequestNetworkPolicyWithModeModel(
-        CreateSandboxesByNameForkV2RequestNetworkPolicyWithMode.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateSandboxesByNameForkV2RequestNetworkPolicyWithAllowModel(
-        CreateSandboxesByNameForkV2RequestNetworkPolicyWithAllow.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateSandboxesByNameForkV2RequestNetworkPolicy");
   }
 }

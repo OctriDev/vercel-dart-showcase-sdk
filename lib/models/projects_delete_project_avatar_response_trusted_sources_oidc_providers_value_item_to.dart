@@ -3,7 +3,6 @@
 
 part of 'projects_delete.dart';
 
-// projects_delete domain models
 /// The target envs on the current project that may be accessed.
 class DeleteProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugs implements SdkJsonModel {
   final DeleteProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugsPreset? preset;
@@ -91,29 +90,16 @@ sealed class DeleteProjectAvatarResponseTrustedSourcesOidcProvidersValueItemTo e
   const DeleteProjectAvatarResponseTrustedSourcesOidcProvidersValueItemTo();
   factory DeleteProjectAvatarResponseTrustedSourcesOidcProvidersValueItemTo.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = DeleteProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugs.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugsModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = DeleteProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPreset.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<DeleteProjectAvatarResponseTrustedSourcesOidcProvidersValueItemTo>(json, [
+        () => DeleteProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugsModel(
+          DeleteProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugs.fromJson(json)
+        ),
+        () => DeleteProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetModel(
+          DeleteProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPreset.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return DeleteProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugsModel(
-        DeleteProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithSlugs.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return DeleteProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPresetModel(
-        DeleteProjectAvatarResponseTrustedSourcesOidcProvidersValueItemToWithPreset.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for DeleteProjectAvatarResponseTrustedSourcesOidcProvidersValueItemTo");
   }
 }

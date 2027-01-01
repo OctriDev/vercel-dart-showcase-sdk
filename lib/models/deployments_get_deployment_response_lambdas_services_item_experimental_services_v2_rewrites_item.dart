@@ -3,7 +3,6 @@
 
 part of 'deployments_get_deployment_response.dart';
 
-// deployments_get_deployment_response domain models
 class GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItem implements SdkJsonModel {
   final GetDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestination destination;
   final List<String>? env;
@@ -363,29 +362,16 @@ sealed class GetDeploymentResponseLambdasServicesItem extends SdkUnion {
   const GetDeploymentResponseLambdasServicesItem();
   factory GetDeploymentResponseLambdasServicesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetDeploymentResponseLambdasServicesItemExperimentalServices.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasServicesItemExperimental(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentResponseLambdasServicesItemExperimentalServicesV2.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasServicesItemExperimentalV2(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetDeploymentResponseLambdasServicesItem>(json, [
+        () => GetDeploymentResponseLambdasServicesItemExperimental(
+          GetDeploymentResponseLambdasServicesItemExperimentalServices.fromJson(json)
+        ),
+        () => GetDeploymentResponseLambdasServicesItemExperimentalV2(
+          GetDeploymentResponseLambdasServicesItemExperimentalServicesV2.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetDeploymentResponseLambdasServicesItemExperimental(
-        GetDeploymentResponseLambdasServicesItemExperimentalServices.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentResponseLambdasServicesItemExperimentalV2(
-        GetDeploymentResponseLambdasServicesItemExperimentalServicesV2.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetDeploymentResponseLambdasServicesItem");
   }
 }

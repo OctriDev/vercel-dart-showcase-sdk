@@ -3,7 +3,6 @@
 
 part of 'global_config.dart';
 
-// global_config domain models
 class GetEdgeConfigBackupResponseWithOptionalUserBackupItemsValue implements SdkJsonModel {
   final double createdAt;
   final String? description;

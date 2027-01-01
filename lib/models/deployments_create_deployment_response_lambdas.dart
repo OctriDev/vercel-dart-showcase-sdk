@@ -3,7 +3,6 @@
 
 part of 'deployments_create_deployment_response.dart';
 
-// deployments_create_deployment_response domain models
 /// Returns the newly created deployment object. Poll `readyState` to track build progress. See
 /// https://vercel.com/docs/deployments/deployment-states for possible states.
 class CreateDeploymentResponseLambdas implements SdkJsonModel {

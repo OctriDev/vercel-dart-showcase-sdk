@@ -3,34 +3,20 @@
 
 part of 'user.dart';
 
-// user domain models
 /// The payload of the event, if requested.
 class UserEventPayloadWithDatabaseName implements SdkJsonModel {
-  /// Required `string` value serialized in the `configurationId` wire field.
   final String configurationId;
-  /// Required `string` value serialized in the `databaseName` wire field.
   final String databaseName;
-  /// Required `string` value serialized in the `errorCode` wire field.
   final String? errorCode;
-  /// Required `number` value serialized in the `failedQueryIndex` wire field.
   final double? failedQueryIndex;
-  /// Required `string` value serialized in the `integrationId` wire field.
   final String integrationId;
-  /// Required `string` value serialized in the `integrationProductSlug` wire field.
   final String integrationProductSlug;
-  /// Required `string` value serialized in the `integrationSlug` wire field.
   final String integrationSlug;
-  /// Required array value serialized in the `queries` wire field.
   final List<UserEventPayloadWithDatabaseNameQueriesItem> queries;
-  /// Required `number` value serialized in the `queryCount` wire field.
   final double queryCount;
-  /// Required enumerated value serialized in the `queryType` wire field.
   final UserEventPayloadWithDatabaseNameQueryType queryType;
-  /// Required enumerated value serialized in the `readonly` wire field.
   final UserEventPayloadWithDatabaseNameReadonly readonly;
-  /// Required `string` value serialized in the `resourceId` wire field.
   final String resourceId;
-  /// Required enumerated value serialized in the `rolledBack` wire field.
   final UserEventPayloadWithDatabaseNameRolledBack rolledBack;
 
   const UserEventPayloadWithDatabaseName({
@@ -166,11 +152,8 @@ class UserEventPayloadWithDatabaseName implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `commands[]` wire field.
 class UserEventPayloadRawCommandsCommandsItem implements SdkJsonModel {
-  /// Required `string` value serialized in the `command` wire field.
   final String command;
-  /// Optional `string` value serialized in the `errorCode` wire field.
   final String? errorCode;
 
   const UserEventPayloadRawCommandsCommandsItem({required this.command, this.errorCode});
@@ -200,25 +183,15 @@ class UserEventPayloadRawCommandsCommandsItem implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadRawCommands implements SdkJsonModel {
-  /// Required `string` value serialized in the `configurationId` wire field.
   final String configurationId;
-  /// Optional `string` value serialized in the `errorCode` wire field.
   final String? errorCode;
-  /// Required `string` value serialized in the `integrationId` wire field.
   final String integrationId;
-  /// Required `string` value serialized in the `integrationProductSlug` wire field.
   final String integrationProductSlug;
-  /// Required `string` value serialized in the `integrationSlug` wire field.
   final String integrationSlug;
-  /// Required `string` value serialized in the `resourceId` wire field.
   final String resourceId;
-  /// Required array value serialized in the `commands` wire field.
   final List<UserEventPayloadRawCommandsCommandsItem> commands;
-  /// Optional `number` value serialized in the `errorIndex` wire field.
   final double? errorIndex;
-  /// Required enumerated value serialized in the `readonly` wire field.
   final UserEventPayloadRawCommandsReadonly readonly;
-  /// Required enumerated value serialized in the `requestKind` wire field.
   final UserEventPayloadRawCommandsRequestKind requestKind;
 
   const UserEventPayloadRawCommands({
@@ -323,23 +296,14 @@ class UserEventPayloadRawCommands implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadListKeys implements SdkJsonModel {
-  /// Required `string` value serialized in the `configurationId` wire field.
   final String configurationId;
-  /// Optional `string` value serialized in the `errorCode` wire field.
   final String? errorCode;
-  /// Required `string` value serialized in the `integrationId` wire field.
   final String integrationId;
-  /// Required `string` value serialized in the `integrationProductSlug` wire field.
   final String integrationProductSlug;
-  /// Required `string` value serialized in the `integrationSlug` wire field.
   final String integrationSlug;
-  /// Required `string` value serialized in the `resourceId` wire field.
   final String resourceId;
-  /// Optional `string` value serialized in the `pattern` wire field.
   final String? pattern;
-  /// Required enumerated value serialized in the `requestKind` wire field.
   final UserEventPayloadListKeysRequestKind requestKind;
-  /// Optional `string` value serialized in the `type` wire field.
   final String? type;
 
   const UserEventPayloadListKeys({
@@ -420,5 +384,94 @@ class UserEventPayloadListKeys implements SdkJsonModel {
     if (pattern case final value?) 'pattern': value,
     'requestKind': requestKind.toJson(),
     if (type case final value?) 'type': value,
+  };
+}
+
+/// The payload of the event, if requested.
+class UserEventPayloadGetKeysMetadata implements SdkJsonModel {
+  final String configurationId;
+  final String? errorCode;
+  final String integrationId;
+  final String integrationProductSlug;
+  final String integrationSlug;
+  final String resourceId;
+  final List<String> keys;
+  final UserEventPayloadGetKeysMetadataRequestKind requestKind;
+
+  const UserEventPayloadGetKeysMetadata({
+    required this.configurationId,
+    this.errorCode,
+    required this.integrationId,
+    required this.integrationProductSlug,
+    required this.integrationSlug,
+    required this.resourceId,
+    required this.keys,
+    required this.requestKind,
+  });
+
+  UserEventPayloadGetKeysMetadata Function({
+    String configurationId,
+    String? errorCode,
+    String integrationId,
+    String integrationProductSlug,
+    String integrationSlug,
+    String resourceId,
+    List<String> keys,
+    UserEventPayloadGetKeysMetadataRequestKind requestKind,
+  }) get copyWith => _copyWith;
+
+  UserEventPayloadGetKeysMetadata _copyWith({
+    Object? configurationId = sdkOmittedValue,
+    Object? errorCode = sdkOmittedValue,
+    Object? integrationId = sdkOmittedValue,
+    Object? integrationProductSlug = sdkOmittedValue,
+    Object? integrationSlug = sdkOmittedValue,
+    Object? resourceId = sdkOmittedValue,
+    Object? keys = sdkOmittedValue,
+    Object? requestKind = sdkOmittedValue,
+  }) => UserEventPayloadGetKeysMetadata(
+    configurationId: identical(configurationId, sdkOmittedValue) ? this.configurationId : configurationId as String,
+    errorCode: identical(errorCode, sdkOmittedValue) ? this.errorCode : errorCode as String?,
+    integrationId: identical(integrationId, sdkOmittedValue) ? this.integrationId : integrationId as String,
+    integrationProductSlug: identical(
+      integrationProductSlug,
+      sdkOmittedValue,
+    ) ? this.integrationProductSlug : integrationProductSlug as String,
+    integrationSlug: identical(integrationSlug, sdkOmittedValue) ? this.integrationSlug : integrationSlug as String,
+    resourceId: identical(resourceId, sdkOmittedValue) ? this.resourceId : resourceId as String,
+    keys: identical(keys, sdkOmittedValue) ? this.keys : keys as List<String>,
+    requestKind: identical(
+      requestKind,
+      sdkOmittedValue,
+    ) ? this.requestKind : requestKind as UserEventPayloadGetKeysMetadataRequestKind,
+  );
+
+  factory UserEventPayloadGetKeysMetadata.fromJson(Map<String, dynamic> json) =>
+    sdkKeepRawJson(UserEventPayloadGetKeysMetadata(
+    configurationId: sdkRequired<String>(json['configurationId'] as String?, 'configurationId'),
+    errorCode: json['errorCode'] as String?,
+    integrationId: sdkRequired<String>(json['integrationId'] as String?, 'integrationId'),
+    integrationProductSlug: sdkRequired<String>(json['integrationProductSlug'] as String?, 'integrationProductSlug'),
+    integrationSlug: sdkRequired<String>(json['integrationSlug'] as String?, 'integrationSlug'),
+    resourceId: sdkRequired<String>(json['resourceId'] as String?, 'resourceId'),
+    keys: sdkRequired<List<String>>((json['keys'] as List?)?.map((e) => e as String).toList(), 'keys'),
+    requestKind: sdkRequired<UserEventPayloadGetKeysMetadataRequestKind>(
+      json['requestKind'] != null
+        ? UserEventPayloadGetKeysMetadataRequestKind.fromJson(json['requestKind'] as String)
+        : null,
+      'requestKind',
+    ),
+  ), json);
+
+  @override
+  Map<String, dynamic> toJson() => {
+    'configurationId': configurationId,
+    if (errorCode case final value?) 'errorCode': value,
+    'integrationId': integrationId,
+    'integrationProductSlug': integrationProductSlug,
+    'integrationSlug': integrationSlug,
+    'resourceId': resourceId,
+    'keys': keys,
+    'requestKind': requestKind.toJson(),
   };
 }

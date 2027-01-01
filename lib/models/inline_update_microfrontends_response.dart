@@ -22,7 +22,6 @@ class UpdateMicrofrontendsResponse implements SdkJsonModel {
   final String? connectConfigurationId;
   final List<UpdateMicrofrontendsResponseConnectConfigurationsItem>? connectConfigurations;
   final double? createdAt;
-  /// Typed representation of the `UpdateMicrofrontendsResponseCreator` API schema.
   final UpdateMicrofrontendsResponseCreator? creator;
   final UpdateMicrofrontendsResponseCrons? crons;
   final List<UpdateMicrofrontendsResponseCustomEnvironmentsItem>? customEnvironments;
@@ -45,7 +44,6 @@ class UpdateMicrofrontendsResponse implements SdkJsonModel {
   final UpdateMicrofrontendsResponseEnablePreviewFeedback? enablePreviewFeedback;
   final UpdateMicrofrontendsResponseEnableProductionFeedback? enableProductionFeedback;
   final List<UpdateMicrofrontendsResponseEnvItem>? env;
-  /// Typed representation of the `UpdateMicrofrontendsResponseExpiration` API schema.
   final UpdateMicrofrontendsResponseExpiration? expiration;
   final UpdateMicrofrontendsResponseFeatures? features;
   final UpdateMicrofrontendsResponseFramework? framework;
@@ -63,10 +61,8 @@ class UpdateMicrofrontendsResponse implements SdkJsonModel {
   final UpdateMicrofrontendsResponseLastAliasRequest? lastAliasRequest;
   final Map<String, dynamic>? lastRollbackTarget;
   final List<UpdateMicrofrontendsResponseLatestDeploymentsItem>? latestDeployments;
-  /// Typed representation of the `UpdateMicrofrontendsResponseLink` API schema.
   final UpdateMicrofrontendsResponseLink? link;
   final UpdateMicrofrontendsResponseLive? live;
-  /// Typed representation of the `UpdateMicrofrontendsResponseMicrofrontends` API schema.
   final UpdateMicrofrontendsResponseMicrofrontends? microfrontends;
   final String name;
   final UpdateMicrofrontendsResponseNodeVersion nodeVersion;
@@ -111,7 +107,6 @@ class UpdateMicrofrontendsResponse implements SdkJsonModel {
   final String? transferredFromAccountId;
   final double? transferStartedAt;
   final String? transferToAccountId;
-  /// Typed representation of the `UpdateMicrofrontendsResponseTrustedIps` API schema.
   final UpdateMicrofrontendsResponseTrustedIps? trustedIps;
   final UpdateMicrofrontendsResponseTrustedSources? trustedSources;
   final double? updatedAt;

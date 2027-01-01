@@ -49,7 +49,6 @@ final class StatusResponseWithReadOnlyStatus {
 
 }
 
-/// Required enumerated value serialized in the `plan` wire field.
 final class TeamBillingPlan {
 
   final String value;
@@ -72,7 +71,6 @@ final class TeamBillingPlan {
 
 }
 
-/// Optional enumerated value serialized in the `enabled` wire field.
 final class TeamConnectEnabled {
 
   final bool value;
@@ -141,7 +139,6 @@ final class TeamDefaultPassportDeploymentType {
 
 }
 
-/// Required enumerated value serialized in the `teamPermissions[]` wire field.
 final class TeamDefaultRolesTeamPermissionsItem {
 
   final String value;
@@ -180,7 +177,6 @@ final class TeamDefaultRolesTeamPermissionsItem {
 
 }
 
-/// Required enumerated value serialized in the `teamRoles[]` wire field.
 final class TeamDefaultRolesTeamRolesItem {
 
   final String value;
@@ -208,7 +204,6 @@ final class TeamDefaultRolesTeamRolesItem {
 
 }
 
-/// Required enumerated value serialized in the `enabled` wire field.
 final class TeamDeploymentPolicyDeploymentSourcesItemEnabled {
 
   final bool value;
@@ -271,7 +266,6 @@ final class TeamDeploymentPolicyDeploymentSourcesItemSourcesItem {
 
 }
 
-/// Required enumerated value serialized in the `enabled` wire field.
 final class TeamDeploymentPolicyGitSourcesItemEnabled {
 
   final bool value;

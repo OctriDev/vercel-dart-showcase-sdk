@@ -3,7 +3,6 @@
 
 part of 'deployments_create_deployment_request.dart';
 
-// deployments_create_deployment_request domain models
 sealed class CreateDeploymentRequestGitSourceGithubRepoId extends SdkUnion {
   const CreateDeploymentRequestGitSourceGithubRepoId();
   factory CreateDeploymentRequestGitSourceGithubRepoId.fromJson(Object? json) {

@@ -3,86 +3,28 @@
 
 part of 'projects_upload.dart';
 
-// projects_upload domain models
 sealed class UploadProjectAvatarResponseLink extends SdkUnion {
   const UploadProjectAvatarResponseLink();
   factory UploadProjectAvatarResponseLink.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UploadProjectAvatarResponseLinkGithub.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UploadProjectAvatarResponseLinkGithubModel(value); }
-      } catch (_) {}
-      try {
-        final value = UploadProjectAvatarResponseLinkGithubLimited.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UploadProjectAvatarResponseLinkGithubLimitedModel(value); }
-      } catch (_) {}
-      try {
-        final value = UploadProjectAvatarResponseLinkGithubCustomHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UploadProjectAvatarResponseLinkGithubCustomHostModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UploadProjectAvatarResponseLinkGitlab.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UploadProjectAvatarResponseLinkGitlabModel(value); }
-      } catch (_) {}
-      try {
-        final value = UploadProjectAvatarResponseLinkBitbucket.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UploadProjectAvatarResponseLinkBitbucketModel(value); }
-      } catch (_) {}
-      try {
-        final value = UploadProjectAvatarResponseLinkVercel.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UploadProjectAvatarResponseLinkVercelModel(value); }
-      } catch (_) {}
-      try {
-        final value = UploadProjectAvatarResponseLinkV0.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UploadProjectAvatarResponseLinkV0Model(value); }
-      } catch (_) {}
-      try {
-        final value = UploadProjectAvatarResponseLinkCursorOrigin.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UploadProjectAvatarResponseLinkCursorOriginModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<UploadProjectAvatarResponseLink>(json, [
+        () => UploadProjectAvatarResponseLinkGithubModel(UploadProjectAvatarResponseLinkGithub.fromJson(json)),
+        () => UploadProjectAvatarResponseLinkGithubLimitedModel(
+          UploadProjectAvatarResponseLinkGithubLimited.fromJson(json)
+        ),
+        () => UploadProjectAvatarResponseLinkGithubCustomHostModel(
+          UploadProjectAvatarResponseLinkGithubCustomHost.fromJson(json)
+        ),
+        () => UploadProjectAvatarResponseLinkGitlabModel(UploadProjectAvatarResponseLinkGitlab.fromJson(json)),
+        () => UploadProjectAvatarResponseLinkBitbucketModel(UploadProjectAvatarResponseLinkBitbucket.fromJson(json)),
+        () => UploadProjectAvatarResponseLinkVercelModel(UploadProjectAvatarResponseLinkVercel.fromJson(json)),
+        () => UploadProjectAvatarResponseLinkV0Model(UploadProjectAvatarResponseLinkV0.fromJson(json)),
+        () => UploadProjectAvatarResponseLinkCursorOriginModel(
+          UploadProjectAvatarResponseLinkCursorOrigin.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UploadProjectAvatarResponseLinkGithubModel(
-        UploadProjectAvatarResponseLinkGithub.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UploadProjectAvatarResponseLinkGithubLimitedModel(
-        UploadProjectAvatarResponseLinkGithubLimited.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UploadProjectAvatarResponseLinkGithubCustomHostModel(
-        UploadProjectAvatarResponseLinkGithubCustomHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UploadProjectAvatarResponseLinkGitlabModel(
-        UploadProjectAvatarResponseLinkGitlab.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UploadProjectAvatarResponseLinkBitbucketModel(
-        UploadProjectAvatarResponseLinkBitbucket.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UploadProjectAvatarResponseLinkVercelModel(
-        UploadProjectAvatarResponseLinkVercel.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UploadProjectAvatarResponseLinkV0Model(
-        UploadProjectAvatarResponseLinkV0.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UploadProjectAvatarResponseLinkCursorOriginModel(
-        UploadProjectAvatarResponseLinkCursorOrigin.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UploadProjectAvatarResponseLink");
   }
 }

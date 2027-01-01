@@ -3,7 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
 /// User authorization grant settings.
 class ConnectConnectorCreateDataRequestTypeOauthUserAuthorization implements SdkJsonModel {
   /// Whether this OAuth grant is enabled.

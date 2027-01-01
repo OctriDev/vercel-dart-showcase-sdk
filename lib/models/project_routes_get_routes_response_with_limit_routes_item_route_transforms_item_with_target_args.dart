@@ -3,7 +3,6 @@
 
 part of 'project_routes_get_routes_response.dart';
 
-// project_routes_get_routes_response domain models
 sealed class GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetArgs extends SdkUnion {
   const GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetArgs();
   factory GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetArgs.fromJson(Object? json) {

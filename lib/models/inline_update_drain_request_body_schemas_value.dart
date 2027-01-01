@@ -103,15 +103,12 @@ class UpdateDrainRequestBody implements SdkJsonModel {
   final String? name;
   final UpdateDrainRequestBodyProjects? projects;
   final List<String>? projectIds;
-  /// Typed representation of the `UpdateDrainRequestFilter` API schema.
   final UpdateDrainRequestFilter? filter;
   final Map<String, UpdateDrainRequestBodySchemasValue>? schemas;
-  /// Typed representation of the `UpdateDrainRequestDelivery` API schema.
   final UpdateDrainRequestDelivery? delivery;
   final List<UpdateDrainRequestBodySamplingItem>? sampling;
   final List<UpdateDrainRequestBodyTransformsItem>? transforms;
   final UpdateDrainRequestBodyStatus? status;
-  /// Typed representation of the `UpdateDrainRequestSource` API schema.
   final UpdateDrainRequestSource? source;
   /// The fields to send as null, by the names the API gives them. Any other null is left out.
   final Set<String> clear;
@@ -236,7 +233,6 @@ class TestDrainRequestBodySchemasValue implements SdkJsonModel {
 
 class TestDrainRequestBody implements SdkJsonModel {
   final Map<String, TestDrainRequestBodySchemasValue> schemas;
-  /// Typed representation of the `TestDrainRequestDelivery` API schema.
   final TestDrainRequestDelivery delivery;
 
   const TestDrainRequestBody({required this.schemas, required this.delivery});

@@ -3,7 +3,6 @@
 
 part of 'domains_registrar_get.dart';
 
-// domains_registrar_get domain models
 class GetOrderResponseErrorPaymentFailed implements SdkJsonModel {
   final GetOrderResponseErrorPaymentFailedCode code;
 
@@ -367,68 +366,17 @@ sealed class GetOrderResponseError extends SdkUnion {
   const GetOrderResponseError();
   factory GetOrderResponseError.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetOrderResponseErrorPaymentFailed.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetOrderResponseErrorPaymentFailedModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetOrderResponseErrorTldOutage.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetOrderResponseErrorTldOutageModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetOrderResponseErrorPriceMismatch.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetOrderResponseErrorPriceMismatchModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetOrderResponseErrorUnexpectedError.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetOrderResponseErrorUnexpected(value); }
-      } catch (_) {}
-      try {
-        final value = GetOrderResponseErrorClaimsRequired.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetOrderResponseErrorClaimsRequiredModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetOrderResponseErrorDomainMismatch.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetOrderResponseErrorDomainMismatchModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetOrderResponseErrorWithStringCode.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetOrderResponseErrorWithStringCodeModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetOrderResponseError>(json, [
+        () => GetOrderResponseErrorPaymentFailedModel(GetOrderResponseErrorPaymentFailed.fromJson(json)),
+        () => GetOrderResponseErrorTldOutageModel(GetOrderResponseErrorTldOutage.fromJson(json)),
+        () => GetOrderResponseErrorPriceMismatchModel(GetOrderResponseErrorPriceMismatch.fromJson(json)),
+        () => GetOrderResponseErrorUnexpected(GetOrderResponseErrorUnexpectedError.fromJson(json)),
+        () => GetOrderResponseErrorClaimsRequiredModel(GetOrderResponseErrorClaimsRequired.fromJson(json)),
+        () => GetOrderResponseErrorDomainMismatchModel(GetOrderResponseErrorDomainMismatch.fromJson(json)),
+        () => GetOrderResponseErrorWithStringCodeModel(GetOrderResponseErrorWithStringCode.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetOrderResponseErrorPaymentFailedModel(
-        GetOrderResponseErrorPaymentFailed.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetOrderResponseErrorTldOutageModel(GetOrderResponseErrorTldOutage.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return GetOrderResponseErrorPriceMismatchModel(
-        GetOrderResponseErrorPriceMismatch.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetOrderResponseErrorUnexpected(
-        GetOrderResponseErrorUnexpectedError.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetOrderResponseErrorClaimsRequiredModel(
-        GetOrderResponseErrorClaimsRequired.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetOrderResponseErrorDomainMismatchModel(
-        GetOrderResponseErrorDomainMismatch.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetOrderResponseErrorWithStringCodeModel(
-        GetOrderResponseErrorWithStringCode.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetOrderResponseError");
   }
 }

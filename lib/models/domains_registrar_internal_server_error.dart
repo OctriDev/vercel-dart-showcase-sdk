@@ -3,14 +3,9 @@
 
 part of 'domains_registrar.dart';
 
-// domains_registrar domain models
-/// Typed representation of the `InternalServerError` API schema.
 class InternalServerError implements SdkJsonModel {
-  /// Required enumerated value serialized in the `status` wire field.
   final InternalServerErrorStatus status;
-  /// Required enumerated value serialized in the `code` wire field.
   final InternalServerErrorCode code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const InternalServerError({required this.status, required this.code, required this.message});

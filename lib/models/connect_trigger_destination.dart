@@ -3,7 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
 /// Destinations that incoming triggers should be forwarded to. Limited to 3 entries. Set the initial destination with
 /// `triggerDestination` during creation. Replace the complete set with `PATCH
 /// /v1/connect/connectors/{connector}/trigger-destinations`.

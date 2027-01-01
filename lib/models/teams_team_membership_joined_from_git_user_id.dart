@@ -3,7 +3,6 @@
 
 part of 'teams.dart';
 
-// teams domain models
 sealed class TeamMembershipJoinedFromGitUserId extends SdkUnion {
   const TeamMembershipJoinedFromGitUserId();
   factory TeamMembershipJoinedFromGitUserId.fromJson(Object? json) {

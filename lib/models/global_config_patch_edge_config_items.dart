@@ -3,7 +3,6 @@
 
 part of 'global_config.dart';
 
-// global_config domain models
 class PatchEdgeConfigItemsRequestItemsItemCreate implements SdkJsonModel {
   final PatchEdgeConfigItemsRequestItemsItemCreateOperation operation;
   final String key;
@@ -251,47 +250,22 @@ sealed class PatchEdgeConfigItemsRequestItemsItem extends SdkUnion {
   const PatchEdgeConfigItemsRequestItemsItem();
   factory PatchEdgeConfigItemsRequestItemsItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = PatchEdgeConfigItemsRequestItemsItemCreate.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return PatchEdgeConfigItemsRequestItemsItemCreateModel(value); }
-      } catch (_) {}
-      try {
-        final value = PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdate.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = PatchEdgeConfigItemsRequestItemsItemWithDescription.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return PatchEdgeConfigItemsRequestItemsItemWithDescriptionModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = PatchEdgeConfigItemsRequestItemsItemDelete.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return PatchEdgeConfigItemsRequestItemsItemDeleteModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<PatchEdgeConfigItemsRequestItemsItem>(json, [
+        () => PatchEdgeConfigItemsRequestItemsItemCreateModel(
+          PatchEdgeConfigItemsRequestItemsItemCreate.fromJson(json)
+        ),
+        () => PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateModel(
+          PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdate.fromJson(json)
+        ),
+        () => PatchEdgeConfigItemsRequestItemsItemWithDescriptionModel(
+          PatchEdgeConfigItemsRequestItemsItemWithDescription.fromJson(json)
+        ),
+        () => PatchEdgeConfigItemsRequestItemsItemDeleteModel(
+          PatchEdgeConfigItemsRequestItemsItemDelete.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return PatchEdgeConfigItemsRequestItemsItemCreateModel(
-        PatchEdgeConfigItemsRequestItemsItemCreate.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdateModel(
-        PatchEdgeConfigItemsRequestItemsItemWithValueAndOperationUpdate.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return PatchEdgeConfigItemsRequestItemsItemWithDescriptionModel(
-        PatchEdgeConfigItemsRequestItemsItemWithDescription.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return PatchEdgeConfigItemsRequestItemsItemDeleteModel(
-        PatchEdgeConfigItemsRequestItemsItemDelete.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for PatchEdgeConfigItemsRequestItemsItem");
   }
 }

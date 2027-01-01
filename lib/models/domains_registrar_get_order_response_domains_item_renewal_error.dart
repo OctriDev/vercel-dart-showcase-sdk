@@ -3,7 +3,6 @@
 
 part of 'domains_registrar_get.dart';
 
-// domains_registrar_get domain models
 class GetOrderResponseDomainsItemRenewalErrorUnsupportedLanguageCodeDetails implements SdkJsonModel {
   final String detectedLanguageCode;
 

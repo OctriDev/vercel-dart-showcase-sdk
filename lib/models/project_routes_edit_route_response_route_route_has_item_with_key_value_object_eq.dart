@@ -3,7 +3,6 @@
 
 part of 'project_routes_edit.dart';
 
-// project_routes_edit domain models
 sealed class EditRouteResponseRouteRouteHasItemWithKeyValueObjectEq extends SdkUnion {
   const EditRouteResponseRouteRouteHasItemWithKeyValueObjectEq();
   factory EditRouteResponseRouteRouteHasItemWithKeyValueObjectEq.fromJson(Object? json) {

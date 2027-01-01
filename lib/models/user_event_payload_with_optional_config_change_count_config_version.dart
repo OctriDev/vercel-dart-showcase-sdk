@@ -3,7 +3,6 @@
 
 part of 'user.dart';
 
-// user domain models
 sealed class UserEventPayloadWithOptionalConfigChangeCountConfigVersion extends SdkUnion {
   const UserEventPayloadWithOptionalConfigChangeCountConfigVersion();
   factory UserEventPayloadWithOptionalConfigChangeCountConfigVersion.fromJson(Object? json) {

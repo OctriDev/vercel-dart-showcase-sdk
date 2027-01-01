@@ -3,20 +3,13 @@
 
 part of 'user.dart';
 
-// user domain models
 /// The payload of the event, if requested.
 class UserEventPayloadWithOriginAccountNameAndNewProjectName implements SdkJsonModel {
-  /// Optional `string` value serialized in the `newProjectId` wire field.
   final String? newProjectId;
-  /// Required `string` value serialized in the `newProjectName` wire field.
   final String newProjectName;
-  /// Required `string` value serialized in the `originAccountName` wire field.
   final String originAccountName;
-  /// Optional `string` value serialized in the `previousProjectId` wire field.
   final String? previousProjectId;
-  /// Required `string` value serialized in the `previousProjectName` wire field.
   final String previousProjectName;
-  /// Optional `string` value serialized in the `transferId` wire field.
   final String? transferId;
 
   const UserEventPayloadWithOriginAccountNameAndNewProjectName({
@@ -85,13 +78,9 @@ class UserEventPayloadWithOriginAccountNameAndNewProjectName implements SdkJsonM
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithNullableDestinationAccountName implements SdkJsonModel {
-  /// Required `string` value serialized in the `destinationAccountName` wire field.
   final String? destinationAccountName;
-  /// Optional `string` value serialized in the `previousProjectId` wire field.
   final String? previousProjectId;
-  /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
-  /// Optional `string` value serialized in the `transferId` wire field.
   final String? transferId;
 
   const UserEventPayloadWithNullableDestinationAccountName({
@@ -145,17 +134,11 @@ class UserEventPayloadWithNullableDestinationAccountName implements SdkJsonModel
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithDestinationAccountId implements SdkJsonModel {
-  /// Required `string` value serialized in the `destinationAccountId` wire field.
   final String destinationAccountId;
-  /// Required `string` value serialized in the `destinationAccountName` wire field.
   final String destinationAccountName;
-  /// Required `string` value serialized in the `originAccountName` wire field.
   final String originAccountName;
-  /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
-  /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
-  /// Optional `string` value serialized in the `transferId` wire field.
   final String? transferId;
 
   const UserEventPayloadWithDestinationAccountId({
@@ -224,17 +207,11 @@ class UserEventPayloadWithDestinationAccountId implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithPreviousProjectNameAndDestinationAccountName implements SdkJsonModel {
-  /// Required `string` value serialized in the `destinationAccountName` wire field.
   final String destinationAccountName;
-  /// Optional `string` value serialized in the `newProjectId` wire field.
   final String? newProjectId;
-  /// Required `string` value serialized in the `newProjectName` wire field.
   final String newProjectName;
-  /// Optional `string` value serialized in the `previousProjectId` wire field.
   final String? previousProjectId;
-  /// Required `string` value serialized in the `previousProjectName` wire field.
   final String previousProjectName;
-  /// Optional `string` value serialized in the `transferId` wire field.
   final String? transferId;
 
   const UserEventPayloadWithPreviousProjectNameAndDestinationAccountName({
@@ -303,11 +280,8 @@ class UserEventPayloadWithPreviousProjectNameAndDestinationAccountName implement
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithSourceAndProjectNameAndProjectId implements SdkJsonModel {
-  /// Required `string` value serialized in the `projectId` wire field.
   final String projectId;
-  /// Required `string` value serialized in the `projectName` wire field.
   final String projectName;
-  /// Required `string` value serialized in the `source` wire field.
   final String source;
 
   const UserEventPayloadWithSourceAndProjectNameAndProjectId({
@@ -347,9 +321,7 @@ class UserEventPayloadWithSourceAndProjectNameAndProjectId implements SdkJsonMod
   };
 }
 
-/// Required object value serialized in the `paths[]` wire field.
 class UserEventPayloadWithOldOptionsAllowlistOldOptionsAllowlistPathsItem implements SdkJsonModel {
-  /// Required `string` value serialized in the `value` wire field.
   final String value;
 
   const UserEventPayloadWithOldOptionsAllowlistOldOptionsAllowlistPathsItem({required this.value});
@@ -375,9 +347,7 @@ class UserEventPayloadWithOldOptionsAllowlistOldOptionsAllowlistPathsItem implem
   };
 }
 
-/// Optional object value serialized in the `oldOptionsAllowlist` wire field.
 class UserEventPayloadWithOldOptionsAllowlistOldOptionsAllowlist implements SdkJsonModel {
-  /// Required array value serialized in the `paths` wire field.
   final List<UserEventPayloadWithOldOptionsAllowlistOldOptionsAllowlistPathsItem> paths;
 
   const UserEventPayloadWithOldOptionsAllowlistOldOptionsAllowlist({required this.paths});
@@ -411,9 +381,7 @@ class UserEventPayloadWithOldOptionsAllowlistOldOptionsAllowlist implements SdkJ
   };
 }
 
-/// Required object value serialized in the `paths[]` wire field.
 class UserEventPayloadWithOldOptionsAllowlistOptionsAllowlistPathsItem implements SdkJsonModel {
-  /// Required `string` value serialized in the `value` wire field.
   final String value;
 
   const UserEventPayloadWithOldOptionsAllowlistOptionsAllowlistPathsItem({required this.value});
@@ -434,5 +402,39 @@ class UserEventPayloadWithOldOptionsAllowlistOptionsAllowlistPathsItem implement
   @override
   Map<String, dynamic> toJson() => {
     'value': value,
+  };
+}
+
+class UserEventPayloadWithOldOptionsAllowlistOptionsAllowlist implements SdkJsonModel {
+  final List<UserEventPayloadWithOldOptionsAllowlistOptionsAllowlistPathsItem> paths;
+
+  const UserEventPayloadWithOldOptionsAllowlistOptionsAllowlist({required this.paths});
+
+  UserEventPayloadWithOldOptionsAllowlistOptionsAllowlist Function({
+    List<UserEventPayloadWithOldOptionsAllowlistOptionsAllowlistPathsItem> paths
+  }) get copyWith => _copyWith;
+
+  UserEventPayloadWithOldOptionsAllowlistOptionsAllowlist _copyWith(
+    {Object? paths = sdkOmittedValue}
+  ) => UserEventPayloadWithOldOptionsAllowlistOptionsAllowlist(
+    paths: identical(
+      paths,
+      sdkOmittedValue,
+    ) ? this.paths : paths as List<UserEventPayloadWithOldOptionsAllowlistOptionsAllowlistPathsItem>,
+  );
+
+  factory UserEventPayloadWithOldOptionsAllowlistOptionsAllowlist.fromJson(Map<String, dynamic> json) =>
+    sdkKeepRawJson(UserEventPayloadWithOldOptionsAllowlistOptionsAllowlist(
+    paths: sdkRequired<List<UserEventPayloadWithOldOptionsAllowlistOptionsAllowlistPathsItem>>(
+      (json['paths'] as List?)?.map(
+        (e) => UserEventPayloadWithOldOptionsAllowlistOptionsAllowlistPathsItem.fromJson(e as Map<String, dynamic>)
+      ).toList(),
+      'paths',
+    ),
+  ), json);
+
+  @override
+  Map<String, dynamic> toJson() => {
+    'paths': paths.map((item) => item.toJson()).toList(),
   };
 }

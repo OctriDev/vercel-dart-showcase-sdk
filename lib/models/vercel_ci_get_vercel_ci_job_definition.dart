@@ -3,12 +3,8 @@
 
 part of 'vercel_ci_get_vercel_ci.dart';
 
-// vercel_ci_get_vercel_ci domain models
-/// Required object value serialized in the `error` wire field.
 class GetVercelCiJobDefinitionInternalServerErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const GetVercelCiJobDefinitionInternalServerErrorError({required this.code, required this.message});
@@ -36,9 +32,7 @@ class GetVercelCiJobDefinitionInternalServerErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `GetVercelCiJobDefinitionInternalServerError` API schema.
 class GetVercelCiJobDefinitionInternalServerError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final GetVercelCiJobDefinitionInternalServerErrorError error;
 
   const GetVercelCiJobDefinitionInternalServerError({required this.error});
@@ -69,11 +63,8 @@ class GetVercelCiJobDefinitionInternalServerError implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `error` wire field.
 class GetVercelCiJobDefinitionPermissionDeniedErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const GetVercelCiJobDefinitionPermissionDeniedErrorError({required this.code, required this.message});
@@ -101,9 +92,7 @@ class GetVercelCiJobDefinitionPermissionDeniedErrorError implements SdkJsonModel
   };
 }
 
-/// Typed representation of the `GetVercelCiJobDefinitionPermissionDeniedError` API schema.
 class GetVercelCiJobDefinitionPermissionDeniedError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final GetVercelCiJobDefinitionPermissionDeniedErrorError error;
 
   const GetVercelCiJobDefinitionPermissionDeniedError({required this.error});
@@ -134,15 +123,10 @@ class GetVercelCiJobDefinitionPermissionDeniedError implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `error` wire field.
 class GetVercelCiJobDefinitionRateLimitErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
-  /// Required `number` value serialized in the `limit` wire field.
   final double limit;
 
   const GetVercelCiJobDefinitionRateLimitErrorError({
@@ -188,9 +172,7 @@ class GetVercelCiJobDefinitionRateLimitErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `GetVercelCiJobDefinitionRateLimitError` API schema.
 class GetVercelCiJobDefinitionRateLimitError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final GetVercelCiJobDefinitionRateLimitErrorError error;
 
   const GetVercelCiJobDefinitionRateLimitError({required this.error});
@@ -221,11 +203,8 @@ class GetVercelCiJobDefinitionRateLimitError implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `error` wire field.
 class GetVercelCiJobDefinitionUnauthorizedErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const GetVercelCiJobDefinitionUnauthorizedErrorError({required this.code, required this.message});
@@ -253,9 +232,7 @@ class GetVercelCiJobDefinitionUnauthorizedErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `GetVercelCiJobDefinitionUnauthorizedError` API schema.
 class GetVercelCiJobDefinitionUnauthorizedError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final GetVercelCiJobDefinitionUnauthorizedErrorError error;
 
   const GetVercelCiJobDefinitionUnauthorizedError({required this.error});

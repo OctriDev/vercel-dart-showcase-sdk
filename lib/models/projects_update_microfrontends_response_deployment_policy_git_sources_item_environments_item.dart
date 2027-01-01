@@ -3,7 +3,6 @@
 
 part of 'projects_update_microfrontends.dart';
 
-// projects_update_microfrontends domain models
 class UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystem implements SdkJsonModel {
   final UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget target;
   final UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType type;
@@ -102,29 +101,18 @@ sealed class UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironme
   const UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem();
   factory UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystem.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustom.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem>(
+        json,
+        [
+          () => UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemModel(
+            UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystem.fromJson(json)
+          ),
+          () => UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomModel(
+            UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustom.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystemModel(
-        UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemSystem.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustomModel(
-        UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItemCustom.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemEnvironmentsItem"
     );

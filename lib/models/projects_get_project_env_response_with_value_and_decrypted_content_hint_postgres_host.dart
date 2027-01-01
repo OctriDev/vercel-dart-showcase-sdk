@@ -3,7 +3,6 @@
 
 part of 'projects_get.dart';
 
-// projects_get domain models
 class GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresHost implements SdkJsonModel {
   final String storeId;
   final GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresHostType type;
@@ -293,194 +292,61 @@ sealed class GetProjectEnvResponseWithValueAndDecryptedContentHint extends SdkUn
   const GetProjectEnvResponseWithValueAndDecryptedContentHint();
   factory GetProjectEnvResponseWithValueAndDecryptedContentHint.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetProjectEnvResponseWithValueAndDecryptedContentHintRedisUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetProjectEnvResponseWithValueAndDecryptedContentHintRedisUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetProjectEnvResponseWithValueAndDecryptedContentHintRedisRestApiUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetProjectEnvResponseWithValueAndDecryptedContentHintRedisRestApiUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetProjectEnvResponseWithValueAndDecryptedContentHintRedisRestApiToken.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetProjectEnvResponseWithValueAndDecryptedContentHintRedisRestApiTokenModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetProjectEnvResponseWithValueAndDecryptedContentHintRedisRestApiReadOnlyToken.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetProjectEnvResponseWithValueAndDecryptedContentHintRedisRestApiReadOnlyTokenModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetProjectEnvResponseWithValueAndDecryptedContentHintBlobReadWriteToken.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetProjectEnvResponseWithValueAndDecryptedContentHintBlobReadWriteTokenModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetProjectEnvResponseWithValueAndDecryptedContentHintBlobStoreId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetProjectEnvResponseWithValueAndDecryptedContentHintBlobStoreIdModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetProjectEnvResponseWithValueAndDecryptedContentHintBlobWebhookPublicKey.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetProjectEnvResponseWithValueAndDecryptedContentHintBlobWebhookPublicKeyModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUrlNonPooling.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUrlNonPoolingModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresPrismaUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresPrismaUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUserModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresHostModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresPassword.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresPasswordModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresDatabase.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresDatabaseModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUrlNoSsl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUrlNoSslModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetProjectEnvResponseWithValueAndDecryptedContentHintIntegrationStoreSecret.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetProjectEnvResponseWithValueAndDecryptedContentHintIntegrationStoreSecretModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetProjectEnvResponseWithValueAndDecryptedContentHintFlagsConnectionString.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetProjectEnvResponseWithValueAndDecryptedContentHintFlagsConnectionStringModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetProjectEnvResponseWithValueAndDecryptedContentHint>(json, [
+        () => GetProjectEnvResponseWithValueAndDecryptedContentHintRedisUrlModel(
+          GetProjectEnvResponseWithValueAndDecryptedContentHintRedisUrl.fromJson(json)
+        ),
+        () => GetProjectEnvResponseWithValueAndDecryptedContentHintRedisRestApiUrlModel(
+          GetProjectEnvResponseWithValueAndDecryptedContentHintRedisRestApiUrl.fromJson(json)
+        ),
+        () => GetProjectEnvResponseWithValueAndDecryptedContentHintRedisRestApiTokenModel(
+          GetProjectEnvResponseWithValueAndDecryptedContentHintRedisRestApiToken.fromJson(json)
+        ),
+        () => GetProjectEnvResponseWithValueAndDecryptedContentHintRedisRestApiReadOnlyTokenModel(
+          GetProjectEnvResponseWithValueAndDecryptedContentHintRedisRestApiReadOnlyToken.fromJson(json)
+        ),
+        () => GetProjectEnvResponseWithValueAndDecryptedContentHintBlobReadWriteTokenModel(
+          GetProjectEnvResponseWithValueAndDecryptedContentHintBlobReadWriteToken.fromJson(json)
+        ),
+        () => GetProjectEnvResponseWithValueAndDecryptedContentHintBlobStoreIdModel(
+          GetProjectEnvResponseWithValueAndDecryptedContentHintBlobStoreId.fromJson(json)
+        ),
+        () => GetProjectEnvResponseWithValueAndDecryptedContentHintBlobWebhookPublicKeyModel(
+          GetProjectEnvResponseWithValueAndDecryptedContentHintBlobWebhookPublicKey.fromJson(json)
+        ),
+        () => GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUrlModel(
+          GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUrl.fromJson(json)
+        ),
+        () => GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUrlNonPoolingModel(
+          GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUrlNonPooling.fromJson(json)
+        ),
+        () => GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresPrismaUrlModel(
+          GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresPrismaUrl.fromJson(json)
+        ),
+        () => GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUserModel(
+          GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUser.fromJson(json)
+        ),
+        () => GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresHostModel(
+          GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresHost.fromJson(json)
+        ),
+        () => GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresPasswordModel(
+          GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresPassword.fromJson(json)
+        ),
+        () => GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresDatabaseModel(
+          GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresDatabase.fromJson(json)
+        ),
+        () => GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUrlNoSslModel(
+          GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUrlNoSsl.fromJson(json)
+        ),
+        () => GetProjectEnvResponseWithValueAndDecryptedContentHintIntegrationStoreSecretModel(
+          GetProjectEnvResponseWithValueAndDecryptedContentHintIntegrationStoreSecret.fromJson(json)
+        ),
+        () => GetProjectEnvResponseWithValueAndDecryptedContentHintFlagsConnectionStringModel(
+          GetProjectEnvResponseWithValueAndDecryptedContentHintFlagsConnectionString.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetProjectEnvResponseWithValueAndDecryptedContentHintRedisUrlModel(
-        GetProjectEnvResponseWithValueAndDecryptedContentHintRedisUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetProjectEnvResponseWithValueAndDecryptedContentHintRedisRestApiUrlModel(
-        GetProjectEnvResponseWithValueAndDecryptedContentHintRedisRestApiUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetProjectEnvResponseWithValueAndDecryptedContentHintRedisRestApiTokenModel(
-        GetProjectEnvResponseWithValueAndDecryptedContentHintRedisRestApiToken.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetProjectEnvResponseWithValueAndDecryptedContentHintRedisRestApiReadOnlyTokenModel(
-        GetProjectEnvResponseWithValueAndDecryptedContentHintRedisRestApiReadOnlyToken.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetProjectEnvResponseWithValueAndDecryptedContentHintBlobReadWriteTokenModel(
-        GetProjectEnvResponseWithValueAndDecryptedContentHintBlobReadWriteToken.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetProjectEnvResponseWithValueAndDecryptedContentHintBlobStoreIdModel(
-        GetProjectEnvResponseWithValueAndDecryptedContentHintBlobStoreId.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetProjectEnvResponseWithValueAndDecryptedContentHintBlobWebhookPublicKeyModel(
-        GetProjectEnvResponseWithValueAndDecryptedContentHintBlobWebhookPublicKey.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUrlModel(
-        GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUrlNonPoolingModel(
-        GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUrlNonPooling.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresPrismaUrlModel(
-        GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresPrismaUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUserModel(
-        GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUser.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresHostModel(
-        GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresPasswordModel(
-        GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresPassword.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresDatabaseModel(
-        GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresDatabase.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUrlNoSslModel(
-        GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresUrlNoSsl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetProjectEnvResponseWithValueAndDecryptedContentHintIntegrationStoreSecretModel(
-        GetProjectEnvResponseWithValueAndDecryptedContentHintIntegrationStoreSecret.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetProjectEnvResponseWithValueAndDecryptedContentHintFlagsConnectionStringModel(
-        GetProjectEnvResponseWithValueAndDecryptedContentHintFlagsConnectionString.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetProjectEnvResponseWithValueAndDecryptedContentHint");
   }
 }
@@ -566,5 +432,19 @@ final class GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresHostMod
   extends GetProjectEnvResponseWithValueAndDecryptedContentHint {
   final GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresHost value;
   const GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresHostModel(this.value);
+  @override Object? toJson() => value.toJson();
+}
+
+final class GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresPasswordModel
+  extends GetProjectEnvResponseWithValueAndDecryptedContentHint {
+  final GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresPassword value;
+  const GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresPasswordModel(this.value);
+  @override Object? toJson() => value.toJson();
+}
+
+final class GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresDatabaseModel
+  extends GetProjectEnvResponseWithValueAndDecryptedContentHint {
+  final GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresDatabase value;
+  const GetProjectEnvResponseWithValueAndDecryptedContentHintPostgresDatabaseModel(this.value);
   @override Object? toJson() => value.toJson();
 }

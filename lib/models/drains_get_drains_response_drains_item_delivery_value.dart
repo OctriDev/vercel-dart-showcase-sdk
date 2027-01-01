@@ -3,7 +3,6 @@
 
 part of 'drains_get.dart';
 
-// drains_get domain models
 class GetDrainsResponseDrainsItemDeliveryValueHttp implements SdkJsonModel {
   final GetDrainsResponseDrainsItemDeliveryValueHttpCompression? compression;
   final GetDrainsResponseDrainsItemDeliveryValueHttpEncoding encoding;
@@ -421,58 +420,25 @@ sealed class GetDrainsResponseDrainsItemDeliveryValue extends SdkUnion {
   const GetDrainsResponseDrainsItemDeliveryValue();
   factory GetDrainsResponseDrainsItemDeliveryValue.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetDrainsResponseDrainsItemDeliveryValueHttp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDrainsResponseDrainsItemDeliveryValueHttpModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetDrainsResponseDrainsItemDeliveryValueOtlphttp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDrainsResponseDrainsItemDeliveryValueOtlphttpModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetDrainsResponseDrainsItemDeliveryValueClickhouse.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDrainsResponseDrainsItemDeliveryValueClickhouseModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetDrainsResponseDrainsItemDeliveryValueS3.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDrainsResponseDrainsItemDeliveryValueS3Model(value); }
-      } catch (_) {}
-      try {
-        final value = GetDrainsResponseDrainsItemDeliveryValueInternal.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDrainsResponseDrainsItemDeliveryValueInternalModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetDrainsResponseDrainsItemDeliveryValue>(json, [
+        () => GetDrainsResponseDrainsItemDeliveryValueHttpModel(
+          GetDrainsResponseDrainsItemDeliveryValueHttp.fromJson(json)
+        ),
+        () => GetDrainsResponseDrainsItemDeliveryValueOtlphttpModel(
+          GetDrainsResponseDrainsItemDeliveryValueOtlphttp.fromJson(json)
+        ),
+        () => GetDrainsResponseDrainsItemDeliveryValueClickhouseModel(
+          GetDrainsResponseDrainsItemDeliveryValueClickhouse.fromJson(json)
+        ),
+        () => GetDrainsResponseDrainsItemDeliveryValueS3Model(
+          GetDrainsResponseDrainsItemDeliveryValueS3.fromJson(json)
+        ),
+        () => GetDrainsResponseDrainsItemDeliveryValueInternalModel(
+          GetDrainsResponseDrainsItemDeliveryValueInternal.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetDrainsResponseDrainsItemDeliveryValueHttpModel(
-        GetDrainsResponseDrainsItemDeliveryValueHttp.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDrainsResponseDrainsItemDeliveryValueOtlphttpModel(
-        GetDrainsResponseDrainsItemDeliveryValueOtlphttp.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDrainsResponseDrainsItemDeliveryValueClickhouseModel(
-        GetDrainsResponseDrainsItemDeliveryValueClickhouse.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDrainsResponseDrainsItemDeliveryValueS3Model(
-        GetDrainsResponseDrainsItemDeliveryValueS3.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDrainsResponseDrainsItemDeliveryValueInternalModel(
-        GetDrainsResponseDrainsItemDeliveryValueInternal.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetDrainsResponseDrainsItemDeliveryValue");
   }
 }

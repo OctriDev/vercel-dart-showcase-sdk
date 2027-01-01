@@ -3,7 +3,6 @@
 
 part of 'user.dart';
 
-// user domain models
 sealed class UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromGitUserId extends SdkUnion {
   const UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromGitUserId();
   factory UserEventPayloadAdminWithPlanRemovedUsersValueJoinedFromGitUserId.fromJson(Object? json) {

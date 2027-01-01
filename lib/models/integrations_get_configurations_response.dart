@@ -3,7 +3,6 @@
 
 part of 'integrations_get_configurations.dart';
 
-// integrations_get_configurations domain models
 sealed class GetConfigurationsResponse extends SdkUnion {
   const GetConfigurationsResponse();
   factory GetConfigurationsResponse.fromJson(Object? json) {

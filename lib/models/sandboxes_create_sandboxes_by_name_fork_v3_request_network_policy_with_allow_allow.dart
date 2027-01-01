@@ -3,7 +3,6 @@
 
 part of 'sandboxes_create.dart';
 
-// sandboxes_create domain models
 sealed class CreateSandboxesByNameForkV3RequestNetworkPolicyWithAllowAllow extends SdkUnion {
   const CreateSandboxesByNameForkV3RequestNetworkPolicyWithAllowAllow();
   factory CreateSandboxesByNameForkV3RequestNetworkPolicyWithAllowAllow.fromJson(Object? json) {

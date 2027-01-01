@@ -3,7 +3,6 @@
 
 part of 'project_routes_get_routes_response.dart';
 
-// project_routes_get_routes_response domain models
 sealed class GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostValueObjectEq extends SdkUnion {
   const GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostValueObjectEq();
   factory GetRoutesResponseWithLimitRoutesItemRouteMissingItemHostValueObjectEq.fromJson(Object? json) {

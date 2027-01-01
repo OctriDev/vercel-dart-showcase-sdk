@@ -3,7 +3,6 @@
 
 part of 'artifacts.dart';
 
-// artifacts domain models
 class ArtifactQueryResponseValueWithSize implements SdkJsonModel {
   final String? dirtyHash;
   final String? sha;
@@ -119,25 +118,12 @@ sealed class ArtifactQueryResponseValue extends SdkUnion {
   const ArtifactQueryResponseValue();
   factory ArtifactQueryResponseValue.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ArtifactQueryResponseValueWithSize.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ArtifactQueryResponseValueWithSizeModel(value); }
-      } catch (_) {}
-      try {
-        final value = ArtifactQueryResponseValueWithError.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ArtifactQueryResponseValueWithErrorModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<ArtifactQueryResponseValue>(json, [
+        () => ArtifactQueryResponseValueWithSizeModel(ArtifactQueryResponseValueWithSize.fromJson(json)),
+        () => ArtifactQueryResponseValueWithErrorModel(ArtifactQueryResponseValueWithError.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ArtifactQueryResponseValueWithSizeModel(
-        ArtifactQueryResponseValueWithSize.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ArtifactQueryResponseValueWithErrorModel(
-        ArtifactQueryResponseValueWithError.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for ArtifactQueryResponseValue");
   }
 }
@@ -249,30 +235,13 @@ sealed class StatusResponse extends SdkUnion {
   const StatusResponse();
   factory StatusResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = StatusResponseWithStringStatus.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return StatusResponseWithString(value); }
-      } catch (_) {}
-      try {
-        final value = StatusResponseWithStatusDisabledAndOnlyStatus.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return StatusResponseWithDisabledAndOnly(value); }
-      } catch (_) {}
-      try {
-        final value = StatusResponseWithReadOnly.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return StatusResponseWithReadOnlyModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<StatusResponse>(json, [
+        () => StatusResponseWithString(StatusResponseWithStringStatus.fromJson(json)),
+        () => StatusResponseWithDisabledAndOnly(StatusResponseWithStatusDisabledAndOnlyStatus.fromJson(json)),
+        () => StatusResponseWithReadOnlyModel(StatusResponseWithReadOnly.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return StatusResponseWithString(StatusResponseWithStringStatus.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return StatusResponseWithDisabledAndOnly(
-        StatusResponseWithStatusDisabledAndOnlyStatus.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return StatusResponseWithReadOnlyModel(StatusResponseWithReadOnly.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
     throw FormatException("No variant matched for StatusResponse");
   }
 }

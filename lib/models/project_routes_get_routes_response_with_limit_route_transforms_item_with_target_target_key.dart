@@ -3,7 +3,6 @@
 
 part of 'project_routes_get_routes_response.dart';
 
-// project_routes_get_routes_response domain models
 class GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKeyObject implements SdkJsonModel {
   final GetRoutesResponseWithLimitRoutesItemRouteTransformsItemWithTargetTargetKeyObjectEq? eq;
   final double? gt;

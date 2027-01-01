@@ -3,7 +3,6 @@
 
 part of 'sandboxes_update.dart';
 
-// sandboxes_update domain models
 sealed class UpdateSandboxRequestKeepLastSnapshotsObjectExpiration extends SdkUnion {
   const UpdateSandboxRequestKeepLastSnapshotsObjectExpiration();
   factory UpdateSandboxRequestKeepLastSnapshotsObjectExpiration.fromJson(Object? json) {

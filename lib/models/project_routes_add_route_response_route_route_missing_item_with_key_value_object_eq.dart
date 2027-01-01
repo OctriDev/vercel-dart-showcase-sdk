@@ -3,7 +3,6 @@
 
 part of 'project_routes_add.dart';
 
-// project_routes_add domain models
 sealed class AddRouteResponseRouteRouteMissingItemWithKeyValueObjectEq extends SdkUnion {
   const AddRouteResponseRouteRouteMissingItemWithKeyValueObjectEq();
   factory AddRouteResponseRouteRouteMissingItemWithKeyValueObjectEq.fromJson(Object? json) {

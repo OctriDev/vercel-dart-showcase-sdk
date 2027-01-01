@@ -3,12 +3,9 @@
 
 part of 'domains_registrar.dart';
 
-// domains_registrar domain models
 /// an object to be decoded into a globally shared symbol
 class PropertyKeySymbol implements SdkJsonModel {
-  /// Required enumerated value serialized in the `_tag` wire field.
   final PropertyKeySymbolTag tag;
-  /// Required `string` value serialized in the `key` wire field.
   final String key;
 
   const PropertyKeySymbol({required this.tag, required this.key});

@@ -3,12 +3,8 @@
 
 part of 'ai_gateway.dart';
 
-// ai_gateway domain models
-/// Optional object value serialized in the `action` wire field.
 class AiGatewayRuleAction implements SdkJsonModel {
-  /// Optional `string` value serialized in the `reason` wire field.
   final String? reason;
-  /// Optional `string` value serialized in the `rewriteModel` wire field.
   final String? rewriteModel;
 
   const AiGatewayRuleAction({this.reason, this.rewriteModel});
@@ -35,9 +31,7 @@ class AiGatewayRuleAction implements SdkJsonModel {
   };
 }
 
-/// Optional object value serialized in the `match` wire field.
 class AiGatewayRuleMatch implements SdkJsonModel {
-  /// Optional `string` value serialized in the `model` wire field.
   final String? model;
 
   const AiGatewayRuleMatch({this.model});
@@ -61,29 +55,17 @@ class AiGatewayRuleMatch implements SdkJsonModel {
 /// Public response shape for AI Gateway routing rules. Used so OpenAPI generation can avoid ElectroDB's recursive
 /// EntityItem types.
 class AiGatewayRule implements SdkJsonModel {
-  /// Optional object value serialized in the `action` wire field.
   final AiGatewayRuleAction? action;
-  /// Required `number` value serialized in the `createdAt` wire field.
   final double createdAt;
-  /// Optional `string` value serialized in the `createdBy` wire field.
   final String? createdBy;
-  /// Optional enumerated value serialized in the `deleted` wire field.
   final AiGatewayRuleDeleted? deleted;
-  /// Optional `string` value serialized in the `description` wire field.
   final String? description;
-  /// Required enumerated value serialized in the `enabled` wire field.
   final AiGatewayRuleEnabled enabled;
-  /// Optional object value serialized in the `match` wire field.
   final AiGatewayRuleMatch? match;
-  /// Required `string` value serialized in the `ownerId` wire field.
   final String ownerId;
-  /// Required `string` value serialized in the `ruleId` wire field.
   final String ruleId;
-  /// Required enumerated value serialized in the `type` wire field.
   final AiGatewayRuleType type;
-  /// Required `number` value serialized in the `updatedAt` wire field.
   final double updatedAt;
-  /// Optional `string` value serialized in the `updatedBy` wire field.
   final String? updatedBy;
 
   const AiGatewayRule({

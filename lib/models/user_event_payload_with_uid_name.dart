@@ -3,10 +3,7 @@
 
 part of 'user.dart';
 
-// user domain models
-/// Required object value serialized in the `name` wire field.
 class UserEventPayloadWithUidNameObject implements SdkJsonModel {
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
 
   const UserEventPayloadWithUidNameObject({required this.name});

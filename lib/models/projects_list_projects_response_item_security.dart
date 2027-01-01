@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 class ListProjectsResponseItemSecurity implements SdkJsonModel {
   final double? attackModeActiveUntil;
   final ListProjectsResponseItemSecurityAttackModeEnabled? attackModeEnabled;

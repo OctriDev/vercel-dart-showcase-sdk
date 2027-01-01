@@ -3,8 +3,6 @@
 
 part of 'ai_gateway.dart';
 
-// ai_gateway domain models
-/// Typed representation of the `AiGatewayRouterList` API schema.
 class AiGatewayRouterList implements SdkJsonModel {
   /// Active and archived router configurations owned by the authenticated team.
   final List<AiGatewayVirtualModelConfig> routers;

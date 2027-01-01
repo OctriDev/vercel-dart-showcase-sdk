@@ -3,7 +3,6 @@
 
 part of 'feature_flags_update.dart';
 
-// feature_flags_update domain models
 class UpdateFlagBodyEnvironmentsValueRulesItemConditionsItemLhsWithOnlyType implements SdkJsonModel {
   final dynamic type;
 
@@ -76,29 +75,16 @@ sealed class UpdateFlagBodyEnvironmentsValueRulesItemConditionsItemLhs extends S
   const UpdateFlagBodyEnvironmentsValueRulesItemConditionsItemLhs();
   factory UpdateFlagBodyEnvironmentsValueRulesItemConditionsItemLhs.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateFlagBodyEnvironmentsValueRulesItemConditionsItemLhsWithOnlyType.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateFlagBodyEnvironmentsValueRulesItemConditionsItemLhsWithOnlyTypeModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateFlagBodyEnvironmentsValueRulesItemConditionsItemLhsWithKind.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateFlagBodyEnvironmentsValueRulesItemConditionsItemLhsWithKindModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateFlagBodyEnvironmentsValueRulesItemConditionsItemLhs>(json, [
+        () => UpdateFlagBodyEnvironmentsValueRulesItemConditionsItemLhsWithOnlyTypeModel(
+          UpdateFlagBodyEnvironmentsValueRulesItemConditionsItemLhsWithOnlyType.fromJson(json)
+        ),
+        () => UpdateFlagBodyEnvironmentsValueRulesItemConditionsItemLhsWithKindModel(
+          UpdateFlagBodyEnvironmentsValueRulesItemConditionsItemLhsWithKind.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateFlagBodyEnvironmentsValueRulesItemConditionsItemLhsWithOnlyTypeModel(
-        UpdateFlagBodyEnvironmentsValueRulesItemConditionsItemLhsWithOnlyType.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateFlagBodyEnvironmentsValueRulesItemConditionsItemLhsWithKindModel(
-        UpdateFlagBodyEnvironmentsValueRulesItemConditionsItemLhsWithKind.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateFlagBodyEnvironmentsValueRulesItemConditionsItemLhs");
   }
 }

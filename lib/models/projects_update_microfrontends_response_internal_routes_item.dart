@@ -3,7 +3,6 @@
 
 part of 'projects_update_microfrontends.dart';
 
-// projects_update_microfrontends domain models
 class UpdateMicrofrontendsResponseInternalRoutesItemWithStatus implements SdkJsonModel {
   final double? expiry;
   final String src;
@@ -138,29 +137,16 @@ sealed class UpdateMicrofrontendsResponseInternalRoutesItem extends SdkUnion {
   const UpdateMicrofrontendsResponseInternalRoutesItem();
   factory UpdateMicrofrontendsResponseInternalRoutesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateMicrofrontendsResponseInternalRoutesItemWithStatus.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseInternalRoutesItemWithStatusModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseInternalRoutesItemWithHas.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseInternalRoutesItemWithHasModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateMicrofrontendsResponseInternalRoutesItem>(json, [
+        () => UpdateMicrofrontendsResponseInternalRoutesItemWithStatusModel(
+          UpdateMicrofrontendsResponseInternalRoutesItemWithStatus.fromJson(json)
+        ),
+        () => UpdateMicrofrontendsResponseInternalRoutesItemWithHasModel(
+          UpdateMicrofrontendsResponseInternalRoutesItemWithHas.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateMicrofrontendsResponseInternalRoutesItemWithStatusModel(
-        UpdateMicrofrontendsResponseInternalRoutesItemWithStatus.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseInternalRoutesItemWithHasModel(
-        UpdateMicrofrontendsResponseInternalRoutesItemWithHas.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateMicrofrontendsResponseInternalRoutesItem");
   }
 }

@@ -3,7 +3,6 @@
 
 part of 'projects_delete.dart';
 
-// projects_delete domain models
 class DeleteProjectAvatarResponseLinkVercelDeployHooksItem implements SdkJsonModel {
   final double? createdAt;
   final String id;

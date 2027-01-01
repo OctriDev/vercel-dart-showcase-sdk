@@ -3,7 +3,6 @@
 
 part of 'web_analytics.dart';
 
-// web_analytics domain models
 sealed class AggregatePageviewsBy extends SdkUnion {
   const AggregatePageviewsBy();
   factory AggregatePageviewsBy.fromJson(Object? json) {

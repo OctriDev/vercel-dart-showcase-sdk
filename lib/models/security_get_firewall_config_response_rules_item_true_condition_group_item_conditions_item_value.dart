@@ -3,7 +3,6 @@
 
 part of 'security_get_firewall.dart';
 
-// security_get_firewall domain models
 sealed class GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemValue extends SdkUnion {
   const GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemValue();
   factory GetFirewallConfigResponseRulesItemWithValidTrueConditionGroupItemConditionsItemValue.fromJson(Object? json) {

@@ -3,7 +3,6 @@
 
 part of 'vercel_ci_get_vercel_ci.dart';
 
-// vercel_ci_get_vercel_ci domain models
 class GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionSucceeded implements SdkJsonModel {
   final GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionSucceededResult result;
 
@@ -162,51 +161,22 @@ sealed class GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConcl
   const GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusion();
   factory GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusion.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionSucceeded.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionSucceededModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionCached.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionCachedModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionFailed.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionFailedModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionSkipped.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionSkippedModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusion>(json, [
+        () => GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionSucceededModel(
+          GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionSucceeded.fromJson(json)
+        ),
+        () => GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionCachedModel(
+          GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionCached.fromJson(json)
+        ),
+        () => GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionFailedModel(
+          GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionFailed.fromJson(json)
+        ),
+        () => GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionSkippedModel(
+          GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionSkipped.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionSucceededModel(
-        GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionSucceeded.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionCachedModel(
-        GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionCached.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionFailedModel(
-        GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionFailed.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionSkippedModel(
-        GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusionSkipped.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusion"
     );

@@ -47,7 +47,7 @@ Keep credentials outside source control. The quickstart reads them from the envi
 ## Client behavior
 
 - Base URL: `https://api.vercel.com`.
-- Transport: dart:io HttpClient.
+- Transport: dart:io HttpClient. It does not run in a browser, so not in Flutter for the web either.
 - Timeout: 30,000 ms per attempt.
 - Retries: up to 3 attempts for status codes `408`, `425`, `429`, `500`, `502`, `503`, `504`, with 500–8,000 ms backoff. Only `GET`, `HEAD`, `PUT`, `DELETE` and `OPTIONS` requests retry on every listed status; other methods, such as `POST` and `PATCH`, retry only on `429` and `503`.
 - Idempotency: enabled for `POST`, `PATCH` using `Idempotency-Key`.
@@ -57,7 +57,7 @@ High-level operation methods return the typed response body directly. The low-le
 
 ## Examples
 
-They use the `client` of the quickstart. A bare name such as `messages` stands for a value of your own.
+They use the `client` of the quickstart.
 
 ### Read a list
 
@@ -74,7 +74,7 @@ await for (final item in client.aiGateway.listVirtualModelConfigsPaginated()) {
 Each event arrives as it is sent. Leaving the loop ends the request.
 
 ```dart
-await for (final event in client.billing.listCharges(from: '2025-01-01T00:00:00.000Z', to: '2025-01-31T00:00:00.000Z')) {
+await for (final event in client.sandboxes.runSessionCommandStream(sessionId: 'sbx_abc123', cmdId: 'cmd_abc123', command: 'npm')) {
   print(event.toJson());
 }
 ```
@@ -118,7 +118,7 @@ await client.accessGroups.read(idOrName: 'Example Name', requestOptions: options
 An argument you leave out is not sent, so the API keeps what it has. `nullFields` names the fields to clear, as the API calls them.
 
 ```dart
-await client.dns.updateRecord(recordId: 'rec_2qn7pzrx89yxy34vezpd31y9', requestOptions: const RequestOptions(nullFields: {'name'}));
+await client.drains.update(id: 'id-1', requestOptions: const RequestOptions(nullFields: {'projectIds'}));
 ```
 
 ## Errors and response metadata
@@ -154,14 +154,12 @@ Pagination follows the cursor, offset, page-number, or next-URL contract declare
 
 Wrap any call in `withRawResponse` to read the response it came from: status,
 headers, request id, and the body as received, beside the decoded `data`.
-With a `pets` resource, for example:
 
 ```dart
-final response = await withRawResponse(() => client.pets.list());
+final response = await withRawResponse(() => client.accessGroups.read(idOrName: 'Example Name'));
 print(response.statusCode);
 print(response.headers['content-type']);
 print(response.body);
-final pets = response.data;
 ```
 
 Every model also keeps the body it was decoded from. `toJson()` returns the

@@ -45,6 +45,7 @@ Stream<ListBillingChargesResponse> listBillingCharges(
     yield sdkEventValue(
       event,
       () => sdkDecode(() => ListBillingChargesResponse.fromJson(event.data as Map<String, dynamic>)),
+      errorFrames: true,
     );
   }
 }
@@ -79,6 +80,7 @@ Stream<ListContractCommitmentsResponse> listContractCommitments(
     yield sdkEventValue(
       event,
       () => sdkDecode(() => ListContractCommitmentsResponse.fromJson(event.data as Map<String, dynamic>)),
+      errorFrames: true,
     );
   }
 }

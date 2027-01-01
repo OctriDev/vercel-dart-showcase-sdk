@@ -3,7 +3,6 @@
 
 part of 'projects_delete.dart';
 
-// projects_delete domain models
 sealed class DeleteProjectAvatarResponseSecurityRulesetsValueLogHeaders extends SdkUnion {
   const DeleteProjectAvatarResponseSecurityRulesetsValueLogHeaders();
   factory DeleteProjectAvatarResponseSecurityRulesetsValueLogHeaders.fromJson(Object? json) {

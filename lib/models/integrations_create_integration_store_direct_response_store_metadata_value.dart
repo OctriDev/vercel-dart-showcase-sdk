@@ -3,7 +3,6 @@
 
 part of 'integrations_create_integration_store.dart';
 
-// integrations_create_integration_store domain models
 sealed class CreateIntegrationStoreDirectResponseStoreMetadataValue extends SdkUnion {
   const CreateIntegrationStoreDirectResponseStoreMetadataValue();
   factory CreateIntegrationStoreDirectResponseStoreMetadataValue.fromJson(Object? json) {

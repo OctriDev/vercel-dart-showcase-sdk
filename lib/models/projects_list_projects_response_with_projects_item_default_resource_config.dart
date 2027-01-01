@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 class ListProjectsResponseWithProjectsItemDefaultResourceConfig implements SdkJsonModel {
   final ListProjectsResponseWithProjectsItemDefaultResourceConfigPagination pagination;
   final List<ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItem> projects;
@@ -57,27 +56,16 @@ sealed class ListProjectsResponse extends SdkUnion {
   factory ListProjectsResponse.fromJson(Object? json) {
     if (json is List) { return ListProjectsResponseList(json.map((item) => item as Map<String, dynamic>).toList()); }
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListProjectsResponseWithProjectsItemServerlessFunctionRegion.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseWithItemServerlessFunctionRegion(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseWithProjectsItemDefaultResourceConfig.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListProjectsResponseWithItemDefaultResourceConfig(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListProjectsResponse>(json, [
+        () => ListProjectsResponseWithItemServerlessFunctionRegion(
+          ListProjectsResponseWithProjectsItemServerlessFunctionRegion.fromJson(json)
+        ),
+        () => ListProjectsResponseWithItemDefaultResourceConfig(
+          ListProjectsResponseWithProjectsItemDefaultResourceConfig.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListProjectsResponseWithItemServerlessFunctionRegion(
-        ListProjectsResponseWithProjectsItemServerlessFunctionRegion.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseWithItemDefaultResourceConfig(
-        ListProjectsResponseWithProjectsItemDefaultResourceConfig.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for ListProjectsResponse");
   }
 }

@@ -3,7 +3,6 @@
 
 part of 'deployments_cancel_deployment_response.dart';
 
-// deployments_cancel_deployment_response domain models
 /// Allows custom git sources (local folder mounted to the container) in test mode
 class CancelDeploymentResponseGitSourceCustom implements SdkJsonModel {
   final String gitUrl;

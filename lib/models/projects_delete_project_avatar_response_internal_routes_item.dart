@@ -3,7 +3,6 @@
 
 part of 'projects_delete.dart';
 
-// projects_delete domain models
 class DeleteProjectAvatarResponseInternalRoutesItemWithStatus implements SdkJsonModel {
   final double? expiry;
   final String src;
@@ -134,29 +133,16 @@ sealed class DeleteProjectAvatarResponseInternalRoutesItem extends SdkUnion {
   const DeleteProjectAvatarResponseInternalRoutesItem();
   factory DeleteProjectAvatarResponseInternalRoutesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = DeleteProjectAvatarResponseInternalRoutesItemWithStatus.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseInternalRoutesItemWithStatusModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = DeleteProjectAvatarResponseInternalRoutesItemWithHas.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseInternalRoutesItemWithHasModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<DeleteProjectAvatarResponseInternalRoutesItem>(json, [
+        () => DeleteProjectAvatarResponseInternalRoutesItemWithStatusModel(
+          DeleteProjectAvatarResponseInternalRoutesItemWithStatus.fromJson(json)
+        ),
+        () => DeleteProjectAvatarResponseInternalRoutesItemWithHasModel(
+          DeleteProjectAvatarResponseInternalRoutesItemWithHas.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return DeleteProjectAvatarResponseInternalRoutesItemWithStatusModel(
-        DeleteProjectAvatarResponseInternalRoutesItemWithStatus.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return DeleteProjectAvatarResponseInternalRoutesItemWithHasModel(
-        DeleteProjectAvatarResponseInternalRoutesItemWithHas.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for DeleteProjectAvatarResponseInternalRoutesItem");
   }
 }

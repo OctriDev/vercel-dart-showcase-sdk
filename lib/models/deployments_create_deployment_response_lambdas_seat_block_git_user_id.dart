@@ -3,7 +3,6 @@
 
 part of 'deployments_create_deployment_response.dart';
 
-// deployments_create_deployment_response domain models
 sealed class CreateDeploymentResponseLambdasSeatBlockGitUserId extends SdkUnion {
   const CreateDeploymentResponseLambdasSeatBlockGitUserId();
   factory CreateDeploymentResponseLambdasSeatBlockGitUserId.fromJson(Object? json) {

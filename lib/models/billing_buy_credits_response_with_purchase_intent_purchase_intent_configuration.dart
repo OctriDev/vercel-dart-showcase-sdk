@@ -3,7 +3,6 @@
 
 part of 'billing.dart';
 
-// billing domain models
 /// Purchase configuration specific options
 class BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationCreditTopupOptions implements SdkJsonModel {
   /// The amount of currency to buy

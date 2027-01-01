@@ -3,40 +3,18 @@
 
 part of 'domains_registrar_get.dart';
 
-// domains_registrar_get domain models
 sealed class GetBulkPriceBadRequestError extends SdkUnion {
   const GetBulkPriceBadRequestError();
   factory GetBulkPriceBadRequestError.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = BadRequest.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetBulkPriceBadRequestErrorBadRequest(value); }
-      } catch (_) {}
-      try {
-        final value = DomainTooShort.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetBulkPriceBadRequestErrorDomainTooShort(value); }
-      } catch (_) {}
-      try {
-        final value = TldNotSupported.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetBulkPriceBadRequestErrorTldNotSupported(value); }
-      } catch (_) {}
-      try {
-        final value = HttpApiDecodeError.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetBulkPriceBadRequestErrorHttpApiDecode(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetBulkPriceBadRequestError>(json, [
+        () => GetBulkPriceBadRequestErrorBadRequest(BadRequest.fromJson(json)),
+        () => GetBulkPriceBadRequestErrorDomainTooShort(DomainTooShort.fromJson(json)),
+        () => GetBulkPriceBadRequestErrorTldNotSupported(TldNotSupported.fromJson(json)),
+        () => GetBulkPriceBadRequestErrorHttpApiDecode(HttpApiDecodeError.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetBulkPriceBadRequestErrorBadRequest(BadRequest.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return GetBulkPriceBadRequestErrorDomainTooShort(DomainTooShort.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return GetBulkPriceBadRequestErrorTldNotSupported(TldNotSupported.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return GetBulkPriceBadRequestErrorHttpApiDecode(HttpApiDecodeError.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
     throw FormatException("No variant matched for GetBulkPriceBadRequestError");
   }
 }

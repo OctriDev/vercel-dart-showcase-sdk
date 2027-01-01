@@ -3,10 +3,7 @@
 
 part of 'user.dart';
 
-// user domain models
-/// Required object value serialized in the `passwordProtection` wire field.
 class UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionObject implements SdkJsonModel {
-  /// Required enumerated value serialized in the `deploymentType` wire field.
   final UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionObjectDeploymentType deploymentType;
 
   const UserEventPayloadWithChoiceOldPasswordProtectionPasswordProtectionObject({required this.deploymentType});

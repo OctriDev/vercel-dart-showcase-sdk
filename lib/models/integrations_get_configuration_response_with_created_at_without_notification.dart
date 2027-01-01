@@ -3,7 +3,6 @@
 
 part of 'integrations_get_configuration_response.dart';
 
-// integrations_get_configuration_response domain models
 /// The configuration with the provided id
 class GetConfigurationResponseWithCreatedAtWithoutNotification implements SdkJsonModel {
   /// Historical parent installation from which acceptedPolicies were inherited. This is immutable provenance, not
@@ -491,38 +490,17 @@ sealed class GetConfigurationResponse extends SdkUnion {
   const GetConfigurationResponse();
   factory GetConfigurationResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetConfigurationResponseWithNotification.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetConfigurationResponseWithNotificationModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetConfigurationResponseWithCreatedAtWithoutNotification.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetConfigurationResponseWithCreatedAtWithoutNotificationModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetConfigurationResponseWithOptionalCreatedAt.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetConfigurationResponseWithOptionalCreatedAtModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetConfigurationResponse>(json, [
+        () => GetConfigurationResponseWithNotificationModel(GetConfigurationResponseWithNotification.fromJson(json)),
+        () => GetConfigurationResponseWithCreatedAtWithoutNotificationModel(
+          GetConfigurationResponseWithCreatedAtWithoutNotification.fromJson(json)
+        ),
+        () => GetConfigurationResponseWithOptionalCreatedAtModel(
+          GetConfigurationResponseWithOptionalCreatedAt.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetConfigurationResponseWithNotificationModel(
-        GetConfigurationResponseWithNotification.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetConfigurationResponseWithCreatedAtWithoutNotificationModel(
-        GetConfigurationResponseWithCreatedAtWithoutNotification.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetConfigurationResponseWithOptionalCreatedAtModel(
-        GetConfigurationResponseWithOptionalCreatedAt.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetConfigurationResponse");
   }
 }

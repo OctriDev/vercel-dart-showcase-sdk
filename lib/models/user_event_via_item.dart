@@ -3,20 +3,13 @@
 
 part of 'user.dart';
 
-// user domain models
 /// Metadata for {@link viaIds}.
 class UserEventViaItemUser implements SdkJsonModel {
-  /// Required `string` value serialized in the `avatar` wire field.
   final String avatar;
-  /// Required `string` value serialized in the `email` wire field.
   final String email;
-  /// Optional `string` value serialized in the `slug` wire field.
   final String? slug;
-  /// Optional enumerated value serialized in the `type` wire field.
   final UserEventViaItemUserType? type;
-  /// Required `string` value serialized in the `uid` wire field.
   final String uid;
-  /// Required `string` value serialized in the `username` wire field.
   final String username;
 
   const UserEventViaItemUser({
@@ -79,9 +72,7 @@ class UserEventViaItemApp implements SdkJsonModel {
   final String clientId;
   /// The backing Vercel App ID. When absent, defaults to `clientId`.
   final String? id;
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
-  /// Required enumerated value serialized in the `type` wire field.
   final UserEventViaItemAppType type;
 
   const UserEventViaItemApp({required this.clientId, this.id, required this.name, required this.type});
@@ -126,13 +117,9 @@ class UserEventViaItemApp implements SdkJsonModel {
 
 /// Metadata for {@link viaIds}.
 class UserEventViaItemExternal implements SdkJsonModel {
-  /// Optional `string` value serialized in the `email` wire field.
   final String? email;
-  /// Required `string` value serialized in the `id` wire field.
   final String id;
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
-  /// Required enumerated value serialized in the `type` wire field.
   final UserEventViaItemExternalType type;
 
   const UserEventViaItemExternal({this.email, required this.id, required this.name, required this.type});
@@ -177,7 +164,6 @@ class UserEventViaItemExternal implements SdkJsonModel {
 
 /// Metadata for {@link viaIds}.
 class UserEventViaItemSystem implements SdkJsonModel {
-  /// Required enumerated value serialized in the `type` wire field.
   final UserEventViaItemSystemType type;
 
   const UserEventViaItemSystem({required this.type});
@@ -205,33 +191,14 @@ sealed class UserEventViaItem extends SdkUnion {
   const UserEventViaItem();
   factory UserEventViaItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UserEventViaItemUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventViaItemUserEventViaItemUser(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventViaItemApp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventViaItemAppModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventViaItemExternal.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventViaItemExternalModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventViaItemSystem.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventViaItemSystemModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<UserEventViaItem>(json, [
+        () => UserEventViaItemUserEventViaItemUser(UserEventViaItemUser.fromJson(json)),
+        () => UserEventViaItemAppModel(UserEventViaItemApp.fromJson(json)),
+        () => UserEventViaItemExternalModel(UserEventViaItemExternal.fromJson(json)),
+        () => UserEventViaItemSystemModel(UserEventViaItemSystem.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UserEventViaItemUserEventViaItemUser(UserEventViaItemUser.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try { return UserEventViaItemAppModel(UserEventViaItemApp.fromJson(json as Map<String, dynamic>)); } catch (_) {}
-    try {
-      return UserEventViaItemExternalModel(UserEventViaItemExternal.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return UserEventViaItemSystemModel(UserEventViaItemSystem.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
     throw FormatException("No variant matched for UserEventViaItem");
   }
 }

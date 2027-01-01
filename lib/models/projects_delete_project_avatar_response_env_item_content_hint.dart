@@ -3,7 +3,6 @@
 
 part of 'projects_delete.dart';
 
-// projects_delete domain models
 class DeleteProjectAvatarResponseEnvItemContentHintRedisUrl implements SdkJsonModel {
   final String storeId;
   final DeleteProjectAvatarResponseEnvItemContentHintRedisUrlType type;

@@ -81,7 +81,6 @@ Future<AggregatePageviewsResponse> aggregatePageviews(ClientConfig config,
       .data;
 }
 
-
 /// Aggregates custom events for a project within a requested date range. Use `by` to group results by up to two
 /// dimensions and `filter` to restrict the data; `since` and `until` define the inclusive range. The optional `limit`
 /// controls the number of distinct results, with remaining results grouped as “Others.”
@@ -157,7 +156,6 @@ Future<AggregateEventsResponse> aggregateEvents(ClientConfig config,
       .data;
 }
 
-
 /// Counts page views for a project since Web Analytics was enabled; the count covers production data only. Use `since`
 /// and `until` to select a date range, and `filter` to restrict results by supported dimensions. The date bounds accept
 /// timestamps in milliseconds or valid date strings.
@@ -212,7 +210,6 @@ Future<CountPageviewsResponse> countPageviews(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Counts custom events for a project since Web Analytics was enabled; the count covers production data only. Use
 /// `since` and `until` to select a date range, and `filter` to restrict results by supported dimensions, including

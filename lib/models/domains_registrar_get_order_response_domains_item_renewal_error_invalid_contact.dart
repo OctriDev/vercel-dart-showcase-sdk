@@ -3,7 +3,6 @@
 
 part of 'domains_registrar_get.dart';
 
-// domains_registrar_get domain models
 class GetOrderResponseDomainsItemRenewalErrorInvalidContact implements SdkJsonModel {
   final GetOrderResponseDomainsItemRenewalErrorInvalidContactCode code;
   final GetOrderResponseDomainsItemRenewalErrorInvalidContactDetails details;
@@ -88,128 +87,43 @@ sealed class GetOrderResponseDomainsItemRenewalError extends SdkUnion {
   const GetOrderResponseDomainsItemRenewalError();
   factory GetOrderResponseDomainsItemRenewalError.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetOrderResponseDomainsItemRenewalErrorUnsupportedLanguageCode.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetOrderResponseDomainsItemRenewalErrorUnsupportedLanguageCodeModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetOrderResponseDomainsItemRenewalErrorIncorrectLanguageCode.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetOrderResponseDomainsItemRenewalErrorIncorrectLanguageCodeModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetOrderResponseDomainsItemRenewalErrorClientTransferProhibited.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetOrderResponseDomainsItemRenewalErrorClientTransferProhibitedModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetOrderResponseDomainsItemRenewalErrorIncorrectAuthCode.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetOrderResponseDomainsItemRenewalErrorIncorrectAuthCodeModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetOrderResponseDomainsItemRenewalErrorClaimsNoticeRequired.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetOrderResponseDomainsItemRenewalErrorClaimsNoticeRequiredModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetOrderResponseDomainsItemRenewalErrorCannotTransferInUntil.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetOrderResponseDomainsItemRenewalErrorCannotTransferInUntilModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetOrderResponseDomainsItemRenewalErrorAccountTransferRequired.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetOrderResponseDomainsItemRenewalErrorAccountTransferRequiredModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetOrderResponseDomainsItemRenewalErrorPriceChange.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetOrderResponseDomainsItemRenewalErrorPriceChangeModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetOrderResponseDomainsItemRenewalErrorUnavailableLegal.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetOrderResponseDomainsItemRenewalErrorUnavailableLegalModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetOrderResponseDomainsItemRenewalErrorInvalidContact.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetOrderResponseDomainsItemRenewalErrorInvalidContactModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetOrderResponseDomainsItemRenewalErrorWithStringCode.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetOrderResponseDomainsItemRenewalErrorWithStringCodeModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetOrderResponseDomainsItemRenewalError>(json, [
+        () => GetOrderResponseDomainsItemRenewalErrorUnsupportedLanguageCodeModel(
+          GetOrderResponseDomainsItemRenewalErrorUnsupportedLanguageCode.fromJson(json)
+        ),
+        () => GetOrderResponseDomainsItemRenewalErrorIncorrectLanguageCodeModel(
+          GetOrderResponseDomainsItemRenewalErrorIncorrectLanguageCode.fromJson(json)
+        ),
+        () => GetOrderResponseDomainsItemRenewalErrorClientTransferProhibitedModel(
+          GetOrderResponseDomainsItemRenewalErrorClientTransferProhibited.fromJson(json)
+        ),
+        () => GetOrderResponseDomainsItemRenewalErrorIncorrectAuthCodeModel(
+          GetOrderResponseDomainsItemRenewalErrorIncorrectAuthCode.fromJson(json)
+        ),
+        () => GetOrderResponseDomainsItemRenewalErrorClaimsNoticeRequiredModel(
+          GetOrderResponseDomainsItemRenewalErrorClaimsNoticeRequired.fromJson(json)
+        ),
+        () => GetOrderResponseDomainsItemRenewalErrorCannotTransferInUntilModel(
+          GetOrderResponseDomainsItemRenewalErrorCannotTransferInUntil.fromJson(json)
+        ),
+        () => GetOrderResponseDomainsItemRenewalErrorAccountTransferRequiredModel(
+          GetOrderResponseDomainsItemRenewalErrorAccountTransferRequired.fromJson(json)
+        ),
+        () => GetOrderResponseDomainsItemRenewalErrorPriceChangeModel(
+          GetOrderResponseDomainsItemRenewalErrorPriceChange.fromJson(json)
+        ),
+        () => GetOrderResponseDomainsItemRenewalErrorUnavailableLegalModel(
+          GetOrderResponseDomainsItemRenewalErrorUnavailableLegal.fromJson(json)
+        ),
+        () => GetOrderResponseDomainsItemRenewalErrorInvalidContactModel(
+          GetOrderResponseDomainsItemRenewalErrorInvalidContact.fromJson(json)
+        ),
+        () => GetOrderResponseDomainsItemRenewalErrorWithStringCodeModel(
+          GetOrderResponseDomainsItemRenewalErrorWithStringCode.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetOrderResponseDomainsItemRenewalErrorUnsupportedLanguageCodeModel(
-        GetOrderResponseDomainsItemRenewalErrorUnsupportedLanguageCode.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetOrderResponseDomainsItemRenewalErrorIncorrectLanguageCodeModel(
-        GetOrderResponseDomainsItemRenewalErrorIncorrectLanguageCode.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetOrderResponseDomainsItemRenewalErrorClientTransferProhibitedModel(
-        GetOrderResponseDomainsItemRenewalErrorClientTransferProhibited.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetOrderResponseDomainsItemRenewalErrorIncorrectAuthCodeModel(
-        GetOrderResponseDomainsItemRenewalErrorIncorrectAuthCode.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetOrderResponseDomainsItemRenewalErrorClaimsNoticeRequiredModel(
-        GetOrderResponseDomainsItemRenewalErrorClaimsNoticeRequired.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetOrderResponseDomainsItemRenewalErrorCannotTransferInUntilModel(
-        GetOrderResponseDomainsItemRenewalErrorCannotTransferInUntil.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetOrderResponseDomainsItemRenewalErrorAccountTransferRequiredModel(
-        GetOrderResponseDomainsItemRenewalErrorAccountTransferRequired.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetOrderResponseDomainsItemRenewalErrorPriceChangeModel(
-        GetOrderResponseDomainsItemRenewalErrorPriceChange.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetOrderResponseDomainsItemRenewalErrorUnavailableLegalModel(
-        GetOrderResponseDomainsItemRenewalErrorUnavailableLegal.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetOrderResponseDomainsItemRenewalErrorInvalidContactModel(
-        GetOrderResponseDomainsItemRenewalErrorInvalidContact.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetOrderResponseDomainsItemRenewalErrorWithStringCodeModel(
-        GetOrderResponseDomainsItemRenewalErrorWithStringCode.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetOrderResponseDomainsItemRenewalError");
   }
 }

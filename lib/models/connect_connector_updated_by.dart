@@ -3,7 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
 /// Principal that most recently mutated the connector. Same shape as {@link createdBy} but tracks the most recent
 /// updater, not the original creator. At create time the two fields point at the same principal; they diverge on the
 /// first subsequent update.
@@ -100,23 +99,12 @@ sealed class ConnectConnectorUpdatedBy extends SdkUnion {
   const ConnectConnectorUpdatedBy();
   factory ConnectConnectorUpdatedBy.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ConnectConnectorUpdatedByUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorUpdatedByUserModel(value); }
-      } catch (_) {}
-      try {
-        final value = ConnectConnectorUpdatedByProject.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ConnectConnectorUpdatedByProjectModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<ConnectConnectorUpdatedBy>(json, [
+        () => ConnectConnectorUpdatedByUserModel(ConnectConnectorUpdatedByUser.fromJson(json)),
+        () => ConnectConnectorUpdatedByProjectModel(ConnectConnectorUpdatedByProject.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ConnectConnectorUpdatedByUserModel(ConnectConnectorUpdatedByUser.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return ConnectConnectorUpdatedByProjectModel(
-        ConnectConnectorUpdatedByProject.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for ConnectConnectorUpdatedBy");
   }
 }

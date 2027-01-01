@@ -3,28 +3,17 @@
 
 part of 'user.dart';
 
-// user domain models
 /// The payload of the event, if requested.
 class UserEventPayloadWithPreviousValue implements SdkJsonModel {
-  /// Required enumerated value serialized in the `action` wire field.
   final UserEventPayloadWithPreviousValueAction action;
-  /// Required `string` value serialized in the `domain` wire field.
   final String domain;
-  /// Required `string` value serialized in the `id` wire field.
   final String id;
-  /// Required enumerated value serialized in the `initiator` wire field.
   final UserEventPayloadWithPreviousValueInitiator initiator;
-  /// Optional `number` value serialized in the `mxPriority` wire field.
   final double? mxPriority;
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
-  /// Optional `string` value serialized in the `previousValue` wire field.
   final String? previousValue;
-  /// Optional `string` value serialized in the `source` wire field.
   final String? source;
-  /// Required `string` value serialized in the `type` wire field.
   final String type;
-  /// Required `string` value serialized in the `value` wire field.
   final String value;
 
   const UserEventPayloadWithPreviousValue({
@@ -119,15 +108,10 @@ class UserEventPayloadWithPreviousValue implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithValueWithoutMxPriority implements SdkJsonModel {
-  /// Required `string` value serialized in the `domain` wire field.
   final String domain;
-  /// Required `string` value serialized in the `id` wire field.
   final String id;
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
-  /// Required `string` value serialized in the `type` wire field.
   final String type;
-  /// Required `string` value serialized in the `value` wire field.
   final String value;
 
   const UserEventPayloadWithValueWithoutMxPriority({
@@ -181,9 +165,7 @@ class UserEventPayloadWithValueWithoutMxPriority implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithOnlyNameAndZone implements SdkJsonModel {
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
-  /// Optional enumerated value serialized in the `zone` wire field.
   final UserEventPayloadWithOnlyNameAndZoneZone? zone;
 
   const UserEventPayloadWithOnlyNameAndZone({required this.name, this.zone});
@@ -216,11 +198,8 @@ class UserEventPayloadWithOnlyNameAndZone implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithPrice implements SdkJsonModel {
-  /// Optional `string` value serialized in the `currency` wire field.
   final String? currency;
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
-  /// Required `number` value serialized in the `price` wire field.
   final double price;
 
   const UserEventPayloadWithPrice({this.currency, required this.name, required this.price});
@@ -253,9 +232,7 @@ class UserEventPayloadWithPrice implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithCdnEnabled implements SdkJsonModel {
-  /// Required enumerated value serialized in the `cdnEnabled` wire field.
   final UserEventPayloadWithCdnEnabledCdnEnabled cdnEnabled;
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
 
   const UserEventPayloadWithCdnEnabled({required this.cdnEnabled, required this.name});
@@ -292,9 +269,7 @@ class UserEventPayloadWithCdnEnabled implements SdkJsonModel {
   };
 }
 
-/// Optional object value serialized in the `newTeam` wire field.
 class UserEventPayloadWithNewTeamAndNameNewTeam implements SdkJsonModel {
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
 
   const UserEventPayloadWithNewTeamAndNameNewTeam({required this.name});
@@ -318,9 +293,7 @@ class UserEventPayloadWithNewTeamAndNameNewTeam implements SdkJsonModel {
   };
 }
 
-/// Optional object value serialized in the `oldTeam` wire field.
 class UserEventPayloadWithNewTeamAndNameOldTeam implements SdkJsonModel {
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
 
   const UserEventPayloadWithNewTeamAndNameOldTeam({required this.name});
@@ -346,11 +319,8 @@ class UserEventPayloadWithNewTeamAndNameOldTeam implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithNewTeamAndName implements SdkJsonModel {
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
-  /// Optional object value serialized in the `newTeam` wire field.
   final UserEventPayloadWithNewTeamAndNameNewTeam? newTeam;
-  /// Optional object value serialized in the `oldTeam` wire field.
   final UserEventPayloadWithNewTeamAndNameOldTeam? oldTeam;
 
   const UserEventPayloadWithNewTeamAndName({required this.name, this.newTeam, this.oldTeam});
@@ -387,5 +357,55 @@ class UserEventPayloadWithNewTeamAndName implements SdkJsonModel {
     'name': name,
     if (newTeam case final value?) 'newTeam': value.toJson(),
     if (oldTeam case final value?) 'oldTeam': value.toJson(),
+  };
+}
+
+/// The payload of the event, if requested.
+class UserEventPayloadWithOwnerName implements SdkJsonModel {
+  final String name;
+  final String ownerName;
+  final String teamId;
+  final String userId;
+
+  const UserEventPayloadWithOwnerName({
+    required this.name,
+    required this.ownerName,
+    required this.teamId,
+    required this.userId,
+  });
+
+  UserEventPayloadWithOwnerName Function({
+    String name,
+    String ownerName,
+    String teamId,
+    String userId,
+  }) get copyWith => _copyWith;
+
+  UserEventPayloadWithOwnerName _copyWith({
+    Object? name = sdkOmittedValue,
+    Object? ownerName = sdkOmittedValue,
+    Object? teamId = sdkOmittedValue,
+    Object? userId = sdkOmittedValue,
+  }) => UserEventPayloadWithOwnerName(
+    name: identical(name, sdkOmittedValue) ? this.name : name as String,
+    ownerName: identical(ownerName, sdkOmittedValue) ? this.ownerName : ownerName as String,
+    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
+    userId: identical(userId, sdkOmittedValue) ? this.userId : userId as String,
+  );
+
+  factory UserEventPayloadWithOwnerName.fromJson(Map<String, dynamic> json) =>
+    sdkKeepRawJson(UserEventPayloadWithOwnerName(
+    name: sdkRequired<String>(json['name'] as String?, 'name'),
+    ownerName: sdkRequired<String>(json['ownerName'] as String?, 'ownerName'),
+    teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
+    userId: sdkRequired<String>(json['userId'] as String?, 'userId'),
+  ), json);
+
+  @override
+  Map<String, dynamic> toJson() => {
+    'name': name,
+    'ownerName': ownerName,
+    'teamId': teamId,
+    'userId': userId,
   };
 }

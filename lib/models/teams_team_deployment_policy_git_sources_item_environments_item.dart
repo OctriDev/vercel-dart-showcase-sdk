@@ -3,12 +3,8 @@
 
 part of 'teams.dart';
 
-// teams domain models
-/// Required object value serialized in the `environments[]` wire field.
 class TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystem implements SdkJsonModel {
-  /// Required enumerated value serialized in the `target` wire field.
   final TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystemTarget target;
-  /// Required enumerated value serialized in the `type` wire field.
   final TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystemType type;
 
   const TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystem({required this.target, required this.type});
@@ -55,11 +51,8 @@ class TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystem implements SdkJso
   };
 }
 
-/// Required object value serialized in the `environments[]` wire field.
 class TeamDeploymentPolicyGitSourcesItemEnvironmentsItemCustom implements SdkJsonModel {
-  /// Required `string` value serialized in the `environmentId` wire field.
   final String environmentId;
-  /// Required enumerated value serialized in the `type` wire field.
   final TeamDeploymentPolicyGitSourcesItemEnvironmentsItemCustomType type;
 
   const TeamDeploymentPolicyGitSourcesItemEnvironmentsItemCustom({required this.environmentId, required this.type});
@@ -102,29 +95,16 @@ sealed class TeamDeploymentPolicyGitSourcesItemEnvironmentsItem extends SdkUnion
   const TeamDeploymentPolicyGitSourcesItemEnvironmentsItem();
   factory TeamDeploymentPolicyGitSourcesItemEnvironmentsItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystem.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystemModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = TeamDeploymentPolicyGitSourcesItemEnvironmentsItemCustom.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return TeamDeploymentPolicyGitSourcesItemEnvironmentsItemCustomModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<TeamDeploymentPolicyGitSourcesItemEnvironmentsItem>(json, [
+        () => TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystemModel(
+          TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystem.fromJson(json)
+        ),
+        () => TeamDeploymentPolicyGitSourcesItemEnvironmentsItemCustomModel(
+          TeamDeploymentPolicyGitSourcesItemEnvironmentsItemCustom.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystemModel(
-        TeamDeploymentPolicyGitSourcesItemEnvironmentsItemSystem.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return TeamDeploymentPolicyGitSourcesItemEnvironmentsItemCustomModel(
-        TeamDeploymentPolicyGitSourcesItemEnvironmentsItemCustom.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for TeamDeploymentPolicyGitSourcesItemEnvironmentsItem");
   }
 }

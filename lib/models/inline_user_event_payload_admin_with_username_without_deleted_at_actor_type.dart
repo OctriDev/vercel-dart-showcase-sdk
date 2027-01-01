@@ -4,7 +4,6 @@
 part of 'inline.dart';
 
 // Inline operation models
-/// Required enumerated value serialized in the `actorType` wire field.
 final class UserEventPayloadAdminWithUsernameWithoutDeletedAtActorType {
 
   final String value;
@@ -28,7 +27,6 @@ final class UserEventPayloadAdminWithUsernameWithoutDeletedAtActorType {
 
 }
 
-/// Required enumerated value serialized in the `public` wire field.
 final class UserEventPayloadWithPublicPublic {
 
   final bool value;
@@ -50,7 +48,6 @@ final class UserEventPayloadWithPublicPublic {
 
 }
 
-/// Required enumerated value serialized in the `ciEnabled` wire field.
 final class UserEventPayloadWithCiEnabledCiEnabled {
 
   final bool value;
@@ -73,7 +70,6 @@ final class UserEventPayloadWithCiEnabledCiEnabled {
 
 }
 
-/// Required enumerated value serialized in the `protectionEnabled` wire field.
 final class UserEventPayloadWithProtectedProjectCountProtectionEnabled {
 
   final bool value;
@@ -98,7 +94,6 @@ final class UserEventPayloadWithProtectedProjectCountProtectionEnabled {
 
 }
 
-/// Required enumerated value serialized in the `tier` wire field.
 final class UserEventPayloadWithTierTier {
 
   final String value;
@@ -120,7 +115,6 @@ final class UserEventPayloadWithTierTier {
 
 }
 
-/// Required enumerated value serialized in the `method` wire field.
 final class UserEventPayloadVcrAppClientAuthenticationUsedMethod {
 
   final String value;
@@ -149,7 +143,6 @@ final class UserEventPayloadVcrAppClientAuthenticationUsedMethod {
 
 }
 
-/// Required enumerated value serialized in the `authMethod` wire field.
 final class UserEventPayloadVcrAuthMethod {
 
   final String value;
@@ -186,7 +179,6 @@ final class UserEventPayloadVcrAuthMethod {
 
 }
 
-/// Required enumerated value serialized in the `grantType` wire field.
 final class UserEventPayloadVcrGrantType {
 
   final String value;
@@ -279,7 +271,6 @@ final class UserEventPayloadVcrTokenPrefix {
 
 }
 
-/// Required enumerated value serialized in the `wildcards` wire field.
 final class UserEventPayloadWithPolicyPolicyClaimsItemValuesItemWildcards {
 
   final bool value;

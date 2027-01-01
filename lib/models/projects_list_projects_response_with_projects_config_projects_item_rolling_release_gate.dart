@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 /// Automated gating configuration. Omitted (the default) means no gating is configured, which is equivalent to
 /// `enabled: false`.
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemRollingReleaseGate implements SdkJsonModel {

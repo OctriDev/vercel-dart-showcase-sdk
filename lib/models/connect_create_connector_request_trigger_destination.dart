@@ -3,8 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
-/// Optional object value serialized in the `triggerDestination` wire field.
 class ConnectCreateConnectorRequestTriggerDestinationDefaultDeployment implements SdkJsonModel {
   /// Project that receives triggers. During connector creation, omit it to use the top-level projectId.
   final String? projectId;
@@ -39,7 +37,6 @@ class ConnectCreateConnectorRequestTriggerDestinationDefaultDeployment implement
   };
 }
 
-/// Optional object value serialized in the `triggerDestination` wire field.
 class ConnectCreateConnectorRequestTriggerDestinationBranch implements SdkJsonModel {
   /// Project that receives triggers. During connector creation, omit it to use the top-level projectId.
   final String? projectId;
@@ -81,7 +78,6 @@ class ConnectCreateConnectorRequestTriggerDestinationBranch implements SdkJsonMo
   };
 }
 
-/// Optional object value serialized in the `triggerDestination` wire field.
 class ConnectCreateConnectorRequestTriggerDestinationCustomEnvironment implements SdkJsonModel {
   /// Project that receives triggers. During connector creation, omit it to use the top-level projectId.
   final String? projectId;
@@ -134,40 +130,19 @@ sealed class ConnectCreateConnectorRequestTriggerDestination extends SdkUnion {
   const ConnectCreateConnectorRequestTriggerDestination();
   factory ConnectCreateConnectorRequestTriggerDestination.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ConnectCreateConnectorRequestTriggerDestinationDefaultDeployment.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ConnectCreateConnectorRequestTriggerDestinationDefaultDeploymentModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ConnectCreateConnectorRequestTriggerDestinationBranch.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ConnectCreateConnectorRequestTriggerDestinationBranchModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ConnectCreateConnectorRequestTriggerDestinationCustomEnvironment.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ConnectCreateConnectorRequestTriggerDestinationCustomEnvironmentModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ConnectCreateConnectorRequestTriggerDestination>(json, [
+        () => ConnectCreateConnectorRequestTriggerDestinationDefaultDeploymentModel(
+          ConnectCreateConnectorRequestTriggerDestinationDefaultDeployment.fromJson(json)
+        ),
+        () => ConnectCreateConnectorRequestTriggerDestinationBranchModel(
+          ConnectCreateConnectorRequestTriggerDestinationBranch.fromJson(json)
+        ),
+        () => ConnectCreateConnectorRequestTriggerDestinationCustomEnvironmentModel(
+          ConnectCreateConnectorRequestTriggerDestinationCustomEnvironment.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ConnectCreateConnectorRequestTriggerDestinationDefaultDeploymentModel(
-        ConnectCreateConnectorRequestTriggerDestinationDefaultDeployment.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ConnectCreateConnectorRequestTriggerDestinationBranchModel(
-        ConnectCreateConnectorRequestTriggerDestinationBranch.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ConnectCreateConnectorRequestTriggerDestinationCustomEnvironmentModel(
-        ConnectCreateConnectorRequestTriggerDestinationCustomEnvironment.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for ConnectCreateConnectorRequestTriggerDestination");
   }
 }

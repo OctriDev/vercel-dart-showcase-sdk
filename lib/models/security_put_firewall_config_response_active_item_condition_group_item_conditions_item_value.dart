@@ -3,7 +3,6 @@
 
 part of 'security_put.dart';
 
-// security_put domain models
 sealed class PutFirewallConfigResponseActiveConditionsItemConditionGroupItemConditionsItemValue extends SdkUnion {
   const PutFirewallConfigResponseActiveConditionsItemConditionGroupItemConditionsItemValue();
   factory PutFirewallConfigResponseActiveConditionsItemConditionGroupItemConditionsItemValue.fromJson(Object? json) {

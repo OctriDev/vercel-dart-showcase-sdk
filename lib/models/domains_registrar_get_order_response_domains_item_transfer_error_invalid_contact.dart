@@ -3,7 +3,6 @@
 
 part of 'domains_registrar_get.dart';
 
-// domains_registrar_get domain models
 class GetOrderResponseDomainsItemTransferErrorInvalidContact implements SdkJsonModel {
   final GetOrderResponseDomainsItemTransferErrorInvalidContactCode code;
   final GetOrderResponseDomainsItemTransferErrorInvalidContactDetails details;
@@ -88,128 +87,43 @@ sealed class GetOrderResponseDomainsItemTransferError extends SdkUnion {
   const GetOrderResponseDomainsItemTransferError();
   factory GetOrderResponseDomainsItemTransferError.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetOrderResponseDomainsItemTransferErrorUnsupportedLanguageCode.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetOrderResponseDomainsItemTransferErrorUnsupportedLanguageCodeModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetOrderResponseDomainsItemTransferErrorIncorrectLanguageCode.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetOrderResponseDomainsItemTransferErrorIncorrectLanguageCodeModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetOrderResponseDomainsItemTransferErrorClientTransferProhibited.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetOrderResponseDomainsItemTransferErrorClientProhibited(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetOrderResponseDomainsItemTransferErrorIncorrectAuthCode.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetOrderResponseDomainsItemTransferErrorIncorrectAuthCodeModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetOrderResponseDomainsItemTransferErrorClaimsNoticeRequired.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetOrderResponseDomainsItemTransferErrorClaimsNoticeRequiredModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetOrderResponseDomainsItemTransferErrorCannotTransferInUntil.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetOrderResponseDomainsItemTransferErrorCannotInUntil(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetOrderResponseDomainsItemTransferErrorAccountTransferRequired.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetOrderResponseDomainsItemTransferErrorAccountRequired(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetOrderResponseDomainsItemTransferErrorPriceChange.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetOrderResponseDomainsItemTransferErrorPriceChangeModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetOrderResponseDomainsItemTransferErrorUnavailableLegal.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetOrderResponseDomainsItemTransferErrorUnavailableLegalModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetOrderResponseDomainsItemTransferErrorInvalidContact.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetOrderResponseDomainsItemTransferErrorInvalidContactModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetOrderResponseDomainsItemTransferErrorWithStringCode.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetOrderResponseDomainsItemTransferErrorWithStringCodeModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetOrderResponseDomainsItemTransferError>(json, [
+        () => GetOrderResponseDomainsItemTransferErrorUnsupportedLanguageCodeModel(
+          GetOrderResponseDomainsItemTransferErrorUnsupportedLanguageCode.fromJson(json)
+        ),
+        () => GetOrderResponseDomainsItemTransferErrorIncorrectLanguageCodeModel(
+          GetOrderResponseDomainsItemTransferErrorIncorrectLanguageCode.fromJson(json)
+        ),
+        () => GetOrderResponseDomainsItemTransferErrorClientProhibited(
+          GetOrderResponseDomainsItemTransferErrorClientTransferProhibited.fromJson(json)
+        ),
+        () => GetOrderResponseDomainsItemTransferErrorIncorrectAuthCodeModel(
+          GetOrderResponseDomainsItemTransferErrorIncorrectAuthCode.fromJson(json)
+        ),
+        () => GetOrderResponseDomainsItemTransferErrorClaimsNoticeRequiredModel(
+          GetOrderResponseDomainsItemTransferErrorClaimsNoticeRequired.fromJson(json)
+        ),
+        () => GetOrderResponseDomainsItemTransferErrorCannotInUntil(
+          GetOrderResponseDomainsItemTransferErrorCannotTransferInUntil.fromJson(json)
+        ),
+        () => GetOrderResponseDomainsItemTransferErrorAccountRequired(
+          GetOrderResponseDomainsItemTransferErrorAccountTransferRequired.fromJson(json)
+        ),
+        () => GetOrderResponseDomainsItemTransferErrorPriceChangeModel(
+          GetOrderResponseDomainsItemTransferErrorPriceChange.fromJson(json)
+        ),
+        () => GetOrderResponseDomainsItemTransferErrorUnavailableLegalModel(
+          GetOrderResponseDomainsItemTransferErrorUnavailableLegal.fromJson(json)
+        ),
+        () => GetOrderResponseDomainsItemTransferErrorInvalidContactModel(
+          GetOrderResponseDomainsItemTransferErrorInvalidContact.fromJson(json)
+        ),
+        () => GetOrderResponseDomainsItemTransferErrorWithStringCodeModel(
+          GetOrderResponseDomainsItemTransferErrorWithStringCode.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetOrderResponseDomainsItemTransferErrorUnsupportedLanguageCodeModel(
-        GetOrderResponseDomainsItemTransferErrorUnsupportedLanguageCode.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetOrderResponseDomainsItemTransferErrorIncorrectLanguageCodeModel(
-        GetOrderResponseDomainsItemTransferErrorIncorrectLanguageCode.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetOrderResponseDomainsItemTransferErrorClientProhibited(
-        GetOrderResponseDomainsItemTransferErrorClientTransferProhibited.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetOrderResponseDomainsItemTransferErrorIncorrectAuthCodeModel(
-        GetOrderResponseDomainsItemTransferErrorIncorrectAuthCode.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetOrderResponseDomainsItemTransferErrorClaimsNoticeRequiredModel(
-        GetOrderResponseDomainsItemTransferErrorClaimsNoticeRequired.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetOrderResponseDomainsItemTransferErrorCannotInUntil(
-        GetOrderResponseDomainsItemTransferErrorCannotTransferInUntil.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetOrderResponseDomainsItemTransferErrorAccountRequired(
-        GetOrderResponseDomainsItemTransferErrorAccountTransferRequired.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetOrderResponseDomainsItemTransferErrorPriceChangeModel(
-        GetOrderResponseDomainsItemTransferErrorPriceChange.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetOrderResponseDomainsItemTransferErrorUnavailableLegalModel(
-        GetOrderResponseDomainsItemTransferErrorUnavailableLegal.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetOrderResponseDomainsItemTransferErrorInvalidContactModel(
-        GetOrderResponseDomainsItemTransferErrorInvalidContact.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetOrderResponseDomainsItemTransferErrorWithStringCodeModel(
-        GetOrderResponseDomainsItemTransferErrorWithStringCode.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetOrderResponseDomainsItemTransferError");
   }
 }

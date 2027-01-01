@@ -73,7 +73,6 @@ final class NetworkStatus {
 
 }
 
-/// Required enumerated value serialized in the `code` wire field.
 enum NotAuthorizedForScopeCode {
   notAuthorizedForScope;
 
@@ -94,7 +93,6 @@ enum NotAuthorizedForScopeCode {
   String toString() => toJson();
 }
 
-/// Required enumerated value serialized in the `status` wire field.
 final class NotAuthorizedForScopeStatus {
 
   final int value;
@@ -115,7 +113,6 @@ final class NotAuthorizedForScopeStatus {
 
 }
 
-/// Required enumerated value serialized in the `code` wire field.
 final class NotFoundCode {
 
   final String value;
@@ -136,7 +133,6 @@ final class NotFoundCode {
 
 }
 
-/// Required enumerated value serialized in the `status` wire field.
 final class NotFoundStatus {
 
   final int value;
@@ -157,7 +153,6 @@ final class NotFoundStatus {
 
 }
 
-/// Required enumerated value serialized in the `code` wire field.
 final class OrderTooExpensiveCode {
 
   final String value;
@@ -178,7 +173,6 @@ final class OrderTooExpensiveCode {
 
 }
 
-/// Required enumerated value serialized in the `status` wire field.
 final class OrderTooExpensiveStatus {
 
   final int value;

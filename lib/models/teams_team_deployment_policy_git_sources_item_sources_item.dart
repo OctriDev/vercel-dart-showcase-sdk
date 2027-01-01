@@ -3,16 +3,12 @@
 
 part of 'teams.dart';
 
-// teams domain models
 /// Allowlist entry for GitHub and Bitbucket, whose repos are identified by a flat `org`/`repo` (Bitbucket's
 /// workspace/owner maps to `org`, its repo slug to `repo`). Omit `repo` to match any repo in the org. Org is matched
 /// case-insensitively.
 class TeamDeploymentPolicyGitSourcesItemSourcesItemWithOrg implements SdkJsonModel {
-  /// Required `string` value serialized in the `org` wire field.
   final String org;
-  /// Required enumerated value serialized in the `provider` wire field.
   final TeamDeploymentPolicyGitSourcesItemSourcesItemWithOrgProvider provider;
-  /// Optional `string` value serialized in the `repo` wire field.
   final String? repo;
 
   const TeamDeploymentPolicyGitSourcesItemSourcesItemWithOrg({required this.org, required this.provider, this.repo});
@@ -60,11 +56,8 @@ class TeamDeploymentPolicyGitSourcesItemSourcesItemWithOrg implements SdkJsonMod
 /// (e.g. `group` or `group/subgroup`); `project` is the leaf project name. Omit `project` to match any project under
 /// the namespace. Namespace is matched case-insensitively.
 class TeamDeploymentPolicyGitSourcesItemSourcesItemGitlab implements SdkJsonModel {
-  /// Required `string` value serialized in the `namespace` wire field.
   final String namespace;
-  /// Optional `string` value serialized in the `project` wire field.
   final String? project;
-  /// Required enumerated value serialized in the `provider` wire field.
   final TeamDeploymentPolicyGitSourcesItemSourcesItemGitlabProvider provider;
 
   const TeamDeploymentPolicyGitSourcesItemSourcesItemGitlab({
@@ -116,29 +109,16 @@ sealed class TeamDeploymentPolicyGitSourcesItemSourcesItem extends SdkUnion {
   const TeamDeploymentPolicyGitSourcesItemSourcesItem();
   factory TeamDeploymentPolicyGitSourcesItemSourcesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = TeamDeploymentPolicyGitSourcesItemSourcesItemWithOrg.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return TeamDeploymentPolicyGitSourcesItemSourcesItemWithOrgModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = TeamDeploymentPolicyGitSourcesItemSourcesItemGitlab.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return TeamDeploymentPolicyGitSourcesItemSourcesItemGitlabModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<TeamDeploymentPolicyGitSourcesItemSourcesItem>(json, [
+        () => TeamDeploymentPolicyGitSourcesItemSourcesItemWithOrgModel(
+          TeamDeploymentPolicyGitSourcesItemSourcesItemWithOrg.fromJson(json)
+        ),
+        () => TeamDeploymentPolicyGitSourcesItemSourcesItemGitlabModel(
+          TeamDeploymentPolicyGitSourcesItemSourcesItemGitlab.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return TeamDeploymentPolicyGitSourcesItemSourcesItemWithOrgModel(
-        TeamDeploymentPolicyGitSourcesItemSourcesItemWithOrg.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return TeamDeploymentPolicyGitSourcesItemSourcesItemGitlabModel(
-        TeamDeploymentPolicyGitSourcesItemSourcesItemGitlab.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for TeamDeploymentPolicyGitSourcesItemSourcesItem");
   }
 }

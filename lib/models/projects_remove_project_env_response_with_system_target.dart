@@ -3,7 +3,6 @@
 
 part of 'projects_remove.dart';
 
-// projects_remove domain models
 sealed class RemoveProjectEnvResponseWithSystemTarget extends SdkUnion {
   const RemoveProjectEnvResponseWithSystemTarget();
   factory RemoveProjectEnvResponseWithSystemTarget.fromJson(Object? json) {

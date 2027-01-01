@@ -3,7 +3,6 @@
 
 part of 'teams.dart';
 
-// teams domain models
 class UpdateTeamRequestDeploymentPolicyObjectDeploymentSourcesItem implements SdkJsonModel {
   final bool enabled;
   final List<UpdateTeamRequestDeploymentPolicyObjectDeploymentSourcesItemEnvironmentsItem> environments;

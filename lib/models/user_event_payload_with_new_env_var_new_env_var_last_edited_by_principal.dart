@@ -3,19 +3,13 @@
 
 part of 'user.dart';
 
-// user domain models
 /// The principal that last edited this env var, when the editor id resolves to a known user or app. Lets clients render
 /// the right avatar instead of assuming every editor is a user.
 class UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUser implements SdkJsonModel {
-  /// Optional `string` value serialized in the `avatar` wire field.
   final String? avatar;
-  /// Required `string` value serialized in the `id` wire field.
   final String id;
-  /// Optional `string` value serialized in the `name` wire field.
   final String? name;
-  /// Required enumerated value serialized in the `type` wire field.
   final UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUserType type;
-  /// Required `string` value serialized in the `username` wire field.
   final String username;
 
   const UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUser({
@@ -78,13 +72,9 @@ class UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUser implements
 /// The principal that last edited this env var, when the editor id resolves to a known user or app. Lets clients render
 /// the right avatar instead of assuming every editor is a user.
 class UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalApp implements SdkJsonModel {
-  /// Optional `string` value serialized in the `avatar` wire field.
   final String? avatar;
-  /// Required `string` value serialized in the `id` wire field.
   final String id;
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
-  /// Required enumerated value serialized in the `type` wire field.
   final UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalAppType type;
 
   const UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalApp({
@@ -142,29 +132,16 @@ sealed class UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipal extends
   const UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipal();
   factory UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipal.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUser(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalApp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalAppModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipal>(json, [
+        () => UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUser(
+          UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUser.fromJson(json)
+        ),
+        () => UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalAppModel(
+          UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalApp.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUser(
-        UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalUser.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalAppModel(
-        UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipalApp.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UserEventPayloadWithNewEnvVarNewEnvVarLastEditedByPrincipal");
   }
 }

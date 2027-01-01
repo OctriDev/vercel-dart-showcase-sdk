@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain a
 /// broader, non-authoritative permission summary.
 class ListProjectsResponseWithProjectsItemDefaultResourceConfigProjectsItemPermissions implements SdkJsonModel {

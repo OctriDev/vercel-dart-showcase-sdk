@@ -3,7 +3,6 @@
 
 part of 'web_analytics.dart';
 
-// web_analytics domain models
 class CountEventsResponseDataWithBrowserName implements SdkJsonModel {
   final String browserName;
   final String country;
@@ -227,23 +226,15 @@ sealed class CountEventsResponseData extends SdkUnion {
   const CountEventsResponseData();
   factory CountEventsResponseData.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CountEventsResponseDataWithBrowserName.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CountEventsResponseDataWithBrowserNameModel(value); }
-      } catch (_) {}
-      try {
-        final value = CountEventsResponseDataWithCount.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CountEventsResponseDataWith(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<CountEventsResponseData>(json, [
+        () => CountEventsResponseDataWithBrowserNameModel(CountEventsResponseDataWithBrowserName.fromJson(json)),
+        () => CountEventsResponseDataWith(CountEventsResponseDataWithCount.fromJson(json)),
+      ], undeclared: (member) => switch (member) {
+        CountEventsResponseDataWithBrowserNameModel(:final value) => value.additionalProperties,
+        _ => null,
+      });
+      if (closest != null) { return closest; }
     }
-    try {
-      return CountEventsResponseDataWithBrowserNameModel(
-        CountEventsResponseDataWithBrowserName.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CountEventsResponseDataWith(CountEventsResponseDataWithCount.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
     throw FormatException("No variant matched for CountEventsResponseData");
   }
 }

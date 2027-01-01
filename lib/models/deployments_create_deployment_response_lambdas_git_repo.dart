@@ -3,7 +3,6 @@
 
 part of 'deployments_create_deployment_response.dart';
 
-// deployments_create_deployment_response domain models
 class CreateDeploymentResponseLambdasGitRepoGitlab implements SdkJsonModel {
   final String defaultBranch;
   final String name;
@@ -536,56 +535,31 @@ sealed class CreateDeploymentResponseLambdasGitRepo extends SdkUnion {
   const CreateDeploymentResponseLambdasGitRepo();
   factory CreateDeploymentResponseLambdasGitRepo.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateDeploymentResponseLambdasGitRepoGitlab.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateDeploymentResponseLambdasGitRepoGitlabModel(value); }
-      } catch (_) {}
-      try {
-        final value = CreateDeploymentResponseLambdasGitRepoGithub.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateDeploymentResponseLambdasGitRepoGithubModel(value); }
-      } catch (_) {}
-      try {
-        final value = CreateDeploymentResponseLambdasGitRepoBitbucket.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDeploymentResponseLambdasGitRepoBitbucketModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateDeploymentResponseLambdasGitRepoVercel.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateDeploymentResponseLambdasGitRepoVercelModel(value); }
-      } catch (_) {}
-      try {
-        final value = CreateDeploymentResponseLambdasGitRepoCursorOrigin.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDeploymentResponseLambdasGitRepoCursorOriginModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateDeploymentResponseLambdasGitRepo>(json, [
+        () => CreateDeploymentResponseLambdasGitRepoGitlabModel(
+          CreateDeploymentResponseLambdasGitRepoGitlab.fromJson(json)
+        ),
+        () => CreateDeploymentResponseLambdasGitRepoGithubModel(
+          CreateDeploymentResponseLambdasGitRepoGithub.fromJson(json)
+        ),
+        () => CreateDeploymentResponseLambdasGitRepoBitbucketModel(
+          CreateDeploymentResponseLambdasGitRepoBitbucket.fromJson(json)
+        ),
+        () => CreateDeploymentResponseLambdasGitRepoVercelModel(
+          CreateDeploymentResponseLambdasGitRepoVercel.fromJson(json)
+        ),
+        () => CreateDeploymentResponseLambdasGitRepoCursorOriginModel(
+          CreateDeploymentResponseLambdasGitRepoCursorOrigin.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateDeploymentResponseLambdasGitRepoGitlabModel(
-        CreateDeploymentResponseLambdasGitRepoGitlab.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDeploymentResponseLambdasGitRepoGithubModel(
-        CreateDeploymentResponseLambdasGitRepoGithub.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDeploymentResponseLambdasGitRepoBitbucketModel(
-        CreateDeploymentResponseLambdasGitRepoBitbucket.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDeploymentResponseLambdasGitRepoVercelModel(
-        CreateDeploymentResponseLambdasGitRepoVercel.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDeploymentResponseLambdasGitRepoCursorOriginModel(
-        CreateDeploymentResponseLambdasGitRepoCursorOrigin.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateDeploymentResponseLambdasGitRepo");
   }
+}
+
+final class CreateDeploymentResponseLambdasGitRepoGitlabModel extends CreateDeploymentResponseLambdasGitRepo {
+  final CreateDeploymentResponseLambdasGitRepoGitlab value;
+  const CreateDeploymentResponseLambdasGitRepoGitlabModel(this.value);
+  @override Object? toJson() => value.toJson();
 }

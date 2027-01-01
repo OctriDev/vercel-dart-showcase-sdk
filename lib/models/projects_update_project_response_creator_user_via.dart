@@ -3,7 +3,6 @@
 
 part of 'projects_update_project.dart';
 
-// projects_update_project domain models
 class UpdateProjectResponseCreatorUserViaAppApp implements SdkJsonModel {
   /// The protocol-facing OAuth client ID. This may differ from {@link id} when Client ID Metadata Documents (CIMD) are
   /// used.
@@ -164,27 +163,14 @@ sealed class UpdateProjectResponseCreatorUserVia extends SdkUnion {
   const UpdateProjectResponseCreatorUserVia();
   factory UpdateProjectResponseCreatorUserVia.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateProjectResponseCreatorUserViaApp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateProjectResponseCreatorUserViaAppModel(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateProjectResponseCreatorUserViaIntegration.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateProjectResponseCreatorUserViaIntegrationModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateProjectResponseCreatorUserVia>(json, [
+        () => UpdateProjectResponseCreatorUserViaAppModel(UpdateProjectResponseCreatorUserViaApp.fromJson(json)),
+        () => UpdateProjectResponseCreatorUserViaIntegrationModel(
+          UpdateProjectResponseCreatorUserViaIntegration.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateProjectResponseCreatorUserViaAppModel(
-        UpdateProjectResponseCreatorUserViaApp.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateProjectResponseCreatorUserViaIntegrationModel(
-        UpdateProjectResponseCreatorUserViaIntegration.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateProjectResponseCreatorUserVia");
   }
 }

@@ -3,7 +3,6 @@
 
 part of 'projects_create.dart';
 
-// projects_create domain models
 /// Similar to `contentHints`, but should not be exposed to the user.
 class CreateProjectEnvResponseCreatedObjectInternalContentHint implements SdkJsonModel {
   /// Contains the `value` of the env variable, encrypted with a special key to make decryption possible in the
@@ -312,7 +311,6 @@ class CreateProjectEnvResponseCreatedItemInternalContentHint implements SdkJsonM
 class CreateProjectEnvResponseCreatedItem implements SdkJsonModel {
   final String? comment;
   final String? configurationId;
-  /// Typed representation of the `CreateProjectEnvResponseCreatedItemContentHint` API schema.
   final CreateProjectEnvResponseCreatedItemContentHint? contentHint;
   final double? createdAt;
   final String? createdBy;

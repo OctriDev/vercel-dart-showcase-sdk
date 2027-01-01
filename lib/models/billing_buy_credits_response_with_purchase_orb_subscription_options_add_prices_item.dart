@@ -3,7 +3,6 @@
 
 part of 'billing.dart';
 
-// billing domain models
 /// The prices to add to the subscription
 class BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionOptionsAddPricesItemObject
   implements SdkJsonModel {

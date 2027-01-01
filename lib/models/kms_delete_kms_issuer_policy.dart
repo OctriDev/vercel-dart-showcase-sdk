@@ -3,7 +3,6 @@
 
 part of 'kms.dart';
 
-// kms domain models
 /// The issuer policy kind.
 final class DeleteKmsIssuerPolicyKind {
 

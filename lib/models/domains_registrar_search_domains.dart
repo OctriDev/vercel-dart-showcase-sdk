@@ -3,7 +3,6 @@
 
 part of 'domains_registrar.dart';
 
-// domains_registrar domain models
 class SearchDomainsResponseResultsItemWithAvailableFalse implements SdkJsonModel {
   /// A valid domain name
   final String domain;
@@ -122,27 +121,14 @@ sealed class SearchDomainsResponseResultsItem extends SdkUnion {
   const SearchDomainsResponseResultsItem();
   factory SearchDomainsResponseResultsItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = SearchDomainsResponseResultsItemWithAvailableFalse.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return SearchDomainsResponseResultsItemWithAvailableFalseModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = SearchDomainsResponseResultsItemWithYears.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return SearchDomainsResponseResultsItemWithYearsModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<SearchDomainsResponseResultsItem>(json, [
+        () => SearchDomainsResponseResultsItemWithAvailableFalseModel(
+          SearchDomainsResponseResultsItemWithAvailableFalse.fromJson(json)
+        ),
+        () => SearchDomainsResponseResultsItemWithYearsModel(SearchDomainsResponseResultsItemWithYears.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return SearchDomainsResponseResultsItemWithAvailableFalseModel(
-        SearchDomainsResponseResultsItemWithAvailableFalse.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return SearchDomainsResponseResultsItemWithYearsModel(
-        SearchDomainsResponseResultsItemWithYears.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for SearchDomainsResponseResultsItem");
   }
 }

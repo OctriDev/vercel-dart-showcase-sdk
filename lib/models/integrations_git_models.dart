@@ -3,7 +3,6 @@
 
 part of 'integrations_git.dart';
 
-// integrations_git domain models
 final class GitNamespacesProvider {
 
   final String value;

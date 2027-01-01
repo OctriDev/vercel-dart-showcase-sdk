@@ -3,7 +3,6 @@
 
 part of 'deployments_create_deployment_response.dart';
 
-// deployments_create_deployment_response domain models
 class CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItem implements SdkJsonModel {
   final CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2RewritesItemDestination destination;
   final List<String>? env;
@@ -367,29 +366,16 @@ sealed class CreateDeploymentResponseLambdasServicesItem extends SdkUnion {
   const CreateDeploymentResponseLambdasServicesItem();
   factory CreateDeploymentResponseLambdasServicesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateDeploymentResponseLambdasServicesItemExperimentalServices.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDeploymentResponseLambdasServicesItemExperimental(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDeploymentResponseLambdasServicesItemExperimentalV2(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateDeploymentResponseLambdasServicesItem>(json, [
+        () => CreateDeploymentResponseLambdasServicesItemExperimental(
+          CreateDeploymentResponseLambdasServicesItemExperimentalServices.fromJson(json)
+        ),
+        () => CreateDeploymentResponseLambdasServicesItemExperimentalV2(
+          CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateDeploymentResponseLambdasServicesItemExperimental(
-        CreateDeploymentResponseLambdasServicesItemExperimentalServices.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDeploymentResponseLambdasServicesItemExperimentalV2(
-        CreateDeploymentResponseLambdasServicesItemExperimentalServicesV2.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateDeploymentResponseLambdasServicesItem");
   }
 }

@@ -3,12 +3,8 @@
 
 part of 'vercel_ci_list_vercel_ci.dart';
 
-// vercel_ci_list_vercel_ci domain models
-/// Required object value serialized in the `error` wire field.
 class ListVercelCiBranchesInternalServerErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const ListVercelCiBranchesInternalServerErrorError({required this.code, required this.message});
@@ -36,9 +32,7 @@ class ListVercelCiBranchesInternalServerErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `ListVercelCiBranchesInternalServerError` API schema.
 class ListVercelCiBranchesInternalServerError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final ListVercelCiBranchesInternalServerErrorError error;
 
   const ListVercelCiBranchesInternalServerError({required this.error});
@@ -69,11 +63,8 @@ class ListVercelCiBranchesInternalServerError implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `error` wire field.
 class ListVercelCiBranchesPermissionDeniedErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const ListVercelCiBranchesPermissionDeniedErrorError({required this.code, required this.message});
@@ -101,9 +92,7 @@ class ListVercelCiBranchesPermissionDeniedErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `ListVercelCiBranchesPermissionDeniedError` API schema.
 class ListVercelCiBranchesPermissionDeniedError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final ListVercelCiBranchesPermissionDeniedErrorError error;
 
   const ListVercelCiBranchesPermissionDeniedError({required this.error});
@@ -134,15 +123,10 @@ class ListVercelCiBranchesPermissionDeniedError implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `error` wire field.
 class ListVercelCiBranchesRateLimitErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
-  /// Required `number` value serialized in the `limit` wire field.
   final double limit;
 
   const ListVercelCiBranchesRateLimitErrorError({
@@ -188,9 +172,7 @@ class ListVercelCiBranchesRateLimitErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `ListVercelCiBranchesRateLimitError` API schema.
 class ListVercelCiBranchesRateLimitError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final ListVercelCiBranchesRateLimitErrorError error;
 
   const ListVercelCiBranchesRateLimitError({required this.error});
@@ -219,11 +201,8 @@ class ListVercelCiBranchesRateLimitError implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `error` wire field.
 class ListVercelCiBranchesUnauthorizedErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const ListVercelCiBranchesUnauthorizedErrorError({required this.code, required this.message});
@@ -251,9 +230,7 @@ class ListVercelCiBranchesUnauthorizedErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `ListVercelCiBranchesUnauthorizedError` API schema.
 class ListVercelCiBranchesUnauthorizedError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final ListVercelCiBranchesUnauthorizedErrorError error;
 
   const ListVercelCiBranchesUnauthorizedError({required this.error});

@@ -3,7 +3,6 @@
 
 part of 'sandboxes_create.dart';
 
-// sandboxes_create domain models
 /// Match on the request path. Comparison is case-sensitive.
 class CreateSandboxesV4RequestNetworkPolicyWithModeInjectionRulesItemMatchPath implements SdkJsonModel {
   /// Match the value exactly. Case-sensitive for paths, header values, and methods; case-insensitive for domains and

@@ -3,7 +3,6 @@
 
 part of 'security_get_security.dart';
 
-// security_get_security domain models
 class GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseActionMitigate implements SdkJsonModel {
   final GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseActionMitigateAction action;
   final String? actionDuration;
@@ -389,29 +388,16 @@ sealed class GetSecurityFirewallConfigResponseVersionsItemRulesItem extends SdkU
   const GetSecurityFirewallConfigResponseVersionsItemRulesItem();
   factory GetSecurityFirewallConfigResponseVersionsItemRulesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrue.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalse.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetSecurityFirewallConfigResponseVersionsItemRulesItem>(json, [
+        () => GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueModel(
+          GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrue.fromJson(json)
+        ),
+        () => GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseModel(
+          GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalse.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrueModel(
-        GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidTrue.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalseModel(
-        GetSecurityFirewallConfigResponseVersionsItemRulesItemWithValidFalse.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetSecurityFirewallConfigResponseVersionsItemRulesItem");
   }
 }

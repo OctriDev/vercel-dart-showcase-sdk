@@ -3,16 +3,10 @@
 
 part of 'vercel_ci_list_vercel_ci.dart';
 
-// vercel_ci_list_vercel_ci domain models
-/// Required object value serialized in the `error` wire field.
 class ListVercelCiJobRunsRateLimitErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
-  /// Required `number` value serialized in the `limit` wire field.
   final double limit;
 
   const ListVercelCiJobRunsRateLimitErrorError({
@@ -58,9 +52,7 @@ class ListVercelCiJobRunsRateLimitErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `ListVercelCiJobRunsRateLimitError` API schema.
 class ListVercelCiJobRunsRateLimitError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final ListVercelCiJobRunsRateLimitErrorError error;
 
   const ListVercelCiJobRunsRateLimitError({required this.error});

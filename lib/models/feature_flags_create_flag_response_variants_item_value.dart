@@ -3,7 +3,6 @@
 
 part of 'feature_flags_create.dart';
 
-// feature_flags_create domain models
 sealed class CreateFlagResponseVariantsItemValue extends SdkUnion {
   const CreateFlagResponseVariantsItemValue();
   factory CreateFlagResponseVariantsItemValue.fromJson(Object? json) {

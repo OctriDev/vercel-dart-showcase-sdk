@@ -3,7 +3,6 @@
 
 part of 'deployments_get_deployment_response.dart';
 
-// deployments_get_deployment_response domain models
 /// The team that owns the deployment if any
 class GetDeploymentResponseLambdasWithoutBuildTeam implements SdkJsonModel {
   final String? avatar;

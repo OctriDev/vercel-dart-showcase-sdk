@@ -3,7 +3,6 @@
 
 part of 'networking.dart';
 
-// networking domain models
 /// Metadata about any AWS Route53 Hosted Zones associated with the Network.
 class NetworkHostedZones implements SdkJsonModel {
   /// The number of AWS Route53 Hosted Zones associated with the Network.
@@ -52,9 +51,7 @@ class NetworkPeeringConnections implements SdkJsonModel {
 
 /// Metadata about any projects associated with the Network.
 class NetworkProjects implements SdkJsonModel {
-  /// Required `number` value serialized in the `count` wire field.
   final double count;
-  /// Required array value serialized in the `ids` wire field.
   final List<String> ids;
 
   const NetworkProjects({required this.count, required this.ids});
@@ -78,7 +75,6 @@ class NetworkProjects implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `Network` API schema.
 class Network implements SdkJsonModel {
   /// The ID of the AWS Account in which the network exists.
   final String awsAccountId;
@@ -90,7 +86,6 @@ class Network implements SdkJsonModel {
   final String cidr;
   /// The date at which the Network was created, represented as a UNIX timestamp since EPOCH.
   final double createdAt;
-  /// Optional array value serialized in the `egressIpAddresses` wire field.
   final List<String>? egressIpAddresses;
   /// Metadata about any AWS Route53 Hosted Zones associated with the Network.
   final NetworkHostedZones? hostedZones;

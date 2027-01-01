@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 class ListProjectsResponseWithProjectsItemServerlessFunctionRegionProjectsItemSpeedInsights implements SdkJsonModel {
   final double? canceledAt;
   /// When the first free (not Speed Insights Plus) production data point was observed, in ms. Set once by

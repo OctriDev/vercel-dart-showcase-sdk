@@ -3,7 +3,6 @@
 
 part of 'security_get_security.dart';
 
-// security_get_security domain models
 sealed class GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateLogHeaders extends SdkUnion {
   const GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateLogHeaders();
   factory GetSecurityFirewallConfigResponseDraftRulesetsObjectListItemActionMitigateLogHeaders.fromJson(Object? json) {

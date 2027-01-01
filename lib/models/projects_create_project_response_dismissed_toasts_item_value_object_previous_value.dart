@@ -3,7 +3,6 @@
 
 part of 'projects_create.dart';
 
-// projects_create domain models
 sealed class CreateProjectResponseDismissedToastsItemValueObjectPreviousValue extends SdkUnion {
   const CreateProjectResponseDismissedToastsItemValueObjectPreviousValue();
   factory CreateProjectResponseDismissedToastsItemValueObjectPreviousValue.fromJson(Object? json) {

@@ -3,7 +3,6 @@
 
 part of 'projects_upload.dart';
 
-// projects_upload domain models
 class UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass implements SdkJsonModel {
   final String configurationId;
   final double createdAt;
@@ -146,29 +145,16 @@ sealed class UploadProjectAvatarResponseProtectionBypassValue extends SdkUnion {
   const UploadProjectAvatarResponseProtectionBypassValue();
   factory UploadProjectAvatarResponseProtectionBypassValue.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomation(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UploadProjectAvatarResponseProtectionBypassValueAutomationBypass.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UploadProjectAvatarResponseProtectionBypassValueAutomation(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UploadProjectAvatarResponseProtectionBypassValue>(json, [
+        () => UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomation(
+          UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass.fromJson(json)
+        ),
+        () => UploadProjectAvatarResponseProtectionBypassValueAutomation(
+          UploadProjectAvatarResponseProtectionBypassValueAutomationBypass.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomation(
-        UploadProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UploadProjectAvatarResponseProtectionBypassValueAutomation(
-        UploadProjectAvatarResponseProtectionBypassValueAutomationBypass.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UploadProjectAvatarResponseProtectionBypassValue");
   }
 }

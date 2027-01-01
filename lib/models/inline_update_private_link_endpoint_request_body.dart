@@ -221,7 +221,6 @@ class GetConnectorTokenRequestBodyAuthorizationDetailsItem implements SdkJsonMod
 }
 
 class GetConnectorTokenRequestBody implements SdkJsonModel {
-  /// Typed representation of the `GetConnectorTokenRequestSubject` API schema.
   final GetConnectorTokenRequestSubject? subject;
   final String? installationId;
   final List<String>? audience;

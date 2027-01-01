@@ -32,7 +32,6 @@ Future<UpdateAttackChallengeModeResponse>
       .data;
 }
 
-
 /// Retrieves the active and draft firewall configurations for a project, along with its configuration versions. Use
 /// this operation to inspect the current WAF settings and review available versions before changing or activating a
 /// configuration.
@@ -48,7 +47,6 @@ Future<GetSecurityFirewallConfigResponse> getSecurityFirewallConfig(ClientConfig
           options: requestOptions))
       .data;
 }
-
 
 /// Replaces the firewall configuration for a project, creating a configuration if one does not already exist. Supply
 /// `firewallEnabled` and any firewall settings you want applied, including rules, rulesets, IP rules, or managed rules.
@@ -92,7 +90,6 @@ Future<PutFirewallConfigResponse> putFirewallConfig(ClientConfig config,
       .data;
 }
 
-
 /// Updates an existing firewall configuration by applying configuration changes. Supply the appropriate action and
 /// values for each change; the accepted body uses action-specific shapes for firewall settings and rulesets.
 ///
@@ -117,7 +114,6 @@ Future<Map<String, dynamic>> updateFirewallConfig(ClientConfig config,
       .data;
 }
 
-
 /// Retrieves a specific firewall configuration version for a project. Use `configVersion` to select the version to
 /// inspect; the deployed version is identified as `active`.
 ///
@@ -134,7 +130,7 @@ Future<GetFirewallConfigResponse> getFirewallConfig(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetFirewallConfigResponse>('GET',
           '/v1/security/firewall/config'
-'/${SdkUtils.pathSegment('configVersion', configVersion)}',
+              '/${SdkUtils.pathSegment('configVersion', configVersion)}',
           config: config,
           query: {'projectId': projectId, 'teamId': teamId, 'slug': slug},
           operationId: 'getFirewallConfig',
@@ -142,7 +138,6 @@ Future<GetFirewallConfigResponse> getFirewallConfig(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a firewall configuration version. Supply `configVersion` to identify the version to remove; use this
 /// operation when that version should no longer be available.
@@ -154,14 +149,13 @@ Future<void> deleteSecurityFirewallConfigByConfigVersion(ClientConfig config,
     {required String configVersion, RequestOptions? requestOptions}) async {
   return (await sdkRequest<void>('DELETE',
           '/v1/security/firewall/config'
-'/${SdkUtils.pathSegment('configVersion', configVersion)}',
+              '/${SdkUtils.pathSegment('configVersion', configVersion)}',
           config: config,
           decoder: SdkResponseDecoder.empty,
           operationId: 'deleteSecurityFirewallConfigByConfigVersion',
           options: requestOptions))
       .data;
 }
-
 
 /// Triggers activation of a draft firewall configuration version. Supply `configVersion` to select the draft to
 /// promote; the response contains the activated configuration.
@@ -174,14 +168,13 @@ Future<CreateSecurityFirewallConfigByConfigVersionActivateResponse> createSecuri
       {required String configVersion, RequestOptions? requestOptions}) async {
     return (await sdkRequest<CreateSecurityFirewallConfigByConfigVersionActivateResponse>('POST',
             '/v1/security/firewall/config'
-  '/${SdkUtils.pathSegment('configVersion', configVersion)}/activate',
+                '/${SdkUtils.pathSegment('configVersion', configVersion)}/activate',
             config: config,
             operationId: 'createSecurityFirewallConfigByConfigVersionActivate',
             fromJsonRaw: (value) => CreateSecurityFirewallConfigByConfigVersionActivateResponse.fromJson(value as Map<String, dynamic>),
             options: requestOptions))
         .data;
   }
-
 
 /// Retrieves recent active attack data for a project. Use `since` to set the lookback period in days; it defaults to
 /// one day when omitted.
@@ -214,7 +207,6 @@ Future<GetActiveAttackStatusResponse> getActiveAttackStatus(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists system bypass rules configured for a project. Filter the results with `sourceIp`, `domain`, or `projectScope`,
 /// and use `offset` and `limit` to page through matching rules.
@@ -270,7 +262,6 @@ Future<GetBypassIpResponse> getBypassIp(ClientConfig config,
       .data;
 }
 
-
 /// Creates a system bypass rule for a project. Supply either `domain` to scope the rule to a domain or `projectScope`
 /// to apply it across project domains; you can also set a source IP, expiry, and note.
 ///
@@ -318,7 +309,6 @@ Future<AddBypassIpResponse> addBypassIp(ClientConfig config,
       .data;
 }
 
-
 /// Deletes system bypass rules for a project. Specify either `domain` or `projectScope` to identify the scope of the
 /// rules to remove, and optionally narrow the selection with source details.
 ///
@@ -361,7 +351,6 @@ Future<RemoveBypassIpResponse> removeBypassIp(ClientConfig config,
       .data;
 }
 
-
 /// Lists conditional firewall bypass rules for a project. Use `projectId` to select the project and optionally filter
 /// by `slug` or `domain`; `limit` and `offset` control the returned results. The response includes the rules and may
 /// include pagination metadata.
@@ -401,7 +390,6 @@ Future<GetConditionalBypassResponse> getConditionalBypass(ClientConfig config,
       .data;
 }
 
-
 /// Creates a conditional firewall bypass rule for a project domain. Provide the domain and a `conditionGroup`
 /// containing the conditions that determine when the bypass applies. You can add an optional note to describe the rule.
 ///
@@ -437,7 +425,6 @@ Future<CreateConditionalBypassResponse>
       .data;
 }
 
-
 /// Deletes a conditional firewall bypass rule for a project domain. Specify the project with `projectId` and the rule's
 /// domain with `domain`. You can use `slug` or `teamId` to perform the request in a team context.
 ///
@@ -465,7 +452,6 @@ Future<DeleteConditionalBypassResponse>
           options: requestOptions))
       .data;
 }
-
 
 /// Lists firewall actions for a project, with optional filters for time, host, IP address, activity, action, and rule.
 /// Filters are combined across parameters and matched as alternatives within repeated parameters; use the returned
@@ -546,7 +532,6 @@ Future<GetSecurityFirewallEventsResponse>
       .data;
 }
 
-
 /// Returns aggregate counts for firewall actions matching the specified project and filters, without returning
 /// individual action rows. The counts represent policies, including policies that matched no requests. Use the same
 /// filter parameters as the firewall actions listing to scope the summary.
@@ -609,7 +594,6 @@ Future<GetSecurityFirewallEventsSummaryResponse>
           options: requestOptions))
       .data;
 }
-
 
 /// Generates a firewall rule from a natural-language description for the selected project or team context. Use
 /// `projectId`, `teamId`, or `slug` to scope the request, then inspect the returned `rule` or `error`.

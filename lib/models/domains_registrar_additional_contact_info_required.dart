@@ -3,14 +3,10 @@
 
 part of 'domains_registrar.dart';
 
-// domains_registrar domain models
 /// Additional contact information is required for the TLD.
 class AdditionalContactInfoRequired implements SdkJsonModel {
-  /// Required enumerated value serialized in the `status` wire field.
   final AdditionalContactInfoRequiredStatus status;
-  /// Required enumerated value serialized in the `code` wire field.
   final AdditionalContactInfoRequiredCode code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const AdditionalContactInfoRequired({required this.status, required this.code, required this.message});

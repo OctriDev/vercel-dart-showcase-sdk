@@ -3,7 +3,6 @@
 
 part of 'security_put.dart';
 
-// security_put domain models
 sealed class PutFirewallConfigResponseActiveRulesetsObjectMapValueLogHeaders extends SdkUnion {
   const PutFirewallConfigResponseActiveRulesetsObjectMapValueLogHeaders();
   factory PutFirewallConfigResponseActiveRulesetsObjectMapValueLogHeaders.fromJson(Object? json) {

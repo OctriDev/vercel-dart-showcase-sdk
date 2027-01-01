@@ -3,7 +3,6 @@
 
 part of 'drains_update.dart';
 
-// drains_update domain models
 class UpdateDrainResponseWithIntegrationConfigurationUriSourceSelfServed implements SdkJsonModel {
   /// Informational marker for a system-owned default drain.
   final UpdateDrainResponseWithIntegrationConfigurationUriSourceSelfServedDefaultFor? defaultFor;
@@ -127,29 +126,16 @@ sealed class UpdateDrainResponseWithIntegrationConfigurationUriSource extends Sd
   const UpdateDrainResponseWithIntegrationConfigurationUriSource();
   factory UpdateDrainResponseWithIntegrationConfigurationUriSource.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateDrainResponseWithIntegrationConfigurationUriSourceSelfServed.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateDrainResponseWithIntegrationConfigurationUriSourceSelfServedModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateDrainResponseWithIntegrationConfigurationUriSourceIntegration.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateDrainResponseWithIntegrationConfigurationUriSourceUpdateDrainResponseWithIntegrationConfigurationUriSourceIntegration(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateDrainResponseWithIntegrationConfigurationUriSource>(json, [
+        () => UpdateDrainResponseWithIntegrationConfigurationUriSourceSelfServedModel(
+          UpdateDrainResponseWithIntegrationConfigurationUriSourceSelfServed.fromJson(json)
+        ),
+        () => UpdateDrainResponseWithIntegrationConfigurationUriSourceUpdateDrainResponseWithIntegrationConfigurationUriSourceIntegration(
+          UpdateDrainResponseWithIntegrationConfigurationUriSourceIntegration.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateDrainResponseWithIntegrationConfigurationUriSourceSelfServedModel(
-        UpdateDrainResponseWithIntegrationConfigurationUriSourceSelfServed.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateDrainResponseWithIntegrationConfigurationUriSourceUpdateDrainResponseWithIntegrationConfigurationUriSourceIntegration(
-        UpdateDrainResponseWithIntegrationConfigurationUriSourceIntegration.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateDrainResponseWithIntegrationConfigurationUriSource");
   }
 }

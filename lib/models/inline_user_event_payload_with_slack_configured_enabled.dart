@@ -4,7 +4,6 @@
 part of 'inline.dart';
 
 // Inline operation models
-/// Required enumerated value serialized in the `enabled` wire field.
 final class UserEventPayloadWithSlackConfiguredEnabled {
 
   final bool value;
@@ -28,7 +27,6 @@ final class UserEventPayloadWithSlackConfiguredEnabled {
 
 }
 
-/// Required enumerated value serialized in the `slackConfigured` wire field.
 final class UserEventPayloadWithSlackConfiguredSlackConfigured {
 
   final bool value;
@@ -52,7 +50,6 @@ final class UserEventPayloadWithSlackConfiguredSlackConfigured {
 
 }
 
-/// Required enumerated value serialized in the `visibility` wire field.
 final class UserEventPayloadWithVisibilityPrivateVisibility {
 
   final String value;
@@ -76,7 +73,6 @@ final class UserEventPayloadWithVisibilityPrivateVisibility {
 
 }
 
-/// Optional enumerated value serialized in the `subjectType` wire field.
 final class UserEventPayloadWithAcceptedTokenCountSubjectType {
 
   final String value;
@@ -100,7 +96,6 @@ final class UserEventPayloadWithAcceptedTokenCountSubjectType {
 
 }
 
-/// Required enumerated value serialized in the `deploymentType` wire field.
 final class UserEventPayloadTeamOldPasswordProtectionDeploymentType {
 
   final String value;
@@ -129,7 +124,6 @@ final class UserEventPayloadTeamOldPasswordProtectionDeploymentType {
 
 }
 
-/// Optional enumerated value serialized in the `passwordChanged` wire field.
 final class UserEventPayloadTeamPasswordChanged {
 
   final bool value;
@@ -151,7 +145,6 @@ final class UserEventPayloadTeamPasswordChanged {
 
 }
 
-/// Required enumerated value serialized in the `deploymentType` wire field.
 final class UserEventPayloadTeamPasswordProtectionDeploymentType {
 
   final String value;
@@ -180,7 +173,6 @@ final class UserEventPayloadTeamPasswordProtectionDeploymentType {
 
 }
 
-/// Required enumerated value serialized in the `scope` wire field.
 final class UserEventPayloadTeamScope {
 
   final String value;
@@ -201,7 +193,6 @@ final class UserEventPayloadTeamScope {
 
 }
 
-/// Optional enumerated value serialized in the `april2026SecurityIncidentMigrationAppliedFrom` wire field.
 final class UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom {
 
   final String value;
@@ -231,7 +222,6 @@ final class UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionApril2026S
 
 }
 
-/// Optional enumerated value serialized in the `cve55182MigrationAppliedFrom` wire field.
 final class UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionCve55182MigrationAppliedFrom {
 
   final String value;
@@ -261,7 +251,6 @@ final class UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionCve55182Mi
 
 }
 
-/// Required enumerated value serialized in the `deploymentType` wire field.
 final class UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionDeploymentType {
 
   final String value;
@@ -290,7 +279,6 @@ final class UserEventPayloadWithObjectOldSsoProtectionOldSsoProtectionDeployment
 
 }
 
-/// Required enumerated value serialized in the `scope` wire field.
 final class UserEventPayloadWithObjectOldSsoProtectionScope {
 
   final String value;
@@ -309,6 +297,35 @@ final class UserEventPayloadWithObjectOldSsoProtectionScope {
 
   @override
   bool operator ==(Object other) => other is UserEventPayloadWithObjectOldSsoProtectionScope && other.value == value;
+
+  @override int get hashCode => value.hashCode;
+
+}
+
+final class UserEventPayloadWithObjectOldSsoProtectionSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom {
+
+  final String value;
+
+  const UserEventPayloadWithObjectOldSsoProtectionSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom._(this.value);
+
+  factory UserEventPayloadWithObjectOldSsoProtectionSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom.fromJson(String value) =>
+    UserEventPayloadWithObjectOldSsoProtectionSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom._(value);
+
+  static const all = UserEventPayloadWithObjectOldSsoProtectionSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom._('all');
+  static const allExceptCustomDomains =
+    UserEventPayloadWithObjectOldSsoProtectionSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom._('all_except_custom_domains');
+  static const preview = UserEventPayloadWithObjectOldSsoProtectionSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom._('preview');
+  static const prodDeploymentUrlsAndAllPreviews =
+    UserEventPayloadWithObjectOldSsoProtectionSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom._('prod_deployment_urls_and_all_previews');
+
+  String toJson() => value;
+
+  @override String toString() => value.toString();
+
+  @override
+  bool operator ==(Object other) =>
+    other is UserEventPayloadWithObjectOldSsoProtectionSsoProtectionApril2026SecurityIncidentMigrationAppliedFrom
+      && other.value == value;
 
   @override int get hashCode => value.hashCode;
 

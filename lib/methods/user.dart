@@ -64,7 +64,6 @@ Future<ListUserEventsResponse> listUserEvents(ClientConfig config,
       .data;
 }
 
-
 /// Lists user-facing event types and their descriptions, along with the event categories. Use `teamId` or `slug` to
 /// select the team context for the request. Refer to the returned types and categories when filtering or presenting
 /// user events.
@@ -84,7 +83,6 @@ Future<ListEventTypesResponse> listEventTypes(ClientConfig config,
       .data;
 }
 
-
 /// Retrieves information about the authenticated user. Use this endpoint to obtain the user information associated with
 /// the request's authentication context.
 ///
@@ -98,7 +96,6 @@ Future<GetAuthUserResponse> getAuthUser(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Starts the authenticated user's account deletion process by sending a confirmation email. You must follow the link
 /// in that email to proceed with deletion; you can optionally include `reasons` to describe why the account is being

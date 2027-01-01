@@ -3,7 +3,6 @@
 
 part of 'drains_update.dart';
 
-// drains_update domain models
 class UpdateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicDeployment implements SdkJsonModel {
   final List<UpdateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicDeploymentEnvironmentsItem>? environments;
 
@@ -235,29 +234,16 @@ sealed class UpdateDrainResponseWithoutIntegrationConfigurationUriFilterV2Filter
   const UpdateDrainResponseWithoutIntegrationConfigurationUriFilterV2Filter();
   factory UpdateDrainResponseWithoutIntegrationConfigurationUriFilterV2Filter.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasic.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterOdata.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterOdataModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateDrainResponseWithoutIntegrationConfigurationUriFilterV2Filter>(json, [
+        () => UpdateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicModel(
+          UpdateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasic.fromJson(json)
+        ),
+        () => UpdateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterOdataModel(
+          UpdateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterOdata.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasicModel(
-        UpdateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterBasic.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterOdataModel(
-        UpdateDrainResponseWithoutIntegrationConfigurationUriFilterV2FilterOdata.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateDrainResponseWithoutIntegrationConfigurationUriFilterV2Filter");
   }
 }

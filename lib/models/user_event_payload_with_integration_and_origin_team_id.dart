@@ -3,14 +3,10 @@
 
 part of 'user.dart';
 
-// user domain models
 /// The payload of the event, if requested.
 class UserEventPayloadWithIntegrationAndOriginTeamId implements SdkJsonModel {
-  /// Required object value serialized in the `integration` wire field.
   final UserEventPayloadWithIntegrationAndOriginTeamIdIntegration integration;
-  /// Required `string` value serialized in the `originTeamId` wire field.
   final String originTeamId;
-  /// Required `string` value serialized in the `originTeamName` wire field.
   final String originTeamName;
 
   const UserEventPayloadWithIntegrationAndOriginTeamId({
@@ -58,15 +54,10 @@ class UserEventPayloadWithIntegrationAndOriginTeamId implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `configurations[]` wire field.
 class UserEventPayloadWithConfigurationsConfigurationsItem implements SdkJsonModel {
-  /// Required `string` value serialized in the `configurationId` wire field.
   final String configurationId;
-  /// Required `string` value serialized in the `integrationId` wire field.
   final String integrationId;
-  /// Optional `string` value serialized in the `integrationName` wire field.
   final String? integrationName;
-  /// Required `string` value serialized in the `integrationSlug` wire field.
   final String integrationSlug;
 
   const UserEventPayloadWithConfigurationsConfigurationsItem({
@@ -114,9 +105,7 @@ class UserEventPayloadWithConfigurationsConfigurationsItem implements SdkJsonMod
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithConfigurations implements SdkJsonModel {
-  /// Required array value serialized in the `configurations` wire field.
   final List<UserEventPayloadWithConfigurationsConfigurationsItem> configurations;
-  /// Required `string` value serialized in the `ownerId` wire field.
   final String ownerId;
 
   const UserEventPayloadWithConfigurations({required this.configurations, required this.ownerId});
@@ -157,19 +146,12 @@ class UserEventPayloadWithConfigurations implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithBillingPlanId implements SdkJsonModel {
-  /// Required `string` value serialized in the `billingPlanId` wire field.
   final String billingPlanId;
-  /// Optional `string` value serialized in the `billingPlanName` wire field.
   final String? billingPlanName;
-  /// Required `string` value serialized in the `configurationId` wire field.
   final String configurationId;
-  /// Required `string` value serialized in the `integrationId` wire field.
   final String integrationId;
-  /// Required `string` value serialized in the `integrationName` wire field.
   final String integrationName;
-  /// Required `string` value serialized in the `integrationSlug` wire field.
   final String integrationSlug;
-  /// Required `string` value serialized in the `ownerId` wire field.
   final String ownerId;
 
   const UserEventPayloadWithBillingPlanId({
@@ -235,17 +217,11 @@ class UserEventPayloadWithBillingPlanId implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithChoiceProjectIds implements SdkJsonModel {
-  /// Required `string` value serialized in the `configurationId` wire field.
   final String configurationId;
-  /// Required `string` value serialized in the `integrationId` wire field.
   final String integrationId;
-  /// Required `string` value serialized in the `integrationName` wire field.
   final String integrationName;
-  /// Required `string` value serialized in the `integrationSlug` wire field.
   final String integrationSlug;
-  /// Required `string` value serialized in the `ownerId` wire field.
   final String ownerId;
-  /// Optional API value serialized in the `projectIds` wire field.
   final UserEventPayloadWithChoiceProjectIdsProjectIds? projectIds;
 
   const UserEventPayloadWithChoiceProjectIds({
@@ -308,11 +284,8 @@ class UserEventPayloadWithChoiceProjectIds implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `primaryKey[]` wire field.
 class UserEventPayloadWithDatabaseNameQueriesItemPrimaryKeyItem implements SdkJsonModel {
-  /// Required `string` value serialized in the `column` wire field.
   final String column;
-  /// Required `string` value serialized in the `value` wire field.
   final String? value;
 
   const UserEventPayloadWithDatabaseNameQueriesItemPrimaryKeyItem({required this.column, required this.value});
@@ -343,15 +316,10 @@ class UserEventPayloadWithDatabaseNameQueriesItemPrimaryKeyItem implements SdkJs
   };
 }
 
-/// Required object value serialized in the `queries[]` wire field.
 class UserEventPayloadWithDatabaseNameQueriesItem implements SdkJsonModel {
-  /// Required `string` value serialized in the `command` wire field.
   final String? command;
-  /// Optional array value serialized in the `primaryKey` wire field.
   final List<UserEventPayloadWithDatabaseNameQueriesItemPrimaryKeyItem>? primaryKey;
-  /// Optional `number` value serialized in the `rowCount` wire field.
   final double? rowCount;
-  /// Optional array value serialized in the `tables` wire field.
   final List<String>? tables;
 
   const UserEventPayloadWithDatabaseNameQueriesItem({

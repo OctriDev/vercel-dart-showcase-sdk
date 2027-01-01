@@ -3,7 +3,6 @@
 
 part of 'projects_delete.dart';
 
-// projects_delete domain models
 class DeleteProjectAvatarResponseCreatorUserUser implements SdkJsonModel {
   final String id;
 
@@ -257,45 +256,16 @@ sealed class DeleteProjectAvatarResponseCreator extends SdkUnion {
   const DeleteProjectAvatarResponseCreator();
   factory DeleteProjectAvatarResponseCreator.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = DeleteProjectAvatarResponseCreatorUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return DeleteProjectAvatarResponseCreatorUserModel(value); }
-      } catch (_) {}
-      try {
-        final value = DeleteProjectAvatarResponseCreatorApp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return DeleteProjectAvatarResponseCreatorAppModel(value); }
-      } catch (_) {}
-      try {
-        final value = DeleteProjectAvatarResponseCreatorIntegration.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseCreatorIntegrationModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = DeleteProjectAvatarResponseCreatorSystem.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return DeleteProjectAvatarResponseCreatorSystemModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<DeleteProjectAvatarResponseCreator>(json, [
+        () => DeleteProjectAvatarResponseCreatorUserModel(DeleteProjectAvatarResponseCreatorUser.fromJson(json)),
+        () => DeleteProjectAvatarResponseCreatorAppModel(DeleteProjectAvatarResponseCreatorApp.fromJson(json)),
+        () => DeleteProjectAvatarResponseCreatorIntegrationModel(
+          DeleteProjectAvatarResponseCreatorIntegration.fromJson(json)
+        ),
+        () => DeleteProjectAvatarResponseCreatorSystemModel(DeleteProjectAvatarResponseCreatorSystem.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return DeleteProjectAvatarResponseCreatorUserModel(
-        DeleteProjectAvatarResponseCreatorUser.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return DeleteProjectAvatarResponseCreatorAppModel(
-        DeleteProjectAvatarResponseCreatorApp.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return DeleteProjectAvatarResponseCreatorIntegrationModel(
-        DeleteProjectAvatarResponseCreatorIntegration.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return DeleteProjectAvatarResponseCreatorSystemModel(
-        DeleteProjectAvatarResponseCreatorSystem.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for DeleteProjectAvatarResponseCreator");
   }
 }

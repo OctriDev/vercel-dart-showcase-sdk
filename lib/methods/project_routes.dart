@@ -42,7 +42,6 @@ Future<GetRoutesResponse> getRoutes(ClientConfig config,
       .data;
 }
 
-
 /// Stages routing rules for a project and returns the new staged version. Set `overwrite` to replace all existing
 /// rules; otherwise, submitted rules are merged with existing rules by ID. Each item in `routes` must include an `id`,
 /// `name`, and route configuration with `src`.
@@ -73,7 +72,6 @@ Future<StageRoutesResponse> stageRoutes(ClientConfig config,
       .data;
 }
 
-
 /// Adds a routing rule to a project and stages a new routing-rule version. Supply a `route` with its `name` and route
 /// configuration; the route configuration must include `src`. Use `position` to choose where to insert the rule, or
 /// omit it to add the rule at the end.
@@ -103,7 +101,6 @@ Future<AddRouteResponse> addRoute(ClientConfig config,
       .data;
 }
 
-
 /// Deletes one or more routing rules from a project by ID and stages a new version with those rules removed. Supply the
 /// IDs in `routeIds`; the array must contain at least one route ID. The response includes the number of deleted rules
 /// and the staged version.
@@ -132,7 +129,6 @@ Future<DeleteRoutesResponse> deleteRoutes(ClientConfig config,
       .data;
 }
 
-
 /// Updates a routing rule in a project by replacing it or restoring its value from the current production version.
 /// Supply `route` with the complete replacement rule, or set `restore` to restore the production value. The update
 /// stages a new routing-rule version.
@@ -155,7 +151,7 @@ Future<EditRouteResponse> editRoute(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<EditRouteResponse>('PATCH',
           '/v1/projects/${SdkUtils.pathSegment('projectId', projectId)}/routes'
-'/${SdkUtils.pathSegment('routeId', routeId)}',
+              '/${SdkUtils.pathSegment('routeId', routeId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -167,7 +163,6 @@ Future<EditRouteResponse> editRoute(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Generates a suggested routing-rule configuration from a natural-language description. Provide the request in
 /// `prompt`, which can be up to 2000 characters, and optionally include `currentRoute` as context. Review the suggested
@@ -189,7 +184,7 @@ Future<GenerateRouteResponse> generateRoute(ClientConfig config,
 
   return (await sdkRequest<GenerateRouteResponse>('POST',
           '/v1/projects/${SdkUtils.pathSegment('projectId', projectId)}/routes'
-'/generate',
+              '/generate',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -201,7 +196,6 @@ Future<GenerateRouteResponse> generateRoute(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists the version history for a project's routing rules. The results include the staging version, when one exists,
 /// followed by production versions in descending recency. Use `isStaging` to identify the staged version and `isLive`
@@ -220,7 +214,7 @@ Future<GetRouteVersionsResponse> getRouteVersions(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetRouteVersionsResponse>('GET',
           '/v1/projects/${SdkUtils.pathSegment('projectId', projectId)}/routes'
-'/versions',
+              '/versions',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getRouteVersions',
@@ -228,7 +222,6 @@ Future<GetRouteVersionsResponse> getRouteVersions(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Promotes staged routing rules to production, restores an earlier production version, or discards staged changes.
 /// Supply the version `id` and choose an `action` of `promote`, `restore`, or `discard`. The response returns the
@@ -249,7 +242,7 @@ Future<UpdateRouteVersionsResponse> updateRouteVersions(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<UpdateRouteVersionsResponse>('POST',
           '/v1/projects/${SdkUtils.pathSegment('projectId', projectId)}/routes'
-'/versions',
+              '/versions',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'id': id, 'action': action},

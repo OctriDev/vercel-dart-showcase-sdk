@@ -3,7 +3,6 @@
 
 part of 'billing.dart';
 
-// billing domain models
 class BuyCreditsResponseWithCheckoutSessionId implements SdkJsonModel {
   final String checkoutSessionId;
   final String checkoutSessionUrl;

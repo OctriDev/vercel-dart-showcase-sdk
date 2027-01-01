@@ -3,7 +3,6 @@
 
 part of 'integrations_search.dart';
 
-// integrations_search domain models
 sealed class SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwnerId extends SdkUnion {
   const SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwnerId();
   factory SearchRepoResponseWithGitAccountProviderBitbucketReposItemOwnerId.fromJson(Object? json) {

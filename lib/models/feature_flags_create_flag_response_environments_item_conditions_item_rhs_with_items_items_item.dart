@@ -3,7 +3,6 @@
 
 part of 'feature_flags_create.dart';
 
-// feature_flags_create domain models
 class CreateFlagResponseEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue
   implements SdkJsonModel {
   final String? label;
@@ -94,29 +93,18 @@ sealed class CreateFlagResponseEnvironmentsValueRulesItemConditionsItemRhsWithIt
   const CreateFlagResponseEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItem();
   factory CreateFlagResponseEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateFlagResponseEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateFlagResponseEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemNumber(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateFlagResponseEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateFlagResponseEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemString(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateFlagResponseEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItem>(
+        json,
+        [
+          () => CreateFlagResponseEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemNumber(
+            CreateFlagResponseEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue.fromJson(json)
+          ),
+          () => CreateFlagResponseEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemString(
+            CreateFlagResponseEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateFlagResponseEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemNumber(
-        CreateFlagResponseEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithNumberValue.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateFlagResponseEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemString(
-        CreateFlagResponseEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItemWithStringValue.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for CreateFlagResponseEnvironmentsValueRulesItemConditionsItemRhsWithItemsItemsItem"
     );

@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 class ListProjectsResponseItemSecurityFirewallRoutesItemMitigateErl implements SdkJsonModel {
   final ListProjectsResponseItemSecurityFirewallRoutesItemMitigateErlAlgo algo;
   final List<String> keys;
@@ -138,7 +137,6 @@ class ListProjectsResponseItemSecurityFirewallRoutesItemMitigate implements SdkJ
 class ListProjectsResponseItemSecurityFirewallRoutesItemHasItem implements SdkJsonModel {
   final String? key;
   final ListProjectsResponseItemSecurityFirewallRoutesItemHasItemType type;
-  /// Typed representation of the `ListProjectsResponseItemSecurityFirewallRoutesItemHasItemValue` API schema.
   final ListProjectsResponseItemSecurityFirewallRoutesItemHasItemValue? value;
 
   const ListProjectsResponseItemSecurityFirewallRoutesItemHasItem({this.key, required this.type, this.value});
@@ -190,7 +188,6 @@ class ListProjectsResponseItemSecurityFirewallRoutesItemHasItem implements SdkJs
 class ListProjectsResponseItemSecurityFirewallRoutesItemMissingItem implements SdkJsonModel {
   final String? key;
   final ListProjectsResponseItemSecurityFirewallRoutesItemMissingItemType type;
-  /// Typed representation of the `ListProjectsResponseItemSecurityFirewallRoutesItemMissingItemValue` API schema.
   final ListProjectsResponseItemSecurityFirewallRoutesItemMissingItemValue? value;
 
   const ListProjectsResponseItemSecurityFirewallRoutesItemMissingItem({this.key, required this.type, this.value});
@@ -242,7 +239,6 @@ class ListProjectsResponseItemSecurityFirewallRoutesItemMissingItem implements S
 class ListProjectsResponseItemSecurityFirewallRoutesItemResponseHasItem implements SdkJsonModel {
   final String? key;
   final ListProjectsResponseItemSecurityFirewallRoutesItemResponseHasItemType type;
-  /// Typed representation of the `ListProjectsResponseItemSecurityFirewallRoutesItemResponseHasItemValue` API schema.
   final ListProjectsResponseItemSecurityFirewallRoutesItemResponseHasItemValue? value;
 
   const ListProjectsResponseItemSecurityFirewallRoutesItemResponseHasItem({this.key, required this.type, this.value});
@@ -397,7 +393,6 @@ class ListProjectsResponseItemSecurityFirewallRoutesItem implements SdkJsonModel
   final List<ListProjectsResponseItemSecurityFirewallRoutesItemMissingItem>? missing;
   final ListProjectsResponseItemSecurityFirewallRoutesItemMitigate? mitigate;
   final List<ListProjectsResponseItemSecurityFirewallRoutesItemResponseHasItem>? responseHas;
-  /// Typed representation of the `ListProjectsResponseItemSecurityFirewallRoutesItemSrc` API schema.
   final ListProjectsResponseItemSecurityFirewallRoutesItemSrc? src;
   final double? status;
   final ListProjectsResponseItemSecurityFirewallRoutesItemTierRequirement? tierRequirement;

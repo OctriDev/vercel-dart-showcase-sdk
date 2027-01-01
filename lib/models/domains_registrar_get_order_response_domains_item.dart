@@ -3,7 +3,6 @@
 
 part of 'domains_registrar_get.dart';
 
-// domains_registrar_get domain models
 class GetOrderResponseDomainsItemPurchase implements SdkJsonModel {
   final GetOrderResponseDomainsItemPurchasePurchaseType purchaseType;
   final bool autoRenew;
@@ -250,34 +249,13 @@ sealed class GetOrderResponseDomainsItem extends SdkUnion {
   const GetOrderResponseDomainsItem();
   factory GetOrderResponseDomainsItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetOrderResponseDomainsItemPurchase.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetOrderResponseDomainsItemPurchaseModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetOrderResponseDomainsItemRenewal.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetOrderResponseDomainsItemRenewalModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetOrderResponseDomainsItemTransfer.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetOrderResponseDomainsItemTransferModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetOrderResponseDomainsItem>(json, [
+        () => GetOrderResponseDomainsItemPurchaseModel(GetOrderResponseDomainsItemPurchase.fromJson(json)),
+        () => GetOrderResponseDomainsItemRenewalModel(GetOrderResponseDomainsItemRenewal.fromJson(json)),
+        () => GetOrderResponseDomainsItemTransferModel(GetOrderResponseDomainsItemTransfer.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetOrderResponseDomainsItemPurchaseModel(
-        GetOrderResponseDomainsItemPurchase.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetOrderResponseDomainsItemRenewalModel(
-        GetOrderResponseDomainsItemRenewal.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetOrderResponseDomainsItemTransferModel(
-        GetOrderResponseDomainsItemTransfer.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetOrderResponseDomainsItem");
   }
 }

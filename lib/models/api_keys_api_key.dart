@@ -3,7 +3,6 @@
 
 part of 'api_keys.dart';
 
-// api_keys domain models
 /// Information about the newly created API key.
 class APIKey implements SdkJsonModel {
   /// The unique identifier of the API key.

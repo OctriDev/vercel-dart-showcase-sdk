@@ -3,7 +3,6 @@
 
 part of 'microfrontends.dart';
 
-// microfrontends domain models
 class GetMicrofrontendsInGroupResponseProjectsItemExpirationWithExpiresAt implements SdkJsonModel {
   /// Unix ms timestamp when the project is scheduled to expire.
   final double expiresAt;
@@ -72,29 +71,16 @@ sealed class GetMicrofrontendsInGroupResponseProjectsItemExpiration extends SdkU
   const GetMicrofrontendsInGroupResponseProjectsItemExpiration();
   factory GetMicrofrontendsInGroupResponseProjectsItemExpiration.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetMicrofrontendsInGroupResponseProjectsItemExpirationWithExpiresAt.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetMicrofrontendsInGroupResponseProjectsItemExpirationWithExpiresAtModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetMicrofrontendsInGroupResponseProjectsItemExpirationWithLockedAt.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetMicrofrontendsInGroupResponseProjectsItemExpirationWithLockedAtModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetMicrofrontendsInGroupResponseProjectsItemExpiration>(json, [
+        () => GetMicrofrontendsInGroupResponseProjectsItemExpirationWithExpiresAtModel(
+          GetMicrofrontendsInGroupResponseProjectsItemExpirationWithExpiresAt.fromJson(json)
+        ),
+        () => GetMicrofrontendsInGroupResponseProjectsItemExpirationWithLockedAtModel(
+          GetMicrofrontendsInGroupResponseProjectsItemExpirationWithLockedAt.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetMicrofrontendsInGroupResponseProjectsItemExpirationWithExpiresAtModel(
-        GetMicrofrontendsInGroupResponseProjectsItemExpirationWithExpiresAt.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetMicrofrontendsInGroupResponseProjectsItemExpirationWithLockedAtModel(
-        GetMicrofrontendsInGroupResponseProjectsItemExpirationWithLockedAt.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetMicrofrontendsInGroupResponseProjectsItemExpiration");
   }
 }

@@ -3,7 +3,6 @@
 
 part of 'microfrontends.dart';
 
-// microfrontends domain models
 sealed class GetMicrofrontendsInGroupResponseProjectsItemTargetsValueAliasAssigned extends SdkUnion {
   const GetMicrofrontendsInGroupResponseProjectsItemTargetsValueAliasAssigned();
   factory GetMicrofrontendsInGroupResponseProjectsItemTargetsValueAliasAssigned.fromJson(Object? json) {

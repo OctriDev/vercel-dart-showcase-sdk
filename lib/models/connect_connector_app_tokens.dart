@@ -3,12 +3,10 @@
 
 part of 'connect.dart';
 
-// connect domain models
 /// App-token capabilities and known grants for the connector.
 class ConnectConnectorAppTokens implements SdkJsonModel {
   /// Whether one app token can be used across installations.
   final ConnectConnectorAppTokensCrossInstallation crossInstallation;
-  /// Required enumerated value serialized in the `isStaticCredential` wire field.
   final ConnectConnectorAppTokensIsStaticCredential isStaticCredential;
   /// Link to the page on the service where this connector's app-level permissions are declared and granted, when the
   /// service has one and it differs from `clientUrl`.
@@ -156,7 +154,6 @@ class ConnectConnectorManaged implements SdkJsonModel {
 class ConnectConnectorUserTokens implements SdkJsonModel {
   /// Whether one user token can be used across installations.
   final ConnectConnectorUserTokensCrossInstallation crossInstallation;
-  /// Required enumerated value serialized in the `isStaticCredential` wire field.
   final ConnectConnectorUserTokensIsStaticCredential isStaticCredential;
   /// User authorization is completed by the Connect consent screen submitting a credential instead of an OAuth
   /// redirect.

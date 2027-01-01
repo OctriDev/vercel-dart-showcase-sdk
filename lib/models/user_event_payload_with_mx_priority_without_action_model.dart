@@ -3,7 +3,6 @@
 
 part of 'user.dart';
 
-// user domain models
 final class UserEventPayloadWithMxPriorityWithoutActionModel extends UserEventPayload {
   final UserEventPayloadWithMxPriorityWithoutAction value;
   const UserEventPayloadWithMxPriorityWithoutActionModel(this.value);

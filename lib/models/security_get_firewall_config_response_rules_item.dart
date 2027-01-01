@@ -3,7 +3,6 @@
 
 part of 'security_get_firewall.dart';
 
-// security_get_firewall domain models
 class GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRateLimit implements SdkJsonModel {
   final GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRateLimitAction? action;
   final GetFirewallConfigResponseRulesItemWithValidTrueActionMitigateRateLimitAlgo algo;

@@ -3,7 +3,6 @@
 
 part of 'shared.dart';
 
-// shared domain models
 /// Requested and authorized operations when `checkPermissions` is used. Legacy `includePermissions` responses contain a
 /// broader, non-authoritative permission summary.
 final class ACLAction {

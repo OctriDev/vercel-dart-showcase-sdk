@@ -3,16 +3,10 @@
 
 part of 'misc.dart';
 
-// misc domain models
-/// Typed representation of the `RateLimitNotice` API schema.
 class RateLimitNotice implements SdkJsonModel {
-  /// Required `integer` value serialized in the `remaining` wire field.
   final int remaining;
-  /// Required `integer` value serialized in the `reset` wire field.
   final int reset;
-  /// Required `integer` value serialized in the `resetMs` wire field.
   final int resetMs;
-  /// Required `integer` value serialized in the `total` wire field.
   final int total;
 
   const RateLimitNotice({required this.remaining, required this.reset, required this.resetMs, required this.total});

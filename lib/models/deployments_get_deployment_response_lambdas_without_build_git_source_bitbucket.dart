@@ -3,7 +3,6 @@
 
 part of 'deployments_get_deployment_response.dart';
 
-// deployments_get_deployment_response domain models
 class GetDeploymentResponseLambdasWithoutBuildGitSourceBitbucket implements SdkJsonModel {
   final double? prId;
   final String? ref;

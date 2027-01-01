@@ -3,7 +3,6 @@
 
 part of 'drains_get.dart';
 
-// drains_get domain models
 class GetDrainsResponseDrainsItemFilterV2FilterValueBasicDeployment implements SdkJsonModel {
   final List<GetDrainsResponseDrainsItemFilterV2FilterValueBasicDeploymentEnvironmentsItem>? environments;
 
@@ -219,29 +218,16 @@ sealed class GetDrainsResponseDrainsItemFilterV2FilterValue extends SdkUnion {
   const GetDrainsResponseDrainsItemFilterV2FilterValue();
   factory GetDrainsResponseDrainsItemFilterV2FilterValue.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetDrainsResponseDrainsItemFilterV2FilterValueBasic.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDrainsResponseDrainsItemFilterV2FilterValueBasicModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetDrainsResponseDrainsItemFilterV2FilterValueOdata.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDrainsResponseDrainsItemFilterV2FilterValueOdataModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetDrainsResponseDrainsItemFilterV2FilterValue>(json, [
+        () => GetDrainsResponseDrainsItemFilterV2FilterValueBasicModel(
+          GetDrainsResponseDrainsItemFilterV2FilterValueBasic.fromJson(json)
+        ),
+        () => GetDrainsResponseDrainsItemFilterV2FilterValueOdataModel(
+          GetDrainsResponseDrainsItemFilterV2FilterValueOdata.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetDrainsResponseDrainsItemFilterV2FilterValueBasicModel(
-        GetDrainsResponseDrainsItemFilterV2FilterValueBasic.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDrainsResponseDrainsItemFilterV2FilterValueOdataModel(
-        GetDrainsResponseDrainsItemFilterV2FilterValueOdata.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetDrainsResponseDrainsItemFilterV2FilterValue");
   }
 }

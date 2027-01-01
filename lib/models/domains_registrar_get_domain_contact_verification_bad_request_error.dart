@@ -3,45 +3,17 @@
 
 part of 'domains_registrar_get.dart';
 
-// domains_registrar_get domain models
 sealed class GetDomainContactVerificationBadRequestError extends SdkUnion {
   const GetDomainContactVerificationBadRequestError();
   factory GetDomainContactVerificationBadRequestError.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = BoughtTooRecently.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDomainContactVerificationBadRequestErrorBoughtTooRecently(value);
-        }
-      } catch (_) {}
-      try {
-        final value = DomainNotRegistered.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDomainContactVerificationBadRequestErrorNotRegistered(value);
-        }
-      } catch (_) {}
-      try {
-        final value = HttpApiDecodeError.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDomainContactVerificationBadRequestErrorHttpApiDecode(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetDomainContactVerificationBadRequestError>(json, [
+        () => GetDomainContactVerificationBadRequestErrorBoughtTooRecently(BoughtTooRecently.fromJson(json)),
+        () => GetDomainContactVerificationBadRequestErrorNotRegistered(DomainNotRegistered.fromJson(json)),
+        () => GetDomainContactVerificationBadRequestErrorHttpApiDecode(HttpApiDecodeError.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetDomainContactVerificationBadRequestErrorBoughtTooRecently(
-        BoughtTooRecently.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDomainContactVerificationBadRequestErrorNotRegistered(
-        DomainNotRegistered.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDomainContactVerificationBadRequestErrorHttpApiDecode(
-        HttpApiDecodeError.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetDomainContactVerificationBadRequestError");
   }
 }
@@ -71,29 +43,12 @@ sealed class GetDomainContactVerificationPermissionDeniedError extends SdkUnion 
   const GetDomainContactVerificationPermissionDeniedError();
   factory GetDomainContactVerificationPermissionDeniedError.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = Forbidden.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDomainContactVerificationPermissionDeniedErrorForbidden(value);
-        }
-      } catch (_) {}
-      try {
-        final value = NotAuthorizedForScope.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDomainContactVerificationPermissionDeniedErrorNotAuthorizedForScope(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetDomainContactVerificationPermissionDeniedError>(json, [
+        () => GetDomainContactVerificationPermissionDeniedErrorForbidden(Forbidden.fromJson(json)),
+        () => GetDomainContactVerificationPermissionDeniedErrorNotAuthorizedForScope(NotAuthorizedForScope.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetDomainContactVerificationPermissionDeniedErrorForbidden(
-        Forbidden.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDomainContactVerificationPermissionDeniedErrorNotAuthorizedForScope(
-        NotAuthorizedForScope.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     if (
       json is Map<String, dynamic> && json["code"] is String && !const {
         "forbidden",
@@ -133,23 +88,12 @@ sealed class GetDomainContactVerificationResponse extends SdkUnion {
   const GetDomainContactVerificationResponse();
   factory GetDomainContactVerificationResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ContactVerified.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDomainContactVerificationResponseVerified(value); }
-      } catch (_) {}
-      try {
-        final value = ContactPendingVerification.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDomainContactVerificationResponsePending(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetDomainContactVerificationResponse>(json, [
+        () => GetDomainContactVerificationResponseVerified(ContactVerified.fromJson(json)),
+        () => GetDomainContactVerificationResponsePending(ContactPendingVerification.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetDomainContactVerificationResponseVerified(ContactVerified.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return GetDomainContactVerificationResponsePending(
-        ContactPendingVerification.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     if (
       json is Map<String, dynamic> && json["verified"] is String && !const {"true", "false"}.contains(json["verified"])
     ) {

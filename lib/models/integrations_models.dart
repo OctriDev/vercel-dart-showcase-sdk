@@ -3,7 +3,6 @@
 
 part of 'integrations.dart';
 
-// integrations domain models
 sealed class ConnectIntegrationResourceToProjectBodyEnvVarEnvironmentsItem extends SdkUnion {
   const ConnectIntegrationResourceToProjectBodyEnvVarEnvironmentsItem();
   factory ConnectIntegrationResourceToProjectBodyEnvVarEnvironmentsItem.fromJson(Object? json) {

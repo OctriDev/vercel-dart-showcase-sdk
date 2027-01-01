@@ -3,7 +3,6 @@
 
 part of 'security_create.dart';
 
-// security_create domain models
 class CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgent implements SdkJsonModel {
   final CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentType type;
   final CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentOp op;
@@ -259,51 +258,22 @@ sealed class CreateConditionalBypassRequestConditionGroupItemConditionsItem exte
   const CreateConditionalBypassRequestConditionGroupItemConditionsItem();
   factory CreateConditionalBypassRequestConditionGroupItemConditionsItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgent.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateConditionalBypassRequestConditionGroupItemConditionsItemPath.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateConditionalBypassRequestConditionGroupItemConditionsItemPathModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateConditionalBypassRequestConditionGroupItemConditionsItemHeader.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpEx.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateConditionalBypassRequestConditionGroupItemConditionsItem>(json, [
+        () => CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentModel(
+          CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgent.fromJson(json)
+        ),
+        () => CreateConditionalBypassRequestConditionGroupItemConditionsItemPathModel(
+          CreateConditionalBypassRequestConditionGroupItemConditionsItemPath.fromJson(json)
+        ),
+        () => CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderModel(
+          CreateConditionalBypassRequestConditionGroupItemConditionsItemHeader.fromJson(json)
+        ),
+        () => CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExModel(
+          CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpEx.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgentModel(
-        CreateConditionalBypassRequestConditionGroupItemConditionsItemUserAgent.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateConditionalBypassRequestConditionGroupItemConditionsItemPathModel(
-        CreateConditionalBypassRequestConditionGroupItemConditionsItemPath.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderModel(
-        CreateConditionalBypassRequestConditionGroupItemConditionsItemHeader.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpExModel(
-        CreateConditionalBypassRequestConditionGroupItemConditionsItemHeaderWithOpEx.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateConditionalBypassRequestConditionGroupItemConditionsItem");
   }
 }

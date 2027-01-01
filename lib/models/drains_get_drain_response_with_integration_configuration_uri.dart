@@ -3,7 +3,6 @@
 
 part of 'drains_get.dart';
 
-// drains_get domain models
 class GetDrainResponseWithIntegrationConfigurationUri implements SdkJsonModel {
   final double createdAt;
   final GetDrainResponseWithIntegrationConfigurationUriDelivery delivery;
@@ -232,29 +231,16 @@ sealed class GetDrainResponse extends SdkUnion {
   const GetDrainResponse();
   factory GetDrainResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetDrainResponseWithoutIntegrationConfigurationUri.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDrainResponseWithoutIntegrationConfigurationUriModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetDrainResponseWithIntegrationConfigurationUri.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDrainResponseWithIntegrationConfigurationUriModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetDrainResponse>(json, [
+        () => GetDrainResponseWithoutIntegrationConfigurationUriModel(
+          GetDrainResponseWithoutIntegrationConfigurationUri.fromJson(json)
+        ),
+        () => GetDrainResponseWithIntegrationConfigurationUriModel(
+          GetDrainResponseWithIntegrationConfigurationUri.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetDrainResponseWithoutIntegrationConfigurationUriModel(
-        GetDrainResponseWithoutIntegrationConfigurationUri.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDrainResponseWithIntegrationConfigurationUriModel(
-        GetDrainResponseWithIntegrationConfigurationUri.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetDrainResponse");
   }
 }

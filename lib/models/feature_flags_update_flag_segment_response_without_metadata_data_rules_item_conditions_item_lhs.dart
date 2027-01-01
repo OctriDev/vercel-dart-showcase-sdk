@@ -3,7 +3,6 @@
 
 part of 'feature_flags_update.dart';
 
-// feature_flags_update domain models
 class UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsSegment implements SdkJsonModel {
   final UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsSegmentType type;
 
@@ -92,29 +91,16 @@ sealed class UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItem
   const UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhs();
   factory UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhs.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsSegment.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsUpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsSegment(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsEntity.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsEntityModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhs>(json, [
+        () => UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsUpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsSegment(
+          UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsSegment.fromJson(json)
+        ),
+        () => UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsEntityModel(
+          UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsEntity.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsUpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsSegment(
-        UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsSegment.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsEntityModel(
-        UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhsEntity.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for UpdateFlagSegmentResponseWithoutMetadataDataRulesItemConditionsItemLhs"
     );

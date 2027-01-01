@@ -21,8 +21,8 @@ Future<GetRuntimeLogsResponse> getRuntimeLogs(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetRuntimeLogsResponse>('GET',
           '/v1/projects/${SdkUtils.pathSegment('projectId', projectId)}'
-'/deployments/${SdkUtils.pathSegment('deploymentId', deploymentId)}'
-'/runtime-logs',
+              '/deployments/${SdkUtils.pathSegment('deploymentId', deploymentId)}'
+              '/runtime-logs',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getRuntimeLogs',

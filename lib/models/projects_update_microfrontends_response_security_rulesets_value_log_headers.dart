@@ -3,7 +3,6 @@
 
 part of 'projects_update_microfrontends.dart';
 
-// projects_update_microfrontends domain models
 sealed class UpdateMicrofrontendsResponseSecurityRulesetsValueLogHeaders extends SdkUnion {
   const UpdateMicrofrontendsResponseSecurityRulesetsValueLogHeaders();
   factory UpdateMicrofrontendsResponseSecurityRulesetsValueLogHeaders.fromJson(Object? json) {

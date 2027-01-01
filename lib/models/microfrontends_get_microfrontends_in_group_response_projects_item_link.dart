@@ -3,100 +3,38 @@
 
 part of 'microfrontends.dart';
 
-// microfrontends domain models
 sealed class GetMicrofrontendsInGroupResponseProjectsItemLink extends SdkUnion {
   const GetMicrofrontendsInGroupResponseProjectsItemLink();
   factory GetMicrofrontendsInGroupResponseProjectsItemLink.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetMicrofrontendsInGroupResponseProjectsItemLinkGithub.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetMicrofrontendsInGroupResponseProjectsItemLinkGithubModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimited.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetMicrofrontendsInGroupResponseProjectsItemLinkGitlab.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetMicrofrontendsInGroupResponseProjectsItemLinkGitlabModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucket.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucketModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetMicrofrontendsInGroupResponseProjectsItemLinkVercel.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetMicrofrontendsInGroupResponseProjectsItemLinkVercelModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetMicrofrontendsInGroupResponseProjectsItemLinkV0.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetMicrofrontendsInGroupResponseProjectsItemLinkV0Model(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetMicrofrontendsInGroupResponseProjectsItemLinkCursorOrigin.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetMicrofrontendsInGroupResponseProjectsItemLinkCursorOriginModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetMicrofrontendsInGroupResponseProjectsItemLink>(json, [
+        () => GetMicrofrontendsInGroupResponseProjectsItemLinkGithubModel(
+          GetMicrofrontendsInGroupResponseProjectsItemLinkGithub.fromJson(json)
+        ),
+        () => GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedModel(
+          GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimited.fromJson(json)
+        ),
+        () => GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostModel(
+          GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHost.fromJson(json)
+        ),
+        () => GetMicrofrontendsInGroupResponseProjectsItemLinkGitlabModel(
+          GetMicrofrontendsInGroupResponseProjectsItemLinkGitlab.fromJson(json)
+        ),
+        () => GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucketModel(
+          GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucket.fromJson(json)
+        ),
+        () => GetMicrofrontendsInGroupResponseProjectsItemLinkVercelModel(
+          GetMicrofrontendsInGroupResponseProjectsItemLinkVercel.fromJson(json)
+        ),
+        () => GetMicrofrontendsInGroupResponseProjectsItemLinkV0Model(
+          GetMicrofrontendsInGroupResponseProjectsItemLinkV0.fromJson(json)
+        ),
+        () => GetMicrofrontendsInGroupResponseProjectsItemLinkCursorOriginModel(
+          GetMicrofrontendsInGroupResponseProjectsItemLinkCursorOrigin.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetMicrofrontendsInGroupResponseProjectsItemLinkGithubModel(
-        GetMicrofrontendsInGroupResponseProjectsItemLinkGithub.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimitedModel(
-        GetMicrofrontendsInGroupResponseProjectsItemLinkGithubLimited.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHostModel(
-        GetMicrofrontendsInGroupResponseProjectsItemLinkGithubCustomHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetMicrofrontendsInGroupResponseProjectsItemLinkGitlabModel(
-        GetMicrofrontendsInGroupResponseProjectsItemLinkGitlab.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucketModel(
-        GetMicrofrontendsInGroupResponseProjectsItemLinkBitbucket.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetMicrofrontendsInGroupResponseProjectsItemLinkVercelModel(
-        GetMicrofrontendsInGroupResponseProjectsItemLinkVercel.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetMicrofrontendsInGroupResponseProjectsItemLinkV0Model(
-        GetMicrofrontendsInGroupResponseProjectsItemLinkV0.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetMicrofrontendsInGroupResponseProjectsItemLinkCursorOriginModel(
-        GetMicrofrontendsInGroupResponseProjectsItemLinkCursorOrigin.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetMicrofrontendsInGroupResponseProjectsItemLink");
   }
 }

@@ -3,86 +3,28 @@
 
 part of 'projects_delete.dart';
 
-// projects_delete domain models
 sealed class DeleteProjectAvatarResponseLink extends SdkUnion {
   const DeleteProjectAvatarResponseLink();
   factory DeleteProjectAvatarResponseLink.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = DeleteProjectAvatarResponseLinkGithub.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return DeleteProjectAvatarResponseLinkGithubModel(value); }
-      } catch (_) {}
-      try {
-        final value = DeleteProjectAvatarResponseLinkGithubLimited.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return DeleteProjectAvatarResponseLinkGithubLimitedModel(value); }
-      } catch (_) {}
-      try {
-        final value = DeleteProjectAvatarResponseLinkGithubCustomHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseLinkGithubCustomHostModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = DeleteProjectAvatarResponseLinkGitlab.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return DeleteProjectAvatarResponseLinkGitlabModel(value); }
-      } catch (_) {}
-      try {
-        final value = DeleteProjectAvatarResponseLinkBitbucket.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return DeleteProjectAvatarResponseLinkBitbucketModel(value); }
-      } catch (_) {}
-      try {
-        final value = DeleteProjectAvatarResponseLinkVercel.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return DeleteProjectAvatarResponseLinkVercelModel(value); }
-      } catch (_) {}
-      try {
-        final value = DeleteProjectAvatarResponseLinkV0.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return DeleteProjectAvatarResponseLinkV0Model(value); }
-      } catch (_) {}
-      try {
-        final value = DeleteProjectAvatarResponseLinkCursorOrigin.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return DeleteProjectAvatarResponseLinkCursorOriginModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<DeleteProjectAvatarResponseLink>(json, [
+        () => DeleteProjectAvatarResponseLinkGithubModel(DeleteProjectAvatarResponseLinkGithub.fromJson(json)),
+        () => DeleteProjectAvatarResponseLinkGithubLimitedModel(
+          DeleteProjectAvatarResponseLinkGithubLimited.fromJson(json)
+        ),
+        () => DeleteProjectAvatarResponseLinkGithubCustomHostModel(
+          DeleteProjectAvatarResponseLinkGithubCustomHost.fromJson(json)
+        ),
+        () => DeleteProjectAvatarResponseLinkGitlabModel(DeleteProjectAvatarResponseLinkGitlab.fromJson(json)),
+        () => DeleteProjectAvatarResponseLinkBitbucketModel(DeleteProjectAvatarResponseLinkBitbucket.fromJson(json)),
+        () => DeleteProjectAvatarResponseLinkVercelModel(DeleteProjectAvatarResponseLinkVercel.fromJson(json)),
+        () => DeleteProjectAvatarResponseLinkV0Model(DeleteProjectAvatarResponseLinkV0.fromJson(json)),
+        () => DeleteProjectAvatarResponseLinkCursorOriginModel(
+          DeleteProjectAvatarResponseLinkCursorOrigin.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return DeleteProjectAvatarResponseLinkGithubModel(
-        DeleteProjectAvatarResponseLinkGithub.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return DeleteProjectAvatarResponseLinkGithubLimitedModel(
-        DeleteProjectAvatarResponseLinkGithubLimited.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return DeleteProjectAvatarResponseLinkGithubCustomHostModel(
-        DeleteProjectAvatarResponseLinkGithubCustomHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return DeleteProjectAvatarResponseLinkGitlabModel(
-        DeleteProjectAvatarResponseLinkGitlab.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return DeleteProjectAvatarResponseLinkBitbucketModel(
-        DeleteProjectAvatarResponseLinkBitbucket.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return DeleteProjectAvatarResponseLinkVercelModel(
-        DeleteProjectAvatarResponseLinkVercel.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return DeleteProjectAvatarResponseLinkV0Model(
-        DeleteProjectAvatarResponseLinkV0.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return DeleteProjectAvatarResponseLinkCursorOriginModel(
-        DeleteProjectAvatarResponseLinkCursorOrigin.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for DeleteProjectAvatarResponseLink");
   }
 }

@@ -4,7 +4,6 @@
 part of 'inline.dart';
 
 // Inline operation models
-/// Required enumerated value serialized in the `type` wire field.
 final class SegmentDataRulesItemConditionsItemRhsRegexType {
 
   final String value;
@@ -27,7 +26,6 @@ final class SegmentDataRulesItemConditionsItemRhsRegexType {
 
 }
 
-/// Optional enumerated value serialized in the `rhs` wire field.
 final class SegmentDataRulesItemConditionsItemRhsPreset {
 
   final bool value;
@@ -51,7 +49,6 @@ final class SegmentDataRulesItemConditionsItemRhsPreset {
 
 }
 
-/// Required enumerated value serialized in the `type` wire field.
 enum SegmentDataRulesItemOutcomeAllType {
   all;
 
@@ -72,7 +69,6 @@ enum SegmentDataRulesItemOutcomeAllType {
   String toString() => toJson();
 }
 
-/// Required enumerated value serialized in the `type` wire field.
 final class SegmentDataRulesItemOutcomeSplitBaseType {
 
   final String value;
@@ -94,7 +90,6 @@ final class SegmentDataRulesItemOutcomeSplitBaseType {
 
 }
 
-/// Required enumerated value serialized in the `type` wire field.
 enum SegmentDataRulesItemOutcomeSplitType {
   split;
 

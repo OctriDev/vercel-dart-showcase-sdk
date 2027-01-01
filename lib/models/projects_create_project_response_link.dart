@@ -3,82 +3,22 @@
 
 part of 'projects_create.dart';
 
-// projects_create domain models
 sealed class CreateProjectResponseLink extends SdkUnion {
   const CreateProjectResponseLink();
   factory CreateProjectResponseLink.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateProjectResponseLinkGithub.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateProjectResponseLinkGithubModel(value); }
-      } catch (_) {}
-      try {
-        final value = CreateProjectResponseLinkGithubLimited.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateProjectResponseLinkGithubLimitedModel(value); }
-      } catch (_) {}
-      try {
-        final value = CreateProjectResponseLinkGithubCustomHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateProjectResponseLinkGithubCustomHostModel(value); }
-      } catch (_) {}
-      try {
-        final value = CreateProjectResponseLinkGitlab.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateProjectResponseLinkGitlabModel(value); }
-      } catch (_) {}
-      try {
-        final value = CreateProjectResponseLinkBitbucket.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateProjectResponseLinkBitbucketModel(value); }
-      } catch (_) {}
-      try {
-        final value = CreateProjectResponseLinkVercel.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateProjectResponseLinkVercelModel(value); }
-      } catch (_) {}
-      try {
-        final value = CreateProjectResponseLinkV0.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateProjectResponseLinkV0Model(value); }
-      } catch (_) {}
-      try {
-        final value = CreateProjectResponseLinkCursorOrigin.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateProjectResponseLinkCursorOriginModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateProjectResponseLink>(json, [
+        () => CreateProjectResponseLinkGithubModel(CreateProjectResponseLinkGithub.fromJson(json)),
+        () => CreateProjectResponseLinkGithubLimitedModel(CreateProjectResponseLinkGithubLimited.fromJson(json)),
+        () => CreateProjectResponseLinkGithubCustomHostModel(CreateProjectResponseLinkGithubCustomHost.fromJson(json)),
+        () => CreateProjectResponseLinkGitlabModel(CreateProjectResponseLinkGitlab.fromJson(json)),
+        () => CreateProjectResponseLinkBitbucketModel(CreateProjectResponseLinkBitbucket.fromJson(json)),
+        () => CreateProjectResponseLinkVercelModel(CreateProjectResponseLinkVercel.fromJson(json)),
+        () => CreateProjectResponseLinkV0Model(CreateProjectResponseLinkV0.fromJson(json)),
+        () => CreateProjectResponseLinkCursorOriginModel(CreateProjectResponseLinkCursorOrigin.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateProjectResponseLinkGithubModel(
-        CreateProjectResponseLinkGithub.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateProjectResponseLinkGithubLimitedModel(
-        CreateProjectResponseLinkGithubLimited.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateProjectResponseLinkGithubCustomHostModel(
-        CreateProjectResponseLinkGithubCustomHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateProjectResponseLinkGitlabModel(
-        CreateProjectResponseLinkGitlab.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateProjectResponseLinkBitbucketModel(
-        CreateProjectResponseLinkBitbucket.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateProjectResponseLinkVercelModel(
-        CreateProjectResponseLinkVercel.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateProjectResponseLinkV0Model(CreateProjectResponseLinkV0.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return CreateProjectResponseLinkCursorOriginModel(
-        CreateProjectResponseLinkCursorOrigin.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateProjectResponseLink");
   }
 }

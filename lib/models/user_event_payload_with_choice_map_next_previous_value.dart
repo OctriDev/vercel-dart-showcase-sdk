@@ -3,7 +3,6 @@
 
 part of 'user.dart';
 
-// user domain models
 class UserEventPayloadWithChoiceMapNextPreviousValueWithAccessGroupId implements SdkJsonModel {
   final String accessGroupId;
 
@@ -81,29 +80,16 @@ sealed class UserEventPayloadWithChoiceMapNextPreviousValue extends SdkUnion {
   const UserEventPayloadWithChoiceMapNextPreviousValue();
   factory UserEventPayloadWithChoiceMapNextPreviousValue.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UserEventPayloadWithChoiceMapNextPreviousValueWithAccessGroupId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithChoiceMapNextPreviousValueAccessGroupId(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRoles.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UserEventPayloadWithChoiceMapNextPreviousValueTeamRoles(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UserEventPayloadWithChoiceMapNextPreviousValue>(json, [
+        () => UserEventPayloadWithChoiceMapNextPreviousValueAccessGroupId(
+          UserEventPayloadWithChoiceMapNextPreviousValueWithAccessGroupId.fromJson(json)
+        ),
+        () => UserEventPayloadWithChoiceMapNextPreviousValueTeamRoles(
+          UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRoles.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UserEventPayloadWithChoiceMapNextPreviousValueAccessGroupId(
-        UserEventPayloadWithChoiceMapNextPreviousValueWithAccessGroupId.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UserEventPayloadWithChoiceMapNextPreviousValueTeamRoles(
-        UserEventPayloadWithChoiceMapNextPreviousValueWithTeamRoles.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     try {
       return UserEventPayloadWithChoiceMapNextPreviousValuePresetModel(
         UserEventPayloadWithChoiceMapNextPreviousValuePreset.fromJson(json as String)

@@ -3,7 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
 /// Connector fields to update.
 class ConnectUpdateConnectorRequest implements SdkJsonModel {
   /// Whether the triggers are enabled for this connector.
@@ -50,9 +49,7 @@ class ConnectUpdateConnectorRequest implements SdkJsonModel {
   /// });
   /// ```
   final String? icon;
-  /// Optional `string` value serialized in the `backgroundColor` wire field.
   final String? backgroundColor;
-  /// Optional `string` value serialized in the `accentColor` wire field.
   final String? accentColor;
   /// Full team-scoped UID, such as `slack/my-bot`. It cannot contain whitespace, `%`, `#`, control characters, or
   /// Vercel-owned namespaces. Changing it breaks callers that use the old UID. The stable connector ID does not change.

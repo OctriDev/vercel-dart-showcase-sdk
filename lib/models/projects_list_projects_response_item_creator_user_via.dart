@@ -3,7 +3,6 @@
 
 part of 'projects_list_projects_response.dart';
 
-// projects_list_projects_response domain models
 class ListProjectsResponseItemCreatorUserViaAppApp implements SdkJsonModel {
   /// The protocol-facing OAuth client ID. This may differ from {@link id} when Client ID Metadata Documents (CIMD) are
   /// used.
@@ -166,27 +165,14 @@ sealed class ListProjectsResponseItemCreatorUserVia extends SdkUnion {
   const ListProjectsResponseItemCreatorUserVia();
   factory ListProjectsResponseItemCreatorUserVia.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListProjectsResponseItemCreatorUserViaApp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListProjectsResponseItemCreatorUserViaAppModel(value); }
-      } catch (_) {}
-      try {
-        final value = ListProjectsResponseItemCreatorUserViaIntegration.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListProjectsResponseItemCreatorUserViaIntegrationModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListProjectsResponseItemCreatorUserVia>(json, [
+        () => ListProjectsResponseItemCreatorUserViaAppModel(ListProjectsResponseItemCreatorUserViaApp.fromJson(json)),
+        () => ListProjectsResponseItemCreatorUserViaIntegrationModel(
+          ListProjectsResponseItemCreatorUserViaIntegration.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListProjectsResponseItemCreatorUserViaAppModel(
-        ListProjectsResponseItemCreatorUserViaApp.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListProjectsResponseItemCreatorUserViaIntegrationModel(
-        ListProjectsResponseItemCreatorUserViaIntegration.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for ListProjectsResponseItemCreatorUserVia");
   }
 }

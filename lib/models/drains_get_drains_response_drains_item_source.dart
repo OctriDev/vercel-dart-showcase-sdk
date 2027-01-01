@@ -3,7 +3,6 @@
 
 part of 'drains_get.dart';
 
-// drains_get domain models
 class GetDrainsResponseDrainsItemSourceSelfServed implements SdkJsonModel {
   /// Informational marker for a system-owned default drain.
   final GetDrainsResponseDrainsItemSourceSelfServedDefaultFor? defaultFor;
@@ -117,25 +116,16 @@ sealed class GetDrainsResponseDrainsItemSource extends SdkUnion {
   const GetDrainsResponseDrainsItemSource();
   factory GetDrainsResponseDrainsItemSource.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetDrainsResponseDrainsItemSourceSelfServed.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDrainsResponseDrainsItemSourceSelfServedModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetDrainsResponseDrainsItemSourceIntegration.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetDrainsResponseDrainsItemSourceIntegrationModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetDrainsResponseDrainsItemSource>(json, [
+        () => GetDrainsResponseDrainsItemSourceSelfServedModel(
+          GetDrainsResponseDrainsItemSourceSelfServed.fromJson(json)
+        ),
+        () => GetDrainsResponseDrainsItemSourceIntegrationModel(
+          GetDrainsResponseDrainsItemSourceIntegration.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetDrainsResponseDrainsItemSourceSelfServedModel(
-        GetDrainsResponseDrainsItemSourceSelfServed.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDrainsResponseDrainsItemSourceIntegrationModel(
-        GetDrainsResponseDrainsItemSourceIntegration.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetDrainsResponseDrainsItemSource");
   }
 }

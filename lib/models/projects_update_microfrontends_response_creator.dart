@@ -3,7 +3,6 @@
 
 part of 'projects_update_microfrontends.dart';
 
-// projects_update_microfrontends domain models
 class UpdateMicrofrontendsResponseCreatorUserUser implements SdkJsonModel {
   final String id;
 
@@ -257,45 +256,16 @@ sealed class UpdateMicrofrontendsResponseCreator extends SdkUnion {
   const UpdateMicrofrontendsResponseCreator();
   factory UpdateMicrofrontendsResponseCreator.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateMicrofrontendsResponseCreatorUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateMicrofrontendsResponseCreatorUserModel(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseCreatorApp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateMicrofrontendsResponseCreatorAppModel(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseCreatorIntegration.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseCreatorIntegrationModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseCreatorSystem.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateMicrofrontendsResponseCreatorSystemModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateMicrofrontendsResponseCreator>(json, [
+        () => UpdateMicrofrontendsResponseCreatorUserModel(UpdateMicrofrontendsResponseCreatorUser.fromJson(json)),
+        () => UpdateMicrofrontendsResponseCreatorAppModel(UpdateMicrofrontendsResponseCreatorApp.fromJson(json)),
+        () => UpdateMicrofrontendsResponseCreatorIntegrationModel(
+          UpdateMicrofrontendsResponseCreatorIntegration.fromJson(json)
+        ),
+        () => UpdateMicrofrontendsResponseCreatorSystemModel(UpdateMicrofrontendsResponseCreatorSystem.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateMicrofrontendsResponseCreatorUserModel(
-        UpdateMicrofrontendsResponseCreatorUser.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseCreatorAppModel(
-        UpdateMicrofrontendsResponseCreatorApp.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseCreatorIntegrationModel(
-        UpdateMicrofrontendsResponseCreatorIntegration.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseCreatorSystemModel(
-        UpdateMicrofrontendsResponseCreatorSystem.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateMicrofrontendsResponseCreator");
   }
 }

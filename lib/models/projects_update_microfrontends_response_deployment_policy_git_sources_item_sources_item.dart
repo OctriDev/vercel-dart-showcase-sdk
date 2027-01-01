@@ -3,7 +3,6 @@
 
 part of 'projects_update_microfrontends.dart';
 
-// projects_update_microfrontends domain models
 /// Allowlist entry for GitHub and Bitbucket, whose repos are identified by a flat `org`/`repo` (Bitbucket's
 /// workspace/owner maps to `org`, its repo slug to `repo`). Omit `repo` to match any repo in the org. Org is matched
 /// case-insensitively.
@@ -116,29 +115,16 @@ sealed class UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesIt
   const UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItem();
   factory UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItem>(json, [
+        () => UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgModel(
+          UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg.fromJson(json)
+        ),
+        () => UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabModel(
+          UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgModel(
-        UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabModel(
-        UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for UpdateMicrofrontendsResponseDeploymentPolicyGitSourcesItemSourcesItem"
     );

@@ -3,7 +3,6 @@
 
 part of 'ai_gateway.dart';
 
-// ai_gateway domain models
 /// Arbitrary per-provider AI SDK options, keyed by gateway provider slug.
 class AiGatewayProviderOptionBag {
   final Map<String, dynamic> value;

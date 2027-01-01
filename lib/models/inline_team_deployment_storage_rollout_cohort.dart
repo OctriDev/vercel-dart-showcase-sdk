@@ -4,7 +4,6 @@
 part of 'inline.dart';
 
 // Inline operation models
-/// Required enumerated value serialized in the `cohort` wire field.
 final class TeamDeploymentStorageRolloutCohort {
 
   final String value;
@@ -31,7 +30,6 @@ final class TeamDeploymentStorageRolloutCohort {
 
 }
 
-/// Optional enumerated value serialized in the `meterReason` wire field.
 final class TeamDeploymentStorageRolloutMeterReason {
 
   final String value;
@@ -222,7 +220,6 @@ final class TeamHideIpAddressesInLogDrains {
 
 }
 
-/// Optional enumerated value serialized in the `default` wire field.
 final class TeamIpBucketsItemDefault {
 
   final bool value;
@@ -265,7 +262,6 @@ enum TeamLimitedData {
   String toString() => toJson().toString();
 }
 
-/// Required enumerated value serialized in the `confirmed` wire field.
 final class TeamMembershipConfirmed {
 
   final bool value;

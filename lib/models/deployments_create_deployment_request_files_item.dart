@@ -3,7 +3,6 @@
 
 part of 'deployments_create_deployment_request.dart';
 
-// deployments_create_deployment_request domain models
 /// Used in the case you want to inline a file inside the request
 class CreateDeploymentRequestFilesItemInlinedFile implements SdkJsonModel {
   /// The file content, it could be either a `base64` (useful for images, etc.) of the files or the plain content for
@@ -99,25 +98,16 @@ sealed class CreateDeploymentRequestFilesItem extends SdkUnion {
   const CreateDeploymentRequestFilesItem();
   factory CreateDeploymentRequestFilesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateDeploymentRequestFilesItemInlinedFile.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateDeploymentRequestFilesItemInlinedFileModel(value); }
-      } catch (_) {}
-      try {
-        final value = CreateDeploymentRequestFilesItemUploadedFile.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateDeploymentRequestFilesItemUploadedFileModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateDeploymentRequestFilesItem>(json, [
+        () => CreateDeploymentRequestFilesItemInlinedFileModel(
+          CreateDeploymentRequestFilesItemInlinedFile.fromJson(json)
+        ),
+        () => CreateDeploymentRequestFilesItemUploadedFileModel(
+          CreateDeploymentRequestFilesItemUploadedFile.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateDeploymentRequestFilesItemInlinedFileModel(
-        CreateDeploymentRequestFilesItemInlinedFile.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDeploymentRequestFilesItemUploadedFileModel(
-        CreateDeploymentRequestFilesItemUploadedFile.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateDeploymentRequestFilesItem");
   }
 }

@@ -3,16 +3,11 @@
 
 part of 'user.dart';
 
-// user domain models
 /// The payload of the event, if requested.
 class UserEventPayloadWithZeitAccountAndGithubLogin implements SdkJsonModel {
-  /// Required `string` value serialized in the `email` wire field.
   final String email;
-  /// Required `string` value serialized in the `githubLogin` wire field.
   final String githubLogin;
-  /// Required `string` value serialized in the `zeitAccount` wire field.
   final String zeitAccount;
-  /// Required `string` value serialized in the `zeitAccountType` wire field.
   final String zeitAccountType;
 
   const UserEventPayloadWithZeitAccountAndGithubLogin({
@@ -60,17 +55,11 @@ class UserEventPayloadWithZeitAccountAndGithubLogin implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithGitlabName implements SdkJsonModel {
-  /// Required `string` value serialized in the `email` wire field.
   final String email;
-  /// Required `string` value serialized in the `gitlabEmail` wire field.
   final String gitlabEmail;
-  /// Required `string` value serialized in the `gitlabLogin` wire field.
   final String gitlabLogin;
-  /// Required `string` value serialized in the `gitlabName` wire field.
   final String gitlabName;
-  /// Required `string` value serialized in the `zeitAccount` wire field.
   final String zeitAccount;
-  /// Required `string` value serialized in the `zeitAccountType` wire field.
   final String zeitAccountType;
 
   const UserEventPayloadWithGitlabName({
@@ -128,11 +117,8 @@ class UserEventPayloadWithGitlabName implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `previous` wire field.
 class UserEventPayloadWithSampleRatePercentPrevious implements SdkJsonModel {
-  /// Required `number` value serialized in the `sampleRatePercent` wire field.
   final double? sampleRatePercent;
-  /// Required `number` value serialized in the `spendLimitInDollars` wire field.
   final double? spendLimitInDollars;
 
   const UserEventPayloadWithSampleRatePercentPrevious({
@@ -174,17 +160,11 @@ class UserEventPayloadWithSampleRatePercentPrevious implements SdkJsonModel {
 
 /// The payload of the event, if requested.
 class UserEventPayloadWithSampleRatePercent implements SdkJsonModel {
-  /// Optional `string` value serialized in the `analyticsId` wire field.
   final String? analyticsId;
-  /// Required object value serialized in the `previous` wire field.
   final UserEventPayloadWithSampleRatePercentPrevious previous;
-  /// Optional `string` value serialized in the `projectId` wire field.
   final String? projectId;
-  /// Optional `string` value serialized in the `projectName` wire field.
   final String? projectName;
-  /// Required `number` value serialized in the `sampleRatePercent` wire field.
   final double? sampleRatePercent;
-  /// Required `number` value serialized in the `spendLimitInDollars` wire field.
   final double? spendLimitInDollars;
 
   const UserEventPayloadWithSampleRatePercent({
@@ -441,7 +421,6 @@ class UserEventPayloadWithBudgetBudgetItemBudgetBudgetItem implements SdkJsonMod
   };
 }
 
-/// Required object value serialized in the `budget` wire field.
 class UserEventPayloadWithBudgetBudgetItemBudget implements SdkJsonModel {
   /// Represents a budget for tracking and notifying teams on their spending.
   final UserEventPayloadWithBudgetBudgetItemBudgetBudgetItem budgetItem;
@@ -474,5 +453,50 @@ class UserEventPayloadWithBudgetBudgetItemBudget implements SdkJsonModel {
   @override
   Map<String, dynamic> toJson() => {
     'budgetItem': budgetItem.toJson(),
+  };
+}
+
+/// The payload of the event, if requested.
+class UserEventPayloadWithBudgetBudgetItem implements SdkJsonModel {
+  final UserEventPayloadWithBudgetBudgetItemBudget budget;
+  /// Stored for project budgets. Same value as `budget.scopeId`.
+  final String? projectId;
+  final String? projectName;
+
+  const UserEventPayloadWithBudgetBudgetItem({required this.budget, this.projectId, this.projectName});
+
+  UserEventPayloadWithBudgetBudgetItem Function({
+    UserEventPayloadWithBudgetBudgetItemBudget budget,
+    String? projectId,
+    String? projectName,
+  }) get copyWith => _copyWith;
+
+  UserEventPayloadWithBudgetBudgetItem _copyWith({
+    Object? budget = sdkOmittedValue,
+    Object? projectId = sdkOmittedValue,
+    Object? projectName = sdkOmittedValue,
+  }) => UserEventPayloadWithBudgetBudgetItem(
+    budget: identical(budget, sdkOmittedValue) ? this.budget : budget as UserEventPayloadWithBudgetBudgetItemBudget,
+    projectId: identical(projectId, sdkOmittedValue) ? this.projectId : projectId as String?,
+    projectName: identical(projectName, sdkOmittedValue) ? this.projectName : projectName as String?,
+  );
+
+  factory UserEventPayloadWithBudgetBudgetItem.fromJson(Map<String, dynamic> json) =>
+    sdkKeepRawJson(UserEventPayloadWithBudgetBudgetItem(
+    budget: sdkRequired<UserEventPayloadWithBudgetBudgetItemBudget>(
+      json['budget'] != null
+        ? UserEventPayloadWithBudgetBudgetItemBudget.fromJson(json['budget'] as Map<String, dynamic>)
+        : null,
+      'budget',
+    ),
+    projectId: json['projectId'] as String?,
+    projectName: json['projectName'] as String?,
+  ), json);
+
+  @override
+  Map<String, dynamic> toJson() => {
+    'budget': budget.toJson(),
+    if (projectId case final value?) 'projectId': value,
+    if (projectName case final value?) 'projectName': value,
   };
 }

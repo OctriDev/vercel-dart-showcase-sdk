@@ -3,24 +3,16 @@
 
 part of 'feature_flags_list.dart';
 
-// feature_flags_list domain models
 sealed class ListFlagsV2ResponseDataItem extends SdkUnion {
   const ListFlagsV2ResponseDataItem();
   factory ListFlagsV2ResponseDataItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = Flag.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListFlagsV2ResponseDataItemFlag(value); }
-      } catch (_) {}
-      try {
-        final value = MarketplaceFlag.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListFlagsV2ResponseDataItemMarketplaceFlag(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListFlagsV2ResponseDataItem>(json, [
+        () => ListFlagsV2ResponseDataItemFlag(Flag.fromJson(json)),
+        () => ListFlagsV2ResponseDataItemMarketplaceFlag(MarketplaceFlag.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try { return ListFlagsV2ResponseDataItemFlag(Flag.fromJson(json as Map<String, dynamic>)); } catch (_) {}
-    try {
-      return ListFlagsV2ResponseDataItemMarketplaceFlag(MarketplaceFlag.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
     if (
       json is Map<String, dynamic> && json["typeName"] is String && !const {
         "flag",

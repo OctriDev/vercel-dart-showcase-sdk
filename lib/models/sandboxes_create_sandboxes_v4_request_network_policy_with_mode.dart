@@ -3,7 +3,6 @@
 
 part of 'sandboxes_create.dart';
 
-// sandboxes_create domain models
 /// Network access policy for the sandbox.\n Controls which external hosts the sandbox can communicate with.\n Use
 /// \"allow-all\" mode to allow all traffic, \"deny-all\" to block all traffic or \"custom\" to provide specific rules.
 class CreateSandboxesV4RequestNetworkPolicyWithMode implements SdkJsonModel {
@@ -156,29 +155,16 @@ sealed class CreateSandboxesV4RequestNetworkPolicy extends SdkUnion {
   const CreateSandboxesV4RequestNetworkPolicy();
   factory CreateSandboxesV4RequestNetworkPolicy.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateSandboxesV4RequestNetworkPolicyWithMode.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateSandboxesV4RequestNetworkPolicyWithModeModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateSandboxesV4RequestNetworkPolicyWithAllow.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateSandboxesV4RequestNetworkPolicyWithAllowModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateSandboxesV4RequestNetworkPolicy>(json, [
+        () => CreateSandboxesV4RequestNetworkPolicyWithModeModel(
+          CreateSandboxesV4RequestNetworkPolicyWithMode.fromJson(json)
+        ),
+        () => CreateSandboxesV4RequestNetworkPolicyWithAllowModel(
+          CreateSandboxesV4RequestNetworkPolicyWithAllow.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateSandboxesV4RequestNetworkPolicyWithModeModel(
-        CreateSandboxesV4RequestNetworkPolicyWithMode.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateSandboxesV4RequestNetworkPolicyWithAllowModel(
-        CreateSandboxesV4RequestNetworkPolicyWithAllow.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateSandboxesV4RequestNetworkPolicy");
   }
 }

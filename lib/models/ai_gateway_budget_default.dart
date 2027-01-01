@@ -3,22 +3,13 @@
 
 part of 'ai_gateway.dart';
 
-// ai_gateway domain models
-/// Typed representation of the `AiGatewayBudgetDefault` API schema.
 class AiGatewayBudgetDefault implements SdkJsonModel {
-  /// Required enumerated value serialized in the `active` wire field.
   final AiGatewayBudgetDefaultActive active;
-  /// Optional array value serialized in the `alertThresholds` wire field.
   final List<double>? alertThresholds;
-  /// Required `number` value serialized in the `createdAt` wire field.
   final double createdAt;
-  /// Required `number` value serialized in the `limitAmount` wire field.
   final double limitAmount;
-  /// Required enumerated value serialized in the `refreshPeriod` wire field.
   final AiGatewayBudgetDefaultRefreshPeriod refreshPeriod;
-  /// Required enumerated value serialized in the `scopeType` wire field.
   final AiGatewayBudgetDefaultScopeType scopeType;
-  /// Required `number` value serialized in the `updatedAt` wire field.
   final double updatedAt;
 
   const AiGatewayBudgetDefault({

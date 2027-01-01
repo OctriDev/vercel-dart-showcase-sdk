@@ -3,7 +3,6 @@
 
 part of 'drains_get.dart';
 
-// drains_get domain models
 class GetDrainsResponseDrainsItemSourceValueSelfServed implements SdkJsonModel {
   /// Informational marker for a system-owned default drain.
   final GetDrainsResponseDrainsItemSourceValueSelfServedDefaultFor? defaultFor;
@@ -121,29 +120,16 @@ sealed class GetDrainsResponseDrainsItemSourceValue extends SdkUnion {
   const GetDrainsResponseDrainsItemSourceValue();
   factory GetDrainsResponseDrainsItemSourceValue.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetDrainsResponseDrainsItemSourceValueSelfServed.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDrainsResponseDrainsItemSourceValueSelfServedModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetDrainsResponseDrainsItemSourceValueIntegration.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDrainsResponseDrainsItemSourceValueIntegrationModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetDrainsResponseDrainsItemSourceValue>(json, [
+        () => GetDrainsResponseDrainsItemSourceValueSelfServedModel(
+          GetDrainsResponseDrainsItemSourceValueSelfServed.fromJson(json)
+        ),
+        () => GetDrainsResponseDrainsItemSourceValueIntegrationModel(
+          GetDrainsResponseDrainsItemSourceValueIntegration.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetDrainsResponseDrainsItemSourceValueSelfServedModel(
-        GetDrainsResponseDrainsItemSourceValueSelfServed.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDrainsResponseDrainsItemSourceValueIntegrationModel(
-        GetDrainsResponseDrainsItemSourceValueIntegration.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetDrainsResponseDrainsItemSourceValue");
   }
 }

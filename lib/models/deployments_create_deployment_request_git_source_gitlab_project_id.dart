@@ -3,7 +3,6 @@
 
 part of 'deployments_create_deployment_request.dart';
 
-// deployments_create_deployment_request domain models
 sealed class CreateDeploymentRequestGitSourceGitlabProjectId extends SdkUnion {
   const CreateDeploymentRequestGitSourceGitlabProjectId();
   factory CreateDeploymentRequestGitSourceGitlabProjectId.fromJson(Object? json) {

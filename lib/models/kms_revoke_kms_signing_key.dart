@@ -3,7 +3,6 @@
 
 part of 'kms.dart';
 
-// kms domain models
 class RevokeKmsSigningKeyResponsePoliciesItemProjectGrant implements SdkJsonModel {
   final String createdAt;
   /// Environments whose OIDC tokens this grant authorizes. Each entry is either a system environment slug
@@ -158,29 +157,16 @@ sealed class RevokeKmsSigningKeyResponsePoliciesItem extends SdkUnion {
   const RevokeKmsSigningKeyResponsePoliciesItem();
   factory RevokeKmsSigningKeyResponsePoliciesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = RevokeKmsSigningKeyResponsePoliciesItemProjectGrant.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RevokeKmsSigningKeyResponsePoliciesItemProjectGrantModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = RevokeKmsSigningKeyResponsePoliciesItemConnexGrant.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return RevokeKmsSigningKeyResponsePoliciesItemConnexGrantModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<RevokeKmsSigningKeyResponsePoliciesItem>(json, [
+        () => RevokeKmsSigningKeyResponsePoliciesItemProjectGrantModel(
+          RevokeKmsSigningKeyResponsePoliciesItemProjectGrant.fromJson(json)
+        ),
+        () => RevokeKmsSigningKeyResponsePoliciesItemConnexGrantModel(
+          RevokeKmsSigningKeyResponsePoliciesItemConnexGrant.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return RevokeKmsSigningKeyResponsePoliciesItemProjectGrantModel(
-        RevokeKmsSigningKeyResponsePoliciesItemProjectGrant.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RevokeKmsSigningKeyResponsePoliciesItemConnexGrantModel(
-        RevokeKmsSigningKeyResponsePoliciesItemConnexGrant.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for RevokeKmsSigningKeyResponsePoliciesItem");
   }
 }

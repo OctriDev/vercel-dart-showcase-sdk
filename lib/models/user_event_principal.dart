@@ -3,20 +3,13 @@
 
 part of 'user.dart';
 
-// user domain models
 /// Metadata for {@link principalId}.
 class UserEventPrincipalUser implements SdkJsonModel {
-  /// Required `string` value serialized in the `avatar` wire field.
   final String avatar;
-  /// Required `string` value serialized in the `email` wire field.
   final String email;
-  /// Optional `string` value serialized in the `slug` wire field.
   final String? slug;
-  /// Optional enumerated value serialized in the `type` wire field.
   final UserEventPrincipalUserType? type;
-  /// Required `string` value serialized in the `uid` wire field.
   final String uid;
-  /// Required `string` value serialized in the `username` wire field.
   final String username;
 
   const UserEventPrincipalUser({
@@ -79,9 +72,7 @@ class UserEventPrincipalApp implements SdkJsonModel {
   final String clientId;
   /// The backing Vercel App ID. When absent, defaults to `clientId`.
   final String? id;
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
-  /// Required enumerated value serialized in the `type` wire field.
   final UserEventPrincipalAppType type;
 
   const UserEventPrincipalApp({required this.clientId, this.id, required this.name, required this.type});
@@ -126,13 +117,9 @@ class UserEventPrincipalApp implements SdkJsonModel {
 
 /// Metadata for {@link principalId}.
 class UserEventPrincipalExternal implements SdkJsonModel {
-  /// Optional `string` value serialized in the `email` wire field.
   final String? email;
-  /// Required `string` value serialized in the `id` wire field.
   final String id;
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
-  /// Required enumerated value serialized in the `type` wire field.
   final UserEventPrincipalExternalType type;
 
   const UserEventPrincipalExternal({this.email, required this.id, required this.name, required this.type});
@@ -177,7 +164,6 @@ class UserEventPrincipalExternal implements SdkJsonModel {
 
 /// Metadata for {@link principalId}.
 class UserEventPrincipalSystem implements SdkJsonModel {
-  /// Required enumerated value serialized in the `type` wire field.
   final UserEventPrincipalSystemType type;
 
   const UserEventPrincipalSystem({required this.type});
@@ -205,35 +191,14 @@ sealed class UserEventPrincipal extends SdkUnion {
   const UserEventPrincipal();
   factory UserEventPrincipal.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UserEventPrincipalUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPrincipalUserEventPrincipalUser(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPrincipalApp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPrincipalAppModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPrincipalExternal.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPrincipalExternalModel(value); }
-      } catch (_) {}
-      try {
-        final value = UserEventPrincipalSystem.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UserEventPrincipalSystemModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<UserEventPrincipal>(json, [
+        () => UserEventPrincipalUserEventPrincipalUser(UserEventPrincipalUser.fromJson(json)),
+        () => UserEventPrincipalAppModel(UserEventPrincipalApp.fromJson(json)),
+        () => UserEventPrincipalExternalModel(UserEventPrincipalExternal.fromJson(json)),
+        () => UserEventPrincipalSystemModel(UserEventPrincipalSystem.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UserEventPrincipalUserEventPrincipalUser(UserEventPrincipalUser.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return UserEventPrincipalAppModel(UserEventPrincipalApp.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return UserEventPrincipalExternalModel(UserEventPrincipalExternal.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return UserEventPrincipalSystemModel(UserEventPrincipalSystem.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
     throw FormatException("No variant matched for UserEventPrincipal");
   }
 }

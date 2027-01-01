@@ -3,7 +3,6 @@
 
 part of 'projects_update_microfrontends.dart';
 
-// projects_update_microfrontends domain models
 sealed class UpdateMicrofrontendsResponseEnvItemTarget extends SdkUnion {
   const UpdateMicrofrontendsResponseEnvItemTarget();
   factory UpdateMicrofrontendsResponseEnvItemTarget.fromJson(Object? json) {

@@ -3,7 +3,6 @@
 
 part of 'projects_create.dart';
 
-// projects_create domain models
 class CreateProjectEnvResponseCreatedObjectContentHintPostgresHost implements SdkJsonModel {
   final String storeId;
   final CreateProjectEnvResponseCreatedObjectContentHintPostgresHostType type;
@@ -284,194 +283,61 @@ sealed class CreateProjectEnvResponseCreatedObjectContentHint extends SdkUnion {
   const CreateProjectEnvResponseCreatedObjectContentHint();
   factory CreateProjectEnvResponseCreatedObjectContentHint.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateProjectEnvResponseCreatedObjectContentHintRedisUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateProjectEnvResponseCreatedObjectContentHintRedisUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiToken.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiTokenModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiReadOnlyToken.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiReadOnlyTokenModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateProjectEnvResponseCreatedObjectContentHintBlobReadWriteToken.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateProjectEnvResponseCreatedObjectContentHintBlobReadWriteTokenModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateProjectEnvResponseCreatedObjectContentHintBlobStoreId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateProjectEnvResponseCreatedObjectContentHintBlobStoreIdModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateProjectEnvResponseCreatedObjectContentHintBlobWebhookPublicKey.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateProjectEnvResponseCreatedObjectContentHintBlobWebhookPublicKeyModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateProjectEnvResponseCreatedObjectContentHintPostgresUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNonPooling.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNonPoolingModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateProjectEnvResponseCreatedObjectContentHintPostgresPrismaUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateProjectEnvResponseCreatedObjectContentHintPostgresPrismaUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateProjectEnvResponseCreatedObjectContentHintPostgresUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateProjectEnvResponseCreatedObjectContentHintPostgresUserModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateProjectEnvResponseCreatedObjectContentHintPostgresHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateProjectEnvResponseCreatedObjectContentHintPostgresHostModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateProjectEnvResponseCreatedObjectContentHintPostgresPassword.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateProjectEnvResponseCreatedObjectContentHintPostgresPasswordModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateProjectEnvResponseCreatedObjectContentHintPostgresDatabase.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateProjectEnvResponseCreatedObjectContentHintPostgresDatabaseModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNoSsl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNoSslModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateProjectEnvResponseCreatedObjectContentHintIntegrationStoreSecret.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateProjectEnvResponseCreatedObjectContentHintIntegrationStoreSecretModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateProjectEnvResponseCreatedObjectContentHintFlagsConnectionString.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateProjectEnvResponseCreatedObjectContentHintFlagsConnectionStringModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateProjectEnvResponseCreatedObjectContentHint>(json, [
+        () => CreateProjectEnvResponseCreatedObjectContentHintRedisUrlModel(
+          CreateProjectEnvResponseCreatedObjectContentHintRedisUrl.fromJson(json)
+        ),
+        () => CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiUrlModel(
+          CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiUrl.fromJson(json)
+        ),
+        () => CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiTokenModel(
+          CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiToken.fromJson(json)
+        ),
+        () => CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiReadOnlyTokenModel(
+          CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiReadOnlyToken.fromJson(json)
+        ),
+        () => CreateProjectEnvResponseCreatedObjectContentHintBlobReadWriteTokenModel(
+          CreateProjectEnvResponseCreatedObjectContentHintBlobReadWriteToken.fromJson(json)
+        ),
+        () => CreateProjectEnvResponseCreatedObjectContentHintBlobStoreIdModel(
+          CreateProjectEnvResponseCreatedObjectContentHintBlobStoreId.fromJson(json)
+        ),
+        () => CreateProjectEnvResponseCreatedObjectContentHintBlobWebhookPublicKeyModel(
+          CreateProjectEnvResponseCreatedObjectContentHintBlobWebhookPublicKey.fromJson(json)
+        ),
+        () => CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlModel(
+          CreateProjectEnvResponseCreatedObjectContentHintPostgresUrl.fromJson(json)
+        ),
+        () => CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNonPoolingModel(
+          CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNonPooling.fromJson(json)
+        ),
+        () => CreateProjectEnvResponseCreatedObjectContentHintPostgresPrismaUrlModel(
+          CreateProjectEnvResponseCreatedObjectContentHintPostgresPrismaUrl.fromJson(json)
+        ),
+        () => CreateProjectEnvResponseCreatedObjectContentHintPostgresUserModel(
+          CreateProjectEnvResponseCreatedObjectContentHintPostgresUser.fromJson(json)
+        ),
+        () => CreateProjectEnvResponseCreatedObjectContentHintPostgresHostModel(
+          CreateProjectEnvResponseCreatedObjectContentHintPostgresHost.fromJson(json)
+        ),
+        () => CreateProjectEnvResponseCreatedObjectContentHintPostgresPasswordModel(
+          CreateProjectEnvResponseCreatedObjectContentHintPostgresPassword.fromJson(json)
+        ),
+        () => CreateProjectEnvResponseCreatedObjectContentHintPostgresDatabaseModel(
+          CreateProjectEnvResponseCreatedObjectContentHintPostgresDatabase.fromJson(json)
+        ),
+        () => CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNoSslModel(
+          CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNoSsl.fromJson(json)
+        ),
+        () => CreateProjectEnvResponseCreatedObjectContentHintIntegrationStoreSecretModel(
+          CreateProjectEnvResponseCreatedObjectContentHintIntegrationStoreSecret.fromJson(json)
+        ),
+        () => CreateProjectEnvResponseCreatedObjectContentHintFlagsConnectionStringModel(
+          CreateProjectEnvResponseCreatedObjectContentHintFlagsConnectionString.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateProjectEnvResponseCreatedObjectContentHintRedisUrlModel(
-        CreateProjectEnvResponseCreatedObjectContentHintRedisUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiUrlModel(
-        CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiTokenModel(
-        CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiToken.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiReadOnlyTokenModel(
-        CreateProjectEnvResponseCreatedObjectContentHintRedisRestApiReadOnlyToken.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateProjectEnvResponseCreatedObjectContentHintBlobReadWriteTokenModel(
-        CreateProjectEnvResponseCreatedObjectContentHintBlobReadWriteToken.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateProjectEnvResponseCreatedObjectContentHintBlobStoreIdModel(
-        CreateProjectEnvResponseCreatedObjectContentHintBlobStoreId.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateProjectEnvResponseCreatedObjectContentHintBlobWebhookPublicKeyModel(
-        CreateProjectEnvResponseCreatedObjectContentHintBlobWebhookPublicKey.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlModel(
-        CreateProjectEnvResponseCreatedObjectContentHintPostgresUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNonPoolingModel(
-        CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNonPooling.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateProjectEnvResponseCreatedObjectContentHintPostgresPrismaUrlModel(
-        CreateProjectEnvResponseCreatedObjectContentHintPostgresPrismaUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateProjectEnvResponseCreatedObjectContentHintPostgresUserModel(
-        CreateProjectEnvResponseCreatedObjectContentHintPostgresUser.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateProjectEnvResponseCreatedObjectContentHintPostgresHostModel(
-        CreateProjectEnvResponseCreatedObjectContentHintPostgresHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateProjectEnvResponseCreatedObjectContentHintPostgresPasswordModel(
-        CreateProjectEnvResponseCreatedObjectContentHintPostgresPassword.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateProjectEnvResponseCreatedObjectContentHintPostgresDatabaseModel(
-        CreateProjectEnvResponseCreatedObjectContentHintPostgresDatabase.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNoSslModel(
-        CreateProjectEnvResponseCreatedObjectContentHintPostgresUrlNoSsl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateProjectEnvResponseCreatedObjectContentHintIntegrationStoreSecretModel(
-        CreateProjectEnvResponseCreatedObjectContentHintIntegrationStoreSecret.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateProjectEnvResponseCreatedObjectContentHintFlagsConnectionStringModel(
-        CreateProjectEnvResponseCreatedObjectContentHintFlagsConnectionString.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateProjectEnvResponseCreatedObjectContentHint");
   }
 }
@@ -557,5 +423,19 @@ final class CreateProjectEnvResponseCreatedObjectContentHintPostgresHostModel
   extends CreateProjectEnvResponseCreatedObjectContentHint {
   final CreateProjectEnvResponseCreatedObjectContentHintPostgresHost value;
   const CreateProjectEnvResponseCreatedObjectContentHintPostgresHostModel(this.value);
+  @override Object? toJson() => value.toJson();
+}
+
+final class CreateProjectEnvResponseCreatedObjectContentHintPostgresPasswordModel
+  extends CreateProjectEnvResponseCreatedObjectContentHint {
+  final CreateProjectEnvResponseCreatedObjectContentHintPostgresPassword value;
+  const CreateProjectEnvResponseCreatedObjectContentHintPostgresPasswordModel(this.value);
+  @override Object? toJson() => value.toJson();
+}
+
+final class CreateProjectEnvResponseCreatedObjectContentHintPostgresDatabaseModel
+  extends CreateProjectEnvResponseCreatedObjectContentHint {
+  final CreateProjectEnvResponseCreatedObjectContentHintPostgresDatabase value;
+  const CreateProjectEnvResponseCreatedObjectContentHintPostgresDatabaseModel(this.value);
   @override Object? toJson() => value.toJson();
 }

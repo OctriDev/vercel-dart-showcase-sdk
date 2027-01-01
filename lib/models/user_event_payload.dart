@@ -3,7 +3,6 @@
 
 part of 'user.dart';
 
-// user domain models
 sealed class UserEventPayload extends SdkUnion {
   const UserEventPayload();
   factory UserEventPayload.fromJson(Object? json) {

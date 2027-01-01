@@ -3,7 +3,6 @@
 
 part of 'user.dart';
 
-// user domain models
 final class UserEventPayloadWithNextSkewProtectionBoundaryAtModel extends UserEventPayload {
   final UserEventPayloadWithNextSkewProtectionBoundaryAt value;
   const UserEventPayloadWithNextSkewProtectionBoundaryAtModel(this.value);

@@ -3,28 +3,16 @@
 
 part of 'domains_registrar_get.dart';
 
-// domains_registrar_get domain models
 sealed class GetContactInfoSchemaBadRequestError extends SdkUnion {
   const GetContactInfoSchemaBadRequestError();
   factory GetContactInfoSchemaBadRequestError.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = BadRequest.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetContactInfoSchemaBadRequestErrorBadRequest(value); }
-      } catch (_) {}
-      try {
-        final value = HttpApiDecodeError.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetContactInfoSchemaBadRequestErrorHttpApiDecode(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetContactInfoSchemaBadRequestError>(json, [
+        () => GetContactInfoSchemaBadRequestErrorBadRequest(BadRequest.fromJson(json)),
+        () => GetContactInfoSchemaBadRequestErrorHttpApiDecode(HttpApiDecodeError.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetContactInfoSchemaBadRequestErrorBadRequest(BadRequest.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
-    try {
-      return GetContactInfoSchemaBadRequestErrorHttpApiDecode(
-        HttpApiDecodeError.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetContactInfoSchemaBadRequestError");
   }
 }

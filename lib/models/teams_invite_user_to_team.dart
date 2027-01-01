@@ -3,7 +3,6 @@
 
 part of 'teams.dart';
 
-// teams domain models
 /// The member was successfully added to the team.
 class InvitedTeamMember implements SdkJsonModel {
   /// The email of the invited user.

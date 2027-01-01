@@ -3,8 +3,6 @@
 
 part of 'ai_gateway.dart';
 
-// ai_gateway domain models
-/// Typed representation of the `AiGatewayVirtualModelConfigList` API schema.
 class AiGatewayVirtualModelConfigList implements SdkJsonModel {
   /// Cursor for the next page, or null when no more pages remain.
   final String? cursor;

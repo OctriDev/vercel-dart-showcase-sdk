@@ -145,7 +145,6 @@ class GetIntegrationLogDrainsResponseItem implements SdkJsonModel {
   final List<String>? projectIds;
   /// The sampling rate of log drain
   final double? samplingRate;
-  /// Typed representation of the `GetIntegrationLogDrainsResponseItemSource` API schema.
   final GetIntegrationLogDrainsResponseItemSource source;
   /// The sources from which logs are currently being delivered to this log drain.
   final List<GetIntegrationLogDrainsResponseItemSourcesItem>? sources;

@@ -3,7 +3,6 @@
 
 part of 'security_create.dart';
 
-// security_create domain models
 class CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidFalseActionMitigate
   implements SdkJsonModel {
   final CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidFalseActionMitigateAction action;
@@ -397,29 +396,16 @@ sealed class CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesIte
   const CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItem();
   factory CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrue.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidFalse.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidFalseModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItem>(json, [
+        () => CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueModel(
+          CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrue.fromJson(json)
+        ),
+        () => CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidFalseModel(
+          CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidFalse.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrueModel(
-        CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidTrue.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidFalseModel(
-        CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItemWithValidFalse.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for CreateSecurityFirewallConfigByConfigVersionActivateResponseRulesItem"
     );

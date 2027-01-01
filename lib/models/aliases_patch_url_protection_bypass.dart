@@ -3,7 +3,6 @@
 
 part of 'aliases.dart';
 
-// aliases domain models
 /// Optional instructions for revoking and regenerating a shareable link
 class PatchUrlProtectionBypassBodyWithTtlRevoke implements SdkJsonModel {
   /// Sharebale link to revoked
@@ -237,34 +236,13 @@ sealed class PatchUrlProtectionBypassBody extends SdkUnion {
   const PatchUrlProtectionBypassBody();
   factory PatchUrlProtectionBypassBody.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = PatchUrlProtectionBypassBodyWithTtl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return PatchUrlProtectionBypassBodyWithTtlModel(value); }
-      } catch (_) {}
-      try {
-        final value = PatchUrlProtectionBypassBodyWithScope.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return PatchUrlProtectionBypassBodyWithScopeModel(value); }
-      } catch (_) {}
-      try {
-        final value = PatchUrlProtectionBypassBodyWithOverride.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return PatchUrlProtectionBypassBodyWithOverrideModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<PatchUrlProtectionBypassBody>(json, [
+        () => PatchUrlProtectionBypassBodyWithTtlModel(PatchUrlProtectionBypassBodyWithTtl.fromJson(json)),
+        () => PatchUrlProtectionBypassBodyWithScopeModel(PatchUrlProtectionBypassBodyWithScope.fromJson(json)),
+        () => PatchUrlProtectionBypassBodyWithOverrideModel(PatchUrlProtectionBypassBodyWithOverride.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return PatchUrlProtectionBypassBodyWithTtlModel(
-        PatchUrlProtectionBypassBodyWithTtl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return PatchUrlProtectionBypassBodyWithScopeModel(
-        PatchUrlProtectionBypassBodyWithScope.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return PatchUrlProtectionBypassBodyWithOverrideModel(
-        PatchUrlProtectionBypassBodyWithOverride.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for PatchUrlProtectionBypassBody");
   }
 }

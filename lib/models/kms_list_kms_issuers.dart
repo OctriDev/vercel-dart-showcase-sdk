@@ -3,7 +3,6 @@
 
 part of 'kms.dart';
 
-// kms domain models
 class ListKmsIssuersResponseIssuersItemPoliciesItemProjectGrant implements SdkJsonModel {
   final String createdAt;
   /// Environments whose OIDC tokens this grant authorizes. Each entry is either a system environment slug
@@ -161,29 +160,16 @@ sealed class ListKmsIssuersResponseIssuersItemPoliciesItem extends SdkUnion {
   const ListKmsIssuersResponseIssuersItemPoliciesItem();
   factory ListKmsIssuersResponseIssuersItemPoliciesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListKmsIssuersResponseIssuersItemPoliciesItemProjectGrant.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListKmsIssuersResponseIssuersItemPoliciesItemProjectGrantModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListKmsIssuersResponseIssuersItemPoliciesItemConnexGrant.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListKmsIssuersResponseIssuersItemPoliciesItemConnexGrantModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListKmsIssuersResponseIssuersItemPoliciesItem>(json, [
+        () => ListKmsIssuersResponseIssuersItemPoliciesItemProjectGrantModel(
+          ListKmsIssuersResponseIssuersItemPoliciesItemProjectGrant.fromJson(json)
+        ),
+        () => ListKmsIssuersResponseIssuersItemPoliciesItemConnexGrantModel(
+          ListKmsIssuersResponseIssuersItemPoliciesItemConnexGrant.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListKmsIssuersResponseIssuersItemPoliciesItemProjectGrantModel(
-        ListKmsIssuersResponseIssuersItemPoliciesItemProjectGrant.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListKmsIssuersResponseIssuersItemPoliciesItemConnexGrantModel(
-        ListKmsIssuersResponseIssuersItemPoliciesItemConnexGrant.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for ListKmsIssuersResponseIssuersItemPoliciesItem");
   }
 }

@@ -3,14 +3,9 @@
 
 part of 'user.dart';
 
-// user domain models
-/// Required object value serialized in the `ssoProtection` wire field.
 class UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObject implements SdkJsonModel {
-  /// Optional enumerated value serialized in the `april2026SecurityIncidentMigrationAppliedFrom` wire field.
   final UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectApril2026SecurityIncidentMigrationAppliedFrom? april2026SecurityIncidentMigrationAppliedFrom;
-  /// Optional enumerated value serialized in the `cve55182MigrationAppliedFrom` wire field.
   final UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectCve55182MigrationAppliedFrom? cve55182MigrationAppliedFrom;
-  /// Required enumerated value serialized in the `deploymentType` wire field.
   final UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObjectDeploymentType deploymentType;
 
   const UserEventPayloadWithChoiceOldSsoProtectionSsoProtectionObject({

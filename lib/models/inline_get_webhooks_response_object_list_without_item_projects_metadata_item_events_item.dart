@@ -231,7 +231,6 @@ final class GetWebhooksResponseObjectListWithoutItemProjectsMetadataItemEventsIt
 
 }
 
-/// Required enumerated value serialized in the `value[]` wire field.
 final class GlobalConfigItemValuePreset {
 
   final bool value;
@@ -253,7 +252,6 @@ final class GlobalConfigItemValuePreset {
 
 }
 
-/// Required enumerated value serialized in the `code` wire field.
 final class InternalServerErrorCode {
 
   final String value;
@@ -274,7 +272,6 @@ final class InternalServerErrorCode {
 
 }
 
-/// Required enumerated value serialized in the `status` wire field.
 final class InternalServerErrorStatus {
 
   final int value;
@@ -295,7 +292,6 @@ final class InternalServerErrorStatus {
 
 }
 
-/// Required enumerated value serialized in the `code` wire field.
 final class InvalidAdditionalContactInfoCode {
 
   final String value;
@@ -316,7 +312,6 @@ final class InvalidAdditionalContactInfoCode {
 
 }
 
-/// Required enumerated value serialized in the `status` wire field.
 final class InvalidAdditionalContactInfoStatus {
 
   final int value;

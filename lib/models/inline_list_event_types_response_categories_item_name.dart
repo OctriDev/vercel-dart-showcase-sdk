@@ -4,7 +4,6 @@
 part of 'inline.dart';
 
 // Inline operation models
-/// Required enumerated value serialized in the `name` wire field.
 final class ListEventTypesResponseCategoriesItemName {
 
   final String value;

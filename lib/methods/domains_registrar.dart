@@ -39,7 +39,6 @@ Future<SearchDomainsResponse> searchDomains(ClientConfig config,
       .data;
 }
 
-
 /// Lists the top-level domains supported for domain registration. Use this operation to discover which TLDs are
 /// available before requesting TLD metadata or checking domain availability. The response is an array of TLD names.
 ///
@@ -61,7 +60,6 @@ Future<List<String>> getSupportedTlds(ClientConfig config,
           }))
       .data;
 }
-
 
 /// Retrieves metadata for a specific top-level domain. Use this operation to find the language codes supported for the
 /// TLD and their corresponding language names. The response contains a map of supported language codes.
@@ -87,7 +85,6 @@ Future<GetTldResponse> getTld(ClientConfig config,
           }))
       .data;
 }
-
 
 /// Retrieves base price data for a top-level domain (TLD); premium domains may have different prices. Use `years` to
 /// request a registration term, or omit it to use the TLD's minimum term. For premium-domain pricing, use the endpoint
@@ -122,7 +119,6 @@ Future<GetTldPriceResponse> getTldPrice(ClientConfig config,
       .data;
 }
 
-
 /// Retrieves the availability status for a specific domain. Use `domain` to check whether the name is available before
 /// attempting to purchase it. If it is available, you can purchase it through the single-domain or multiple-domain
 /// purchase endpoint.
@@ -137,7 +133,7 @@ Future<GetDomainAvailabilityResponse> getDomainAvailability(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetDomainAvailabilityResponse>('GET',
           '/v1/registrar/domains/${SdkUtils.pathSegment('domain', domain)}'
-'/availability',
+              '/availability',
           config: config,
           query: {'teamId': teamId},
           operationId: 'getDomainAvailability',
@@ -154,7 +150,6 @@ Future<GetDomainAvailabilityResponse> getDomainAvailability(ClientConfig config,
       .data;
 }
 
-
 /// Retrieves price data for a specific domain, including purchase, renewal, and transfer prices. Use `years` to request
 /// pricing for a particular term, or omit it to use the minimum term for the domain's TLD.
 ///
@@ -169,7 +164,7 @@ Future<GetDomainPriceResponse> getDomainPrice(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetDomainPriceResponse>('GET',
           '/v1/registrar/domains/${SdkUtils.pathSegment('domain', domain)}'
-'/price',
+              '/price',
           config: config,
           query: {'years': years, 'teamId': teamId},
           operationId: 'getDomainPrice',
@@ -184,7 +179,6 @@ Future<GetDomainPriceResponse> getDomainPrice(ClientConfig config,
           }))
       .data;
 }
-
 
 /// Retrieves price data for multiple domains in one request. Supply `domains` with the names to price, and optionally
 /// set `years` to request a specific term; omitted terms use the minimum term for each TLD. Use the returned prices to
@@ -220,7 +214,6 @@ Future<GetBulkPriceResponse> getBulkPrice(ClientConfig config,
       .data;
 }
 
-
 /// Checks the availability of multiple domains in one request. Supply `domains` with the names to check, up to 50 per
 /// request. If domains are available, you can purchase them through the single-domain or multiple-domain purchase
 /// endpoint.
@@ -255,7 +248,6 @@ Future<GetBulkAvailabilityResponse> getBulkAvailability(ClientConfig config,
       .data;
 }
 
-
 /// Retrieves the contact information schema for a domain's TLD. Use the schema to identify any TLD-specific contact
 /// fields you need to supply when registering a domain. The required fields can differ between TLDs.
 ///
@@ -267,7 +259,7 @@ Future<Map<String, dynamic>> getContactInfoSchema(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<Map<String, dynamic>>('GET',
           '/v1/registrar/domains/${SdkUtils.pathSegment('domain', domain)}'
-'/contact-info/schema',
+              '/contact-info/schema',
           config: config,
           query: {'teamId': teamId},
           operationId: 'getContactInfoSchema',
@@ -283,7 +275,6 @@ Future<Map<String, dynamic>> getContactInfoSchema(ClientConfig config,
       .data;
 }
 
-
 /// Retrieves the authorization code for a domain registered with the domain registrar. Use this code when transferring
 /// the domain from the registrar to another registrar. The domain must be eligible for transfer out before its code can
 /// be retrieved.
@@ -295,7 +286,7 @@ Future<GetDomainAuthCodeResponse> getDomainAuthCode(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetDomainAuthCodeResponse>('GET',
           '/v1/registrar/domains/${SdkUtils.pathSegment('domain', domain)}'
-'/auth-code',
+              '/auth-code',
           config: config,
           query: {'teamId': teamId},
           operationId: 'getDomainAuthCode',
@@ -313,7 +304,6 @@ Future<GetDomainAuthCodeResponse> getDomainAuthCode(ClientConfig config,
       .data;
 }
 
-
 /// Purchases a domain using the supplied registration term, renewal preference, expected price, and contact
 /// information. Provide `contactInformation` with the required registrant details and use the TLD contact schema to
 /// determine whether additional fields are needed. For a punycode domain, include `languageCode`.
@@ -323,18 +313,18 @@ Future<GetDomainAuthCodeResponse> getDomainAuthCode(ClientConfig config,
 /// [autoRenew] Whether the domain should be auto-renewed before it expires.
 ///   This can be configured later through the Vercel Dashboard or the [Update
 ///   auto-renew for a
-///   domain](https://vercel.com/docs/rest-api/reference/endpoints/domains-registr
-///   ar/update-auto-renew-for-a-domain) endpoint.
+///   domain](https://vercel.com/docs/rest-api/reference/endpoints/domains-registrar/update-auto-renew-for-a-domain)
+///   endpoint.
 /// [years] The number of years to purchase the domain for.
 /// [contactInformation] The contact information for the domain. Some TLDs
 ///   require additional contact information. Use the [Get contact info
-///   schema](https://vercel.com/docs/rest-api/reference/endpoints/domains-registr
-///   ar/get-contact-info-schema) endpoint to retrieve the required fields.
+///   schema](https://vercel.com/docs/rest-api/reference/endpoints/domains-registrar/get-contact-info-schema)
+///   endpoint to retrieve the required fields.
 /// [languageCode] The language code for the domain. For punycode domains, this
 ///   must be provided. The list of supported language codes for a TLD can be
 ///   retrieved from the [Get
-///   TLD](https://vercel.com/docs/rest-api/reference/endpoints/domains-registrar/
-///   get-tld) endpoint.
+///   TLD](https://vercel.com/docs/rest-api/reference/endpoints/domains-registrar/get-tld)
+///   endpoint.
 Future<BuySingleDomainResponse> buySingleDomain(ClientConfig config,
     {required String domain,
     required bool autoRenew,
@@ -370,7 +360,6 @@ Future<BuySingleDomainResponse> buySingleDomain(ClientConfig config,
       .data;
 }
 
-
 /// Purchases multiple domains in one order using shared contact information. Supply `domains` with each domain's
 /// renewal preference, term, and expected price, and provide the registrant details in `contactInformation`. Include
 /// `languageCode` for any punycode domain.
@@ -379,8 +368,8 @@ Future<BuySingleDomainResponse> buySingleDomain(ClientConfig config,
 ///
 /// [contactInformation] The contact information for the domain. Some TLDs
 ///   require additional contact information. Use the [Get contact info
-///   schema](https://vercel.com/docs/rest-api/reference/endpoints/domains-registr
-///   ar/get-contact-info-schema) endpoint to retrieve the required fields.
+///   schema](https://vercel.com/docs/rest-api/reference/endpoints/domains-registrar/get-contact-info-schema)
+///   endpoint to retrieve the required fields.
 Future<BuyDomainsResponse> buyDomains(ClientConfig config,
     {required List<BuyDomainsRequestBodyDomainsItem> domains,
     required BuyDomainsRequestBodyContactInformation contactInformation,
@@ -406,7 +395,6 @@ Future<BuyDomainsResponse> buyDomains(ClientConfig config,
       .data;
 }
 
-
 /// Transfers a domain to the account from another registrar. Provide the losing registrar's `authCode`, the transfer
 /// term in `years`, the `expectedPrice`, and registrant `contactInformation`; set `autoRenew` to control future
 /// renewals. A 200 response includes the transfer order's `orderId` and links for related actions.
@@ -418,8 +406,8 @@ Future<BuyDomainsResponse> buyDomains(ClientConfig config,
 /// [autoRenew] Whether the domain should be auto-renewed before it expires.
 ///   This can be configured later through the Vercel Dashboard or the [Update
 ///   auto-renew for a
-///   domain](https://vercel.com/docs/rest-api/reference/endpoints/domains-registr
-///   ar/update-auto-renew-for-a-domain) endpoint.
+///   domain](https://vercel.com/docs/rest-api/reference/endpoints/domains-registrar/update-auto-renew-for-a-domain)
+///   endpoint.
 /// [years] The number of years to renew the domain for once it is transferred
 ///   in. This must be a valid number of transfer years for the TLD.
 Future<TransferInDomainResponse> transferInDomain(ClientConfig config,
@@ -435,7 +423,7 @@ Future<TransferInDomainResponse> transferInDomain(ClientConfig config,
 
   return (await sdkRequest<TransferInDomainResponse>('POST',
           '/v1/registrar/domains/${SdkUtils.pathSegment('domain', domain)}'
-'/transfer',
+              '/transfer',
           config: config,
           query: {'teamId': teamId},
           body: {
@@ -458,7 +446,6 @@ Future<TransferInDomainResponse> transferInDomain(ClientConfig config,
       .data;
 }
 
-
 /// Retrieves the transfer status for a domain. Use the status to check the progress or outcome of an incoming domain
 /// transfer. The response reports the transfer's current state.
 ///
@@ -469,7 +456,7 @@ Future<GetDomainTransferInResponse> getDomainTransferIn(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetDomainTransferInResponse>('GET',
           '/v1/registrar/domains/${SdkUtils.pathSegment('domain', domain)}'
-'/transfer',
+              '/transfer',
           config: config,
           query: {'teamId': teamId},
           operationId: 'getDomainTransferIn',
@@ -485,7 +472,6 @@ Future<GetDomainTransferInResponse> getDomainTransferIn(ClientConfig config,
           }))
       .data;
 }
-
 
 /// Renews a domain registered with Vercel for the specified number of years. Provide `years` and `expectedPrice`, and
 /// include `contactInformation` when updating the registrant details as part of the renewal. A 200 response includes
@@ -505,7 +491,7 @@ Future<RenewDomainResponse> renewDomain(ClientConfig config,
 
   return (await sdkRequest<RenewDomainResponse>('POST',
           '/v1/registrar/domains/${SdkUtils.pathSegment('domain', domain)}'
-'/renew',
+              '/renew',
           config: config,
           query: {'teamId': teamId},
           body: {
@@ -527,7 +513,6 @@ Future<RenewDomainResponse> renewDomain(ClientConfig config,
       .data;
 }
 
-
 /// Updates whether a domain is set to renew automatically. Set `autoRenew` to `true` or `false` to enable or disable
 /// automatic renewal for the specified domain. A 204 response confirms the setting was updated and contains no response
 /// body.
@@ -540,7 +525,7 @@ Future<void> updateDomainAutoRenew(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<void>('PATCH',
           '/v1/registrar/domains/${SdkUtils.pathSegment('domain', domain)}'
-'/auto-renew',
+              '/auto-renew',
           config: config,
           query: {'teamId': teamId},
           body: {'autoRenew': autoRenew},
@@ -558,7 +543,6 @@ Future<void> updateDomainAutoRenew(ClientConfig config,
       .data;
 }
 
-
 /// Updates the nameservers assigned to a domain. Provide `nameservers` as an array of valid nameserver values, or pass
 /// an empty array to use Vercel's default nameservers. A 204 response confirms the change and contains no response
 /// body.
@@ -571,7 +555,7 @@ Future<void> updateDomainNameservers(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<void>('PATCH',
           '/v1/registrar/domains/${SdkUtils.pathSegment('domain', domain)}'
-'/nameservers',
+              '/nameservers',
           config: config,
           query: {'teamId': teamId},
           body: {'nameservers': nameservers},
@@ -589,7 +573,6 @@ Future<void> updateDomainNameservers(ClientConfig config,
       .data;
 }
 
-
 /// Retrieves the registrant contact verification status for a domain. Use this after purchasing a domain to check
 /// whether its registrant contact has been verified. A 400 is returned if the domain was bought less than 30 minutes
 /// before the request.
@@ -604,7 +587,7 @@ Future<GetDomainContactVerificationResponse>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetDomainContactVerificationResponse>('GET',
           '/v1/registrar/domains/${SdkUtils.pathSegment('domain', domain)}'
-'/contact-verification',
+              '/contact-verification',
           config: config,
           query: {'teamId': teamId},
           operationId: 'getDomainContactVerification',
@@ -620,7 +603,6 @@ Future<GetDomainContactVerificationResponse>
           }))
       .data;
 }
-
 
 /// Retrieves information about a domain order using its order ID. Use the response to inspect the domains included in
 /// the order and its current status. The status is one of `draft`, `purchasing`, `completed`, or `failed`.

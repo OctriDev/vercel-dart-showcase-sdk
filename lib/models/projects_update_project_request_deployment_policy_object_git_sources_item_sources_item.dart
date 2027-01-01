@@ -3,7 +3,6 @@
 
 part of 'projects_update_project.dart';
 
-// projects_update_project domain models
 class UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrg implements SdkJsonModel {
   final UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgProvider provider;
   final String org;
@@ -108,29 +107,16 @@ sealed class UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItem
   const UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItem();
   factory UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrg.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlab.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlabModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItem>(json, [
+        () => UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgModel(
+          UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrg.fromJson(json)
+        ),
+        () => UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlabModel(
+          UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlab.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrgModel(
-        UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemWithOrg.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlabModel(
-        UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItemGitlab.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateProjectRequestDeploymentPolicyObjectGitSourcesItemSourcesItem");
   }
 }

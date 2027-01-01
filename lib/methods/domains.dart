@@ -21,7 +21,6 @@ Future<ReplaceDomainsByDomainRecordsResponse> replaceDomainsByDomainRecords(Clie
       .data;
 }
 
-
 /// Retrieves a DNS record by its unique identifier. Use this operation to inspect the record's domain, name, type,
 /// value, and other available properties. The response contains the requested record.
 ///
@@ -36,7 +35,6 @@ Future<GetDomainsRecordsByRecordIdResponse> getDomainsRecordsByRecordId(ClientCo
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves configuration information for a domain, including its detected configuration and recommended DNS values.
 /// Use `projectIdOrName` to associate a domain that is not yet linked to a project, and `strict` to control whether the
@@ -76,7 +74,6 @@ Future<GetDomainConfigResponse> getDomainConfig(ClientConfig config,
       .data;
 }
 
-
 /// Retrieves the TXT record needed to verify ownership of a domain for the authenticated user's team. Add the returned
 /// record to `_vercel.{domain}` in your DNS configuration before completing the ownership claim. Then call POST
 /// /domains/:domain/claim to transfer ownership.
@@ -103,7 +100,6 @@ Future<GetDomainVerificationRecordResponse>
           options: requestOptions))
       .data;
 }
-
 
 /// Claims ownership of a domain for the authenticated user's team by verifying a TXT record. First add the record
 /// returned by GET /domains/:domain/verification to `_vercel.{domain}` in your DNS configuration. Once verified,
@@ -132,7 +128,6 @@ Future<ClaimDomainOwnershipResponse> claimDomainOwnership(ClientConfig config,
       .data;
 }
 
-
 /// Lists project domains associated with an apex domain owned by the authenticated user's account. Use `limit` to
 /// control the maximum number of results and `since` or `until` to filter by creation time using JavaScript timestamps.
 /// The response includes pagination metadata and the matching project domains.
@@ -156,7 +151,7 @@ Future<GetDomainProjectDomainsResponse>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetDomainProjectDomainsResponse>('GET',
           '/v1/domains/${SdkUtils.pathSegment('domain', domain)}'
-'/project-domains',
+              '/project-domains',
           config: config,
           query: {
             'limit': limit,
@@ -170,7 +165,6 @@ Future<GetDomainProjectDomainsResponse>
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves information about a domain registered to an account or team. Use `teamId` or `slug` to make the request on
 /// behalf of a team.
@@ -194,7 +188,6 @@ Future<GetDomainsResponse> getDomains(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists domains registered to the authenticated user or team. Use `since` and `until` to filter by creation time, and
 /// `limit` to control the number of domains returned; the response includes pagination metadata.
@@ -229,7 +222,6 @@ Future<ListDomainsResponse> listDomains(ClientConfig config,
       .data;
 }
 
-
 /// Adds an apex domain to the authenticated user's account or team. Supply `name` and use the `method` field to select
 /// the add or move-in operation; a move-in request can also include its transfer token. Use the transfer-in endpoint
 /// for transfers from external registrars.
@@ -260,7 +252,6 @@ Future<CreateOrTransferDomainResponse>
       .data;
 }
 
-
 /// Updates settings for an apex domain or moves the domain to another user or team. Use the update operation for domain
 /// settings, or the move-out operation to specify a `destination`; use the dedicated registrar endpoints to change
 /// auto-renew or nameservers.
@@ -289,7 +280,6 @@ Future<UpdateDomainsResponse> updateDomains(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a registered domain from Vercel. Use `domain` to identify the domain to remove; deleting it also removes any
 /// aliases associated with it.

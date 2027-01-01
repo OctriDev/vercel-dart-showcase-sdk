@@ -3,7 +3,6 @@
 
 part of 'global_config.dart';
 
-// global_config domain models
 class GetEdgeConfigBackupResponseWithUserUser implements SdkJsonModel {
   final String? avatar;
   final String email;
@@ -138,25 +137,14 @@ sealed class GetEdgeConfigBackupResponse extends SdkUnion {
   const GetEdgeConfigBackupResponse();
   factory GetEdgeConfigBackupResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetEdgeConfigBackupResponseWithOptionalUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetEdgeConfigBackupResponseWithOptionalUserModel(value); }
-      } catch (_) {}
-      try {
-        final value = GetEdgeConfigBackupResponseWithUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetEdgeConfigBackupResponseWithUserModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetEdgeConfigBackupResponse>(json, [
+        () => GetEdgeConfigBackupResponseWithOptionalUserModel(
+          GetEdgeConfigBackupResponseWithOptionalUser.fromJson(json)
+        ),
+        () => GetEdgeConfigBackupResponseWithUserModel(GetEdgeConfigBackupResponseWithUser.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetEdgeConfigBackupResponseWithOptionalUserModel(
-        GetEdgeConfigBackupResponseWithOptionalUser.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetEdgeConfigBackupResponseWithUserModel(
-        GetEdgeConfigBackupResponseWithUser.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetEdgeConfigBackupResponse");
   }
 }

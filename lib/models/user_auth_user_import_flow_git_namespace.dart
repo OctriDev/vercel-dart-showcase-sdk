@@ -3,7 +3,6 @@
 
 part of 'user.dart';
 
-// user domain models
 sealed class AuthUserImportFlowGitNamespace extends SdkUnion {
   const AuthUserImportFlowGitNamespace();
   factory AuthUserImportFlowGitNamespace.fromJson(Object? json) {

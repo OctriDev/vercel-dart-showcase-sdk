@@ -3,7 +3,6 @@
 
 part of 'projects_update_project.dart';
 
-// projects_update_project domain models
 sealed class UpdateProjectRequestDismissedToastsItemValueObjectPreviousValue extends SdkUnion {
   const UpdateProjectRequestDismissedToastsItemValueObjectPreviousValue();
   factory UpdateProjectRequestDismissedToastsItemValueObjectPreviousValue.fromJson(Object? json) {

@@ -295,7 +295,6 @@ class UpdateResourceRequestBody implements SdkJsonModel {
   final UpdateResourceRequestBodyStatus? status;
   final Map<String, Object?>? metadata;
   final UpdateResourceRequestBodyBillingPlan? billingPlan;
-  /// Typed representation of the `UpdateResourceRequestNotification` API schema.
   final UpdateResourceRequestNotification? notification;
   final Map<String, Object?>? extras;
   final UpdateResourceBodySecrets? secrets;

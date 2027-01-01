@@ -3,7 +3,6 @@
 
 part of 'deployments_get_deployment_response.dart';
 
-// deployments_get_deployment_response domain models
 final class GetDeploymentResponseWithoutBootedAtModel extends GetDeploymentResponse {
   final GetDeploymentResponseWithoutBootedAt value;
   const GetDeploymentResponseWithoutBootedAtModel(this.value);

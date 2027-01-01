@@ -3,20 +3,13 @@
 
 part of 'global_config.dart';
 
-// global_config domain models
 /// The Global Config.
 class GlobalConfigItem implements SdkJsonModel {
-  /// Required `number` value serialized in the `createdAt` wire field.
   final double createdAt;
-  /// Optional `string` value serialized in the `description` wire field.
   final String? description;
-  /// Required `string` value serialized in the `edgeConfigId` wire field.
   final String edgeConfigId;
-  /// Required `string` value serialized in the `key` wire field.
   final String key;
-  /// Required `number` value serialized in the `updatedAt` wire field.
   final double updatedAt;
-  /// Required API value serialized in the `value` wire field.
   final GlobalConfigItemValue? value;
 
   const GlobalConfigItem({
@@ -75,13 +68,10 @@ class GlobalConfigItem implements SdkJsonModel {
 
 /// The Global Config.
 class GlobalConfigToken implements SdkJsonModel {
-  /// Required `number` value serialized in the `createdAt` wire field.
   final double createdAt;
-  /// Required `string` value serialized in the `edgeConfigId` wire field.
   final String edgeConfigId;
   /// This is not the token itself, but rather an id to identify the token by
   final String id;
-  /// Required `string` value serialized in the `label` wire field.
   final String label;
   /// A partially-masked representation of the token, safe to display in UIs. The format is the first 3 characters of
   /// the token followed by a fixed 8-character `*` mask (e.g. `550e8400-e29b-41d4-a716-446655440000` → `550********`).

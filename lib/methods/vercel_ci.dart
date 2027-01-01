@@ -45,7 +45,6 @@ Future<GetVercelCiRepositorySettingsResponse>
       .data;
 }
 
-
 /// Updates the Vercel CI enabled state for a connected repository. Identify the repository with `provider`,
 /// `organizationId`, and `repository`, then set `ciEnabled` in the request body. Use `teamId` or `slug` to perform the
 /// request on behalf of a team.
@@ -85,7 +84,6 @@ Future<UpdateVercelCiRepositorySettingsResponse>
           }))
       .data;
 }
-
 
 /// Lists Vercel CI invocations for a team, with optional filters for repository, branch, commit, status, conclusion,
 /// source, author, and creation time. Use `cursor` to continue from a previous response and `limit` to set the page
@@ -162,7 +160,6 @@ Future<ListVercelCiInvocationsResponse>
       .data;
 }
 
-
 /// Lists Vercel CI branch suggestions for a team. Use `query` to filter the suggestions and `limit` to control how many
 /// results are returned. The response contains branch names and their counts.
 ///
@@ -204,7 +201,6 @@ Future<ListVercelCiBranchesResponse> listVercelCiBranches(ClientConfig config,
       .data;
 }
 
-
 /// Starts an asynchronous Vercel CI task analysis for a repository. Supply the repository `owner` and `repo` in the
 /// request body, and use `teamId` or `slug` to perform the request on behalf of a team. A 202 response confirms
 /// acceptance and provides an `analysisId` to check the analysis status.
@@ -240,7 +236,6 @@ Future<CreateVercelCiTaskAnalysisResponse>
       .data;
 }
 
-
 /// Retrieves the current status of a Vercel CI task analysis. Use `analysisId` to identify the analysis and optionally
 /// pass `teamId` or `slug` to make the request on behalf of a team. The response includes a failure reason when one is
 /// available.
@@ -257,7 +252,7 @@ Future<GetVercelCiTaskAnalysisResponse>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetVercelCiTaskAnalysisResponse>('GET',
           '/v1/vercel-ci/task-analyses'
-'/${SdkUtils.pathSegment('analysisId', analysisId)}',
+              '/${SdkUtils.pathSegment('analysisId', analysisId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getVercelCiTaskAnalysis',
@@ -271,7 +266,6 @@ Future<GetVercelCiTaskAnalysisResponse>
           }))
       .data;
 }
-
 
 /// Creates a GitHub pull request that adds Vercel CI tags for tasks discovered in a completed analysis. Identify the
 /// analysis with `analysisId` and provide the tasks and configuration paths in the request body. The response includes
@@ -292,7 +286,7 @@ Future<CreateVercelCiTaskConfigurationPullRequestResponse>
 
   return (await sdkRequest<CreateVercelCiTaskConfigurationPullRequestResponse>('POST',
           '/v1/vercel-ci/task-analyses'
-'/${SdkUtils.pathSegment('analysisId', analysisId)}/pull-request',
+              '/${SdkUtils.pathSegment('analysisId', analysisId)}/pull-request',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'tasks': tasks},
@@ -307,7 +301,6 @@ Future<CreateVercelCiTaskConfigurationPullRequestResponse>
           }))
       .data;
 }
-
 
 /// Lists tasks discovered by a completed Vercel CI task analysis. Identify the analysis with `analysisId`, and use
 /// `cursor` and `limit` to retrieve task results in pages. Each task includes its configuration path and recommendation
@@ -327,7 +320,7 @@ Future<ListVercelCiTaskAnalysisTasksResponse>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<ListVercelCiTaskAnalysisTasksResponse>('GET',
           '/v1/vercel-ci/task-analyses'
-'/${SdkUtils.pathSegment('analysisId', analysisId)}/tasks',
+              '/${SdkUtils.pathSegment('analysisId', analysisId)}/tasks',
           config: config,
           query: {
             'cursor': cursor,
@@ -347,7 +340,6 @@ Future<ListVercelCiTaskAnalysisTasksResponse>
       .data;
 }
 
-
 /// Lists all attempts for a Vercel CI invocation. Use `invocationId` to identify the invocation and optionally pass
 /// `teamId` or `slug` to make the request on behalf of a team. The response includes attempt records and repository
 /// details.
@@ -364,7 +356,7 @@ Future<ListVercelCiInvocationAttemptsResponse>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<ListVercelCiInvocationAttemptsResponse>('GET',
           '/v1/vercel-ci/invocations'
-'/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts',
+              '/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'listVercelCiInvocationAttempts',
@@ -378,7 +370,6 @@ Future<ListVercelCiInvocationAttemptsResponse>
           }))
       .data;
 }
-
 
 /// Retrieves an invocation attempt with its job definitions, latest job runs, and task definitions and active task
 /// runs. Use `attempt` to select an attempt, or omit it to use the latest; set `follow` to `1` to receive
@@ -409,7 +400,7 @@ Future<GetVercelCiInvocationTreeResponse>
 
   return (await sdkRequest<GetVercelCiInvocationTreeResponse>('GET',
           '/v1/vercel-ci/invocations'
-'/${SdkUtils.pathSegment('invocationId', invocationId)}/tree',
+              '/${SdkUtils.pathSegment('invocationId', invocationId)}/tree',
           config: config,
           query: {
             'attempt': attempt,
@@ -429,7 +420,6 @@ Future<GetVercelCiInvocationTreeResponse>
       .data;
 }
 
-
 /// Retrieves a specific invocation attempt and its repository details. Use `invocationId` and `attempt` to identify the
 /// attempt you want to inspect. The response includes the invocation record and associated repositories.
 ///
@@ -445,8 +435,8 @@ Future<GetVercelCiInvocationResponse> getVercelCiInvocation(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetVercelCiInvocationResponse>('GET',
           '/v1/vercel-ci/invocations'
-'/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
-'/${SdkUtils.pathSegment('attempt', attempt)}',
+              '/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
+              '/${SdkUtils.pathSegment('attempt', attempt)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getVercelCiInvocation',
@@ -460,7 +450,6 @@ Future<GetVercelCiInvocationResponse> getVercelCiInvocation(ClientConfig config,
           }))
       .data;
 }
-
 
 /// Triggers a retry of a terminal Vercel CI invocation attempt. Use `invocationId` and `attempt` to identify the
 /// attempt to retry. The response confirms that the retry was scheduled and provides the new attempt number.
@@ -478,8 +467,8 @@ Future<RetryVercelCiInvocationResponse>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<RetryVercelCiInvocationResponse>('POST',
           '/v1/vercel-ci/invocations'
-'/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
-'/${SdkUtils.pathSegment('attempt', attempt)}/retry',
+              '/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
+              '/${SdkUtils.pathSegment('attempt', attempt)}/retry',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'retryVercelCiInvocation',
@@ -493,7 +482,6 @@ Future<RetryVercelCiInvocationResponse>
           }))
       .data;
 }
-
 
 /// Lists the job definitions associated with an invocation attempt. Use `invocationId` and `attempt` to select the
 /// attempt whose jobs you want to inspect. Each result includes the job definition's identifier, kind, name, command,
@@ -512,8 +500,8 @@ Future<ListVercelCiJobDefinitionsResponse>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<ListVercelCiJobDefinitionsResponse>('GET',
           '/v1/vercel-ci/invocations'
-'/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
-'/${SdkUtils.pathSegment('attempt', attempt)}/job-definitions',
+              '/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
+              '/${SdkUtils.pathSegment('attempt', attempt)}/job-definitions',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'listVercelCiJobDefinitions',
@@ -527,7 +515,6 @@ Future<ListVercelCiJobDefinitionsResponse>
           }))
       .data;
 }
-
 
 /// Retrieves a specific job definition for an invocation attempt. Use `invocationId`, `attempt`, and `jobDefinitionId`
 /// to identify the definition. The response contains the job definition's kind, name, command, and creation time.
@@ -546,9 +533,9 @@ Future<GetVercelCiJobDefinitionResponse>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetVercelCiJobDefinitionResponse>('GET',
           '/v1/vercel-ci/invocations'
-'/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
-'/${SdkUtils.pathSegment('attempt', attempt)}/job-definitions'
-'/${SdkUtils.pathSegment('jobDefinitionId', jobDefinitionId)}',
+              '/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
+              '/${SdkUtils.pathSegment('attempt', attempt)}/job-definitions'
+              '/${SdkUtils.pathSegment('jobDefinitionId', jobDefinitionId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getVercelCiJobDefinition',
@@ -562,7 +549,6 @@ Future<GetVercelCiJobDefinitionResponse>
           }))
       .data;
 }
-
 
 /// Lists the runs for a job definition in a specific invocation attempt. Use `invocationId`, `attempt`, and
 /// `jobDefinitionId` to select the job whose run history you want to inspect. Each result includes the run attempt
@@ -581,9 +567,9 @@ Future<ListVercelCiJobRunsResponse> listVercelCiJobRuns(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<ListVercelCiJobRunsResponse>('GET',
           '/v1/vercel-ci/invocations'
-'/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
-'/${SdkUtils.pathSegment('attempt', attempt)}/job-definitions'
-'/${SdkUtils.pathSegment('jobDefinitionId', jobDefinitionId)}/runs',
+              '/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
+              '/${SdkUtils.pathSegment('attempt', attempt)}/job-definitions'
+              '/${SdkUtils.pathSegment('jobDefinitionId', jobDefinitionId)}/runs',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'listVercelCiJobRuns',
@@ -597,7 +583,6 @@ Future<ListVercelCiJobRunsResponse> listVercelCiJobRuns(ClientConfig config,
           }))
       .data;
 }
-
 
 /// Retrieves a specific run attempt for a job definition. Use `invocationId`, `attempt`, `jobDefinitionId`, and
 /// `runAttempt` to identify the run. The response contains the run's creation time and any available start and
@@ -617,10 +602,10 @@ Future<GetVercelCiJobRunResponse> getVercelCiJobRun(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetVercelCiJobRunResponse>('GET',
           '/v1/vercel-ci/invocations'
-'/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
-'/${SdkUtils.pathSegment('attempt', attempt)}/job-definitions'
-'/${SdkUtils.pathSegment('jobDefinitionId', jobDefinitionId)}/runs'
-'/${SdkUtils.pathSegment('runAttempt', runAttempt)}',
+              '/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
+              '/${SdkUtils.pathSegment('attempt', attempt)}/job-definitions'
+              '/${SdkUtils.pathSegment('jobDefinitionId', jobDefinitionId)}/runs'
+              '/${SdkUtils.pathSegment('runAttempt', runAttempt)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getVercelCiJobRun',
@@ -634,7 +619,6 @@ Future<GetVercelCiJobRunResponse> getVercelCiJobRun(ClientConfig config,
           }))
       .data;
 }
-
 
 /// Lists the task definitions associated with a job run. Use `invocationId`, `attempt`, `jobDefinitionId`, and
 /// `runAttempt` to select the run. Each result includes its task definition identifier, name, operation, dependencies,
@@ -655,10 +639,10 @@ Future<ListVercelCiTaskDefinitionsResponse>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<ListVercelCiTaskDefinitionsResponse>('GET',
           '/v1/vercel-ci/invocations'
-'/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
-'/${SdkUtils.pathSegment('attempt', attempt)}/job-definitions'
-'/${SdkUtils.pathSegment('jobDefinitionId', jobDefinitionId)}/runs'
-'/${SdkUtils.pathSegment('runAttempt', runAttempt)}/task-definitions',
+              '/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
+              '/${SdkUtils.pathSegment('attempt', attempt)}/job-definitions'
+              '/${SdkUtils.pathSegment('jobDefinitionId', jobDefinitionId)}/runs'
+              '/${SdkUtils.pathSegment('runAttempt', runAttempt)}/task-definitions',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'listVercelCiTaskDefinitions',
@@ -672,7 +656,6 @@ Future<ListVercelCiTaskDefinitionsResponse>
           }))
       .data;
 }
-
 
 /// Lists the task runs for a job run. Use `invocationId`, `attempt`, `jobDefinitionId`, and `runAttempt` to select the
 /// job run, and use `taskRunAttempt` to filter the results by task run attempt. Each result includes task identifiers,
@@ -693,10 +676,10 @@ Future<ListVercelCiTaskRunsResponse> listVercelCiTaskRuns(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<ListVercelCiTaskRunsResponse>('GET',
           '/v1/vercel-ci/invocations'
-'/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
-'/${SdkUtils.pathSegment('attempt', attempt)}/job-definitions'
-'/${SdkUtils.pathSegment('jobDefinitionId', jobDefinitionId)}/runs'
-'/${SdkUtils.pathSegment('runAttempt', runAttempt)}/task-runs',
+              '/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
+              '/${SdkUtils.pathSegment('attempt', attempt)}/job-definitions'
+              '/${SdkUtils.pathSegment('jobDefinitionId', jobDefinitionId)}/runs'
+              '/${SdkUtils.pathSegment('runAttempt', runAttempt)}/task-runs',
           config: config,
           query: {
             'taskRunAttempt': taskRunAttempt,
@@ -714,7 +697,6 @@ Future<ListVercelCiTaskRunsResponse> listVercelCiTaskRuns(ClientConfig config,
           }))
       .data;
 }
-
 
 /// Retrieves log lines for a specific invocation attempt. Use `level` to filter the results to one or more log levels,
 /// such as `warn` or `error`. Each returned line includes its level, timestamp, and message.
@@ -738,8 +720,8 @@ Future<GetVercelCiInvocationLogsResponse>
 
   return (await sdkRequest<GetVercelCiInvocationLogsResponse>('GET',
           '/v1/vercel-ci/invocations'
-'/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
-'/${SdkUtils.pathSegment('attempt', attempt)}/logs',
+              '/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
+              '/${SdkUtils.pathSegment('attempt', attempt)}/logs',
           config: config,
           query: {'level': level, 'teamId': teamId, 'slug': slug},
           operationId: 'getVercelCiInvocationLogs',
@@ -753,7 +735,6 @@ Future<GetVercelCiInvocationLogsResponse>
           }))
       .data;
 }
-
 
 /// Lists log lines for tasks in a specific invocation attempt, grouped by task. Use `task`, `conclusion`, and `level`
 /// to filter the results, or use `search` to return only tasks with matching lines. Search returns at most 1,000
@@ -798,8 +779,8 @@ Future<GetVercelCiTaskLogsResponse> getVercelCiTaskLogs(ClientConfig config,
 
   return (await sdkRequest<GetVercelCiTaskLogsResponse>('GET',
           '/v1/vercel-ci/invocations'
-'/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
-'/${SdkUtils.pathSegment('attempt', attempt)}/task-logs',
+              '/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
+              '/${SdkUtils.pathSegment('attempt', attempt)}/task-logs',
           config: config,
           query: {
             'task': task,
@@ -821,7 +802,6 @@ Future<GetVercelCiTaskLogsResponse> getVercelCiTaskLogs(ClientConfig config,
           }))
       .data;
 }
-
 
 /// Searches task logs across multiple invocation attempts and returns only invocations and tasks with matching lines.
 /// Supply up to 50 unique invocation attempts in `invocation` and a search string in `search`; matching is
@@ -872,7 +852,6 @@ Future<SearchVercelCiLogsResponse> searchVercelCiLogs(ClientConfig config,
       .data;
 }
 
-
 /// Retrieves log lines for a specific job run attempt. Use `level` to filter the returned lines, or provide `since` to
 /// retrieve lines from a specified point. Set `follow` to 1 to request ongoing log output.
 ///
@@ -898,10 +877,10 @@ Future<GetVercelCiJobRunLogsResponse> getVercelCiJobRunLogs(ClientConfig config,
 
   return (await sdkRequest<GetVercelCiJobRunLogsResponse>('GET',
           '/v1/vercel-ci/invocations'
-'/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
-'/${SdkUtils.pathSegment('attempt', attempt)}/job-definitions'
-'/${SdkUtils.pathSegment('jobDefinitionId', jobDefinitionId)}/runs'
-'/${SdkUtils.pathSegment('runAttempt', runAttempt)}/logs',
+              '/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
+              '/${SdkUtils.pathSegment('attempt', attempt)}/job-definitions'
+              '/${SdkUtils.pathSegment('jobDefinitionId', jobDefinitionId)}/runs'
+              '/${SdkUtils.pathSegment('runAttempt', runAttempt)}/logs',
           config: config,
           query: {
             'follow': follow,
@@ -921,7 +900,6 @@ Future<GetVercelCiJobRunLogsResponse> getVercelCiJobRunLogs(ClientConfig config,
           }))
       .data;
 }
-
 
 /// Retrieves log lines for a specific task run attempt. Use `level` to filter the returned lines, or provide `since` to
 /// retrieve lines from a specified point. Set `follow` to 1 to stream newline-delimited JSON log lines until the task
@@ -955,12 +933,12 @@ Future<GetVercelCiTaskRunLogsResponse>
 
   return (await sdkRequest<GetVercelCiTaskRunLogsResponse>('GET',
           '/v1/vercel-ci/invocations'
-'/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
-'/${SdkUtils.pathSegment('attempt', attempt)}/job-definitions'
-'/${SdkUtils.pathSegment('jobDefinitionId', jobDefinitionId)}/runs'
-'/${SdkUtils.pathSegment('runAttempt', runAttempt)}/task-definitions'
-'/${SdkUtils.pathSegment('taskDefinitionId', taskDefinitionId)}/runs'
-'/${SdkUtils.pathSegment('taskRunAttempt', taskRunAttempt)}/logs',
+              '/${SdkUtils.pathSegment('invocationId', invocationId)}/attempts'
+              '/${SdkUtils.pathSegment('attempt', attempt)}/job-definitions'
+              '/${SdkUtils.pathSegment('jobDefinitionId', jobDefinitionId)}/runs'
+              '/${SdkUtils.pathSegment('runAttempt', runAttempt)}/task-definitions'
+              '/${SdkUtils.pathSegment('taskDefinitionId', taskDefinitionId)}/runs'
+              '/${SdkUtils.pathSegment('taskRunAttempt', taskRunAttempt)}/logs',
           config: config,
           query: {
             'follow': follow,

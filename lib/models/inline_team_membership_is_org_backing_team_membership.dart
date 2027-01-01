@@ -4,7 +4,6 @@
 part of 'inline.dart';
 
 // Inline operation models
-/// Optional enumerated value serialized in the `isOrgBackingTeamMembership` wire field.
 final class TeamMembershipIsOrgBackingTeamMembership {
 
   final bool value;
@@ -27,7 +26,6 @@ final class TeamMembershipIsOrgBackingTeamMembership {
 
 }
 
-/// Required enumerated value serialized in the `origin` wire field.
 final class TeamMembershipJoinedFromOrigin {
 
   final String value;
@@ -66,7 +64,6 @@ final class TeamMembershipJoinedFromOrigin {
 
 }
 
-/// Required enumerated value serialized in the `role` wire field.
 final class TeamMembershipRole {
 
   final String value;
@@ -94,7 +91,6 @@ final class TeamMembershipRole {
 
 }
 
-/// Required enumerated value serialized in the `teamPermissions[]` wire field.
 final class TeamMembershipTeamPermissionsItem {
 
   final String value;
@@ -133,7 +129,6 @@ final class TeamMembershipTeamPermissionsItem {
 
 }
 
-/// Required enumerated value serialized in the `teamRoles[]` wire field.
 final class TeamMembershipTeamRolesItem {
 
   final String value;
@@ -161,7 +156,6 @@ final class TeamMembershipTeamRolesItem {
 
 }
 
-/// Required enumerated value serialized in the `preference` wire field.
 final class TeamNsnbConfigPreference {
 
   final String value;
@@ -206,7 +200,6 @@ final class TeamPlatform {
 
 }
 
-/// Optional enumerated value serialized in the `enabled` wire field.
 final class TeamRemoteCachingEnabled {
 
   final bool value;
@@ -252,7 +245,6 @@ final class TeamRequireVerifiedCommits {
 
 }
 
-/// Optional enumerated value serialized in the `enhancedBuilds` wire field.
 final class TeamResourceConfigBuildEntitlementsEnhancedBuilds {
 
   final bool value;
@@ -271,6 +263,32 @@ final class TeamResourceConfigBuildEntitlementsEnhancedBuilds {
 
   @override
   bool operator ==(Object other) => other is TeamResourceConfigBuildEntitlementsEnhancedBuilds && other.value == value;
+
+  @override int get hashCode => value.hashCode;
+
+}
+
+/// Default build machine type for new builds
+final class TeamResourceConfigBuildMachineDefault {
+
+  final String value;
+
+  const TeamResourceConfigBuildMachineDefault._(this.value);
+
+  factory TeamResourceConfigBuildMachineDefault.fromJson(String value) =>
+    TeamResourceConfigBuildMachineDefault._(value);
+
+  static const basic = TeamResourceConfigBuildMachineDefault._('basic');
+  static const elastic = TeamResourceConfigBuildMachineDefault._('elastic');
+  static const enhanced = TeamResourceConfigBuildMachineDefault._('enhanced');
+  static const standard = TeamResourceConfigBuildMachineDefault._('standard');
+  static const turbo = TeamResourceConfigBuildMachineDefault._('turbo');
+
+  String toJson() => value;
+
+  @override String toString() => value.toString();
+
+  @override bool operator ==(Object other) => other is TeamResourceConfigBuildMachineDefault && other.value == value;
 
   @override int get hashCode => value.hashCode;
 

@@ -93,7 +93,6 @@ Future<ListProjectsResponse> listProjects(ClientConfig config,
       .data;
 }
 
-
 /// Retrieves the OpenTelemetry trace associated with a Vercel CLI request. Provide the project identifier and request
 /// identifier to locate the trace. The response includes the trace spans and identifier, and may include resource data
 /// and a root span identifier.
@@ -127,7 +126,6 @@ Future<GetProjectTraceResponse> getProjectTrace(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Creates a project with a required `name` and optional settings for its framework, build commands, environment
 /// variables, Git connection, and sandbox regions. Supply only the settings you want to configure; supported build and
@@ -264,7 +262,6 @@ Future<CreateProjectResponse> createProject(ClientConfig config,
       .data;
 }
 
-
 /// Creates an OIDC token for a project identified by its ID or name. Provide the project identifier and optionally
 /// specify a `source` to identify what is calling the endpoint. The response contains the generated token.
 ///
@@ -296,7 +293,6 @@ Future<GetProjectTokenResponse> getProjectToken(ClientConfig config,
       .data;
 }
 
-
 /// Creates a short-lived HS256 JWT scoped to a deployment hostname. Supply the project identifier and deployment
 /// hostname in the request body to define the token scope. The Vercel CLI presents the token to the proxy with requests
 /// it wants traced.
@@ -325,7 +321,6 @@ Future<CreateTraceSessionResponse> createTraceSession(ClientConfig config,
       .data;
 }
 
-
 /// Retrieves project information using the project's ID or name. Use the `teamId` or `slug` query parameter to make the
 /// request on behalf of a team.
 ///
@@ -348,7 +343,6 @@ Future<GetProjectsResponse> getProjects(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Updates configuration fields for a project identified by its ID or name. Submit the settings you want to change;
 /// supported build and install commands can be set to `null` for automatic detection. The response contains the updated
@@ -420,8 +414,6 @@ Future<GetProjectsResponse> getProjects(ClientConfig config,
 /// [trustedIps] Restricts access to deployments based on the incoming request
 ///   IP address
 /// [trustedSources] Deployment Protection Trusted Sources
-/// [deploymentPolicy] Typed representation of the
-///   `UpdateProjectRequestDeploymentPolicy` API schema.
 /// [optionsAllowlist] Specify a list of paths that should not be protected by
 ///   Deployment Protection to enable Cors preflight requests
 /// [connectConfigurations] The list of connections from project environments to
@@ -580,7 +572,6 @@ Future<UpdateProjectResponse> updateProject(ClientConfig config,
       .data;
 }
 
-
 /// Deletes a project identified by its ID or name. Use the `teamId` or `slug` query parameter to make the request on
 /// behalf of a team. A 204 response confirms the project was removed.
 ///
@@ -603,7 +594,6 @@ Future<void> deleteProject(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Uploads an image to use as the avatar for a project identified by its ID or name. Send the raw image bytes and
 /// declare the image type with the `Content-Type` header; accepted formats are JPG, PNG, and SVG. SVG images are
@@ -636,7 +626,6 @@ Future<UploadProjectAvatarResponse> uploadProjectAvatar(ClientConfig config,
       .data;
 }
 
-
 /// Removes the avatar assignment from a project identified by its ID or name. This clears the project's avatar field so
 /// a later production deployment can run avatar auto-detection again, but it does not delete the stored image. The
 /// response returns the updated project.
@@ -661,7 +650,6 @@ Future<DeleteProjectAvatarResponse> deleteProjectAvatar(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists domains associated with a project. Use the query parameters to filter by environment, branch, redirect, or
 /// verification status, and to control the result limit and sort order.
@@ -725,7 +713,6 @@ Future<ListProjectsDomainsResponse> listProjectsDomains(ClientConfig config,
       .data;
 }
 
-
 /// Retrieves a domain associated with a project. Use the project identifier or name and the domain name to identify the
 /// domain and inspect its configuration and verification status.
 ///
@@ -743,7 +730,7 @@ Future<GetProjectDomainResponse> getProjectDomain(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetProjectDomainResponse>('GET',
           '/v9/projects/${SdkUtils.pathSegment('idOrName', idOrName)}/domains'
-'/${SdkUtils.pathSegment('domain', domain)}',
+              '/${SdkUtils.pathSegment('domain', domain)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getProjectDomain',
@@ -751,7 +738,6 @@ Future<GetProjectDomainResponse> getProjectDomain(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Updates a project domain’s configuration, including its Git branch association and redirect settings. Supply only
 /// the configuration fields you want to change; `redirectStatusCode` accepts 301, 302, 307, 308, or null.
@@ -780,7 +766,7 @@ Future<UpdateProjectDomainResponse> updateProjectDomain(ClientConfig config,
 
   return (await sdkRequest<UpdateProjectDomainResponse>('PATCH',
           '/v9/projects/${SdkUtils.pathSegment('idOrName', idOrName)}/domains'
-'/${SdkUtils.pathSegment('domain', domain)}',
+              '/${SdkUtils.pathSegment('domain', domain)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -793,7 +779,6 @@ Future<UpdateProjectDomainResponse> updateProjectDomain(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Removes a domain from a project. Set `removeRedirects` to also remove project domains that redirect to the domain
 /// being deleted.
@@ -816,7 +801,7 @@ Future<Map<String, dynamic>> removeProjectDomain(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<Map<String, dynamic>>('DELETE',
           '/v9/projects/${SdkUtils.pathSegment('idOrName', idOrName)}/domains'
-'/${SdkUtils.pathSegment('domain', domain)}',
+              '/${SdkUtils.pathSegment('domain', domain)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'removeRedirects': SdkUtils.optional(removeRedirects)},
@@ -825,7 +810,6 @@ Future<Map<String, dynamic>> removeProjectDomain(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Creates a project-domain association for a project. Provide the domain name and optionally configure its Git branch,
 /// custom environment, or redirect; an unverified domain must complete the returned verification challenge before it
@@ -877,7 +861,6 @@ Future<AddProjectDomainResponse> addProjectDomain(ClientConfig config,
       .data;
 }
 
-
 /// Moves a domain from one project to another and can move the domain's redirects with it. Supply the target
 /// `projectId`; optionally set `gitBranch`, `redirect`, or `redirectStatusCode` to configure the domain on the
 /// destination project.
@@ -909,7 +892,7 @@ Future<MoveProjectDomainResponse> moveProjectDomain(ClientConfig config,
 
   return (await sdkRequest<MoveProjectDomainResponse>('POST',
           '/v1/projects/${SdkUtils.pathSegment('idOrName', idOrName)}/domains'
-'/${SdkUtils.pathSegment('domain', domain)}/move',
+              '/${SdkUtils.pathSegment('domain', domain)}/move',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -923,7 +906,6 @@ Future<MoveProjectDomainResponse> moveProjectDomain(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Verifies a project domain by checking its verification challenge when the domain is not yet verified. Use this
 /// operation after completing one of the challenges associated with the domain.
@@ -943,7 +925,7 @@ Future<VerifyProjectDomainResponse> verifyProjectDomain(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<VerifyProjectDomainResponse>('POST',
           '/v9/projects/${SdkUtils.pathSegment('idOrName', idOrName)}/domains'
-'/${SdkUtils.pathSegment('domain', domain)}/verify',
+              '/${SdkUtils.pathSegment('domain', domain)}/verify',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'verifyProjectDomain',
@@ -951,7 +933,6 @@ Future<VerifyProjectDomainResponse> verifyProjectDomain(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists environment variables for a project, identified by its project ID or name. Use `gitBranch` to filter
 /// preview-target variables by branch, or select a custom environment with `customEnvironmentId` or
@@ -1002,7 +983,6 @@ Future<FilterProjectEnvsResponse> filterProjectEnvs(ClientConfig config,
       .data;
 }
 
-
 /// Creates one or more environment variables for a project. Provide `key`, `value`, and `type`, and specify either
 /// `target` or `customEnvironmentIds`; use `upsert` to update an existing variable instead of creating a duplicate.
 ///
@@ -1033,7 +1013,6 @@ Future<CreateProjectEnvResponse> createProjectEnv(ClientConfig config,
       .data;
 }
 
-
 /// Retrieves an environment variable for a project, including its decrypted value when available. Use the project
 /// identifier or name together with the environment variable's unique ID to select the variable.
 ///
@@ -1051,7 +1030,7 @@ Future<GetProjectEnvResponse> getProjectEnv(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetProjectEnvResponse>('GET',
           '/v1/projects/${SdkUtils.pathSegment('idOrName', idOrName)}/env'
-'/${SdkUtils.pathSegment('id', id)}',
+              '/${SdkUtils.pathSegment('id', id)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getProjectEnv',
@@ -1059,7 +1038,6 @@ Future<GetProjectEnvResponse> getProjectEnv(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a specific environment variable from a project. Identify the project and variable in the path, and use
 /// `customEnvironmentId` when the removal applies to a particular custom environment.
@@ -1082,7 +1060,7 @@ Future<RemoveProjectEnvResponse> removeProjectEnv(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<RemoveProjectEnvResponse>('DELETE',
           '/v9/projects/${SdkUtils.pathSegment('idOrName', idOrName)}/env'
-'/${SdkUtils.pathSegment('id', id)}',
+              '/${SdkUtils.pathSegment('id', id)}',
           config: config,
           query: {
             'customEnvironmentId': customEnvironmentId,
@@ -1094,7 +1072,6 @@ Future<RemoveProjectEnvResponse> removeProjectEnv(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Updates an environment variable belonging to a project. Send only the properties you want to change, such as
 /// `value`, `target`, or `comment`; the schema does not require any particular body property.
@@ -1137,7 +1114,7 @@ Future<EditProjectEnvResponse> editProjectEnv(ClientConfig config,
 
   return (await sdkRequest<EditProjectEnvResponse>('PATCH',
           '/v9/projects/${SdkUtils.pathSegment('idOrName', idOrName)}/env'
-'/${SdkUtils.pathSegment('id', id)}',
+              '/${SdkUtils.pathSegment('id', id)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -1154,7 +1131,6 @@ Future<EditProjectEnvResponse> editProjectEnv(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes multiple environment variables from a project in one request. Provide their IDs in the `ids` array, which
 /// must contain between 1 and 1,000 entries.
@@ -1184,7 +1160,6 @@ Future<BatchRemoveProjectEnvResponse> batchRemoveProjectEnv(ClientConfig config,
       .data;
 }
 
-
 /// Creates a request to transfer a project from one team to another. Use `idOrName` to identify the project, and
 /// optionally provide callback details to receive a signed webhook when the transfer is accepted. The response includes
 /// a transfer code that remains valid for 24 hours and can be used by another team to accept the request.
@@ -1212,7 +1187,7 @@ Future<CreateProjectTransferRequestResponse>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<CreateProjectTransferRequestResponse>('POST',
           '/projects/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/transfer-request',
+              '/transfer-request',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -1224,7 +1199,6 @@ Future<CreateProjectTransferRequestResponse>
           options: requestOptions))
       .data;
 }
-
 
 /// Accepts a project transfer request initiated by another team. Use the `code` from the transfer request and
 /// optionally set the new project name, paid features, or accepted policies. The transfer response includes the project
@@ -1265,7 +1239,6 @@ Future<AcceptProjectTransferRequestResponse>
       .data;
 }
 
-
 /// Updates a project's deployment protection automation bypass settings. Use `generate` to create a bypass, `revoke` to
 /// revoke one and optionally regenerate it, or `update` to change an existing bypass. If none of these actions is
 /// provided, the API generates a new random secret.
@@ -1291,7 +1264,7 @@ Future<UpdateProjectProtectionBypassResponse>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<UpdateProjectProtectionBypassResponse>('PATCH',
           '/v1/projects/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/protection-bypass',
+              '/protection-bypass',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -1304,7 +1277,6 @@ Future<UpdateProjectProtectionBypassResponse>
           options: requestOptions))
       .data;
 }
-
 
 /// Requests a rollback that points production traffic to a previous production deployment. Use `projectId` to identify
 /// the project and `deploymentId` to select the deployment to roll back to; optionally provide `description` to record
@@ -1325,7 +1297,7 @@ Future<void> requestRollback(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<void>('POST',
           '/v1/projects/${SdkUtils.pathSegment('projectId', projectId)}'
-'/rollback/${SdkUtils.pathSegment('deploymentId', deploymentId)}',
+              '/rollback/${SdkUtils.pathSegment('deploymentId', deploymentId)}',
           config: config,
           query: {'description': description, 'teamId': teamId, 'slug': slug},
           decoder: SdkResponseDecoder.empty,
@@ -1333,7 +1305,6 @@ Future<void> requestRollback(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Updates the reason recorded for a project rollback without changing its status. Supply the `description` field in
 /// the request body and identify the project and deployment in the path. The request body is optional.
@@ -1348,8 +1319,8 @@ Future<void> updateProjectsRollbackDescription(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<void>('PATCH',
           '/v1/projects/${SdkUtils.pathSegment('projectId', projectId)}'
-'/rollback/${SdkUtils.pathSegment('deploymentId', deploymentId)}'
-'/update-description',
+              '/rollback/${SdkUtils.pathSegment('deploymentId', deploymentId)}'
+              '/update-description',
           config: config,
           body: {'description': SdkUtils.optional(description)},
           decoder: SdkResponseDecoder.empty,
@@ -1357,7 +1328,6 @@ Future<void> updateProjectsRollbackDescription(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Updates the microfrontends settings for a project. Use the optional fields to change the project's group,
 /// enablement, default application, route, or observability routing configuration. The two routing options can only be
@@ -1393,7 +1363,7 @@ Future<UpdateMicrofrontendsResponse> updateMicrofrontends(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<UpdateMicrofrontendsResponse>('PATCH',
           '/v1/projects/${SdkUtils.pathSegment('projectId', projectId)}'
-'/microfrontends',
+              '/microfrontends',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -1409,7 +1379,6 @@ Future<UpdateMicrofrontendsResponse> updateMicrofrontends(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Triggers a production promotion for a deployment in a project. Identify the project and deployment in the path, and
 /// use `teamId` or `slug` to select the team context when needed. Promotion does not rebuild the deployment; use the
@@ -1428,7 +1397,7 @@ Future<void> requestPromote(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<void>('POST',
           '/v10/projects/${SdkUtils.pathSegment('projectId', projectId)}'
-'/promote/${SdkUtils.pathSegment('deploymentId', deploymentId)}',
+              '/promote/${SdkUtils.pathSegment('deploymentId', deploymentId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           decoder: SdkResponseDecoder.empty,
@@ -1436,7 +1405,6 @@ Future<void> requestPromote(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists aliases associated with the latest promotion request for a project and their mapping status. Use `since` and
 /// `until` to filter by creation time, and `failedOnly` to limit results to aliases that failed to map to the requested
@@ -1466,7 +1434,7 @@ Future<ListPromoteAliasesResponse> listPromoteAliases(ClientConfig config,
 
   return (await sdkRequest<ListPromoteAliasesResponse>('GET',
           '/v1/projects/${SdkUtils.pathSegment('projectId', projectId)}/promote'
-'/aliases',
+              '/aliases',
           config: config,
           query: {
             'limit': limit,
@@ -1481,7 +1449,6 @@ Future<ListPromoteAliasesResponse> listPromoteAliases(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Pauses a project identified by its project ID. Use `teamId` or `slug` to select the team context when needed. When
 /// the project disables automatic assignment of custom production domains, pausing also blocks its active production
@@ -1508,7 +1475,6 @@ Future<void> pauseProject(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Unpauses a project identified by its project ID. Use `teamId` or `slug` to select the team context when needed. When
 /// the project enables automatic assignment of custom production domains, unpausing also unblocks its active production

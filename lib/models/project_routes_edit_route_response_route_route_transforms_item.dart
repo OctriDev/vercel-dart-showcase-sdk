@@ -3,7 +3,6 @@
 
 part of 'project_routes_edit.dart';
 
-// project_routes_edit domain models
 class EditRouteResponseRouteRouteTransformsItemWithTargetTarget implements SdkJsonModel {
   final EditRouteResponseRouteRouteTransformsItemWithTargetTargetKey key;
 
@@ -178,29 +177,16 @@ sealed class EditRouteResponseRouteRouteTransformsItem extends SdkUnion {
   const EditRouteResponseRouteRouteTransformsItem();
   factory EditRouteResponseRouteRouteTransformsItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = EditRouteResponseRouteRouteTransformsItemWithTarget.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return EditRouteResponseRouteRouteTransformsItemWithTargetModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = EditRouteResponseRouteRouteTransformsItemRequestPath.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return EditRouteResponseRouteRouteTransformsItemRequestPathModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<EditRouteResponseRouteRouteTransformsItem>(json, [
+        () => EditRouteResponseRouteRouteTransformsItemWithTargetModel(
+          EditRouteResponseRouteRouteTransformsItemWithTarget.fromJson(json)
+        ),
+        () => EditRouteResponseRouteRouteTransformsItemRequestPathModel(
+          EditRouteResponseRouteRouteTransformsItemRequestPath.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return EditRouteResponseRouteRouteTransformsItemWithTargetModel(
-        EditRouteResponseRouteRouteTransformsItemWithTarget.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return EditRouteResponseRouteRouteTransformsItemRequestPathModel(
-        EditRouteResponseRouteRouteTransformsItemRequestPath.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for EditRouteResponseRouteRouteTransformsItem");
   }
 }

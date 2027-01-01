@@ -3,7 +3,6 @@
 
 part of 'projects_filter.dart';
 
-// projects_filter domain models
 sealed class FilterProjectEnvsResponseWithKeyTarget extends SdkUnion {
   const FilterProjectEnvsResponseWithKeyTarget();
   factory FilterProjectEnvsResponseWithKeyTarget.fromJson(Object? json) {

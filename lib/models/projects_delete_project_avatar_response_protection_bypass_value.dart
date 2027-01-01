@@ -3,7 +3,6 @@
 
 part of 'projects_delete.dart';
 
-// projects_delete domain models
 class DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass implements SdkJsonModel {
   final String configurationId;
   final double createdAt;
@@ -146,29 +145,16 @@ sealed class DeleteProjectAvatarResponseProtectionBypassValue extends SdkUnion {
   const DeleteProjectAvatarResponseProtectionBypassValue();
   factory DeleteProjectAvatarResponseProtectionBypassValue.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomation(value);
-        }
-      } catch (_) {}
-      try {
-        final value = DeleteProjectAvatarResponseProtectionBypassValueAutomationBypass.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseProtectionBypassValueAutomation(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<DeleteProjectAvatarResponseProtectionBypassValue>(json, [
+        () => DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomation(
+          DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass.fromJson(json)
+        ),
+        () => DeleteProjectAvatarResponseProtectionBypassValueAutomation(
+          DeleteProjectAvatarResponseProtectionBypassValueAutomationBypass.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomation(
-        DeleteProjectAvatarResponseProtectionBypassValueIntegrationAutomationBypass.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return DeleteProjectAvatarResponseProtectionBypassValueAutomation(
-        DeleteProjectAvatarResponseProtectionBypassValueAutomationBypass.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for DeleteProjectAvatarResponseProtectionBypassValue");
   }
 }

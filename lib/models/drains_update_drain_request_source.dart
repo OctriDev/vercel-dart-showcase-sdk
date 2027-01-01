@@ -3,7 +3,6 @@
 
 part of 'drains_update.dart';
 
-// drains_update domain models
 class UpdateDrainRequestSourceWithExternalResourceId implements SdkJsonModel {
   final String? kind;
   final String externalResourceId;
@@ -120,47 +119,20 @@ sealed class UpdateDrainRequestSource extends SdkUnion {
   const UpdateDrainRequestSource();
   factory UpdateDrainRequestSource.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateDrainRequestSourceWithExternalResourceId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateDrainRequestSourceWithExternalResourceIdModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateDrainRequestSourceWithResourceId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateDrainRequestSourceWithResourceIdModel(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateDrainRequestSourceWithKindAndKindIntegration.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateDrainRequestSourceWithKindAndKindIntegrationModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateDrainRequestSourceWithKindSelfServed.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateDrainRequestSourceWithKindSelfServedModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateDrainRequestSource>(json, [
+        () => UpdateDrainRequestSourceWithExternalResourceIdModel(
+          UpdateDrainRequestSourceWithExternalResourceId.fromJson(json)
+        ),
+        () => UpdateDrainRequestSourceWithResourceIdModel(UpdateDrainRequestSourceWithResourceId.fromJson(json)),
+        () => UpdateDrainRequestSourceWithKindAndKindIntegrationModel(
+          UpdateDrainRequestSourceWithKindAndKindIntegration.fromJson(json)
+        ),
+        () => UpdateDrainRequestSourceWithKindSelfServedModel(
+          UpdateDrainRequestSourceWithKindSelfServed.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateDrainRequestSourceWithExternalResourceIdModel(
-        UpdateDrainRequestSourceWithExternalResourceId.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateDrainRequestSourceWithResourceIdModel(
-        UpdateDrainRequestSourceWithResourceId.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateDrainRequestSourceWithKindAndKindIntegrationModel(
-        UpdateDrainRequestSourceWithKindAndKindIntegration.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateDrainRequestSourceWithKindSelfServedModel(
-        UpdateDrainRequestSourceWithKindSelfServed.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateDrainRequestSource");
   }
 }

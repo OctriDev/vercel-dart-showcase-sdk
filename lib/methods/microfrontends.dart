@@ -24,7 +24,6 @@ Future<Map<String, dynamic>> getMicrofrontendsGroups(ClientConfig config,
       .data;
 }
 
-
 /// Lists the projects in a microfrontends group. Use `groupId` to identify the group, and optionally use `teamId` or
 /// `slug` to specify the team context.
 ///
@@ -40,7 +39,7 @@ Future<GetMicrofrontendsInGroupResponse>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetMicrofrontendsInGroupResponse>('GET',
           '/v1/microfrontends/groups'
-'/${SdkUtils.pathSegment('groupId', groupId)}/projects',
+              '/${SdkUtils.pathSegment('groupId', groupId)}/projects',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getMicrofrontendsInGroup',
@@ -48,7 +47,6 @@ Future<GetMicrofrontendsInGroupResponse>
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves the microfrontends configuration for a specific deployment. Supply the deployment identifier and, when
 /// needed, `teamId` or `slug` to scope the request to a team.
@@ -66,7 +64,7 @@ Future<GetMicrofrontendsConfigResponse>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetMicrofrontendsConfigResponse>('GET',
           '/v1/microfrontends'
-'/${SdkUtils.pathSegment('deploymentId', deploymentId)}/config',
+              '/${SdkUtils.pathSegment('deploymentId', deploymentId)}/config',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getMicrofrontendsConfig',
@@ -74,7 +72,6 @@ Future<GetMicrofrontendsConfigResponse>
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves the production microfrontends configuration for a project. Identify the project with `projectIdOrName` and
 /// use `teamId` or `slug` to scope the request to a team when needed.
@@ -92,8 +89,8 @@ Future<GetMicrofrontendsConfigForProjectResponse>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetMicrofrontendsConfigForProjectResponse>('GET',
           '/v1/microfrontends/projects'
-'/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
-'/production-mfe-config',
+              '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
+              '/production-mfe-config',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getMicrofrontendsConfigForProject',
@@ -101,7 +98,6 @@ Future<GetMicrofrontendsConfigForProjectResponse>
           options: requestOptions))
       .data;
 }
-
 
 /// Creates a microfrontends group and attaches multiple projects in one request. Provide `groupName`, a `defaultApp`
 /// with a project ID, and `otherApplications` with the additional project IDs and optional routes.

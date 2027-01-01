@@ -3,7 +3,6 @@
 
 part of 'log_drains.dart';
 
-// log_drains domain models
 class ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServed
   implements SdkJsonModel {
   /// Informational marker for a system-owned default drain.
@@ -138,29 +137,18 @@ sealed class ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfi
   const ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSource();
   factory ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSource.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServed.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServedModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegration.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegration(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSource>(
+        json,
+        [
+          () => ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServedModel(
+            ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServed.fromJson(json)
+          ),
+          () => ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegration(
+            ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegration.fromJson(json)
+          ),
+        ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServedModel(
-        ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceSelfServed.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegration(
-        ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSourceIntegration.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for ListLogDrainsResponseObjectDrainsObjectListWithItemIntegrationConfigurationUriItemSource"
     );

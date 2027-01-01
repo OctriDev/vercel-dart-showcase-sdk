@@ -3,16 +3,12 @@
 
 part of 'domains_registrar_tld.dart';
 
-// domains_registrar_tld domain models
 // TldName = String
 
 /// The TLD is not currently supported.
 class TldNotSupported implements SdkJsonModel {
-  /// Required enumerated value serialized in the `status` wire field.
   final TldNotSupportedStatus status;
-  /// Required enumerated value serialized in the `code` wire field.
   final TldNotSupportedCode code;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
 
   const TldNotSupported({required this.status, required this.code, required this.message});

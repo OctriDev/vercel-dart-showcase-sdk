@@ -3,7 +3,6 @@
 
 part of 'kms.dart';
 
-// kms domain models
 sealed class CreateKmsSigningKeyBodyRevokePreviousAt extends SdkUnion {
   const CreateKmsSigningKeyBodyRevokePreviousAt();
   factory CreateKmsSigningKeyBodyRevokePreviousAt.fromJson(Object? json) {

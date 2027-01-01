@@ -3,7 +3,6 @@
 
 part of 'billing.dart';
 
-// billing domain models
 sealed class BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsEffectiveDate
   extends SdkUnion {
   const BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbPlanChangeOptionsEffectiveDate();

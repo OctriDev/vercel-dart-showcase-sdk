@@ -3,7 +3,6 @@
 
 part of 'projects_filter.dart';
 
-// projects_filter domain models
 class FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresHost implements SdkJsonModel {
   final String storeId;
   final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresHostType type;
@@ -296,194 +295,61 @@ sealed class FilterProjectEnvsResponseWithPaginationEnvsItemContentHint extends 
   const FilterProjectEnvsResponseWithPaginationEnvsItemContentHint();
   factory FilterProjectEnvsResponseWithPaginationEnvsItemContentHint.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiToken.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiTokenModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyToken.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyTokenModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteToken.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteTokenModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreIdModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKey.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKeyModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPooling.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPoolingModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrlModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUserModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresHostModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPassword.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPasswordModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresDatabase.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresDatabaseModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNoSsl.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNoSslModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = FilterProjectEnvsResponseWithPaginationEnvsItemContentHintIntegrationStoreSecret.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintIntegrationStoreSecretModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = FilterProjectEnvsResponseWithPaginationEnvsItemContentHintFlagsConnectionString.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintFlagsConnectionStringModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<FilterProjectEnvsResponseWithPaginationEnvsItemContentHint>(json, [
+        () => FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrlModel(
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrl.fromJson(json)
+        ),
+        () => FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrlModel(
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrl.fromJson(json)
+        ),
+        () => FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiTokenModel(
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiToken.fromJson(json)
+        ),
+        () => FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyTokenModel(
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyToken.fromJson(json)
+        ),
+        () => FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteTokenModel(
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteToken.fromJson(json)
+        ),
+        () => FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreIdModel(
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreId.fromJson(json)
+        ),
+        () => FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKeyModel(
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKey.fromJson(json)
+        ),
+        () => FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlModel(
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrl.fromJson(json)
+        ),
+        () => FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPoolingModel(
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPooling.fromJson(json)
+        ),
+        () => FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrlModel(
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrl.fromJson(json)
+        ),
+        () => FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUserModel(
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUser.fromJson(json)
+        ),
+        () => FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresHostModel(
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresHost.fromJson(json)
+        ),
+        () => FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPasswordModel(
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPassword.fromJson(json)
+        ),
+        () => FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresDatabaseModel(
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresDatabase.fromJson(json)
+        ),
+        () => FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNoSslModel(
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNoSsl.fromJson(json)
+        ),
+        () => FilterProjectEnvsResponseWithPaginationEnvsItemContentHintIntegrationStoreSecretModel(
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintIntegrationStoreSecret.fromJson(json)
+        ),
+        () => FilterProjectEnvsResponseWithPaginationEnvsItemContentHintFlagsConnectionStringModel(
+          FilterProjectEnvsResponseWithPaginationEnvsItemContentHintFlagsConnectionString.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrlModel(
-        FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrlModel(
-        FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiTokenModel(
-        FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiToken.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyTokenModel(
-        FilterProjectEnvsResponseWithPaginationEnvsItemContentHintRedisRestApiReadOnlyToken.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteTokenModel(
-        FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobReadWriteToken.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreIdModel(
-        FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobStoreId.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKeyModel(
-        FilterProjectEnvsResponseWithPaginationEnvsItemContentHintBlobWebhookPublicKey.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlModel(
-        FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPoolingModel(
-        FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNonPooling.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrlModel(
-        FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPrismaUrl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUserModel(
-        FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUser.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresHostModel(
-        FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPasswordModel(
-        FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPassword.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresDatabaseModel(
-        FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresDatabase.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNoSslModel(
-        FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresUrlNoSsl.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintIntegrationStoreSecretModel(
-        FilterProjectEnvsResponseWithPaginationEnvsItemContentHintIntegrationStoreSecret.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return FilterProjectEnvsResponseWithPaginationEnvsItemContentHintFlagsConnectionStringModel(
-        FilterProjectEnvsResponseWithPaginationEnvsItemContentHintFlagsConnectionString.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for FilterProjectEnvsResponseWithPaginationEnvsItemContentHint");
   }
 }
@@ -569,5 +435,19 @@ final class FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresHo
   extends FilterProjectEnvsResponseWithPaginationEnvsItemContentHint {
   final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresHost value;
   const FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresHostModel(this.value);
+  @override Object? toJson() => value.toJson();
+}
+
+final class FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPasswordModel
+  extends FilterProjectEnvsResponseWithPaginationEnvsItemContentHint {
+  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPassword value;
+  const FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresPasswordModel(this.value);
+  @override Object? toJson() => value.toJson();
+}
+
+final class FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresDatabaseModel
+  extends FilterProjectEnvsResponseWithPaginationEnvsItemContentHint {
+  final FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresDatabase value;
+  const FilterProjectEnvsResponseWithPaginationEnvsItemContentHintPostgresDatabaseModel(this.value);
   @override Object? toJson() => value.toJson();
 }

@@ -3,7 +3,6 @@
 
 part of 'teams.dart';
 
-// teams domain models
 sealed class TeamDisableHardAutoBlocks extends SdkUnion {
   const TeamDisableHardAutoBlocks();
   factory TeamDisableHardAutoBlocks.fromJson(Object? json) {

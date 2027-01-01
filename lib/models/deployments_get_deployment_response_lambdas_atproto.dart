@@ -3,7 +3,6 @@
 
 part of 'deployments_get_deployment_response.dart';
 
-// deployments_get_deployment_response domain models
 class GetDeploymentResponseLambdasAtprotoWithEnabledFalse implements SdkJsonModel {
   final GetDeploymentResponseLambdasAtprotoWithEnabledFalseEnabled enabled;
 
@@ -147,29 +146,16 @@ sealed class GetDeploymentResponseLambdasAtproto extends SdkUnion {
   const GetDeploymentResponseLambdasAtproto();
   factory GetDeploymentResponseLambdasAtproto.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = GetDeploymentResponseLambdasAtprotoWithEnabledFalse.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasAtprotoWithEnabledFalseModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = GetDeploymentResponseLambdasAtprotoWithSubscription.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetDeploymentResponseLambdasAtprotoWithSubscriptionModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetDeploymentResponseLambdasAtproto>(json, [
+        () => GetDeploymentResponseLambdasAtprotoWithEnabledFalseModel(
+          GetDeploymentResponseLambdasAtprotoWithEnabledFalse.fromJson(json)
+        ),
+        () => GetDeploymentResponseLambdasAtprotoWithSubscriptionModel(
+          GetDeploymentResponseLambdasAtprotoWithSubscription.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetDeploymentResponseLambdasAtprotoWithEnabledFalseModel(
-        GetDeploymentResponseLambdasAtprotoWithEnabledFalse.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetDeploymentResponseLambdasAtprotoWithSubscriptionModel(
-        GetDeploymentResponseLambdasAtprotoWithSubscription.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetDeploymentResponseLambdasAtproto");
   }
 }

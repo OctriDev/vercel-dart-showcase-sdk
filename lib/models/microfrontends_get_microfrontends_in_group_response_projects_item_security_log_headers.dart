@@ -3,7 +3,6 @@
 
 part of 'microfrontends.dart';
 
-// microfrontends domain models
 sealed class GetMicrofrontendsInGroupResponseProjectsItemSecurityLogHeaders extends SdkUnion {
   const GetMicrofrontendsInGroupResponseProjectsItemSecurityLogHeaders();
   factory GetMicrofrontendsInGroupResponseProjectsItemSecurityLogHeaders.fromJson(Object? json) {

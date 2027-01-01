@@ -3,7 +3,6 @@
 
 part of 'projects_update_microfrontends.dart';
 
-// projects_update_microfrontends domain models
 class UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderValue implements SdkJsonModel {
   final String eq;
 
@@ -172,29 +171,16 @@ sealed class UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItem extend
   const UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItem();
   factory UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeader.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItem>(json, [
+        () => UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderModel(
+          UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeader.fromJson(json)
+        ),
+        () => UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostModel(
+          UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHost.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeaderModel(
-        UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHeader.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHostModel(
-        UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItemHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateMicrofrontendsResponseInternalRoutesItemWithHasHasItem");
   }
 }

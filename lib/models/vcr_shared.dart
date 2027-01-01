@@ -3,7 +3,6 @@
 
 part of 'vcr.dart';
 
-// vcr domain models
 /// A Vercel Container Registry repository.
 class VcrRepository implements SdkJsonModel {
   /// ISO 8601 timestamp of when the repository was created.

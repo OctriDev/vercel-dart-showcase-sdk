@@ -3,16 +3,10 @@
 
 part of 'vercel_ci_get_vercel_ci.dart';
 
-// vercel_ci_get_vercel_ci domain models
-/// Required object value serialized in the `error` wire field.
 class GetVercelCiInvocationTreeRateLimitErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
-  /// Required `number` value serialized in the `limit` wire field.
   final double limit;
 
   const GetVercelCiInvocationTreeRateLimitErrorError({
@@ -58,9 +52,7 @@ class GetVercelCiInvocationTreeRateLimitErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `GetVercelCiInvocationTreeRateLimitError` API schema.
 class GetVercelCiInvocationTreeRateLimitError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final GetVercelCiInvocationTreeRateLimitErrorError error;
 
   const GetVercelCiInvocationTreeRateLimitError({required this.error});

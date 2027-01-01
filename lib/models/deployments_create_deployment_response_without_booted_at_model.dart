@@ -3,30 +3,16 @@
 
 part of 'deployments_create_deployment_response.dart';
 
-// deployments_create_deployment_response domain models
 sealed class CreateDeploymentResponse extends SdkUnion {
   const CreateDeploymentResponse();
   factory CreateDeploymentResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateDeploymentResponseWithoutBootedAt.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateDeploymentResponseWithoutBootedAtModel(value); }
-      } catch (_) {}
-      try {
-        final value = CreateDeploymentResponseLambdas.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateDeploymentResponseLambdasModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateDeploymentResponse>(json, [
+        () => CreateDeploymentResponseWithoutBootedAtModel(CreateDeploymentResponseWithoutBootedAt.fromJson(json)),
+        () => CreateDeploymentResponseLambdasModel(CreateDeploymentResponseLambdas.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateDeploymentResponseWithoutBootedAtModel(
-        CreateDeploymentResponseWithoutBootedAt.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDeploymentResponseLambdasModel(
-        CreateDeploymentResponseLambdas.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateDeploymentResponse");
   }
 }

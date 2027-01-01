@@ -3,7 +3,6 @@
 
 part of 'environment.dart';
 
-// environment domain models
 sealed class UpdateSharedEnvVariableResponseFailedItemErrorTarget extends SdkUnion {
   const UpdateSharedEnvVariableResponseFailedItemErrorTarget();
   factory UpdateSharedEnvVariableResponseFailedItemErrorTarget.fromJson(Object? json) {
@@ -191,29 +190,16 @@ sealed class UpdateSharedEnvVariableResponseUpdatedItemLastEditedByPrincipal ext
   const UpdateSharedEnvVariableResponseUpdatedItemLastEditedByPrincipal();
   factory UpdateSharedEnvVariableResponseUpdatedItemLastEditedByPrincipal.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateSharedEnvVariableResponseUpdatedItemLastEditedByPrincipalUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateSharedEnvVariableResponseUpdatedItemLastEditedByPrincipalUserModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateSharedEnvVariableResponseUpdatedItemLastEditedByPrincipalApp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateSharedEnvVariableResponseUpdatedItemLastEditedByPrincipalAppModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateSharedEnvVariableResponseUpdatedItemLastEditedByPrincipal>(json, [
+        () => UpdateSharedEnvVariableResponseUpdatedItemLastEditedByPrincipalUserModel(
+          UpdateSharedEnvVariableResponseUpdatedItemLastEditedByPrincipalUser.fromJson(json)
+        ),
+        () => UpdateSharedEnvVariableResponseUpdatedItemLastEditedByPrincipalAppModel(
+          UpdateSharedEnvVariableResponseUpdatedItemLastEditedByPrincipalApp.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateSharedEnvVariableResponseUpdatedItemLastEditedByPrincipalUserModel(
-        UpdateSharedEnvVariableResponseUpdatedItemLastEditedByPrincipalUser.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateSharedEnvVariableResponseUpdatedItemLastEditedByPrincipalAppModel(
-        UpdateSharedEnvVariableResponseUpdatedItemLastEditedByPrincipalApp.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateSharedEnvVariableResponseUpdatedItemLastEditedByPrincipal");
   }
 }

@@ -3,7 +3,6 @@
 
 part of 'security_get_conditional.dart';
 
-// security_get_conditional domain models
 sealed class GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemValue extends SdkUnion {
   const GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemValue();
   factory GetConditionalBypassResponseWithOnlyResultResultItemConditionsItemValue.fromJson(Object? json) {

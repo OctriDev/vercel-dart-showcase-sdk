@@ -3,7 +3,6 @@
 
 part of 'billing.dart';
 
-// billing domain models
 /// The line items that make up the Purchase Intent.
 class BuyCreditsResponseWithPurchaseIntentPurchaseIntentConfigurationOrbSubscriptionIntentOptionsLineItemsItem
   implements SdkJsonModel {

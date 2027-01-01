@@ -3,7 +3,6 @@
 
 part of 'feature_flags_list.dart';
 
-// feature_flags_list domain models
 /// The kind of flags to retrieve.
 final class ListTeamFlagsV2Kind {
 
@@ -32,19 +31,12 @@ sealed class ListTeamFlagsV2ResponseDataItem extends SdkUnion {
   const ListTeamFlagsV2ResponseDataItem();
   factory ListTeamFlagsV2ResponseDataItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = Flag.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListTeamFlagsV2ResponseDataItemFlag(value); }
-      } catch (_) {}
-      try {
-        final value = MarketplaceFlag.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListTeamFlagsV2ResponseDataItemMarketplaceFlag(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListTeamFlagsV2ResponseDataItem>(json, [
+        () => ListTeamFlagsV2ResponseDataItemFlag(Flag.fromJson(json)),
+        () => ListTeamFlagsV2ResponseDataItemMarketplaceFlag(MarketplaceFlag.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try { return ListTeamFlagsV2ResponseDataItemFlag(Flag.fromJson(json as Map<String, dynamic>)); } catch (_) {}
-    try {
-      return ListTeamFlagsV2ResponseDataItemMarketplaceFlag(MarketplaceFlag.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
     if (
       json is Map<String, dynamic> && json["typeName"] is String && !const {
         "flag",

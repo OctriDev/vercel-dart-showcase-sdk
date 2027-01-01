@@ -3,7 +3,6 @@
 
 part of 'sandboxes_update.dart';
 
-// sandboxes_update domain models
 /// Network access policy for the sandbox.\n Controls which external hosts the sandbox can communicate with.\n Use
 /// \"allow-all\" mode to allow all traffic, \"deny-all\" to block all traffic or \"custom\" to provide specific rules.
 class UpdateSandboxRequestNetworkPolicyWithMode implements SdkJsonModel {
@@ -153,25 +152,14 @@ sealed class UpdateSandboxRequestNetworkPolicy extends SdkUnion {
   const UpdateSandboxRequestNetworkPolicy();
   factory UpdateSandboxRequestNetworkPolicy.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateSandboxRequestNetworkPolicyWithMode.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateSandboxRequestNetworkPolicyWithModeModel(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateSandboxRequestNetworkPolicyWithAllow.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateSandboxRequestNetworkPolicyWithAllowModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateSandboxRequestNetworkPolicy>(json, [
+        () => UpdateSandboxRequestNetworkPolicyWithModeModel(UpdateSandboxRequestNetworkPolicyWithMode.fromJson(json)),
+        () => UpdateSandboxRequestNetworkPolicyWithAllowModel(
+          UpdateSandboxRequestNetworkPolicyWithAllow.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateSandboxRequestNetworkPolicyWithModeModel(
-        UpdateSandboxRequestNetworkPolicyWithMode.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateSandboxRequestNetworkPolicyWithAllowModel(
-        UpdateSandboxRequestNetworkPolicyWithAllow.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateSandboxRequestNetworkPolicy");
   }
 }

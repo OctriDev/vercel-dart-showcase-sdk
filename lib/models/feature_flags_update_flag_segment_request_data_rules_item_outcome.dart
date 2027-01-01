@@ -3,7 +3,6 @@
 
 part of 'feature_flags_update.dart';
 
-// feature_flags_update domain models
 class UpdateFlagSegmentRequestDataRulesItemOutcomeWithOnlyType implements SdkJsonModel {
   final dynamic type;
 
@@ -124,29 +123,16 @@ sealed class UpdateFlagSegmentRequestDataRulesItemOutcome extends SdkUnion {
   const UpdateFlagSegmentRequestDataRulesItemOutcome();
   factory UpdateFlagSegmentRequestDataRulesItemOutcome.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateFlagSegmentRequestDataRulesItemOutcomeWithOnlyType.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateFlagSegmentRequestDataRulesItemOutcomeWithOnlyTypeModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateFlagSegmentRequestDataRulesItemOutcomeWithBase.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateFlagSegmentRequestDataRulesItemOutcomeWithBaseModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateFlagSegmentRequestDataRulesItemOutcome>(json, [
+        () => UpdateFlagSegmentRequestDataRulesItemOutcomeWithOnlyTypeModel(
+          UpdateFlagSegmentRequestDataRulesItemOutcomeWithOnlyType.fromJson(json)
+        ),
+        () => UpdateFlagSegmentRequestDataRulesItemOutcomeWithBaseModel(
+          UpdateFlagSegmentRequestDataRulesItemOutcomeWithBase.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateFlagSegmentRequestDataRulesItemOutcomeWithOnlyTypeModel(
-        UpdateFlagSegmentRequestDataRulesItemOutcomeWithOnlyType.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateFlagSegmentRequestDataRulesItemOutcomeWithBaseModel(
-        UpdateFlagSegmentRequestDataRulesItemOutcomeWithBase.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateFlagSegmentRequestDataRulesItemOutcome");
   }
 }

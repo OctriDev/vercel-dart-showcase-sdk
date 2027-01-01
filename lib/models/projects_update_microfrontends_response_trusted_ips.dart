@@ -3,7 +3,6 @@
 
 part of 'projects_update_microfrontends.dart';
 
-// projects_update_microfrontends domain models
 class UpdateMicrofrontendsResponseTrustedIpsWithAddressesAddressesItem implements SdkJsonModel {
   final String? note;
   final String value;
@@ -142,29 +141,16 @@ sealed class UpdateMicrofrontendsResponseTrustedIps extends SdkUnion {
   const UpdateMicrofrontendsResponseTrustedIps();
   factory UpdateMicrofrontendsResponseTrustedIps.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateMicrofrontendsResponseTrustedIpsWithAddresses.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseTrustedIpsWithAddressesModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentType.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateMicrofrontendsResponseTrustedIps>(json, [
+        () => UpdateMicrofrontendsResponseTrustedIpsWithAddressesModel(
+          UpdateMicrofrontendsResponseTrustedIpsWithAddresses.fromJson(json)
+        ),
+        () => UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeModel(
+          UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentType.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateMicrofrontendsResponseTrustedIpsWithAddressesModel(
-        UpdateMicrofrontendsResponseTrustedIpsWithAddresses.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentTypeModel(
-        UpdateMicrofrontendsResponseTrustedIpsWithOnlyDeploymentType.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateMicrofrontendsResponseTrustedIps");
   }
 }

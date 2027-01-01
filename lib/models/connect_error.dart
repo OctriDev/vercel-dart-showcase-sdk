@@ -3,7 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
 /// Error details.
 class ConnectErrorError implements SdkJsonModel {
   /// Stable machine-readable error code.

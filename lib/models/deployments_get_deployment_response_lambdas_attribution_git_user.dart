@@ -3,7 +3,6 @@
 
 part of 'deployments_get_deployment_response.dart';
 
-// deployments_get_deployment_response domain models
 /// Git provider user associated with the commit author email (only set if resolved)
 class GetDeploymentResponseLambdasAttributionGitUser implements SdkJsonModel {
   final GetDeploymentResponseLambdasAttributionGitUserId id;

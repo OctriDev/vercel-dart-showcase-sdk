@@ -18,7 +18,6 @@ class CancelDeploymentResponse implements SdkJsonModel {
   final String? aliasFinal;
   final CancelDeploymentResponseAliasWarning? aliasWarning;
   final CancelDeploymentResponseAlwaysRefuseToBuild? alwaysRefuseToBuild;
-  /// Typed representation of the `CancelDeploymentResponseAtproto` API schema.
   final CancelDeploymentResponseAtproto? atproto;
   /// Attribution metadata for the deployment, linking commit author to git and Vercel users. Only populated when the
   /// `enable-deployment-attribution` flag is enabled.
@@ -51,7 +50,6 @@ class CancelDeploymentResponse implements SdkJsonModel {
   /// Information about the deployment creator
   final CancelDeploymentResponseCreator creator;
   final List<CancelDeploymentResponseCronsItem>? crons;
-  /// Typed representation of the `CancelDeploymentResponseCustomEnvironment` API schema.
   final CancelDeploymentResponseCustomEnvironment? customEnvironment;
   /// Computed field that is only available for deployments with a microfrontend configuration.
   final String? defaultRoute;
@@ -65,9 +63,7 @@ class CancelDeploymentResponse implements SdkJsonModel {
   final String? errorStep;
   final CancelDeploymentResponseFlags? flags;
   final Map<String, CancelDeploymentResponseFunctionsValue>? functions;
-  /// Typed representation of the `CancelDeploymentResponseGitRepo` API schema.
   final CancelDeploymentResponseGitRepo? gitRepo;
-  /// Typed representation of the `CancelDeploymentResponseGitSource` API schema.
   final CancelDeploymentResponseGitSource? gitSource;
   /// A string holding the unique ID of the deployment
   final String id;
@@ -85,7 +81,6 @@ class CancelDeploymentResponse implements SdkJsonModel {
   /// BYOC git flow. The deployment stays in INITIALIZING until /continue is called.
   final CancelDeploymentResponseManualProvisioning? manualProvisioning;
   final Map<String, String> meta;
-  /// Typed representation of the `CancelDeploymentResponseMicrofrontends` API schema.
   final CancelDeploymentResponseMicrofrontends? microfrontends;
   final String? monorepoManager;
   /// The name of the project associated with the deployment at the time that the deployment was created

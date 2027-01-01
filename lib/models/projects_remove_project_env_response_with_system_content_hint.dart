@@ -3,7 +3,6 @@
 
 part of 'projects_remove.dart';
 
-// projects_remove domain models
 class RemoveProjectEnvResponseWithSystemContentHintRedisUrl implements SdkJsonModel {
   final String storeId;
   final RemoveProjectEnvResponseWithSystemContentHintRedisUrlType type;

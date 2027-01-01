@@ -3,7 +3,6 @@
 
 part of 'teams.dart';
 
-// teams domain models
 class UpdateTeamBodySamlRolesValueObject implements SdkJsonModel {
   final String accessGroupId;
 

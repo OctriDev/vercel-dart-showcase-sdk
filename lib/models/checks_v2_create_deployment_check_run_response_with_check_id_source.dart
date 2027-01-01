@@ -3,7 +3,6 @@
 
 part of 'checks_v2.dart';
 
-// checks_v2 domain models
 class CreateDeploymentCheckRunResponseWithCheckIdSourceIntegration implements SdkJsonModel {
   final String? externalResourceId;
   final String integrationConfigurationId;
@@ -292,62 +291,25 @@ sealed class CreateDeploymentCheckRunResponseWithCheckIdSource extends SdkUnion 
   const CreateDeploymentCheckRunResponseWithCheckIdSource();
   factory CreateDeploymentCheckRunResponseWithCheckIdSource.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateDeploymentCheckRunResponseWithCheckIdSourceIntegration.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDeploymentCheckRunResponseWithCheckIdSourceIntegrationModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateDeploymentCheckRunResponseWithCheckIdSourceWebhook.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDeploymentCheckRunResponseWithCheckIdSourceWebhookModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateDeploymentCheckRunResponseWithCheckIdSourceGitProvider.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDeploymentCheckRunResponseWithCheckIdSourceGitProviderModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheck.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDeploymentCheckRunResponseWithCheckIdSourceVercelNative(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateDeploymentCheckRunResponseWithCheckIdSourceApi.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateDeploymentCheckRunResponseWithCheckIdSourceApiModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateDeploymentCheckRunResponseWithCheckIdSource>(json, [
+        () => CreateDeploymentCheckRunResponseWithCheckIdSourceIntegrationModel(
+          CreateDeploymentCheckRunResponseWithCheckIdSourceIntegration.fromJson(json)
+        ),
+        () => CreateDeploymentCheckRunResponseWithCheckIdSourceWebhookModel(
+          CreateDeploymentCheckRunResponseWithCheckIdSourceWebhook.fromJson(json)
+        ),
+        () => CreateDeploymentCheckRunResponseWithCheckIdSourceGitProviderModel(
+          CreateDeploymentCheckRunResponseWithCheckIdSourceGitProvider.fromJson(json)
+        ),
+        () => CreateDeploymentCheckRunResponseWithCheckIdSourceVercelNative(
+          CreateDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheck.fromJson(json)
+        ),
+        () => CreateDeploymentCheckRunResponseWithCheckIdSourceApiModel(
+          CreateDeploymentCheckRunResponseWithCheckIdSourceApi.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateDeploymentCheckRunResponseWithCheckIdSourceIntegrationModel(
-        CreateDeploymentCheckRunResponseWithCheckIdSourceIntegration.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDeploymentCheckRunResponseWithCheckIdSourceWebhookModel(
-        CreateDeploymentCheckRunResponseWithCheckIdSourceWebhook.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDeploymentCheckRunResponseWithCheckIdSourceGitProviderModel(
-        CreateDeploymentCheckRunResponseWithCheckIdSourceGitProvider.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDeploymentCheckRunResponseWithCheckIdSourceVercelNative(
-        CreateDeploymentCheckRunResponseWithCheckIdSourceVercelNativeCheck.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateDeploymentCheckRunResponseWithCheckIdSourceApiModel(
-        CreateDeploymentCheckRunResponseWithCheckIdSourceApi.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateDeploymentCheckRunResponseWithCheckIdSource");
   }
 }

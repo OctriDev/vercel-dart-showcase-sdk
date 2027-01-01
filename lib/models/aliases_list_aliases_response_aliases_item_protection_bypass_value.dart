@@ -3,7 +3,6 @@
 
 part of 'aliases.dart';
 
-// aliases domain models
 /// The protection bypass for the alias
 class ListAliasesResponseAliasesItemProtectionBypassValueShareableLink implements SdkJsonModel {
   final double createdAt;
@@ -248,51 +247,22 @@ sealed class ListAliasesResponseAliasesItemProtectionBypassValue extends SdkUnio
   const ListAliasesResponseAliasesItemProtectionBypassValue();
   factory ListAliasesResponseAliasesItemProtectionBypassValue.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = ListAliasesResponseAliasesItemProtectionBypassValueShareableLink.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListAliasesResponseAliasesItemProtectionBypassValueShareableLinkModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListAliasesResponseAliasesItemProtectionBypassValueUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListAliasesResponseAliasesItemProtectionBypassValueUserModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverride.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListAliasesResponseAliasesItemProtectionBypassValueAliasOverride(value);
-        }
-      } catch (_) {}
-      try {
-        final value = ListAliasesResponseAliasesItemProtectionBypassValueEmailInvite.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return ListAliasesResponseAliasesItemProtectionBypassValueEmailInviteModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListAliasesResponseAliasesItemProtectionBypassValue>(json, [
+        () => ListAliasesResponseAliasesItemProtectionBypassValueShareableLinkModel(
+          ListAliasesResponseAliasesItemProtectionBypassValueShareableLink.fromJson(json)
+        ),
+        () => ListAliasesResponseAliasesItemProtectionBypassValueUserModel(
+          ListAliasesResponseAliasesItemProtectionBypassValueUser.fromJson(json)
+        ),
+        () => ListAliasesResponseAliasesItemProtectionBypassValueAliasOverride(
+          ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverride.fromJson(json)
+        ),
+        () => ListAliasesResponseAliasesItemProtectionBypassValueEmailInviteModel(
+          ListAliasesResponseAliasesItemProtectionBypassValueEmailInvite.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return ListAliasesResponseAliasesItemProtectionBypassValueShareableLinkModel(
-        ListAliasesResponseAliasesItemProtectionBypassValueShareableLink.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListAliasesResponseAliasesItemProtectionBypassValueUserModel(
-        ListAliasesResponseAliasesItemProtectionBypassValueUser.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListAliasesResponseAliasesItemProtectionBypassValueAliasOverride(
-        ListAliasesResponseAliasesItemProtectionBypassValueAliasProtectionOverride.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return ListAliasesResponseAliasesItemProtectionBypassValueEmailInviteModel(
-        ListAliasesResponseAliasesItemProtectionBypassValueEmailInvite.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for ListAliasesResponseAliasesItemProtectionBypassValue");
   }
 }

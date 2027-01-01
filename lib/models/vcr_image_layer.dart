@@ -3,24 +3,15 @@
 
 part of 'vcr.dart';
 
-// vcr domain models
-/// Required object value serialized in the `layers[]` wire field.
 class VcrImageLayerFrom implements SdkJsonModel {
-  /// Required `string` value serialized in the `createdBy` wire field.
   final String? createdBy;
-  /// Required `string` value serialized in the `digest` wire field.
   final String? digest;
   /// Docker/OCI build instruction associated with an image layer.
   final VcrImageLayerFromOperation operation;
-  /// Required `number` value serialized in the `sizeBytes` wire field.
   final double? sizeBytes;
-  /// Required `string` value serialized in the `baseImage` wire field.
   final String? baseImage;
-  /// Required array value serialized in the `collapsedDigests` wire field.
   final List<String> collapsedDigests;
-  /// Required `number` value serialized in the `collapsedLayerCount` wire field.
   final double collapsedLayerCount;
-  /// Required enumerated value serialized in the `type` wire field.
   final VcrImageLayerFromType type;
 
   const VcrImageLayerFrom({
@@ -104,19 +95,13 @@ class VcrImageLayerFrom implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `layers[]` wire field.
 class VcrImageLayerRun implements SdkJsonModel {
-  /// Required `string` value serialized in the `createdBy` wire field.
   final String? createdBy;
-  /// Required `string` value serialized in the `digest` wire field.
   final String? digest;
   /// Docker/OCI build instruction associated with an image layer.
   final VcrImageLayerRunOperation operation;
-  /// Required `number` value serialized in the `sizeBytes` wire field.
   final double? sizeBytes;
-  /// Required `string` value serialized in the `command` wire field.
   final String? command;
-  /// Required enumerated value serialized in the `type` wire field.
   final VcrImageLayerRunType type;
 
   const VcrImageLayerRun({
@@ -179,19 +164,13 @@ class VcrImageLayerRun implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `layers[]` wire field.
 class VcrImageLayerEnv implements SdkJsonModel {
-  /// Required `string` value serialized in the `createdBy` wire field.
   final String? createdBy;
-  /// Required `string` value serialized in the `digest` wire field.
   final String? digest;
   /// Docker/OCI build instruction associated with an image layer.
   final VcrImageLayerEnvOperation operation;
-  /// Required `number` value serialized in the `sizeBytes` wire field.
   final double? sizeBytes;
-  /// Required `string` value serialized in the `env` wire field.
   final String? env;
-  /// Required enumerated value serialized in the `type` wire field.
   final VcrImageLayerEnvType type;
 
   const VcrImageLayerEnv({
@@ -254,19 +233,13 @@ class VcrImageLayerEnv implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `layers[]` wire field.
 class VcrImageLayerWithValue implements SdkJsonModel {
-  /// Required `string` value serialized in the `createdBy` wire field.
   final String? createdBy;
-  /// Required `string` value serialized in the `digest` wire field.
   final String? digest;
   /// Docker/OCI build instruction associated with an image layer.
   final VcrImageLayerWithValueOperation operation;
-  /// Required `number` value serialized in the `sizeBytes` wire field.
   final double? sizeBytes;
-  /// Required enumerated value serialized in the `type` wire field.
   final VcrImageLayerWithValueType type;
-  /// Required `string` value serialized in the `value` wire field.
   final String? value;
 
   const VcrImageLayerWithValue({
@@ -333,29 +306,14 @@ sealed class VcrImageLayer extends SdkUnion {
   const VcrImageLayer();
   factory VcrImageLayer.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = VcrImageLayerFrom.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return VcrImageLayerFromModel(value); }
-      } catch (_) {}
-      try {
-        final value = VcrImageLayerRun.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return VcrImageLayerRunModel(value); }
-      } catch (_) {}
-      try {
-        final value = VcrImageLayerEnv.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return VcrImageLayerEnvModel(value); }
-      } catch (_) {}
-      try {
-        final value = VcrImageLayerWithValue.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return VcrImageLayerWithValueModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<VcrImageLayer>(json, [
+        () => VcrImageLayerFromModel(VcrImageLayerFrom.fromJson(json)),
+        () => VcrImageLayerRunModel(VcrImageLayerRun.fromJson(json)),
+        () => VcrImageLayerEnvModel(VcrImageLayerEnv.fromJson(json)),
+        () => VcrImageLayerWithValueModel(VcrImageLayerWithValue.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try { return VcrImageLayerFromModel(VcrImageLayerFrom.fromJson(json as Map<String, dynamic>)); } catch (_) {}
-    try { return VcrImageLayerRunModel(VcrImageLayerRun.fromJson(json as Map<String, dynamic>)); } catch (_) {}
-    try { return VcrImageLayerEnvModel(VcrImageLayerEnv.fromJson(json as Map<String, dynamic>)); } catch (_) {}
-    try {
-      return VcrImageLayerWithValueModel(VcrImageLayerWithValue.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
     throw FormatException("No variant matched for VcrImageLayer");
   }
 }

@@ -3,7 +3,6 @@
 
 part of 'user.dart';
 
-// user domain models
 final class UserEventPayloadProjectModel extends UserEventPayload {
   final UserEventPayloadProject value;
   const UserEventPayloadProjectModel(this.value);

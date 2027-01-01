@@ -3,7 +3,6 @@
 
 part of 'projects_update_project.dart';
 
-// projects_update_project domain models
 /// Composable deployment-time policy. Each rule type holds a list of rules, one per environment scope.
 class UpdateProjectRequestDeploymentPolicyObject implements SdkJsonModel {
   final UpdateProjectRequestDeploymentPolicyObjectGitSources? gitSources;

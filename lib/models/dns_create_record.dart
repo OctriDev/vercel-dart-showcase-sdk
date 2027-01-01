@@ -3,7 +3,6 @@
 
 part of 'dns.dart';
 
-// dns domain models
 class CreateRecordResponseWithUpdated implements SdkJsonModel {
   final String? uid;
   final double updated;
@@ -59,23 +58,12 @@ sealed class CreateRecordResponse extends SdkUnion {
   const CreateRecordResponse();
   factory CreateRecordResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateRecordResponseWithUpdated.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateRecordResponseWithUpdatedModel(value); }
-      } catch (_) {}
-      try {
-        final value = CreateRecordResponseWithUid.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateRecordResponseWithUidModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateRecordResponse>(json, [
+        () => CreateRecordResponseWithUpdatedModel(CreateRecordResponseWithUpdated.fromJson(json)),
+        () => CreateRecordResponseWithUidModel(CreateRecordResponseWithUid.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateRecordResponseWithUpdatedModel(
-        CreateRecordResponseWithUpdated.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateRecordResponseWithUidModel(CreateRecordResponseWithUid.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
     throw FormatException("No variant matched for CreateRecordResponse");
   }
 }

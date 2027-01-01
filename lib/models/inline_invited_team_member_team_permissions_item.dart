@@ -71,7 +71,6 @@ final class InvitedTeamMemberTeamRolesItem {
 
 }
 
-/// Required enumerated value serialized in the `code` wire field.
 final class LanguageCodeRequiredCode {
 
   final String value;
@@ -92,7 +91,6 @@ final class LanguageCodeRequiredCode {
 
 }
 
-/// Required enumerated value serialized in the `status` wire field.
 final class LanguageCodeRequiredStatus {
 
   final int value;

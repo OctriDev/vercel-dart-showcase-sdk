@@ -56,8 +56,8 @@ Future<ListFlagsV2Response> listFlagsV2(ClientConfig config,
 
   return (await sdkRequest<ListFlagsV2Response>('GET',
           '/v2/projects'
-'/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
-'/feature-flags/flags',
+              '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
+              '/feature-flags/flags',
           config: config,
           query: {
             'state': state,
@@ -76,7 +76,6 @@ Future<ListFlagsV2Response> listFlagsV2(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists feature flags for a project, with optional filtering by state, slug or description, and tags. Use the `cursor`
 /// to continue through paginated results, or omit `limit` to retrieve all flags. The `withMetadata` parameter is
@@ -120,8 +119,8 @@ Future<ListFlagsResponse> listFlags(ClientConfig config,
 
   return (await sdkRequest<ListFlagsResponse>('GET',
           '/v1/projects'
-'/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
-'/feature-flags/flags',
+              '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
+              '/feature-flags/flags',
           config: config,
           query: {
             'state': state,
@@ -138,7 +137,6 @@ Future<ListFlagsResponse> listFlags(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Creates a feature flag for a project with a unique project-level slug, a flag kind, and environment configuration.
 /// Supply `slug`, `kind`, and `environments`; the flag kind must be boolean, string, number, or JSON. Configure
@@ -190,8 +188,8 @@ Future<CreateFlagResponse> createFlag(ClientConfig config,
 
   return (await sdkRequest<CreateFlagResponse>('PUT',
           '/v1/projects'
-'/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
-'/feature-flags/flags',
+              '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
+              '/feature-flags/flags',
           config: config,
           query: {'teamId': teamId, 'slug': slug_2},
           body: {
@@ -211,7 +209,6 @@ Future<CreateFlagResponse> createFlag(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves a feature flag by its ID or slug within a project. Use `ifMatch` to send an ETag condition and
 /// `withMetadata` to include metadata in the response. The result contains the flag configuration, including its
@@ -236,9 +233,9 @@ Future<Flag> getFlag(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<Flag>('GET',
           '/v1/projects'
-'/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
-'/feature-flags/flags'
-'/${SdkUtils.pathSegment('flagIdOrSlug', flagIdOrSlug)}',
+              '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
+              '/feature-flags/flags'
+              '/${SdkUtils.pathSegment('flagIdOrSlug', flagIdOrSlug)}',
           config: config,
           query: {
             'ifMatch': ifMatch,
@@ -251,7 +248,6 @@ Future<Flag> getFlag(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Updates selected properties of an existing feature flag without requiring the full configuration. Supply only the
 /// fields to change, such as `variants`, `environments`, or `state`; any environment configuration you provide must
@@ -308,9 +304,9 @@ Future<UpdateFlagResponse> updateFlag(ClientConfig config,
 
   return (await sdkRequest<UpdateFlagResponse>('PATCH',
           '/v1/projects'
-'/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
-'/feature-flags/flags'
-'/${SdkUtils.pathSegment('flagIdOrSlug', flagIdOrSlug)}',
+              '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
+              '/feature-flags/flags'
+              '/${SdkUtils.pathSegment('flagIdOrSlug', flagIdOrSlug)}',
           config: config,
           query: {
             'ifMatch': ifMatch,
@@ -336,7 +332,6 @@ Future<UpdateFlagResponse> updateFlag(ClientConfig config,
       .data;
 }
 
-
 /// Deletes a feature flag from a project permanently. Use this operation only when you no longer need the flag, because
 /// deletion cannot be undone; archive the flag instead if you may need it later. A 204 response has no response body.
 ///
@@ -360,9 +355,9 @@ Future<void> deleteFlag(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<void>('DELETE',
           '/v1/projects'
-'/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
-'/feature-flags/flags'
-'/${SdkUtils.pathSegment('flagIdOrSlug', flagIdOrSlug)}',
+              '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
+              '/feature-flags/flags'
+              '/${SdkUtils.pathSegment('flagIdOrSlug', flagIdOrSlug)}',
           config: config,
           query: {
             'ifMatch': ifMatch,
@@ -375,7 +370,6 @@ Future<void> deleteFlag(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists the versions recorded for a feature flag in a project. Use `cursor` to continue through the results and
 /// `environment` to filter versions by environment. The response includes pagination information alongside the version
@@ -404,9 +398,9 @@ Future<ListFlagVersionsResponse> listFlagVersions(ClientConfig config,
 
   return (await sdkRequest<ListFlagVersionsResponse>('GET',
           '/v1/projects'
-'/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
-'/feature-flags/flags'
-'/${SdkUtils.pathSegment('flagIdOrSlug', flagIdOrSlug)}/versions',
+              '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
+              '/feature-flags/flags'
+              '/${SdkUtils.pathSegment('flagIdOrSlug', flagIdOrSlug)}/versions',
           config: config,
           query: {
             'limit': limit,
@@ -421,7 +415,6 @@ Future<ListFlagVersionsResponse> listFlagVersions(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves feature flag settings for a project. Use these settings to inspect whether flags are enabled, which
 /// environments are configured, and the project's flag-related metadata.
@@ -438,8 +431,8 @@ Future<GetFlagSettingsResponse> getFlagSettings(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetFlagSettingsResponse>('GET',
           '/v1/projects'
-'/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
-'/feature-flags/settings',
+              '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
+              '/feature-flags/settings',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getFlagSettings',
@@ -447,7 +440,6 @@ Future<GetFlagSettingsResponse> getFlagSettings(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Updates feature flag settings for a project, including whether flags are enabled and which environments are
 /// synchronized. Send only the settings fields you want to change; entity and attribute entries have required fields
@@ -473,8 +465,8 @@ Future<UpdateFlagSettingsResponse> updateFlagSettings(ClientConfig config,
 
   return (await sdkRequest<UpdateFlagSettingsResponse>('PATCH',
           '/v1/projects'
-'/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
-'/feature-flags/settings',
+              '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
+              '/feature-flags/settings',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -487,7 +479,6 @@ Future<UpdateFlagSettingsResponse> updateFlagSettings(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists feature flag settings for projects in a team. Use `limit` to control the maximum number of settings returned
 /// and `cursor` to continue through the results.
@@ -510,7 +501,7 @@ Future<ListTeamFlagSettingsResponse> listTeamFlagSettings(ClientConfig config,
 
   return (await sdkRequest<ListTeamFlagSettingsResponse>('GET',
           '/v1/teams/${SdkUtils.pathSegment('teamId', teamId)}/feature-flags'
-'/settings',
+              '/settings',
           config: config,
           query: {'limit': limit, 'cursor': cursor, 'slug': slug},
           operationId: 'listTeamFlagSettings',
@@ -518,7 +509,6 @@ Future<ListTeamFlagSettingsResponse> listTeamFlagSettings(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists feature flags across all projects in a team. Filter the results by state, kind, tags, creator, maintainers, or
 /// search text, and use `cursor` to continue through the results. The response includes an opaque next cursor for
@@ -569,7 +559,7 @@ Future<ListTeamFlagsV2Response> listTeamFlagsV2(ClientConfig config,
 
   return (await sdkRequest<ListTeamFlagsV2Response>('GET',
           '/v2/teams/${SdkUtils.pathSegment('teamId', teamId)}/feature-flags'
-'/flags',
+              '/flags',
           config: config,
           query: {
             'state': state,
@@ -588,7 +578,6 @@ Future<ListTeamFlagsV2Response> listTeamFlagsV2(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists feature flags across all projects in a team. Filter the results by state, kind, tags, or search text, and use
 /// `cursor` to continue through the results. The `withMetadata` parameter is deprecated; resolve creator identity
@@ -630,7 +619,7 @@ Future<ListTeamFlagsResponse> listTeamFlags(ClientConfig config,
 
   return (await sdkRequest<ListTeamFlagsResponse>('GET',
           '/v1/teams/${SdkUtils.pathSegment('teamId', teamId)}/feature-flags'
-'/flags',
+              '/flags',
           config: config,
           query: {
             'state': state,
@@ -647,7 +636,6 @@ Future<ListTeamFlagsResponse> listTeamFlags(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Creates a feature flag segment for a project. Supply `slug`, `label`, `data`, and `hint`; `data` can define segment
 /// rules and include or exclude data. A 201 response returns the created segment with its generated identifier.
@@ -672,8 +660,8 @@ Future<CreateFlagSegmentResponse> createFlagSegment(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<CreateFlagSegmentResponse>('PUT',
           '/v1/projects'
-'/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
-'/feature-flags/segments',
+              '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
+              '/feature-flags/segments',
           config: config,
           query: {'teamId': teamId, 'slug': slug_2},
           body: {
@@ -689,7 +677,6 @@ Future<CreateFlagSegmentResponse> createFlagSegment(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists feature flag segments defined for a project. Use `withMetadata` to control whether metadata is included in the
 /// segment records.
@@ -708,8 +695,8 @@ Future<ListFlagSegmentsResponse> listFlagSegments(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<ListFlagSegmentsResponse>('GET',
           '/v1/projects'
-'/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
-'/feature-flags/segments',
+              '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
+              '/feature-flags/segments',
           config: config,
           query: {'withMetadata': withMetadata, 'teamId': teamId, 'slug': slug},
           operationId: 'listFlagSegments',
@@ -717,7 +704,6 @@ Future<ListFlagSegmentsResponse> listFlagSegments(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves a feature flag segment from a project by its identifier or slug. Use `withMetadata` to control whether the
 /// response includes segment metadata.
@@ -738,9 +724,9 @@ Future<Segment> getFlagSegment(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<Segment>('GET',
           '/v1/projects'
-'/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
-'/feature-flags/segments'
-'/${SdkUtils.pathSegment('segmentIdOrSlug', segmentIdOrSlug)}',
+              '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
+              '/feature-flags/segments'
+              '/${SdkUtils.pathSegment('segmentIdOrSlug', segmentIdOrSlug)}',
           config: config,
           query: {'withMetadata': withMetadata, 'teamId': teamId, 'slug': slug},
           operationId: 'getFlagSegment',
@@ -748,7 +734,6 @@ Future<Segment> getFlagSegment(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a feature flag segment from a project. Use `projectIdOrName` and `segmentIdOrSlug` to identify the project
 /// and segment to remove. Set `withMetadata` to include metadata in the response when the operation returns a
@@ -770,9 +755,9 @@ Future<void> deleteFlagSegment(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<void>('DELETE',
           '/v1/projects'
-'/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
-'/feature-flags/segments'
-'/${SdkUtils.pathSegment('segmentIdOrSlug', segmentIdOrSlug)}',
+              '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
+              '/feature-flags/segments'
+              '/${SdkUtils.pathSegment('segmentIdOrSlug', segmentIdOrSlug)}',
           config: config,
           query: {'withMetadata': withMetadata, 'teamId': teamId, 'slug': slug},
           decoder: SdkResponseDecoder.empty,
@@ -780,7 +765,6 @@ Future<void> deleteFlagSegment(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Updates an existing feature flag segment in a project. Use `projectIdOrName` and `segmentIdOrSlug` to identify the
 /// project and segment, and send only the segment properties you want to change. The `operations` entries can add or
@@ -808,9 +792,9 @@ Future<UpdateFlagSegmentResponse> updateFlagSegment(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<UpdateFlagSegmentResponse>('PATCH',
           '/v1/projects'
-'/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
-'/feature-flags/segments'
-'/${SdkUtils.pathSegment('segmentIdOrSlug', segmentIdOrSlug)}',
+              '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
+              '/feature-flags/segments'
+              '/${SdkUtils.pathSegment('segmentIdOrSlug', segmentIdOrSlug)}',
           config: config,
           query: {'withMetadata': withMetadata, 'teamId': teamId, 'slug': slug},
           body: {
@@ -825,7 +809,6 @@ Future<UpdateFlagSegmentResponse> updateFlagSegment(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves the feature flags associated with a deployment. Use `deploymentId` to identify the deployment whose flags
 /// you need. The response includes the flags and status information for the deployment.
@@ -842,7 +825,7 @@ Future<GetDeploymentFeatureFlagsResponse>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetDeploymentFeatureFlagsResponse>('GET',
           '/v1/deployments'
-'/${SdkUtils.pathSegment('deploymentId', deploymentId)}/feature-flags',
+              '/${SdkUtils.pathSegment('deploymentId', deploymentId)}/feature-flags',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getDeploymentFeatureFlags',
@@ -850,7 +833,6 @@ Future<GetDeploymentFeatureFlagsResponse>
           options: requestOptions))
       .data;
 }
-
 
 /// Lists the SDK keys for a project. Use `projectIdOrName` to select the project whose keys you want to inspect. The
 /// response contains safe key metadata and does not include cleartext secrets.
@@ -867,8 +849,8 @@ Future<GetSdkKeysResponse> getSdkKeys(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<GetSdkKeysResponse>('GET',
           '/v1/projects'
-'/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
-'/feature-flags/sdk-keys',
+              '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
+              '/feature-flags/sdk-keys',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'getSdkKeys',
@@ -876,7 +858,6 @@ Future<GetSdkKeysResponse> getSdkKeys(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Creates an SDK key for a project. Supply `sdkKeyType` and `environment` in the request body, and optionally provide
 /// a `label` to identify the key. The response includes the cleartext key value, which is disclosed only when the key
@@ -897,8 +878,8 @@ Future<FlagsSdkKeyWithSecrets> createSdkKey(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<FlagsSdkKeyWithSecrets>('PUT',
           '/v1/projects'
-'/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
-'/feature-flags/sdk-keys',
+              '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
+              '/feature-flags/sdk-keys',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {
@@ -911,7 +892,6 @@ Future<FlagsSdkKeyWithSecrets> createSdkKey(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes an SDK key from a project. Use `projectIdOrName` and `hashKey` to identify the project and key to remove.
 /// The operation removes the key rather than merely hiding it from the project’s key list.
@@ -930,8 +910,8 @@ Future<void> deleteSdkKey(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<void>('DELETE',
           '/v1/projects'
-'/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
-'/feature-flags/sdk-keys/${SdkUtils.pathSegment('hashKey', hashKey)}',
+              '/${SdkUtils.pathSegment('projectIdOrName', projectIdOrName)}'
+              '/feature-flags/sdk-keys/${SdkUtils.pathSegment('hashKey', hashKey)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           decoder: SdkResponseDecoder.empty,

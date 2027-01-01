@@ -3,88 +3,28 @@
 
 part of 'projects_update_microfrontends.dart';
 
-// projects_update_microfrontends domain models
 sealed class UpdateMicrofrontendsResponseLink extends SdkUnion {
   const UpdateMicrofrontendsResponseLink();
   factory UpdateMicrofrontendsResponseLink.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateMicrofrontendsResponseLinkGithub.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateMicrofrontendsResponseLinkGithubModel(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseLinkGithubLimited.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseLinkGithubLimitedModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseLinkGithubCustomHost.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateMicrofrontendsResponseLinkGithubCustomHostModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseLinkGitlab.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateMicrofrontendsResponseLinkGitlabModel(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseLinkBitbucket.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateMicrofrontendsResponseLinkBitbucketModel(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseLinkVercel.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateMicrofrontendsResponseLinkVercelModel(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseLinkV0.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateMicrofrontendsResponseLinkV0Model(value); }
-      } catch (_) {}
-      try {
-        final value = UpdateMicrofrontendsResponseLinkCursorOrigin.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return UpdateMicrofrontendsResponseLinkCursorOriginModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateMicrofrontendsResponseLink>(json, [
+        () => UpdateMicrofrontendsResponseLinkGithubModel(UpdateMicrofrontendsResponseLinkGithub.fromJson(json)),
+        () => UpdateMicrofrontendsResponseLinkGithubLimitedModel(
+          UpdateMicrofrontendsResponseLinkGithubLimited.fromJson(json)
+        ),
+        () => UpdateMicrofrontendsResponseLinkGithubCustomHostModel(
+          UpdateMicrofrontendsResponseLinkGithubCustomHost.fromJson(json)
+        ),
+        () => UpdateMicrofrontendsResponseLinkGitlabModel(UpdateMicrofrontendsResponseLinkGitlab.fromJson(json)),
+        () => UpdateMicrofrontendsResponseLinkBitbucketModel(UpdateMicrofrontendsResponseLinkBitbucket.fromJson(json)),
+        () => UpdateMicrofrontendsResponseLinkVercelModel(UpdateMicrofrontendsResponseLinkVercel.fromJson(json)),
+        () => UpdateMicrofrontendsResponseLinkV0Model(UpdateMicrofrontendsResponseLinkV0.fromJson(json)),
+        () => UpdateMicrofrontendsResponseLinkCursorOriginModel(
+          UpdateMicrofrontendsResponseLinkCursorOrigin.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateMicrofrontendsResponseLinkGithubModel(
-        UpdateMicrofrontendsResponseLinkGithub.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseLinkGithubLimitedModel(
-        UpdateMicrofrontendsResponseLinkGithubLimited.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseLinkGithubCustomHostModel(
-        UpdateMicrofrontendsResponseLinkGithubCustomHost.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseLinkGitlabModel(
-        UpdateMicrofrontendsResponseLinkGitlab.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseLinkBitbucketModel(
-        UpdateMicrofrontendsResponseLinkBitbucket.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseLinkVercelModel(
-        UpdateMicrofrontendsResponseLinkVercel.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseLinkV0Model(
-        UpdateMicrofrontendsResponseLinkV0.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateMicrofrontendsResponseLinkCursorOriginModel(
-        UpdateMicrofrontendsResponseLinkCursorOrigin.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateMicrofrontendsResponseLink");
   }
 }

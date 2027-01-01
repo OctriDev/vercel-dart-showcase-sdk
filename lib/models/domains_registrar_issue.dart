@@ -3,7 +3,6 @@
 
 part of 'domains_registrar.dart';
 
-// domains_registrar domain models
 /// Represents an error encountered while parsing a value to match the schema
 class Issue implements SdkJsonModel {
   /// The path to the property where the issue occurred

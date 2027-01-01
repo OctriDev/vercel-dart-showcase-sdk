@@ -157,7 +157,6 @@ dynamic sanitizeTelemetry(dynamic value, bool enabled) {
 
 class ClientAuthConfig {
 
-
   String? bearerToken;
 
   OAuth2Auth? oauth2;
@@ -166,7 +165,6 @@ class ClientAuthConfig {
 
   ClientAuthConfig({this.bearerToken, this.oauth2, this.headers});
 }
-
 
 /// OAuth 2 credential. Set [accessToken] to attach a pre-acquired token, set
 /// [clientId]/[clientSecret] to have the SDK auto-fetch tokens via the
@@ -376,8 +374,6 @@ typedef SdkNext = Future<SdkRawResponse> Function(SdkRequest request);
 /// without forking the generator.
 typedef Middleware = Future<SdkRawResponse> Function(SdkRequest request, SdkNext next);
 
-
-
 class ClientConfig {
   String? baseUrl;
   ClientAuthConfig? auth;
@@ -396,7 +392,6 @@ class ClientConfig {
   /// User middleware chain. Replaced wholesale on configure(); to extend,
   /// read the current value and pass a list including the previous entries.
   List<Middleware> middleware;
-
 
   ClientConfig({
     this.baseUrl,

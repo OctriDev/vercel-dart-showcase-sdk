@@ -3,7 +3,6 @@
 
 part of 'environment.dart';
 
-// environment domain models
 /// The principal that last edited this env var, when the editor id resolves to a known user or app. Lets clients render
 /// the right avatar instead of assuming every editor is a user.
 class CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUser implements SdkJsonModel {
@@ -133,29 +132,16 @@ sealed class CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipal ext
   const CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipal();
   factory CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipal.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUser.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUserModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalApp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalAppModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipal>(json, [
+        () => CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUserModel(
+          CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUser.fromJson(json)
+        ),
+        () => CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalAppModel(
+          CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalApp.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUserModel(
-        CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalUser.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalAppModel(
-        CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipalApp.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateSharedEnvVariableResponseCreatedItemLastEditedByPrincipal");
   }
 }

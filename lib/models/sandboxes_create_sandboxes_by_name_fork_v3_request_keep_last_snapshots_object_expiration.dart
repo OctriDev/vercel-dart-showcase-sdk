@@ -3,7 +3,6 @@
 
 part of 'sandboxes_create.dart';
 
-// sandboxes_create domain models
 sealed class CreateSandboxesByNameForkV3RequestKeepLastSnapshotsObjectExpiration extends SdkUnion {
   const CreateSandboxesByNameForkV3RequestKeepLastSnapshotsObjectExpiration();
   factory CreateSandboxesByNameForkV3RequestKeepLastSnapshotsObjectExpiration.fromJson(Object? json) {

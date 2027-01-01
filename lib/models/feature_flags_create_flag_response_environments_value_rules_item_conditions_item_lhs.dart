@@ -3,7 +3,6 @@
 
 part of 'feature_flags_create.dart';
 
-// feature_flags_create domain models
 class CreateFlagResponseEnvironmentsValueRulesItemConditionsItemLhsSegment implements SdkJsonModel {
   final CreateFlagResponseEnvironmentsValueRulesItemConditionsItemLhsSegmentType type;
 
@@ -92,29 +91,16 @@ sealed class CreateFlagResponseEnvironmentsValueRulesItemConditionsItemLhs exten
   const CreateFlagResponseEnvironmentsValueRulesItemConditionsItemLhs();
   factory CreateFlagResponseEnvironmentsValueRulesItemConditionsItemLhs.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateFlagResponseEnvironmentsValueRulesItemConditionsItemLhsSegment.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateFlagResponseEnvironmentsValueRulesItemConditionsItemLhsSegmentModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = CreateFlagResponseEnvironmentsValueRulesItemConditionsItemLhsEntity.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return CreateFlagResponseEnvironmentsValueRulesItemConditionsItemLhsEntityModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateFlagResponseEnvironmentsValueRulesItemConditionsItemLhs>(json, [
+        () => CreateFlagResponseEnvironmentsValueRulesItemConditionsItemLhsSegmentModel(
+          CreateFlagResponseEnvironmentsValueRulesItemConditionsItemLhsSegment.fromJson(json)
+        ),
+        () => CreateFlagResponseEnvironmentsValueRulesItemConditionsItemLhsEntityModel(
+          CreateFlagResponseEnvironmentsValueRulesItemConditionsItemLhsEntity.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateFlagResponseEnvironmentsValueRulesItemConditionsItemLhsSegmentModel(
-        CreateFlagResponseEnvironmentsValueRulesItemConditionsItemLhsSegment.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateFlagResponseEnvironmentsValueRulesItemConditionsItemLhsEntityModel(
-        CreateFlagResponseEnvironmentsValueRulesItemConditionsItemLhsEntity.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateFlagResponseEnvironmentsValueRulesItemConditionsItemLhs");
   }
 }

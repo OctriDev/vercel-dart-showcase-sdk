@@ -3,7 +3,6 @@
 
 part of 'projects_create.dart';
 
-// projects_create domain models
 sealed class CreateProjectResponseSecurityLogHeaders extends SdkUnion {
   const CreateProjectResponseSecurityLogHeaders();
   factory CreateProjectResponseSecurityLogHeaders.fromJson(Object? json) {

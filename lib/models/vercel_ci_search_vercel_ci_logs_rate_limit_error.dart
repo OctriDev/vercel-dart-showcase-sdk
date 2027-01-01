@@ -3,16 +3,10 @@
 
 part of 'vercel_ci_search.dart';
 
-// vercel_ci_search domain models
-/// Required object value serialized in the `error` wire field.
 class SearchVercelCiLogsRateLimitErrorError implements SdkJsonModel {
-  /// Required `string` value serialized in the `code` wire field.
   final String code;
-  /// Required `string` value serialized in the `name` wire field.
   final String name;
-  /// Required `string` value serialized in the `message` wire field.
   final String message;
-  /// Required `number` value serialized in the `limit` wire field.
   final double limit;
 
   const SearchVercelCiLogsRateLimitErrorError({
@@ -58,9 +52,7 @@ class SearchVercelCiLogsRateLimitErrorError implements SdkJsonModel {
   };
 }
 
-/// Typed representation of the `SearchVercelCiLogsRateLimitError` API schema.
 class SearchVercelCiLogsRateLimitError implements SdkJsonModel {
-  /// Required object value serialized in the `error` wire field.
   final SearchVercelCiLogsRateLimitErrorError error;
 
   const SearchVercelCiLogsRateLimitError({required this.error});

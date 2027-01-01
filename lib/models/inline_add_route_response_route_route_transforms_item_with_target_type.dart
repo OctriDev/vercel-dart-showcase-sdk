@@ -153,7 +153,6 @@ final class AggregatePageviewsByPreset {
 
 }
 
-/// Required enumerated value serialized in the `active` wire field.
 final class AiGatewayBudgetActive {
 
   final bool value;
@@ -175,7 +174,6 @@ final class AiGatewayBudgetActive {
 
 }
 
-/// Required enumerated value serialized in the `archived` wire field.
 final class AiGatewayBudgetArchived {
 
   final bool value;
@@ -197,7 +195,6 @@ final class AiGatewayBudgetArchived {
 
 }
 
-/// Required enumerated value serialized in the `includeByokInQuota` wire field.
 final class AiGatewayBudgetIncludeByokInQuota {
 
   final bool value;
@@ -219,7 +216,6 @@ final class AiGatewayBudgetIncludeByokInQuota {
 
 }
 
-/// Required enumerated value serialized in the `refreshPeriod` wire field.
 final class AiGatewayBudgetRefreshPeriod {
 
   final String value;
@@ -243,7 +239,6 @@ final class AiGatewayBudgetRefreshPeriod {
 
 }
 
-/// Required enumerated value serialized in the `scopeType` wire field.
 final class AiGatewayBudgetScopeType {
 
   final String value;

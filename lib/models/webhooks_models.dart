@@ -3,7 +3,6 @@
 
 part of 'webhooks.dart';
 
-// webhooks domain models
 class GetWebhooksResponseObjectListWithItemProjectsMetadataItemProjectsMetadataItem implements SdkJsonModel {
   final GetWebhooksResponseObjectListWithItemProjectsMetadataItemProjectsMetadataItemFramework? framework;
   final String id;

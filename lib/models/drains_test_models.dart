@@ -3,7 +3,6 @@
 
 part of 'drains_test.dart';
 
-// drains_test domain models
 class TestDrainRequestDeliveryWithCompressionGzip implements SdkJsonModel {
   final String type;
   final String endpoint;
@@ -303,32 +302,15 @@ sealed class TestDrainRequestDelivery extends SdkUnion {
   const TestDrainRequestDelivery();
   factory TestDrainRequestDelivery.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = TestDrainRequestDeliveryWithCompressionGzip.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return TestDrainRequestDeliveryWithCompressionGzipModel(value); }
-      } catch (_) {}
-      try {
-        final value = TestDrainRequestDeliveryWithEncodingProto.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return TestDrainRequestDeliveryWithEncodingProtoModel(value); }
-      } catch (_) {}
-      try {
-        final value = TestDrainRequestDeliveryNone.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return TestDrainRequestDeliveryNoneModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<TestDrainRequestDelivery>(json, [
+        () => TestDrainRequestDeliveryWithCompressionGzipModel(
+          TestDrainRequestDeliveryWithCompressionGzip.fromJson(json)
+        ),
+        () => TestDrainRequestDeliveryWithEncodingProtoModel(TestDrainRequestDeliveryWithEncodingProto.fromJson(json)),
+        () => TestDrainRequestDeliveryNoneModel(TestDrainRequestDeliveryNone.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return TestDrainRequestDeliveryWithCompressionGzipModel(
-        TestDrainRequestDeliveryWithCompressionGzip.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return TestDrainRequestDeliveryWithEncodingProtoModel(
-        TestDrainRequestDeliveryWithEncodingProto.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return TestDrainRequestDeliveryNoneModel(TestDrainRequestDeliveryNone.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
     throw FormatException("No variant matched for TestDrainRequestDelivery");
   }
 }

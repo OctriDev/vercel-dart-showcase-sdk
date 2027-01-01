@@ -3,24 +3,19 @@
 
 part of 'teams.dart';
 
-// teams domain models
 sealed class ListTeamsResponseTeamsItem extends SdkUnion {
   const ListTeamsResponseTeamsItem();
   factory ListTeamsResponseTeamsItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = Team.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListTeamsResponseTeamsItemTeam(value); }
-      } catch (_) {}
-      try {
-        final value = TeamLimited.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return ListTeamsResponseTeamsItemTeamLimited(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<ListTeamsResponseTeamsItem>(json, [
+        () => ListTeamsResponseTeamsItemTeam(Team.fromJson(json)),
+        () => ListTeamsResponseTeamsItemTeamLimited(TeamLimited.fromJson(json)),
+      ], undeclared: (member) => switch (member) {
+        ListTeamsResponseTeamsItemTeam(:final value) => value.additionalProperties,
+        _ => null,
+      });
+      if (closest != null) { return closest; }
     }
-    try { return ListTeamsResponseTeamsItemTeam(Team.fromJson(json as Map<String, dynamic>)); } catch (_) {}
-    try {
-      return ListTeamsResponseTeamsItemTeamLimited(TeamLimited.fromJson(json as Map<String, dynamic>));
-    } catch (_) {}
     if (
       json is Map<String, dynamic> && json["limited"] is String && !const {"false", "true"}.contains(json["limited"])
     ) {

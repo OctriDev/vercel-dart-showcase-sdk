@@ -3,32 +3,18 @@
 
 part of 'ai_gateway.dart';
 
-// ai_gateway domain models
 sealed class GetAiGatewayVirtualModelConfigResponse extends SdkUnion {
   const GetAiGatewayVirtualModelConfigResponse();
   factory GetAiGatewayVirtualModelConfigResponse.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = AiGatewayVirtualModelConfig.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return GetAiGatewayVirtualModelConfigResponseAiGatewayVirtualModelConfig(value);
-        }
-      } catch (_) {}
-      try {
-        final value = AiGatewayVirtualModelConfigList.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return GetAiGatewayVirtualModelConfigResponseList(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<GetAiGatewayVirtualModelConfigResponse>(json, [
+        () => GetAiGatewayVirtualModelConfigResponseAiGatewayVirtualModelConfig(
+          AiGatewayVirtualModelConfig.fromJson(json)
+        ),
+        () => GetAiGatewayVirtualModelConfigResponseList(AiGatewayVirtualModelConfigList.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return GetAiGatewayVirtualModelConfigResponseAiGatewayVirtualModelConfig(
-        AiGatewayVirtualModelConfig.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return GetAiGatewayVirtualModelConfigResponseList(
-        AiGatewayVirtualModelConfigList.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for GetAiGatewayVirtualModelConfigResponse");
   }
 }

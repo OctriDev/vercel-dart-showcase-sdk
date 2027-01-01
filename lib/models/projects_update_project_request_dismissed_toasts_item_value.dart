@@ -3,7 +3,6 @@
 
 part of 'projects_update_project.dart';
 
-// projects_update_project domain models
 class UpdateProjectRequestDismissedToastsItemValueObject implements SdkJsonModel {
   final UpdateProjectRequestDismissedToastsItemValueObjectPreviousValue previousValue;
   final UpdateProjectRequestDismissedToastsItemValueObjectCurrentValue currentValue;

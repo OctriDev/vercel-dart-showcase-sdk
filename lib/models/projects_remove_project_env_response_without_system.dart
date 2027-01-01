@@ -3,7 +3,6 @@
 
 part of 'projects_remove.dart';
 
-// projects_remove domain models
 class RemoveProjectEnvResponseWithoutSystem implements SdkJsonModel {
   final String? comment;
   final String? configurationId;
@@ -216,25 +215,12 @@ sealed class RemoveProjectEnvResponse extends SdkUnion {
       );
     }
     if (json is Map<String, dynamic>) {
-      try {
-        final value = RemoveProjectEnvResponseWithSystem.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return RemoveProjectEnvResponseWithSystemModel(value); }
-      } catch (_) {}
-      try {
-        final value = RemoveProjectEnvResponseWithoutSystem.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return RemoveProjectEnvResponseWithoutSystemModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<RemoveProjectEnvResponse>(json, [
+        () => RemoveProjectEnvResponseWithSystemModel(RemoveProjectEnvResponseWithSystem.fromJson(json)),
+        () => RemoveProjectEnvResponseWithoutSystemModel(RemoveProjectEnvResponseWithoutSystem.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return RemoveProjectEnvResponseWithSystemModel(
-        RemoveProjectEnvResponseWithSystem.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return RemoveProjectEnvResponseWithoutSystemModel(
-        RemoveProjectEnvResponseWithoutSystem.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for RemoveProjectEnvResponse");
   }
 }

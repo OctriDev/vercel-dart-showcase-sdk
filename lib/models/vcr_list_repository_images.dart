@@ -3,10 +3,8 @@
 
 part of 'vcr.dart';
 
-// vcr domain models
 /// A paginated list of images for a repository.
 class VcrImageList implements SdkJsonModel {
-  /// Required array value serialized in the `images` wire field.
   final List<VcrImageListItem> images;
   /// Cursor to fetch the next page of results, when more are available.
   final String? nextCursor;

@@ -3,7 +3,6 @@
 
 part of 'project_routes_add.dart';
 
-// project_routes_add domain models
 class AddRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObject implements SdkJsonModel {
   final AddRouteResponseRouteRouteTransformsItemWithTargetTargetKeyObjectEq? eq;
   final double? gt;

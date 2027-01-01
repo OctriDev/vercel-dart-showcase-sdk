@@ -3,7 +3,6 @@
 
 part of 'feature_flags_update.dart';
 
-// feature_flags_update domain models
 class UpdateFlagBodyEnvironmentsValueFallthroughWithVariantId implements SdkJsonModel {
   final dynamic type;
   final String variantId;
@@ -329,40 +328,19 @@ sealed class UpdateFlagBodyEnvironmentsValueFallthrough extends SdkUnion {
   const UpdateFlagBodyEnvironmentsValueFallthrough();
   factory UpdateFlagBodyEnvironmentsValueFallthrough.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = UpdateFlagBodyEnvironmentsValueFallthroughWithVariantId.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateFlagBodyEnvironmentsValueFallthroughWithVariantIdModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateFlagBodyEnvironmentsValueFallthroughWithWeights.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateFlagBodyEnvironmentsValueFallthroughWithWeightsModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = UpdateFlagBodyEnvironmentsValueFallthroughWithStartTimestamp.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return UpdateFlagBodyEnvironmentsValueFallthroughWithStartTimestampModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<UpdateFlagBodyEnvironmentsValueFallthrough>(json, [
+        () => UpdateFlagBodyEnvironmentsValueFallthroughWithVariantIdModel(
+          UpdateFlagBodyEnvironmentsValueFallthroughWithVariantId.fromJson(json)
+        ),
+        () => UpdateFlagBodyEnvironmentsValueFallthroughWithWeightsModel(
+          UpdateFlagBodyEnvironmentsValueFallthroughWithWeights.fromJson(json)
+        ),
+        () => UpdateFlagBodyEnvironmentsValueFallthroughWithStartTimestampModel(
+          UpdateFlagBodyEnvironmentsValueFallthroughWithStartTimestamp.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return UpdateFlagBodyEnvironmentsValueFallthroughWithVariantIdModel(
-        UpdateFlagBodyEnvironmentsValueFallthroughWithVariantId.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateFlagBodyEnvironmentsValueFallthroughWithWeightsModel(
-        UpdateFlagBodyEnvironmentsValueFallthroughWithWeights.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return UpdateFlagBodyEnvironmentsValueFallthroughWithStartTimestampModel(
-        UpdateFlagBodyEnvironmentsValueFallthroughWithStartTimestamp.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for UpdateFlagBodyEnvironmentsValueFallthrough");
   }
 }

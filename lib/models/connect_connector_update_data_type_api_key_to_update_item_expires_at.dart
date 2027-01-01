@@ -3,7 +3,6 @@
 
 part of 'connect.dart';
 
-// connect domain models
 sealed class ConnectConnectorUpdateDataTypeApiKeyToUpdateItemExpiresAt extends SdkUnion {
   const ConnectConnectorUpdateDataTypeApiKeyToUpdateItemExpiresAt();
   factory ConnectConnectorUpdateDataTypeApiKeyToUpdateItemExpiresAt.fromJson(Object? json) {

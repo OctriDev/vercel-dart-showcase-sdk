@@ -3,7 +3,6 @@
 
 part of 'user.dart';
 
-// user domain models
 final class UserEventPayloadWithAllowedIntegrationCountModel extends UserEventPayload {
   final UserEventPayloadWithAllowedIntegrationCount value;
   const UserEventPayloadWithAllowedIntegrationCountModel(this.value);

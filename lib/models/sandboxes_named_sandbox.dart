@@ -3,7 +3,6 @@
 
 part of 'sandboxes.dart';
 
-// sandboxes domain models
 /// Keep-last snapshot configuration.
 class NamedSandboxKeepLastSnapshots implements SdkJsonModel {
   /// Number of most recent snapshots to keep.
@@ -94,15 +93,10 @@ class NamedSandboxMountsValue implements SdkJsonModel {
 
 /// Network policy configuration.
 class NamedSandboxNetworkPolicy implements SdkJsonModel {
-  /// Optional array value serialized in the `allowedCIDRs` wire field.
   final List<String>? allowedCidrs;
-  /// Optional array value serialized in the `allowedDomains` wire field.
   final List<String>? allowedDomains;
-  /// Optional array value serialized in the `deniedCIDRs` wire field.
   final List<String>? deniedCidrs;
-  /// Required enumerated value serialized in the `mode` wire field.
   final NamedSandboxNetworkPolicyMode mode;
-  /// Optional `string` value serialized in the `s3Key` wire field.
   final String? s3Key;
 
   const NamedSandboxNetworkPolicy({

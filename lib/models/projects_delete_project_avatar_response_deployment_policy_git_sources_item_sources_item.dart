@@ -3,7 +3,6 @@
 
 part of 'projects_delete.dart';
 
-// projects_delete domain models
 /// Allowlist entry for GitHub and Bitbucket, whose repos are identified by a flat `org`/`repo` (Bitbucket's
 /// workspace/owner maps to `org`, its repo slug to `repo`). Omit `repo` to match any repo in the org. Org is matched
 /// case-insensitively.
@@ -114,29 +113,16 @@ sealed class DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesIte
   const DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem();
   factory DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem>(json, [
+        () => DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgModel(
+          DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg.fromJson(json)
+        ),
+        () => DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabModel(
+          DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrgModel(
-        DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemWithOrg.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlabModel(
-        DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItemGitlab.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException(
       "No variant matched for DeleteProjectAvatarResponseDeploymentPolicyGitSourcesItemSourcesItem"
     );

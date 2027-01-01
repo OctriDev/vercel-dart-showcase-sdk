@@ -3,7 +3,6 @@
 
 part of 'deployments_cancel_deployment_response.dart';
 
-// deployments_cancel_deployment_response domain models
 /// Services detected during build from vercel.json experimentalServices or auto-detected from project structure. Used
 /// to inject service URLs as environment variables at runtime.
 class CancelDeploymentResponseServicesItemExperimentalServices implements SdkJsonModel {

@@ -3,309 +3,441 @@
 
 part of 'user.dart';
 
-// user domain models
-/// Data for the currently authenticated User.
-class AuthUser implements SdkJsonModel {
-  /// Context for the Update Account screen. Present only when `isAccountUpdateRequired` is true. `managedTeams` is
-  /// empty for orphan mode (user matches an EMU domain but is not on the team).
-  final AuthUserAccountUpdateContext? accountUpdateContext;
-  /// set of dashboard view preferences (cards or list) per scopeId
-  final List<AuthUserActiveDashboardViewsItem>? activeDashboardViews;
-  /// SHA1 hash of the avatar for the User account. Can be used in conjuction with the ... endpoint to retrieve the
-  /// avatar image.
-  final String? avatar;
-  /// An object containing billing infomation associated with the User account.
-  final Map<String, dynamic>? billing;
-  /// UNIX timestamp (in milliseconds) when the User account was created.
-  final double createdAt;
-  /// data cache settings
-  final AuthUserDataCache? dataCache;
-  /// The user's default team.
-  final String? defaultTeamId;
-  /// A record of when, under a certain scopeId, a toast was dismissed
-  final List<AuthUserDismissedToastsItem>? dismissedToasts;
-  /// Email address associated with the User account.
-  final String email;
-  /// A list of projects and spaces across teams that a user has marked as a favorite.
-  final List<AuthUserFavoriteProjectsAndSpacesItem>? favoriteProjectsAndSpaces;
-  /// Feature blocks for the user
-  final AuthUserFeatureBlocks? featureBlocks;
-  /// Whether the user has a trial available for a paid plan subscription.
-  final AuthUserHasTrialAvailable hasTrialAvailable;
-  /// The User's unique identifier.
+class AuthUserAccountUpdateContextOrganization implements SdkJsonModel {
   final String id;
-  /// Optional API value serialized in the `importFlowGitNamespace` wire field.
-  final AuthUserImportFlowGitNamespace? importFlowGitNamespace;
-  /// Optional API value serialized in the `importFlowGitNamespaceId` wire field.
-  final AuthUserImportFlowGitNamespaceId? importFlowGitNamespaceId;
-  /// Optional enumerated value serialized in the `importFlowGitProvider` wire field.
-  final AuthUserImportFlowGitProvider? importFlowGitProvider;
-  /// When `true`, the user must complete the EMU Update Account flow before they can use the dashboard.
-  final AuthUserIsAccountUpdateRequired? isAccountUpdateRequired;
-  /// Indicates whether the user is managed by an enterprise.
-  final AuthUserIsEnterpriseManaged? isEnterpriseManaged;
-  /// Name associated with the User account, or `null` if none has been provided.
-  final String? name;
-  /// Optional array value serialized in the `preferredScopesAndGitNamespaces` wire field.
-  final List<AuthUserPreferredScopesAndGitNamespacesItem>? preferredScopesAndGitNamespaces;
-  /// remote caching settings
-  final AuthUserRemoteCaching? remoteCaching;
-  /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
-  final AuthUserResourceConfig resourceConfig;
-  /// Whether the Enterprise Managed User joined the current team through the Update Account flow and should see its
-  /// welcome experience.
-  final AuthUserShouldShowEnterpriseManagedWelcome? shouldShowEnterpriseManagedWelcome;
-  /// When the User account has been "soft blocked", this property will contain the date when the restriction was
-  /// enacted, and the identifier for why.
-  final AuthUserSoftBlock? softBlock;
-  /// Prefix that will be used in the URL of "Preview" deployments created by the User account.
-  final String stagingPrefix;
-  /// Unique username associated with the User account.
-  final String username;
+  final String name;
+  final String slug;
 
-  const AuthUser({
-    this.accountUpdateContext,
-    this.activeDashboardViews,
-    required this.avatar,
-    required this.billing,
-    required this.createdAt,
-    this.dataCache,
-    required this.defaultTeamId,
-    this.dismissedToasts,
-    required this.email,
-    this.favoriteProjectsAndSpaces,
-    this.featureBlocks,
-    required this.hasTrialAvailable,
-    required this.id,
-    this.importFlowGitNamespace,
-    this.importFlowGitNamespaceId,
-    this.importFlowGitProvider,
-    this.isAccountUpdateRequired,
-    this.isEnterpriseManaged,
-    required this.name,
-    this.preferredScopesAndGitNamespaces,
-    this.remoteCaching,
-    required this.resourceConfig,
-    this.shouldShowEnterpriseManagedWelcome,
-    required this.softBlock,
-    required this.stagingPrefix,
-    required this.username,
-  });
+  const AuthUserAccountUpdateContextOrganization({required this.id, required this.name, required this.slug});
 
-  AuthUser Function({
-    AuthUserAccountUpdateContext? accountUpdateContext,
-    List<AuthUserActiveDashboardViewsItem>? activeDashboardViews,
-    String? avatar,
-    Map<String, dynamic>? billing,
-    double createdAt,
-    AuthUserDataCache? dataCache,
-    String? defaultTeamId,
-    List<AuthUserDismissedToastsItem>? dismissedToasts,
-    String email,
-    List<AuthUserFavoriteProjectsAndSpacesItem>? favoriteProjectsAndSpaces,
-    AuthUserFeatureBlocks? featureBlocks,
-    AuthUserHasTrialAvailable hasTrialAvailable,
-    String id,
-    AuthUserImportFlowGitNamespace? importFlowGitNamespace,
-    AuthUserImportFlowGitNamespaceId? importFlowGitNamespaceId,
-    AuthUserImportFlowGitProvider? importFlowGitProvider,
-    AuthUserIsAccountUpdateRequired? isAccountUpdateRequired,
-    AuthUserIsEnterpriseManaged? isEnterpriseManaged,
-    String? name,
-    List<AuthUserPreferredScopesAndGitNamespacesItem>? preferredScopesAndGitNamespaces,
-    AuthUserRemoteCaching? remoteCaching,
-    AuthUserResourceConfig resourceConfig,
-    AuthUserShouldShowEnterpriseManagedWelcome? shouldShowEnterpriseManagedWelcome,
-    AuthUserSoftBlock? softBlock,
-    String stagingPrefix,
-    String username,
-  }) get copyWith => _copyWith;
+  AuthUserAccountUpdateContextOrganization Function({String id, String name, String slug}) get copyWith => _copyWith;
 
-  AuthUser _copyWith({
-    Object? accountUpdateContext = sdkOmittedValue,
-    Object? activeDashboardViews = sdkOmittedValue,
-    Object? avatar = sdkOmittedValue,
-    Object? billing = sdkOmittedValue,
-    Object? createdAt = sdkOmittedValue,
-    Object? dataCache = sdkOmittedValue,
-    Object? defaultTeamId = sdkOmittedValue,
-    Object? dismissedToasts = sdkOmittedValue,
-    Object? email = sdkOmittedValue,
-    Object? favoriteProjectsAndSpaces = sdkOmittedValue,
-    Object? featureBlocks = sdkOmittedValue,
-    Object? hasTrialAvailable = sdkOmittedValue,
+  AuthUserAccountUpdateContextOrganization _copyWith({
     Object? id = sdkOmittedValue,
-    Object? importFlowGitNamespace = sdkOmittedValue,
-    Object? importFlowGitNamespaceId = sdkOmittedValue,
-    Object? importFlowGitProvider = sdkOmittedValue,
-    Object? isAccountUpdateRequired = sdkOmittedValue,
-    Object? isEnterpriseManaged = sdkOmittedValue,
     Object? name = sdkOmittedValue,
-    Object? preferredScopesAndGitNamespaces = sdkOmittedValue,
-    Object? remoteCaching = sdkOmittedValue,
-    Object? resourceConfig = sdkOmittedValue,
-    Object? shouldShowEnterpriseManagedWelcome = sdkOmittedValue,
-    Object? softBlock = sdkOmittedValue,
-    Object? stagingPrefix = sdkOmittedValue,
-    Object? username = sdkOmittedValue,
-  }) => AuthUser(
-    accountUpdateContext: identical(
-      accountUpdateContext,
-      sdkOmittedValue,
-    ) ? this.accountUpdateContext : accountUpdateContext as AuthUserAccountUpdateContext?,
-    activeDashboardViews: identical(
-      activeDashboardViews,
-      sdkOmittedValue,
-    ) ? this.activeDashboardViews : activeDashboardViews as List<AuthUserActiveDashboardViewsItem>?,
-    avatar: identical(avatar, sdkOmittedValue) ? this.avatar : avatar as String?,
-    billing: identical(billing, sdkOmittedValue) ? this.billing : billing as Map<String, dynamic>?,
-    createdAt: identical(createdAt, sdkOmittedValue) ? this.createdAt : createdAt as double,
-    dataCache: identical(dataCache, sdkOmittedValue) ? this.dataCache : dataCache as AuthUserDataCache?,
-    defaultTeamId: identical(defaultTeamId, sdkOmittedValue) ? this.defaultTeamId : defaultTeamId as String?,
-    dismissedToasts: identical(
-      dismissedToasts,
-      sdkOmittedValue,
-    ) ? this.dismissedToasts : dismissedToasts as List<AuthUserDismissedToastsItem>?,
-    email: identical(email, sdkOmittedValue) ? this.email : email as String,
-    favoriteProjectsAndSpaces: identical(
-      favoriteProjectsAndSpaces,
-      sdkOmittedValue,
-    ) ? this.favoriteProjectsAndSpaces : favoriteProjectsAndSpaces as List<AuthUserFavoriteProjectsAndSpacesItem>?,
-    featureBlocks: identical(
-      featureBlocks,
-      sdkOmittedValue,
-    ) ? this.featureBlocks : featureBlocks as AuthUserFeatureBlocks?,
-    hasTrialAvailable: identical(
-      hasTrialAvailable,
-      sdkOmittedValue,
-    ) ? this.hasTrialAvailable : hasTrialAvailable as AuthUserHasTrialAvailable,
+    Object? slug = sdkOmittedValue,
+  }) => AuthUserAccountUpdateContextOrganization(
     id: identical(id, sdkOmittedValue) ? this.id : id as String,
-    importFlowGitNamespace: identical(importFlowGitNamespace, sdkOmittedValue) ? this.importFlowGitNamespace : importFlowGitNamespace as AuthUserImportFlowGitNamespace?,
-    importFlowGitNamespaceId: identical(importFlowGitNamespaceId, sdkOmittedValue) ? this.importFlowGitNamespaceId : importFlowGitNamespaceId as AuthUserImportFlowGitNamespaceId?,
-    importFlowGitProvider: identical(importFlowGitProvider, sdkOmittedValue) ? this.importFlowGitProvider : importFlowGitProvider as AuthUserImportFlowGitProvider?,
-    isAccountUpdateRequired: identical(
-      isAccountUpdateRequired,
-      sdkOmittedValue,
-    ) ? this.isAccountUpdateRequired : isAccountUpdateRequired as AuthUserIsAccountUpdateRequired?,
-    isEnterpriseManaged: identical(
-      isEnterpriseManaged,
-      sdkOmittedValue,
-    ) ? this.isEnterpriseManaged : isEnterpriseManaged as AuthUserIsEnterpriseManaged?,
-    name: identical(name, sdkOmittedValue) ? this.name : name as String?,
-    preferredScopesAndGitNamespaces: identical(
-      preferredScopesAndGitNamespaces,
-      sdkOmittedValue,
-    )
-      ? this.preferredScopesAndGitNamespaces
-      : preferredScopesAndGitNamespaces as List<AuthUserPreferredScopesAndGitNamespacesItem>?,
-    remoteCaching: identical(
-      remoteCaching,
-      sdkOmittedValue,
-    ) ? this.remoteCaching : remoteCaching as AuthUserRemoteCaching?,
-    resourceConfig: identical(
-      resourceConfig,
-      sdkOmittedValue,
-    ) ? this.resourceConfig : resourceConfig as AuthUserResourceConfig,
-    shouldShowEnterpriseManagedWelcome: identical(
-      shouldShowEnterpriseManagedWelcome,
-      sdkOmittedValue,
-    )
-      ? this.shouldShowEnterpriseManagedWelcome
-      : shouldShowEnterpriseManagedWelcome as AuthUserShouldShowEnterpriseManagedWelcome?,
-    softBlock: identical(softBlock, sdkOmittedValue) ? this.softBlock : softBlock as AuthUserSoftBlock?,
-    stagingPrefix: identical(stagingPrefix, sdkOmittedValue) ? this.stagingPrefix : stagingPrefix as String,
-    username: identical(username, sdkOmittedValue) ? this.username : username as String,
+    name: identical(name, sdkOmittedValue) ? this.name : name as String,
+    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
   );
 
-  factory AuthUser.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(AuthUser(
-    accountUpdateContext: json['accountUpdateContext'] != null ? AuthUserAccountUpdateContext.fromJson(
-      json['accountUpdateContext'] as Map<String, dynamic>
-    ) : null,
-    activeDashboardViews: (json['activeDashboardViews'] as List?)?.map(
-      (e) => AuthUserActiveDashboardViewsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    avatar: json['avatar'] as String?,
-    billing: json['billing'] == null ? null : json['billing'] as Map<String, dynamic>,
-    createdAt: sdkRequired<double>((json['createdAt'] as num?)?.toDouble(), 'createdAt'),
-    dataCache: json['dataCache'] != null ? AuthUserDataCache.fromJson(json['dataCache'] as Map<String, dynamic>) : null,
-    defaultTeamId: json['defaultTeamId'] as String?,
-    dismissedToasts: (json['dismissedToasts'] as List?)?.map(
-      (e) => AuthUserDismissedToastsItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    email: sdkRequired<String>(json['email'] as String?, 'email'),
-    favoriteProjectsAndSpaces: (json['favoriteProjectsAndSpaces'] as List?)?.map(
-      (e) => AuthUserFavoriteProjectsAndSpacesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    featureBlocks: json['featureBlocks'] != null ? AuthUserFeatureBlocks.fromJson(
-      json['featureBlocks'] as Map<String, dynamic>
-    ) : null,
-    hasTrialAvailable: sdkRequired<AuthUserHasTrialAvailable>(
-      json['hasTrialAvailable'] != null ? AuthUserHasTrialAvailable.fromJson(json['hasTrialAvailable'] as bool) : null,
-      'hasTrialAvailable',
-    ),
+  factory AuthUserAccountUpdateContextOrganization.fromJson(Map<String, dynamic> json) =>
+    sdkKeepRawJson(AuthUserAccountUpdateContextOrganization(
     id: sdkRequired<String>(json['id'] as String?, 'id'),
-    importFlowGitNamespace: json['importFlowGitNamespace'] != null ? AuthUserImportFlowGitNamespace.fromJson(json['importFlowGitNamespace']) : null,
-    importFlowGitNamespaceId: json['importFlowGitNamespaceId'] != null ? AuthUserImportFlowGitNamespaceId.fromJson(json['importFlowGitNamespaceId']) : null,
-    importFlowGitProvider: json['importFlowGitProvider'] != null ? AuthUserImportFlowGitProvider.fromJson(json['importFlowGitProvider'] as String) : null,
-    isAccountUpdateRequired: json['isAccountUpdateRequired'] != null
-      ? AuthUserIsAccountUpdateRequired.fromJson(json['isAccountUpdateRequired'] as bool)
-      : null,
-    isEnterpriseManaged: json['isEnterpriseManaged'] != null
-      ? AuthUserIsEnterpriseManaged.fromJson(json['isEnterpriseManaged'] as bool)
-      : null,
-    name: json['name'] as String?,
-    preferredScopesAndGitNamespaces: (json['preferredScopesAndGitNamespaces'] as List?)?.map(
-      (e) => AuthUserPreferredScopesAndGitNamespacesItem.fromJson(e as Map<String, dynamic>)
-    ).toList(),
-    remoteCaching: json['remoteCaching'] != null ? AuthUserRemoteCaching.fromJson(
-      json['remoteCaching'] as Map<String, dynamic>
-    ) : null,
-    resourceConfig: sdkRequired<AuthUserResourceConfig>(
-      json['resourceConfig'] != null ? AuthUserResourceConfig.fromJson(
-        json['resourceConfig'] as Map<String, dynamic>
-      ) : null,
-      'resourceConfig',
-    ),
-    shouldShowEnterpriseManagedWelcome: json['shouldShowEnterpriseManagedWelcome'] != null
-      ? AuthUserShouldShowEnterpriseManagedWelcome.fromJson(
-      json['shouldShowEnterpriseManagedWelcome'] as bool
-    ) : null,
-    softBlock: json['softBlock'] != null ? AuthUserSoftBlock.fromJson(json['softBlock'] as Map<String, dynamic>) : null,
-    stagingPrefix: sdkRequired<String>(json['stagingPrefix'] as String?, 'stagingPrefix'),
-    username: sdkRequired<String>(json['username'] as String?, 'username'),
+    name: sdkRequired<String>(json['name'] as String?, 'name'),
+    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
   ), json);
 
   @override
   Map<String, dynamic> toJson() => {
-    if (accountUpdateContext case final value?) 'accountUpdateContext': value.toJson(),
-    if (activeDashboardViews case final value?) 'activeDashboardViews': value.map((item) => item.toJson()).toList(),
-    'avatar': avatar,
-    'billing': billing,
-    'createdAt': createdAt,
-    if (dataCache case final value?) 'dataCache': value.toJson(),
-    'defaultTeamId': defaultTeamId,
-    if (dismissedToasts case final value?) 'dismissedToasts': value.map((item) => item.toJson()).toList(),
-    'email': email,
-    if (
-      favoriteProjectsAndSpaces case final value?
-    ) 'favoriteProjectsAndSpaces': value.map((item) => item.toJson()).toList(),
-    if (featureBlocks case final value?) 'featureBlocks': value.toJson(),
-    'hasTrialAvailable': hasTrialAvailable.toJson(),
     'id': id,
-    if (importFlowGitNamespace case final value?) 'importFlowGitNamespace': value.toJson(),
-    if (importFlowGitNamespaceId case final value?) 'importFlowGitNamespaceId': value.toJson(),
-    if (importFlowGitProvider case final value?) 'importFlowGitProvider': value.toJson(),
-    if (isAccountUpdateRequired case final value?) 'isAccountUpdateRequired': value.toJson(),
-    if (isEnterpriseManaged case final value?) 'isEnterpriseManaged': value.toJson(),
     'name': name,
-    if (
-      preferredScopesAndGitNamespaces case final value?
-    ) 'preferredScopesAndGitNamespaces': value.map((item) => item.toJson()).toList(),
-    if (remoteCaching case final value?) 'remoteCaching': value.toJson(),
-    'resourceConfig': resourceConfig.toJson(),
-    if (shouldShowEnterpriseManagedWelcome case final value?) 'shouldShowEnterpriseManagedWelcome': value.toJson(),
-    'softBlock': softBlock?.toJson(),
-    'stagingPrefix': stagingPrefix,
-    'username': username,
+    'slug': slug,
+  };
+}
+
+class AuthUserAccountUpdateContextManagedTeamsItem implements SdkJsonModel {
+  final String? avatar;
+  final String name;
+  final String slug;
+  final String teamId;
+  final String workEmail;
+
+  const AuthUserAccountUpdateContextManagedTeamsItem({
+    required this.avatar,
+    required this.name,
+    required this.slug,
+    required this.teamId,
+    required this.workEmail,
+  });
+
+  AuthUserAccountUpdateContextManagedTeamsItem Function({
+    String? avatar,
+    String name,
+    String slug,
+    String teamId,
+    String workEmail,
+  }) get copyWith => _copyWith;
+
+  AuthUserAccountUpdateContextManagedTeamsItem _copyWith({
+    Object? avatar = sdkOmittedValue,
+    Object? name = sdkOmittedValue,
+    Object? slug = sdkOmittedValue,
+    Object? teamId = sdkOmittedValue,
+    Object? workEmail = sdkOmittedValue,
+  }) => AuthUserAccountUpdateContextManagedTeamsItem(
+    avatar: identical(avatar, sdkOmittedValue) ? this.avatar : avatar as String?,
+    name: identical(name, sdkOmittedValue) ? this.name : name as String,
+    slug: identical(slug, sdkOmittedValue) ? this.slug : slug as String,
+    teamId: identical(teamId, sdkOmittedValue) ? this.teamId : teamId as String,
+    workEmail: identical(workEmail, sdkOmittedValue) ? this.workEmail : workEmail as String,
+  );
+
+  factory AuthUserAccountUpdateContextManagedTeamsItem.fromJson(Map<String, dynamic> json) =>
+    sdkKeepRawJson(AuthUserAccountUpdateContextManagedTeamsItem(
+    avatar: json['avatar'] as String?,
+    name: sdkRequired<String>(json['name'] as String?, 'name'),
+    slug: sdkRequired<String>(json['slug'] as String?, 'slug'),
+    teamId: sdkRequired<String>(json['teamId'] as String?, 'teamId'),
+    workEmail: sdkRequired<String>(json['workEmail'] as String?, 'workEmail'),
+  ), json);
+
+  @override
+  Map<String, dynamic> toJson() => {
+    'avatar': avatar,
+    'name': name,
+    'slug': slug,
+    'teamId': teamId,
+    'workEmail': workEmail,
+  };
+}
+
+/// Context for the Update Account screen. Present only when `isAccountUpdateRequired` is true. `managedTeams` is empty
+/// for orphan mode (user matches an EMU domain but is not on the team).
+class AuthUserAccountUpdateContext implements SdkJsonModel {
+  /// Whether this user can cancel their optional Account Update flow.
+  final AuthUserAccountUpdateContextCanOptOut canOptOut;
+  final List<AuthUserAccountUpdateContextManagedTeamsItem> managedTeams;
+  final AuthUserAccountUpdateContextOrganization? organization;
+  final List<String> verifiedEmuDomains;
+
+  const AuthUserAccountUpdateContext({
+    required this.canOptOut,
+    required this.managedTeams,
+    this.organization,
+    required this.verifiedEmuDomains,
+  });
+
+  AuthUserAccountUpdateContext Function({
+    AuthUserAccountUpdateContextCanOptOut canOptOut,
+    List<AuthUserAccountUpdateContextManagedTeamsItem> managedTeams,
+    AuthUserAccountUpdateContextOrganization? organization,
+    List<String> verifiedEmuDomains,
+  }) get copyWith => _copyWith;
+
+  AuthUserAccountUpdateContext _copyWith({
+    Object? canOptOut = sdkOmittedValue,
+    Object? managedTeams = sdkOmittedValue,
+    Object? organization = sdkOmittedValue,
+    Object? verifiedEmuDomains = sdkOmittedValue,
+  }) => AuthUserAccountUpdateContext(
+    canOptOut: identical(
+      canOptOut,
+      sdkOmittedValue,
+    ) ? this.canOptOut : canOptOut as AuthUserAccountUpdateContextCanOptOut,
+    managedTeams: identical(
+      managedTeams,
+      sdkOmittedValue,
+    ) ? this.managedTeams : managedTeams as List<AuthUserAccountUpdateContextManagedTeamsItem>,
+    organization: identical(
+      organization,
+      sdkOmittedValue,
+    ) ? this.organization : organization as AuthUserAccountUpdateContextOrganization?,
+    verifiedEmuDomains: identical(
+      verifiedEmuDomains,
+      sdkOmittedValue,
+    ) ? this.verifiedEmuDomains : verifiedEmuDomains as List<String>,
+  );
+
+  factory AuthUserAccountUpdateContext.fromJson(Map<String, dynamic> json) =>
+    sdkKeepRawJson(AuthUserAccountUpdateContext(
+    canOptOut: sdkRequired<AuthUserAccountUpdateContextCanOptOut>(
+      json['canOptOut'] != null ? AuthUserAccountUpdateContextCanOptOut.fromJson(json['canOptOut'] as bool) : null,
+      'canOptOut',
+    ),
+    managedTeams: sdkRequired<List<AuthUserAccountUpdateContextManagedTeamsItem>>(
+      (json['managedTeams'] as List?)?.map(
+        (e) => AuthUserAccountUpdateContextManagedTeamsItem.fromJson(e as Map<String, dynamic>)
+      ).toList(),
+      'managedTeams',
+    ),
+    organization: json['organization'] != null ? AuthUserAccountUpdateContextOrganization.fromJson(
+      json['organization'] as Map<String, dynamic>
+    ) : null,
+    verifiedEmuDomains: sdkRequired<List<String>>(
+      (json['verifiedEmuDomains'] as List?)?.map((e) => e as String).toList(),
+      'verifiedEmuDomains',
+    ),
+  ), json);
+
+  @override
+  Map<String, dynamic> toJson() => {
+    'canOptOut': canOptOut.toJson(),
+    'managedTeams': managedTeams.map((item) => item.toJson()).toList(),
+    if (organization case final value?) 'organization': value.toJson(),
+    'verifiedEmuDomains': verifiedEmuDomains,
+  };
+}
+
+/// data cache settings
+class AuthUserDataCache implements SdkJsonModel {
+  final AuthUserDataCacheExcessBillingEnabled? excessBillingEnabled;
+
+  const AuthUserDataCache({this.excessBillingEnabled});
+
+  AuthUserDataCache Function({AuthUserDataCacheExcessBillingEnabled? excessBillingEnabled}) get copyWith => _copyWith;
+
+  AuthUserDataCache _copyWith({Object? excessBillingEnabled = sdkOmittedValue}) => AuthUserDataCache(
+    excessBillingEnabled: identical(
+      excessBillingEnabled,
+      sdkOmittedValue,
+    ) ? this.excessBillingEnabled : excessBillingEnabled as AuthUserDataCacheExcessBillingEnabled?,
+  );
+
+  factory AuthUserDataCache.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(AuthUserDataCache(
+    excessBillingEnabled: json['excessBillingEnabled'] != null
+      ? AuthUserDataCacheExcessBillingEnabled.fromJson(json['excessBillingEnabled'] as bool)
+      : null,
+  ), json);
+
+  @override
+  Map<String, dynamic> toJson() => {
+    if (excessBillingEnabled case final value?) 'excessBillingEnabled': value.toJson(),
+  };
+}
+
+/// Client-facing view of the `speedInsightsFree` ingestion block. The dashboard needs `blockReason` to tell usage
+/// pauses apart from admin blocks.
+class AuthUserFeatureBlocksSpeedInsightsFree implements SdkJsonModel {
+  final double? blockedFrom;
+  final double? blockedUntil;
+  final AuthUserFeatureBlocksSpeedInsightsFreeBlockReason blockReason;
+  final AuthUserFeatureBlocksSpeedInsightsFreeIsCurrentlyBlocked isCurrentlyBlocked;
+
+  const AuthUserFeatureBlocksSpeedInsightsFree({
+    this.blockedFrom,
+    this.blockedUntil,
+    required this.blockReason,
+    required this.isCurrentlyBlocked,
+  });
+
+  AuthUserFeatureBlocksSpeedInsightsFree Function({
+    double? blockedFrom,
+    double? blockedUntil,
+    AuthUserFeatureBlocksSpeedInsightsFreeBlockReason blockReason,
+    AuthUserFeatureBlocksSpeedInsightsFreeIsCurrentlyBlocked isCurrentlyBlocked,
+  }) get copyWith => _copyWith;
+
+  AuthUserFeatureBlocksSpeedInsightsFree _copyWith({
+    Object? blockedFrom = sdkOmittedValue,
+    Object? blockedUntil = sdkOmittedValue,
+    Object? blockReason = sdkOmittedValue,
+    Object? isCurrentlyBlocked = sdkOmittedValue,
+  }) => AuthUserFeatureBlocksSpeedInsightsFree(
+    blockedFrom: identical(blockedFrom, sdkOmittedValue) ? this.blockedFrom : blockedFrom as double?,
+    blockedUntil: identical(blockedUntil, sdkOmittedValue) ? this.blockedUntil : blockedUntil as double?,
+    blockReason: identical(
+      blockReason,
+      sdkOmittedValue,
+    ) ? this.blockReason : blockReason as AuthUserFeatureBlocksSpeedInsightsFreeBlockReason,
+    isCurrentlyBlocked: identical(
+      isCurrentlyBlocked,
+      sdkOmittedValue,
+    ) ? this.isCurrentlyBlocked : isCurrentlyBlocked as AuthUserFeatureBlocksSpeedInsightsFreeIsCurrentlyBlocked,
+  );
+
+  factory AuthUserFeatureBlocksSpeedInsightsFree.fromJson(Map<String, dynamic> json) =>
+    sdkKeepRawJson(AuthUserFeatureBlocksSpeedInsightsFree(
+    blockedFrom: (json['blockedFrom'] as num?)?.toDouble(),
+    blockedUntil: (json['blockedUntil'] as num?)?.toDouble(),
+    blockReason: sdkRequired<AuthUserFeatureBlocksSpeedInsightsFreeBlockReason>(
+      json['blockReason'] != null
+        ? AuthUserFeatureBlocksSpeedInsightsFreeBlockReason.fromJson(json['blockReason'] as String)
+        : null,
+      'blockReason',
+    ),
+    isCurrentlyBlocked: sdkRequired<AuthUserFeatureBlocksSpeedInsightsFreeIsCurrentlyBlocked>(
+      json['isCurrentlyBlocked'] != null
+        ? AuthUserFeatureBlocksSpeedInsightsFreeIsCurrentlyBlocked.fromJson(json['isCurrentlyBlocked'] as bool)
+        : null,
+      'isCurrentlyBlocked',
+    ),
+  ), json);
+
+  @override
+  Map<String, dynamic> toJson() => {
+    if (blockedFrom case final value?) 'blockedFrom': value,
+    if (blockedUntil case final value?) 'blockedUntil': value,
+    'blockReason': blockReason.toJson(),
+    'isCurrentlyBlocked': isCurrentlyBlocked.toJson(),
+  };
+}
+
+class AuthUserFeatureBlocksWebAnalytics implements SdkJsonModel {
+  final double? blockedFrom;
+  final double? blockedUntil;
+  final AuthUserFeatureBlocksWebAnalyticsIsCurrentlyBlocked isCurrentlyBlocked;
+
+  const AuthUserFeatureBlocksWebAnalytics({this.blockedFrom, this.blockedUntil, required this.isCurrentlyBlocked});
+
+  AuthUserFeatureBlocksWebAnalytics Function({
+    double? blockedFrom,
+    double? blockedUntil,
+    AuthUserFeatureBlocksWebAnalyticsIsCurrentlyBlocked isCurrentlyBlocked,
+  }) get copyWith => _copyWith;
+
+  AuthUserFeatureBlocksWebAnalytics _copyWith({
+    Object? blockedFrom = sdkOmittedValue,
+    Object? blockedUntil = sdkOmittedValue,
+    Object? isCurrentlyBlocked = sdkOmittedValue,
+  }) => AuthUserFeatureBlocksWebAnalytics(
+    blockedFrom: identical(blockedFrom, sdkOmittedValue) ? this.blockedFrom : blockedFrom as double?,
+    blockedUntil: identical(blockedUntil, sdkOmittedValue) ? this.blockedUntil : blockedUntil as double?,
+    isCurrentlyBlocked: identical(
+      isCurrentlyBlocked,
+      sdkOmittedValue,
+    ) ? this.isCurrentlyBlocked : isCurrentlyBlocked as AuthUserFeatureBlocksWebAnalyticsIsCurrentlyBlocked,
+  );
+
+  factory AuthUserFeatureBlocksWebAnalytics.fromJson(Map<String, dynamic> json) =>
+    sdkKeepRawJson(AuthUserFeatureBlocksWebAnalytics(
+    blockedFrom: (json['blockedFrom'] as num?)?.toDouble(),
+    blockedUntil: (json['blockedUntil'] as num?)?.toDouble(),
+    isCurrentlyBlocked: sdkRequired<AuthUserFeatureBlocksWebAnalyticsIsCurrentlyBlocked>(
+      json['isCurrentlyBlocked'] != null
+        ? AuthUserFeatureBlocksWebAnalyticsIsCurrentlyBlocked.fromJson(json['isCurrentlyBlocked'] as bool)
+        : null,
+      'isCurrentlyBlocked',
+    ),
+  ), json);
+
+  @override
+  Map<String, dynamic> toJson() => {
+    if (blockedFrom case final value?) 'blockedFrom': value,
+    if (blockedUntil case final value?) 'blockedUntil': value,
+    'isCurrentlyBlocked': isCurrentlyBlocked.toJson(),
+  };
+}
+
+/// Feature blocks for the user
+class AuthUserFeatureBlocks implements SdkJsonModel {
+  /// Client-facing view of the `speedInsightsFree` ingestion block. The dashboard needs `blockReason` to tell usage
+  /// pauses apart from admin blocks.
+  final AuthUserFeatureBlocksSpeedInsightsFree? speedInsightsFree;
+  final AuthUserFeatureBlocksWebAnalytics? webAnalytics;
+
+  const AuthUserFeatureBlocks({this.speedInsightsFree, this.webAnalytics});
+
+  AuthUserFeatureBlocks Function({
+    AuthUserFeatureBlocksSpeedInsightsFree? speedInsightsFree,
+    AuthUserFeatureBlocksWebAnalytics? webAnalytics,
+  }) get copyWith => _copyWith;
+
+  AuthUserFeatureBlocks _copyWith({
+    Object? speedInsightsFree = sdkOmittedValue,
+    Object? webAnalytics = sdkOmittedValue,
+  }) => AuthUserFeatureBlocks(
+    speedInsightsFree: identical(
+      speedInsightsFree,
+      sdkOmittedValue,
+    ) ? this.speedInsightsFree : speedInsightsFree as AuthUserFeatureBlocksSpeedInsightsFree?,
+    webAnalytics: identical(
+      webAnalytics,
+      sdkOmittedValue,
+    ) ? this.webAnalytics : webAnalytics as AuthUserFeatureBlocksWebAnalytics?,
+  );
+
+  factory AuthUserFeatureBlocks.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(AuthUserFeatureBlocks(
+    speedInsightsFree: json['speedInsightsFree'] != null ? AuthUserFeatureBlocksSpeedInsightsFree.fromJson(
+      json['speedInsightsFree'] as Map<String, dynamic>
+    ) : null,
+    webAnalytics: json['webAnalytics'] != null ? AuthUserFeatureBlocksWebAnalytics.fromJson(
+      json['webAnalytics'] as Map<String, dynamic>
+    ) : null,
+  ), json);
+
+  @override
+  Map<String, dynamic> toJson() => {
+    if (speedInsightsFree case final value?) 'speedInsightsFree': value.toJson(),
+    if (webAnalytics case final value?) 'webAnalytics': value.toJson(),
+  };
+}
+
+/// remote caching settings
+class AuthUserRemoteCaching implements SdkJsonModel {
+  final AuthUserRemoteCachingEnabled? enabled;
+
+  const AuthUserRemoteCaching({this.enabled});
+
+  AuthUserRemoteCaching Function({AuthUserRemoteCachingEnabled? enabled}) get copyWith => _copyWith;
+
+  AuthUserRemoteCaching _copyWith({Object? enabled = sdkOmittedValue}) => AuthUserRemoteCaching(
+    enabled: identical(enabled, sdkOmittedValue) ? this.enabled : enabled as AuthUserRemoteCachingEnabled?,
+  );
+
+  factory AuthUserRemoteCaching.fromJson(Map<String, dynamic> json) => sdkKeepRawJson(AuthUserRemoteCaching(
+    enabled: json['enabled'] != null ? AuthUserRemoteCachingEnabled.fromJson(json['enabled'] as bool) : null,
+  ), json);
+
+  @override
+  Map<String, dynamic> toJson() => {
+    if (enabled case final value?) 'enabled': value.toJson(),
+  };
+}
+
+/// An object containing infomation related to the amount of platform resources may be allocated to the User account.
+class AuthUserResourceConfigBuildEntitlements implements SdkJsonModel {
+  /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
+  final AuthUserResourceConfigBuildEntitlementsEnhancedBuilds? enhancedBuilds;
+
+  const AuthUserResourceConfigBuildEntitlements({this.enhancedBuilds});
+
+  AuthUserResourceConfigBuildEntitlements Function({
+    AuthUserResourceConfigBuildEntitlementsEnhancedBuilds? enhancedBuilds
+  }) get copyWith => _copyWith;
+
+  AuthUserResourceConfigBuildEntitlements _copyWith({
+    Object? enhancedBuilds = sdkOmittedValue
+  }) => AuthUserResourceConfigBuildEntitlements(
+    enhancedBuilds: identical(
+      enhancedBuilds,
+      sdkOmittedValue,
+    ) ? this.enhancedBuilds : enhancedBuilds as AuthUserResourceConfigBuildEntitlementsEnhancedBuilds?,
+  );
+
+  factory AuthUserResourceConfigBuildEntitlements.fromJson(Map<String, dynamic> json) =>
+    sdkKeepRawJson(AuthUserResourceConfigBuildEntitlements(
+    enhancedBuilds: json['enhancedBuilds'] != null
+      ? AuthUserResourceConfigBuildEntitlementsEnhancedBuilds.fromJson(json['enhancedBuilds'] as bool)
+      : null,
+  ), json);
+
+  @override
+  Map<String, dynamic> toJson() => {
+    if (enhancedBuilds case final value?) 'enhancedBuilds': value.toJson(),
+  };
+}
+
+/// An object containing infomation related to the amount of platform resources may be allocated to the User account.
+class AuthUserResourceConfigBuildQueue implements SdkJsonModel {
+  /// An object containing infomation related to the amount of platform resources may be allocated to the User account.
+  final AuthUserResourceConfigBuildQueueConfiguration? configuration;
+
+  const AuthUserResourceConfigBuildQueue({this.configuration});
+
+  AuthUserResourceConfigBuildQueue Function({
+    AuthUserResourceConfigBuildQueueConfiguration? configuration
+  }) get copyWith => _copyWith;
+
+  AuthUserResourceConfigBuildQueue _copyWith(
+    {Object? configuration = sdkOmittedValue}
+  ) => AuthUserResourceConfigBuildQueue(
+    configuration: identical(
+      configuration,
+      sdkOmittedValue,
+    ) ? this.configuration : configuration as AuthUserResourceConfigBuildQueueConfiguration?,
+  );
+
+  factory AuthUserResourceConfigBuildQueue.fromJson(Map<String, dynamic> json) =>
+    sdkKeepRawJson(AuthUserResourceConfigBuildQueue(
+    configuration: json['configuration'] != null
+      ? AuthUserResourceConfigBuildQueueConfiguration.fromJson(json['configuration'] as String)
+      : null,
+  ), json);
+
+  @override
+  Map<String, dynamic> toJson() => {
+    if (configuration case final value?) 'configuration': value.toJson(),
   };
 }

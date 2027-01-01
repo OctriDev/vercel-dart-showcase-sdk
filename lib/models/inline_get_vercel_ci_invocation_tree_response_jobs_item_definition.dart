@@ -111,7 +111,6 @@ class GetVercelCiInvocationTreeResponseJobsItemRunStarted implements SdkJsonMode
 
 class GetVercelCiInvocationTreeResponseJobsItemRunCompleted implements SdkJsonModel {
   final double completedAt;
-  /// Typed representation of the `GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusion` API schema.
   final GetVercelCiInvocationTreeResponseJobsItemRunCompletedConclusion conclusion;
 
   const GetVercelCiInvocationTreeResponseJobsItemRunCompleted({required this.completedAt, required this.conclusion});
@@ -241,7 +240,6 @@ class GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinition implements Sd
   final String taskDefinitionId;
   final String name;
   final String? packageDirectory;
-  /// Typed representation of the `GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperation` API schema.
   final GetVercelCiInvocationTreeResponseJobsItemTasksItemDefinitionOperation operation;
   final List<String> dependencyTaskDefinitionIds;
   final double createdAt;
@@ -368,7 +366,6 @@ class GetVercelCiInvocationTreeResponseJobsItemTasksItemRunStarted implements Sd
 
 class GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompleted implements SdkJsonModel {
   final double completedAt;
-  /// Typed representation of the `GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusion` API schema.
   final GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompletedConclusion conclusion;
 
   const GetVercelCiInvocationTreeResponseJobsItemTasksItemRunCompleted({

@@ -3,7 +3,6 @@
 
 part of 'environment.dart';
 
-// environment domain models
 sealed class DeleteSharedEnvVariableResponseFailedItemErrorTarget extends SdkUnion {
   const DeleteSharedEnvVariableResponseFailedItemErrorTarget();
   factory DeleteSharedEnvVariableResponseFailedItemErrorTarget.fromJson(Object? json) {

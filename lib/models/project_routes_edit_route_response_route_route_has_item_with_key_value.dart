@@ -3,7 +3,6 @@
 
 part of 'project_routes_edit.dart';
 
-// project_routes_edit domain models
 class EditRouteResponseRouteRouteHasItemWithKeyValueObject implements SdkJsonModel {
   final EditRouteResponseRouteRouteHasItemWithKeyValueObjectEq? eq;
   final double? gt;

@@ -3,12 +3,9 @@
 
 part of 'ai_gateway.dart';
 
-// ai_gateway domain models
 /// Without a question, checks every Choice and Score question.
 class AiGatewayEvaluationFallbackConditionWithConfidenceBelow implements SdkJsonModel {
-  /// Required `number` value serialized in the `confidenceBelow` wire field.
   final double confidenceBelow;
-  /// Optional `string` value serialized in the `question` wire field.
   final String? question;
 
   const AiGatewayEvaluationFallbackConditionWithConfidenceBelow({required this.confidenceBelow, this.question});
@@ -41,9 +38,7 @@ class AiGatewayEvaluationFallbackConditionWithConfidenceBelow implements SdkJson
 
 /// Without a question, checks every Boolean question.
 class AiGatewayEvaluationFallbackConditionWithProbabilityBetween implements SdkJsonModel {
-  /// Required array value serialized in the `probabilityBetween` wire field.
   final List<double> probabilityBetween;
-  /// Optional `string` value serialized in the `question` wire field.
   final String? question;
 
   const AiGatewayEvaluationFallbackConditionWithProbabilityBetween({required this.probabilityBetween, this.question});
@@ -80,9 +75,7 @@ class AiGatewayEvaluationFallbackConditionWithProbabilityBetween implements SdkJ
   };
 }
 
-/// Required object value serialized in the `when` wire field.
 class AiGatewayEvaluationFallbackConditionWithAny implements SdkJsonModel {
-  /// Required array value serialized in the `any` wire field.
   final List<AiGatewayEvaluationFallbackCondition> any;
 
   const AiGatewayEvaluationFallbackConditionWithAny({required this.any});
@@ -111,9 +104,7 @@ class AiGatewayEvaluationFallbackConditionWithAny implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `any[]` wire field.
 class AiGatewayEvaluationFallbackConditionWithAll implements SdkJsonModel {
-  /// Required array value serialized in the `all` wire field.
   final List<AiGatewayEvaluationFallbackCondition> all;
 
   const AiGatewayEvaluationFallbackConditionWithAll({required this.all});
@@ -142,11 +133,8 @@ class AiGatewayEvaluationFallbackConditionWithAll implements SdkJsonModel {
   };
 }
 
-/// Required object value serialized in the `atLeast` wire field.
 class AiGatewayEvaluationFallbackConditionWithAtLeastAtLeast implements SdkJsonModel {
-  /// Required array value serialized in the `conditions` wire field.
   final List<AiGatewayEvaluationFallbackCondition> conditions;
-  /// Required `number` value serialized in the `count` wire field.
   final double count;
 
   const AiGatewayEvaluationFallbackConditionWithAtLeastAtLeast({required this.conditions, required this.count});
@@ -183,9 +171,7 @@ class AiGatewayEvaluationFallbackConditionWithAtLeastAtLeast implements SdkJsonM
   };
 }
 
-/// Required object value serialized in the `all[]` wire field.
 class AiGatewayEvaluationFallbackConditionWithAtLeast implements SdkJsonModel {
-  /// Required object value serialized in the `atLeast` wire field.
   final AiGatewayEvaluationFallbackConditionWithAtLeastAtLeast atLeast;
 
   const AiGatewayEvaluationFallbackConditionWithAtLeast({required this.atLeast});
@@ -223,58 +209,25 @@ sealed class AiGatewayEvaluationFallbackCondition extends SdkUnion {
   const AiGatewayEvaluationFallbackCondition();
   factory AiGatewayEvaluationFallbackCondition.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = AiGatewayEvaluationFallbackConditionWithConfidenceBelow.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return AiGatewayEvaluationFallbackConditionWithConfidenceBelowModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = AiGatewayEvaluationFallbackConditionWithProbabilityBetween.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return AiGatewayEvaluationFallbackConditionWithProbabilityBetweenModel(value);
-        }
-      } catch (_) {}
-      try {
-        final value = AiGatewayEvaluationFallbackConditionWithAny.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return AiGatewayEvaluationFallbackConditionWithAnyModel(value); }
-      } catch (_) {}
-      try {
-        final value = AiGatewayEvaluationFallbackConditionWithAll.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return AiGatewayEvaluationFallbackConditionWithAllModel(value); }
-      } catch (_) {}
-      try {
-        final value = AiGatewayEvaluationFallbackConditionWithAtLeast.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) {
-          return AiGatewayEvaluationFallbackConditionWithAtLeastModel(value);
-        }
-      } catch (_) {}
+      final closest = sdkClosestMember<AiGatewayEvaluationFallbackCondition>(json, [
+        () => AiGatewayEvaluationFallbackConditionWithConfidenceBelowModel(
+          AiGatewayEvaluationFallbackConditionWithConfidenceBelow.fromJson(json)
+        ),
+        () => AiGatewayEvaluationFallbackConditionWithProbabilityBetweenModel(
+          AiGatewayEvaluationFallbackConditionWithProbabilityBetween.fromJson(json)
+        ),
+        () => AiGatewayEvaluationFallbackConditionWithAnyModel(
+          AiGatewayEvaluationFallbackConditionWithAny.fromJson(json)
+        ),
+        () => AiGatewayEvaluationFallbackConditionWithAllModel(
+          AiGatewayEvaluationFallbackConditionWithAll.fromJson(json)
+        ),
+        () => AiGatewayEvaluationFallbackConditionWithAtLeastModel(
+          AiGatewayEvaluationFallbackConditionWithAtLeast.fromJson(json)
+        ),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return AiGatewayEvaluationFallbackConditionWithConfidenceBelowModel(
-        AiGatewayEvaluationFallbackConditionWithConfidenceBelow.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return AiGatewayEvaluationFallbackConditionWithProbabilityBetweenModel(
-        AiGatewayEvaluationFallbackConditionWithProbabilityBetween.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return AiGatewayEvaluationFallbackConditionWithAnyModel(
-        AiGatewayEvaluationFallbackConditionWithAny.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return AiGatewayEvaluationFallbackConditionWithAllModel(
-        AiGatewayEvaluationFallbackConditionWithAll.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return AiGatewayEvaluationFallbackConditionWithAtLeastModel(
-        AiGatewayEvaluationFallbackConditionWithAtLeast.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for AiGatewayEvaluationFallbackCondition");
   }
 }

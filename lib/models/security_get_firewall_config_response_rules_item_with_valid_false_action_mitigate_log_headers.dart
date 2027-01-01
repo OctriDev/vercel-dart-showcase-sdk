@@ -3,7 +3,6 @@
 
 part of 'security_get_firewall.dart';
 
-// security_get_firewall domain models
 sealed class GetFirewallConfigResponseRulesItemWithValidFalseActionMitigateLogHeaders extends SdkUnion {
   const GetFirewallConfigResponseRulesItemWithValidFalseActionMitigateLogHeaders();
   factory GetFirewallConfigResponseRulesItemWithValidFalseActionMitigateLogHeaders.fromJson(Object? json) {

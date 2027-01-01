@@ -3,7 +3,6 @@
 
 part of 'marketplace.dart';
 
-// marketplace domain models
 class CreateEventRequestEventInstallationUpdated implements SdkJsonModel {
   final CreateEventRequestEventInstallationUpdatedType type;
   /// The installation-level billing plan ID
@@ -87,25 +86,14 @@ sealed class CreateEventRequestEvent extends SdkUnion {
   const CreateEventRequestEvent();
   factory CreateEventRequestEvent.fromJson(Object? json) {
     if (json is Map<String, dynamic>) {
-      try {
-        final value = CreateEventRequestEventInstallationUpdated.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateEventRequestEventInstallationUpdatedModel(value); }
-      } catch (_) {}
-      try {
-        final value = CreateEventRequestEventResourceUpdated.fromJson(json);
-        if (sdkKeepsEveryKey(json, value.toJson())) { return CreateEventRequestEventResourceUpdatedModel(value); }
-      } catch (_) {}
+      final closest = sdkClosestMember<CreateEventRequestEvent>(json, [
+        () => CreateEventRequestEventInstallationUpdatedModel(
+          CreateEventRequestEventInstallationUpdated.fromJson(json)
+        ),
+        () => CreateEventRequestEventResourceUpdatedModel(CreateEventRequestEventResourceUpdated.fromJson(json)),
+      ]);
+      if (closest != null) { return closest; }
     }
-    try {
-      return CreateEventRequestEventInstallationUpdatedModel(
-        CreateEventRequestEventInstallationUpdated.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
-    try {
-      return CreateEventRequestEventResourceUpdatedModel(
-        CreateEventRequestEventResourceUpdated.fromJson(json as Map<String, dynamic>)
-      );
-    } catch (_) {}
     throw FormatException("No variant matched for CreateEventRequestEvent");
   }
 }

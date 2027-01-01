@@ -29,7 +29,6 @@ Future<ReadAccessGroupResponse> readAccessGroup(ClientConfig config,
       .data;
 }
 
-
 /// Updates an access group's metadata, members, or project roles. Supply only the fields you want to change; `name` is
 /// limited to 50 characters and `projects` associates projects with roles.
 ///
@@ -70,7 +69,6 @@ Future<UpdateAccessGroupResponse> updateAccessGroup(ClientConfig config,
       .data;
 }
 
-
 /// Deletes an access group. Use `idOrName` to identify the group and `teamId` or `slug` to select the team for the
 /// request.
 ///
@@ -92,7 +90,6 @@ Future<void> deleteAccessGroup(ClientConfig config,
           options: requestOptions))
       .data;
 }
-
 
 /// Lists members of an access group, with optional search and cursor-based pagination. Use `search` to match members by
 /// name, username, or email, and `next` to retrieve the next page.
@@ -120,7 +117,7 @@ Future<ListAccessGroupMembersResponse>
 
   return (await sdkRequest<ListAccessGroupMembersResponse>('GET',
           '/v1/access-groups/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/members',
+              '/members',
           config: config,
           query: {
             'limit': limit,
@@ -134,7 +131,6 @@ Future<ListAccessGroupMembersResponse>
           options: requestOptions))
       .data;
 }
-
 
 /// Lists access groups, with optional filters for project and group name. Use `membersLimit` and `projectsLimit` to
 /// control how many associated members and projects are included, and `next` to continue through paginated results.
@@ -187,7 +183,6 @@ Future<ListAccessGroupsResponse> listAccessGroups(ClientConfig config,
       .data;
 }
 
-
 /// Creates an access group for a team, optionally assigning projects and adding members. Provide a `name` that matches
 /// the allowed character pattern and is no longer than 50 characters.
 ///
@@ -222,7 +217,6 @@ Future<CreateAccessGroupResponse> createAccessGroup(ClientConfig config,
       .data;
 }
 
-
 /// Lists the projects associated with an access group. Use `limit` to control the number of project assignments
 /// returned and `next` to continue through the cursor-based results.
 ///
@@ -247,7 +241,7 @@ Future<ListAccessGroupProjectsResponse>
 
   return (await sdkRequest<ListAccessGroupProjectsResponse>('GET',
           '/v1/access-groups/${SdkUtils.pathSegment('idOrName', idOrName)}'
-'/projects',
+              '/projects',
           config: config,
           query: {'limit': limit, 'next': next, 'teamId': teamId, 'slug': slug},
           operationId: 'listAccessGroupProjects',
@@ -255,7 +249,6 @@ Future<ListAccessGroupProjectsResponse>
           options: requestOptions))
       .data;
 }
-
 
 /// Adds a project and its role to an access group. Provide both `projectId` and `role`; the role must be one of the
 /// supported project roles.
@@ -278,8 +271,8 @@ Future<CreateAccessGroupProjectResponse>
 
   return (await sdkRequest<CreateAccessGroupProjectResponse>('POST',
           '/v1/access-groups'
-'/${SdkUtils.pathSegment('accessGroupIdOrName', accessGroupIdOrName)}'
-'/projects',
+              '/${SdkUtils.pathSegment('accessGroupIdOrName', accessGroupIdOrName)}'
+              '/projects',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'projectId': projectId, 'role': role},
@@ -288,7 +281,6 @@ Future<CreateAccessGroupProjectResponse>
           options: requestOptions))
       .data;
 }
-
 
 /// Retrieves a project's assignment in an access group. Use both `accessGroupIdOrName` and `projectId` to identify the
 /// association you want to read.
@@ -306,8 +298,8 @@ Future<ReadAccessGroupProjectResponse>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<ReadAccessGroupProjectResponse>('GET',
           '/v1/access-groups'
-'/${SdkUtils.pathSegment('accessGroupIdOrName', accessGroupIdOrName)}'
-'/projects/${SdkUtils.pathSegment('projectId', projectId)}',
+              '/${SdkUtils.pathSegment('accessGroupIdOrName', accessGroupIdOrName)}'
+              '/projects/${SdkUtils.pathSegment('projectId', projectId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           operationId: 'readAccessGroupProject',
@@ -315,7 +307,6 @@ Future<ReadAccessGroupProjectResponse>
           options: requestOptions))
       .data;
 }
-
 
 /// Updates the role assigned to a project in an access group. Supply `role` with a supported project role, or null to
 /// remove the project-level role.
@@ -335,8 +326,8 @@ Future<UpdateAccessGroupProjectResponse>
         RequestOptions? requestOptions}) async {
   return (await sdkRequest<UpdateAccessGroupProjectResponse>('PATCH',
           '/v1/access-groups'
-'/${SdkUtils.pathSegment('accessGroupIdOrName', accessGroupIdOrName)}'
-'/projects/${SdkUtils.pathSegment('projectId', projectId)}',
+              '/${SdkUtils.pathSegment('accessGroupIdOrName', accessGroupIdOrName)}'
+              '/projects/${SdkUtils.pathSegment('projectId', projectId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           body: {'role': role},
@@ -345,7 +336,6 @@ Future<UpdateAccessGroupProjectResponse>
           options: requestOptions))
       .data;
 }
-
 
 /// Deletes a project association from an access group. Use `accessGroupIdOrName` and `projectId` to identify the
 /// association, and optionally specify the team context with `teamId` or `slug`.
@@ -362,8 +352,8 @@ Future<void> deleteAccessGroupProject(ClientConfig config,
     RequestOptions? requestOptions}) async {
   return (await sdkRequest<void>('DELETE',
           '/v1/access-groups'
-'/${SdkUtils.pathSegment('accessGroupIdOrName', accessGroupIdOrName)}'
-'/projects/${SdkUtils.pathSegment('projectId', projectId)}',
+              '/${SdkUtils.pathSegment('accessGroupIdOrName', accessGroupIdOrName)}'
+              '/projects/${SdkUtils.pathSegment('projectId', projectId)}',
           config: config,
           query: {'teamId': teamId, 'slug': slug},
           decoder: SdkResponseDecoder.empty,

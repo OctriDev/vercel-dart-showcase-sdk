@@ -3,7 +3,6 @@
 
 part of 'projects_create.dart';
 
-// projects_create domain models
 final class CreateProjectEnvResponseCreatedList extends CreateProjectEnvResponseCreated {
   final List<Map<String, dynamic>> value;
   const CreateProjectEnvResponseCreatedList(this.value);

@@ -3,7 +3,6 @@
 
 part of 'ai_gateway.dart';
 
-// ai_gateway domain models
 /// Per-provider region overrides keyed by provider slug.
 class AiGatewayVirtualModelConfigInferenceRegionProvidersValue implements SdkJsonModel {
   /// Geo zone (e.g. "us", "eu").
@@ -114,7 +113,6 @@ class AiGatewayVirtualModelConfigInferenceRegion implements SdkJsonModel {
 
 /// Per-request provider timeouts in ms, keyed by provider slug for BYOK credentials.
 class AiGatewayVirtualModelConfigProviderTimeouts implements SdkJsonModel {
-  /// Optional object value serialized in the `byok` wire field.
   final Map<String, double>? byok;
 
   const AiGatewayVirtualModelConfigProviderTimeouts({this.byok});
